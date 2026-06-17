@@ -317,6 +317,11 @@ Z § 6 odst. 3 plyne, že zadavatel nesmí omezovat účast dodavatelů ze člen
 
 § 6 je **interpretační páteří** celého ZZVZ. Pět zásad v něm obsažených (transparentnost, přiměřenost, rovné zacházení, zákaz diskriminace, otevřenost vnitřnímu trhu) má **přímou aplikační hodnotu** a jejich porušení je samostatným důvodem pro přezkum ÚOHS i zrušení zadávacího řízení.
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 As 328/2023 - 44](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/736022) — 29. 10. 2024
+  > „NSS ve shodě s krajským soudem uvádí, že soudní přezkum zadávacích podmínek není bezbřehý. Primárně je na zadavateli, aby si v mezích zákona (a případně též unijní úpravy) nastavil zadávací podmínky tak, jak považuje za vhodné a potřebné. Soudy ve správním soudnictví mohou přezkoumat toliko to, zda zadavatel postupoval v souladu se zákonem a nevybočil ze zákonem stanovených limitů pro nastavení zadávacích podmínek. Jinými slovy, i kdyby soud považoval za vhodnější (např. ekologičtější, environmentálně odpovědnější) jinou formulaci zadávacích podmínek, není oprávněn do úvah zadavatele o vhodnosti zadávacích podmínek zasahovat, ledaže zadavatel postupoval v rozporu s právními předpisy, resp. vybočil ze zákonem stanovených limitů pro stanovení zadávacích podmínek. […] Aby mohl správní soud do zadávacího řízení zasáhnout, musí existovat určitá konkrétní povinnost plynoucí ze zákona (popř. unijní úpravy), kterou zadavatel porušil při tvorbě zadávacích podmínek, hodnocení nabídek nebo výběru dodavatele"
+
 #### Zásada transparentnosti (odst. 1)
 
 Zásada transparentnosti vyžaduje, aby **celý zadávací proces byl přezkoumatelný** — jak ze strany dodavatelů (kontrola férovosti soutěže), tak ze strany dozorového orgánu. Promítá se zejména do:
@@ -564,6 +569,11 @@ Odst. 2 je **obecná antiabusivní klauzule** — institut spolupráce zadavatel
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [22 As 134/2025 - 31](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/745030) — 10. 9. 2025
+  > „Ustanovení § 11 zákona o zadávání veřejných zakázek zakotvuje výjimku z obecné povinnosti veřejných zadavatelů postupovat podle zákona o zadávání veřejných zakázek. […] Smyslem a účelem právní úpravy veřejných zakázek je co nejširší, otevřená a nenarušená hospodářská soutěž. Výjimka z postupu podle zákona o zadávání veřejných zakázek je u vertikální spolupráce podložena úvahou, že zadavatel využívá vlastní prostředky. Nejedná se tedy o hospodářskou soutěž, a ta proto nemůže být ohrožena či narušena. Pokud však ovládaná osoba bez dalšího zakázku v celém jejím rozsahu zadá k realizaci třetí osobě, tento předpoklad se neuplatní. Nelze už totiž mít za to, že zadavatel využívá k realizaci vlastní prostředky. Takovým postupem by došlo k úplnému popření zákonných pravidel (a také k popření cílů unijních předpisů), neboť by se hospodářská soutěž uzavřela všem potenciálním dodavatelům, kteří by o plnění veřejné zakázky mohli projevit zájem při dodržení zákonného postupu"
+
 #### In-house výjimka jako kodifikace doktríny Teckal
 
 § 11 transponuje čl. 12 směrnice 2014/24/EU a kodifikuje doktrínu **„Teckal" / „in-house"** (z přelomového rozsudku SDEU C-107/98 *Teckal* z r. 1999, dále rozvinutou v judikatuře *Stadt Halle*, *Carbotermo*, *Parking Brixen*). Smyslem doktríny je vyjmout z působnosti zadávacího práva situace, kdy zadavatel **realizuje plnění prostřednictvím své vlastní organizační struktury**, byť oblečené do formy samostatné právnické osoby.
@@ -696,6 +706,11 @@ Podíl se počítá ze **tří účetních období** předcházejících účetn
 > *(4) Stavbou je pro účely tohoto zákona výsledek stavebních nebo montážních prací vytvářející jednotný celek, který je sám o sobě dostatečný k plnění hospodářské nebo technické funkce. Bez ohledu na právní formu spolupráce mezi zadavatelem a dodavatelem se za veřejnou zakázku na stavební práce považuje rovněž zhotovení stavby odpovídající požadavkům stanoveným zadavatelem, přičemž za odpovídající požadavkům stanoveným zadavatelem se považuje stavba, u níž má zadavatel rozhodující vliv na druh nebo projekt stavby.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 As 6/2023 - 62](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/722346) — 19. 6. 2024
+  > „Předmět veřejné zakázky na dodávky podle § 14 odst. 1 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění účinném do 15. 7. 2023, je třeba vykládat tak, aby svým rozsahem odpovídal pojmu výrobek dle čl. 2 odst. 1 bodu 8 směrnice Evropského parlamentu a Rady 2014/24/EU o zadávání veřejných zakázek a o zrušení směrnice 2004/18/ES, nikoliv nutně pojmu věc ve smyslu § 489 občanského zákoníku. To vylučuje, aby předmětem veřejné zakázky na dodávky byly akcie"
 
 #### Trichotomie veřejných zakázek
 
@@ -855,6 +870,11 @@ Funkční samostatnost musí být **reálná**, nikoli pouze formální — ÚOH
 > *(3) Jednotlivá část veřejné zakázky může být zadávána postupy odpovídajícími předpokládané hodnotě této části v případě, že celková předpokládaná hodnota všech takto zadávaných částí veřejné zakázky nepřesáhne 20 % souhrnné předpokládané hodnoty a že předpokládaná hodnota jednotlivé části veřejné zakázky je nižší než částka stanovená nařízením vlády.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [6 A 42/2024 - 40](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/739110) — 29. 1. 2025
+  > „Klíčovým je proto výklad § 18 odst. 2 věty první o zadávání veřejných zakázek. Smyslem pravidla je zabránit obcházení zákona účelovým dělením veřejných zakázek na několik dílčích zakázek tak, aby veřejná zakázka mohla být zadána v mírnějším režimu z důvodu, že každá dílčí veřejná zakázka nepřekročí stanovené limity. Klíčovými faktory pro posuzování jednoty veřejné zakázky jsou věcná, místní a časová souvislost jednotlivých plnění, protože vypovídají o možném celkovém (jednotícím) záměru zadavatele. Nejedná se však o samostatné podmínky, které by bylo možné považovat toliko za zcela splněné nebo nesplněné. Mají spíše povahu hledisek, u nichž naplnění jednoho z nich v menší míře může být kompenzováno naplněním dalšího ve větší míře. Posouzení otázky, zda více plnění představuje jedinou veřejnou zakázku, je tak výsledkem komplexního hodnocení všech skutkových okolností"
 
 #### Zákaz dělení zakázky — antiabusivní pravidlo
 

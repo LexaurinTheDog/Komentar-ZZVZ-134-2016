@@ -18,6 +18,11 @@
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 92/2020 - 59](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/673806) — 15. 10. 2021
+  > „samotné předběžné tržní konzultace jsou vskutku legitimním a zákonem předvídaným nástrojem veřejného zadávání (§ 33 zákona o zadávání veřejných zakázek) a jejich uskutečnění tak samo o sobě nelze považovat za indicii nasvědčující existenci protisoutěžního jednání"
+
 #### Pojem a účel předběžných tržních konzultací
 
 Institut předběžných tržních konzultací (dále jen „**PTK**", anglicky *preliminary market consultation*) byl do českého práva zaveden ZZVZ s účinností od 1. října 2016 jako transpozice čl. 40 směrnice Evropského parlamentu a Rady 2014/24/EU o zadávání veřejných zakázek (dále jen „**klasická směrnice**"). Předchozí zákon č. 137/2006 Sb. tento institut neznal, ačkoliv ve sféře sektorových zadavatelů a u některých rozsáhlých projektů (PPP, koncese) docházelo k podobným postupům na základě obecných zásad transparentnosti a nediskriminace.
@@ -146,6 +151,11 @@ Tato úprava zachovává transparentnost vůči dodavatelům i v případě, kdy
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [31 Af 44/2020 - 88](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/676285) — 3. 11. 2021
+  > „Stanovení nepřiměřených kvalifikačních požadavků nebo zcela specifických požadavků na technické parametry v zadávací dokumentaci může představovat formu nepřímé diskriminace, jelikož takovým postupem dojde k vyloučení některých dodavatelů, kteří by jinak byli k plnění předmětu veřejné zakázky objektivně způsobilými. […] pro posouzení zákonnosti omezujících požadavků v zadávací dokumentaci z hlediska § 6 odst. 2 a § 36 odst. 1 ZZVZ jsou klíčové důvody vznesení těchto požadavků (tj. jejich potřebnosti a nutnosti) a přiměřenost požadavků ve vztahu k těmto důvodům"
+
 #### Materiální mez zadávacích podmínek (odst. 1) — zákaz diskriminace na úrovni zadání
 
 Odst. 1 formuluje **materiální mez zadávacích podmínek** — zákaz diskriminace zakotvený již v § 6 odst. 2 (zásada rovného zacházení a zákazu diskriminace) je zde rozveden do dvou specifických zákazů:
@@ -252,6 +262,11 @@ Zásadní změna, která mění samotnou povahu zakázky, okruh případných do
 > *- b) bližší podmínky pro posuzování přiměřenosti některých podmínek účasti v zadávacím řízení a rozsah jejich používání.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 Af 34/2024 - 53](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/780163) — 18. 12. 2025
+  > „Zadavatel může mezi hodnotící kritéria soutěže o veřejnou zakázku zahrnout i taková, jejichž splnění v jasně stanovené minimální úrovni představuje fakticky podmínku účasti v zadávacím řízení (§ 37 odst. 1 zákona č. 134/2016 Sb., o zadávání veřejných zakázek)"
 
 #### Katalog podmínek účasti (odst. 1) — čtyři pilíře
 
@@ -416,6 +431,11 @@ Současně se uplatňuje pravidlo individuálního prokazování: **každý úč
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [18 A 50/2020 - 70](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/596556) — 17. 3. 2021
+  > „ze […] ustanovení § 39 odst. 2 zákona vyplývá, že zadavatel vybírá vybraného dodavatele z účastníků zadávacího řízení na základě posouzení splnění podmínek účasti v zadávacím řízení, případně na základě snížení počtu účastníků zadávacího řízení nebo snížení počtu předběžných nabídek nebo řešení, a na základě hodnocení nabídek. […] u vybraného dodavatele je zadavatel dle § 39 odst. 4 zákona povinen provést posouzení splnění podmínek účasti v zadávacím řízení vždy"
+
 #### Princip autovázanosti zadavatele (odst. 1) — *non venire contra factum proprium*
 
 Odst. 1 zakotvuje **princip autovázanosti zadavatele**: zadavatel je v průběhu zadávacího řízení vázán zadávacími podmínkami, které sám stanovil. Nemůže je v průběhu jednostranně měnit ani vykládat jinak, než z jejich textu vyplývá. Tato vázanost je jednou z nejdůležitějších aplikačních zásad celého ZZVZ — odpovídá obecné zásadě procesního práva *non venire contra factum proprium* (nikdo nesmí jednat proti svému dřívějšímu úkonu).
@@ -480,6 +500,11 @@ Vzorky jsou na žádost účastníka **vraceny** nebo **uhrazeny**. Zadavatel si
 > *(7) V případě ukončení zadávacího řízení podle odstavce 5 zadavatel uhradí účastníku zadávacího řízení na základě jeho písemné žádosti účelně vynaložené náklady spojené s jeho účastí v zadávacím řízení. Právo na náhradu účelně vynaložených nákladů zaniká, pokud nebylo u zadavatele uplatněno ve lhůtě 6 měsíců od uveřejnění oznámení podle § 53 odst. 8, § 128 odst. 2 nebo § 129a odst. 6.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [55 Af 25/2022 - 127](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/720586) — 26. 3. 2024
+  > „smyslem stavení zadávací lhůty je zjevně to, aby tato lhůta nemohla uběhnout v době, kdy může vzniknout [§ 246 odst. 1 písm. a) ZZVZ] nebo již vznikl [§ 246 odst. 1 písm. b), c) a d)] spor o správnost a zákonnost postupu zadavatele"
 
 #### Pojem a účel zadávací lhůty (odst. 1)
 
@@ -808,6 +833,11 @@ V českém prostředí jsou klíčovými registry zejména:
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [9 As 7/2022 - 85](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/720130) — 3. 4. 2024
+  > „aktuální právní úprava obsažená v § 46 ZZVZ dává zadavatelům široké možnosti pro odstraňování nejasností nebo nápravu nedostatků mimo jiné v již podaných nabídkách. Přitom je zásadně na úvaze zadavatele, zda využije svého práva vyzvat účastníka zadávacího řízení, a to i opakovaně, k doplnění nabídky ve smyslu uvedeného ustanovení. Limitem postupu podle § 46 ZZVZ je jednak povinnost zadavatele dodržet zásady stanovené v § 6 ZZVZ, jednak zákaz doplňování těch údajů, dokladů, vzorků nebo modelů, které budou hodnoceny podle kritérií hodnocení (§ 46 odst. 2 první věta ZZVZ)"
+
 #### Institut objasnění/doplnění — flexibilita vs. princip neměnnosti nabídky
 
 § 46 představuje **nejdůležitější výjimku** z principu neměnnosti nabídky po uplynutí lhůty pro podání nabídek. Zadavatel může požadovat, aby účastník:
@@ -950,6 +980,11 @@ Odst. 3 přitom dovoluje zadavateli **prakticky ignorovat** vyloučeného účas
 > *(11) Zadavatel odešle bezodkladně účastníkovi zadávacího řízení oznámení o jeho vyloučení s odůvodněním.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [7 As 223/2020 - 51](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/703353) — 24. 8. 2022
+  > „Pro uplatnění postupu podle § 48 odst. 5 písm. d) ZZVZ postačí, pokud zadavatel v rozhodnutí o vyloučení účastníka ze zadávacího řízení uvede a následně v případném řízení před žalovaným dostatečně spolehlivě prokáže, že se měl takový účastník řízení dopustit pochybení, která by byla způsobilá naplnit intenzitu a následky, s nimiž ZZVZ spojuje možnost vyloučení účastníka […]. […] [smysl a účel § 48 odst. 5 písm. d) ZZVZ] má chránit primárně zadavatele před nezpůsobilými, potažmo nespolehlivými dodavateli"
 
 #### Systém vyloučení — uzavřený katalog důvodů (odst. 1)
 

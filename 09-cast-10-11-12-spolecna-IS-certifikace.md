@@ -112,6 +112,11 @@ Odst. 4 představuje **invertní pravidlo** ve srovnání s odst. 2 a 3: pro apl
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [31 Af 20/2020 - 107](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/675939) — 19. 10. 2021
+  > „Cílem jednoznačného definování okamžiku doručení datové zprávy zasílané do datové schránky adresáta je mimo jiné právě usnadnění posuzování dodržení lhůt, jejichž počátek je vázán na okamžik doručení (např. lhůty k podání námitek či stejnopisu návrhu). … Již z jazykového výkladu § 211 odst. 6 ZZVZ jednoznačně plyne, že tímto ustanovením došlo k explicitnímu zakotvení pravidla, že při komunikaci mezi zadavatelem a dodavateli prostřednictvím datových zpráv je datová zpráva doručena v okamžiku dodání do datové schránky adresáta. Toto ustanovení nerozlišuje, zda je adresátem datové zprávy zadavatel či dodavatel (účastník zadávacího řízení), a vztahuje se tedy na oba případy"
+
 #### Historický kontext a postupné zavádění povinné elektronizace
 
 Ustanovení § 211 odst. 5 představuje **jádro reformy elektronizace veřejných zakázek** v ČR. Zákonodárce na základě transpozice směrnice 2014/24/EU (čl. 22) postupoval ve dvou fázích:
@@ -343,6 +348,11 @@ Detaily certifikace upravuje **vyhláška č. 260/2016 Sb.** o stanovení podrob
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 A 101/2021 - 42](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/706318) — 9. 11. 2022
+  > „Cílem, který sleduje zákonem stanovený požadavek na uveřejnění internetové adresy profilu zadavatele ve Věstníku, … je dosažení maximální míry transparentnosti zadávacích či výběrových řízení. … Každý potenciální dodavatel usilující o účast ve výběrovém řízení zahájeném žalobkyní v rámci projektu měl mít tímto způsobem zajištěnou možnost zjistit z Věstníku adresu profilu zadavatele, z něhož pak mohl čerpat konkrétní údaje o zahájeném výběrovém řízení. … V opačném případě by ostatně § 214 ZoZVZ (pasáž o tom, že informace na profilu se považují za zveřejněné až zveřejněním profilu zadavatele ve Věstníku) postrádal smyslu"
+
 #### Profil zadavatele jako institucionální transparenční nástroj
 
 **Profil zadavatele** je definován v § 28 odst. 1 písm. j) ZZVZ jako *elektronický nástroj, který umožňuje neomezený dálkový přístup* a slouží k uveřejňování informací vztahujících se k veřejným zakázkám zadavatele. Jde o **veřejně přístupnou internetovou stránku** (povinně bezplatnou, bez registrace), na níž zadavatel uveřejňuje:
@@ -517,6 +527,11 @@ Cílem je zajistit dostupnost dokumentace pro:
 > *(5) Zadavatel je povinen do 30 pracovních dnů od ukončení zadávacího řízení uveřejnit písemnou zprávu na profilu zadavatele. Tato povinnost a povinnost podle odstavce 1 se považuje za splněnou, pokud zadavatel na profilu zadavatele uveřejní údaje podle odstavce 2 ve strojově čitelném formátu.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 As 337/2018 - 84](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/656877) — 19. 11. 2020
+  > „Pokud tedy zadavatel postupující podle zákona č. 134/2016 Sb. nerozdělí nadlimitní veřejnou zakázku na části, přibývá mu tím další povinnost svůj postup odůvodnit v souladu se základními zásadami zadávání veřejných zakázek, včetně zásady transparentnosti, dle které musí být z úkonů zadavatele čitelné, proč je učinil"
 
 #### Funkce písemné zprávy zadavatele
 
@@ -774,6 +789,13 @@ Ustanovení odstraňuje **technickou bariéru** pro dodavatele: zadavatel nemů�
 > *- b) pokud změna v osobě dodavatele je důsledkem právního nástupnictví v souvislosti s přeměnou dodavatele, jeho smrtí nebo převodem jeho závodu, popřípadě části závodu, a nový dodavatel splňuje kritéria kvalifikace stanovená v zadávací dokumentaci původního zadávacího řízení.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [8 Afs 157/2021 - 35](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/709712) — 30. 3. 2023
+  > „Zákaz podstatných změn ve smlouvách na veřejné zakázky je klíčovým pravidlem. Regulace procesu zadávání veřejných zakázek by ztratila smysl, pokud by byl zadavatel omezen jen do okamžiku uzavření smlouvy, a nikoliv po celou dobu účinnosti smlouvy na poskytované plnění. … Změna či zánik závazku ve smyslu soukromého práva bude i změnou závazku dle § 222 odst. 1 zákona o zadávání veřejných zakázek. Avšak i faktické změny, které nepředstavují změnu či zánik závazku dle soukromého práva, mohou představovat změnu závazku dle odkazovaného ustanovení"
+- *NSS* [3 Afs 284/2024 - 42](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/743373) — 17. 7. 2025
+  > „Podstatná změna závazku je ve smyslu § 222 odst. 1 ZZVZ obecně zakázána, přičemž co je podstatnou změnou vymezuje § 222 odst. 3 ZZVZ. Pokud je však možné skutkové okolnosti podřadit pod některou z výjimek vymezených v odstavcích 4 až 7 téhož ustanovení, o podstatnou změnu závazku se nejedná"
 
 #### Systémové postavení § 222 — implementace doktríny *Pressetext*
 

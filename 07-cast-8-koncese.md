@@ -138,6 +138,11 @@ Přenos provozního rizika je výkladovým jádrem koncese odvozeným z judikatu
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 As 234/2023 - 90](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/720556) — 17. 4. 2024
+  > „Způsob stanovení předpokládané hodnoty koncese je upraven v § 175 ZZVZ. Toto ustanovení je nutné vykládat s ohledem na povahu a smysl institutu koncese. Předpokládaná hodnota koncese totiž zpravidla musí, na rozdíl od hodnoty veřejné zakázky, vycházet právě z protiplnění, která mají koncesionáři plynout z poskytování koncese, neboť protiplnění od zadavatele u koncese zčásti nebo úplně chybí. […] pojem obrat použitý v § 175 odst. 1 ZZVZ je nutno vykládat s ohledem na smysl a účel daného ustanovení a kontext, v jakém je používán. Konkrétní plnění tudíž nemusí být z účetního pohledu součástí obratu koncesionáře, přesto však může být součástí obratu ve smyslu § 175 odst. 1 ZZVZ"
+
 #### Specifika výpočtu hodnoty koncese (odst. 1)
 
 Předpokládaná hodnota koncese se **zásadně liší** od předpokládané hodnoty „klasické" veřejné zakázky. U klasické zakázky je hodnotou cena, kterou zadavatel hodlá za plnění zaplatit. U koncese ale zadavatel **většinou neplatí nic** (čistá koncese) nebo platí jen část; hlavním zdrojem příjmu koncesionáře jsou platby uživatelů. Proto zákon nastavuje hodnotu koncese jako **celkový obrat dodavatele bez DPH za celou dobu trvání koncese**.

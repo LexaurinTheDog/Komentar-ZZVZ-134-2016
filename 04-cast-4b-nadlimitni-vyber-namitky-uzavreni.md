@@ -137,6 +137,11 @@ Zadavatel může vyžadovat společnou a nerozdílnou (solidární) odpovědnost
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 As 310/2022 - 32](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/717752) — 15. 1. 2024
+  > „Ustanovení § 104 písm. a) ZZVZ výslovně směřuje pouze k účastníku zadávacího řízení v postavení vybraného dodavatele. K předvedení vzorku tak lze přistoupit až po výběru dodavatele a pouze vybraný dodavatel je povinen požadované funkcionality zadavateli demonstrovat. I v případě, že by v této prezentaci neuspěl, byl ze zadávacího řízení vyloučen a zadavatel by vyzval k uzavření smlouvy dalšího účastníka v pořadí (tedy by došlo k postupu podle § 125 odst. 1 ZZVZ) …"
+
 #### Funkce — odložené splnění některých podmínek na okamžik před uzavřením smlouvy
 
 Ustanovení § 104 umožňuje zadavateli **odložit prokázání některých skutečností** ze stadia podání nabídky na stadium před uzavřením smlouvy. Funkčně se jedná o úsporu administrativní zátěže pro neúspěšné uchazeče — vzorky, drahé zkoušky, prověrky bezpečnostní způsobilosti atd. nemusejí být předkládány všemi uchazeči, ale pouze vybraným dodavatelem.
@@ -306,6 +311,11 @@ Výjimky: (i) je-li vyhrazena elektronická aukce, (ii) v případech podle § 2
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [7 Afs 351/2020 - 53](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/704100) — 23. 9. 2022
+  > „V zadávacím řízení se pak zásada transparentnosti odráží mimo jiné v požadavcích na optimální průběh procesu po podání nabídek. Obálky s nabídkami by se tak měly otevřít v co nejkratším čase po skončení lhůty pro podání nabídek. Samozřejmostí by mělo být umožnit při tomto úkonu zadavatele účast uchazečů. … cílem § 110 odst. 1 ZZVZ [je] zaručit a kontrolovat transparentnost zadávacího řízení a co nejvíce znemožnit, aby mohlo být s nabídkami manipulováno"
+
 #### Veřejný úkon s právem účasti
 
 Otevírání listinných nabídek je tradičně **veřejným úkonem** s právem účasti účastníků zadávacího řízení a dalších osob, o nichž tak stanoví zadavatel (zástupce zřizovatele, kontrolního orgánu, sdělovacích prostředků). Zadavatel je povinen zahájit otevírání **bez zbytečného odkladu** po uplynutí lhůty pro podání nabídek — v praxi se konkrétní termín stanoví v zadávací dokumentaci (zpravidla téhož dne nebo v nejbližších dnech).
@@ -405,6 +415,11 @@ Minimum 3 platí, jen je-li k dispozici dostatek předběžných nabídek. Vylou
 > *- c) neobsahuje potvrzení skutečností podle odstavce 4.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [29 Af 45/2020 - 266](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/711930) — 18. 5. 2023
+  > „Z judikatury … plyne, že ochrana zadavatele proti takovým uchazečům, kteří jednají s cílem zvítězit ve výběrovém řízení předložením ceny, za kterou není možno zakázku realizovat, je smyslem právního institutu MNNC. Navíc poskytování plnění za nereálné ceny obecně odporuje principům spravedlivé hospodářské soutěže, jejichž ochrana patří v širším smyslu rovněž k úkolům žalovaného"
 
 #### Definice a smysl institutu
 
@@ -589,6 +604,11 @@ Dispozitivní pravidlo: u zadavatele-plátce DPH se hodnotí **cena bez DPH** (D
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 As 85/2020 - 38](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/656133) — 16. 9. 2020
+  > „… není nezbytné stanovovat kritéria kvality tak, aby hodnocení nabídek bylo vždy výsledkem matematického výpočtu či jednoznačného měření. V rámci kritérií kvality může zadavatel vznášet řadu požadavků, které nebudou exaktně měřitelné. Může se přitom jednat o zcela legitimní požadavky odpovídající předmětu veřejné zakázky (resp. koncese) i smyslu právní úpravy. V takovém případě je vytvořen určitý prostor pro uvážení hodnotící komise, který sám o sobě nepředstavuje rozpor s právní úpravou …"
+
 #### Demonstrativní výčet kritérií kvality (odst. 2)
 
 Výčet v odst. 2 je **demonstrativní** ("zejména"), zadavatel může formulovat i jiná kritéria, pokud splňují požadavky odst. 1 (kvalitativní, environmentální nebo sociální hledisko spojené s předmětem zakázky). Vyjmenované kategorie pokrývají široké spektrum:
@@ -714,6 +734,11 @@ U environmentálních externalit (§ 117 písm. b) jsou stanoveny tři kvalitati
 >   *- 4. výsledek hodnocení nabídek.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [31 Af 21/2021 - 203](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/711183) — 10. 5. 2023
+  > „… jestliže uchazeč v zadávacím řízení na veřejnou zakázku nabídne mimořádně nízkou nabídkovou cenu, je zadavatel povinen provést její hodnocení ve zprávě o hodnocení nabídek. Pokud tak neučiní, dopustí se porušení zásady transparentnosti zadávacího řízení. Tato povinnost plyne … z § 119 odst. 1 zákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve spojení s § 119 odst. 2 písm. d) téhož zákona"
 
 #### Zpráva o hodnocení jako klíčový procesní dokument
 
@@ -1032,6 +1057,11 @@ Po vyčerpání námitek (a po negativním rozhodnutí zadavatele o nich) lze po
 > *(4) Smlouvu je zadavatel povinen uzavřít v souladu s nabídkou vybraného dodavatele, popřípadě upravenou postupem podle § 69 odst. 8.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 As 256/2022 - 67](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/717059) — 18. 12. 2023
+  > „Důvodem pro možnost zadavatelů zabránit účastníkům zadávacího řízení z něj v zadávací lhůtě odstoupit je to, aby nedošlo ke zmaření účelu samotného zadávacího řízení tím, že by vybraný dodavatel odstoupil v některé z jeho závěrečných fází, případně by porušil povinnost podle § 124 odst. 1 ZZVZ, tedy by se zadavatelem neuzavřel smlouvu"
 
 #### Blokační lhůta (standstill) a povinnost uzavřít smlouvu (odst. 1)
 

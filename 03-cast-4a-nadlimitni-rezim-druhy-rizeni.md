@@ -560,6 +560,11 @@ Lhůta **počne běžet nejdříve od ukončení jednání** — nikoli od výzv
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 As 17/2024 - 86](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/741852) — 23. 5. 2025
+  > „JŘBU představuje výjimku z otevřenějších forem zadávacích řízení, u nějž z povahy věci dochází k omezení či úplnému vyloučení hospodářské soutěže. V tomto řízení zadavatel oslovuje omezený okruh dodavatelů, který sám stanoví. V některých případech dokonce může oslovit pouze jediného dodavatele. JŘBU se proto více než zadávacímu řízení podobá obecnému kontraktačnímu procesu upravenému v občanském zákoníku. … Lze jej tedy použít pouze výjimečně a jen za zákonem stanovených podmínek, které je třeba vykládat přísně restriktivně s tím, že důkazní břemeno k prokázání naplnění těchto podmínek tíží zadavatele"
+
 #### Jednací řízení bez uveřejnění (JŘBU) — *ultima ratio*
 
 JŘBU (negotiated procedure without prior publication dle čl. 32 směrnice 2014/24/EU) je **nejméně transparentní** druh zadávacího řízení a podle ustálené judikatury Soudního dvora EU musí být vykládán **restriktivně** (typicky věc *Komise v. Itálie* C-385/02, *Komise v. Německo* C-126/03, *Komise v. Itálie* C-323/96 a další). Důvodem je, že JŘBU **vůbec není** soutěží v pravém slova smyslu — zadavatel oslovuje předem určeného dodavatele (nebo úzký okruh) bez veřejné výzvy. Riziko zneužití je proto vysoké a podmínky použití musí být striktně dodrženy.
@@ -1545,6 +1550,11 @@ Důvod: u těchto profesí je rozhodující odborná způsobilost a kvalita, nik
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 As 216/2022 - 36](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/713267) — 28. 7. 2023
+  > „Účelem osvědčení podle § 79 odst. 2 písm. a) ZZVZ je prokázání technické kvalifikace dodavatele, tj. prokázání lidských zdrojů, technických zdrojů nebo odborných schopností a zkušeností nezbytných pro plnění veřejné zakázky v odpovídající kvalitě (viz § 79 odst. 1 ZZVZ). Řádné poskytnutí a dokončení stavebních prací ve smyslu § 79 odst. 2 písm. a) ZZVZ proto nelze ztotožňovat s „dokončením“ stavby ve smyslu občanského zákoníku. Je třeba jej naopak vykládat autonomně v kontextu zákona o veřejných zakázkách a smyslu a účelu dotčeného ustanovení"
+
 #### Otevřený katalog technické kvalifikace (odst. 2) — 12 typů
 
 Na rozdíl od ekonomické kvalifikace (která zná jediné kritérium — obrat) technická kvalifikace má **bohatý katalog 12 možných kritérií** [písm. a)–l)]. Zadavatel volí konkrétní kritéria podle povahy zakázky.
@@ -1886,6 +1896,11 @@ JEO je **prozatímním nahrazením**, nikoli definitivním důkazem. Vybraný do
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [55 Af 23/2022 - 197](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/716674) — 18. 10. 2023
+  > „Z textu § 88 ZZVZ dle názoru soudu celkem jednoznačně vyplývá, že ukládá povinnost výhradně účastníkovi zadávacího řízení – zákon vymezuje, kdy tomuto účastníkovi oznamovací povinnost vzniká a kdy nevzniká. Jakkoliv je účelem citovaného ustanovení ochrana zájmů zadavatele, toto ustanovení (ani jiné ustanovení ZZVZ) neukládá zadavateli povinnost prověřovat a kontrolovat trvání již doložené kvalifikace. … odpovědnost za posouzení podmínek § 88 ZZVZ nese výhradně účastník zadávacího řízení"
+
 #### Notifikační povinnost při změnách kvalifikace
 
 Účastník je povinen **aktivně sledovat** stav své kvalifikace v průběhu řízení a **oznámit změny** zadavateli ve **dvou lhůtách**:
@@ -1940,6 +1955,11 @@ Při porušení notifikační povinnosti **může** zadavatel účastníka **vyl
 > *(6) Odkaz podle odstavce 5 písm. a) nebo b) může zadavatel použít, pokud stanovení technických podmínek podle odstavce 1 nemůže být dostatečně přesné nebo srozumitelné. U každého takového odkazu zadavatel uvede možnost nabídnout rovnocenné řešení.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [31 Af 6/2022 - 140](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/710858) — 29. 3. 2023
+  > „Zadavatel nesmí zvýhodnit nebo znevýhodnit určité dodavatele nebo výrobky tím, že technické podmínky stanoví prostřednictvím přímého nebo nepřímého odkazu na určité dodavatele nebo výrobky … (§ 89 odst. 5 písm. a) a b) ZZVZ). … Je však zásadní odlišovat, co je oprávněnou a odůvodněnou potřebou zadavatele a co je již autoritativním stanovením způsobu jejího řešení, kterého by se zadavatel měl s ohledem na § 89 odst. 5 ZZVZ vyvarovat. Pokud lze účelu sporného požadavku dosáhnout různými srovnatelnými způsoby, není zadavatel oprávněn určovat a volit toliko jeden z možných způsobů rovnocenných řešení"
 
 #### Tři způsoby stanovení technických podmínek (odst. 1)
 
@@ -2363,6 +2383,11 @@ Pokud zadavatel **současně s vysvětlením mění ZD**, postupuje dle § 99 (z
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 Afs 271/2021 - 36](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/712449) — 7. 7. 2023
+  > „Smyslem a účelem § 99 odst. 2 o zadávání veřejných zakázek je to, aby se všichni dodavatelé mohli seznámit s provedenou významnou změnou v zadávací dokumentaci a měli dostatek času na to, vypracovat odpovídající nabídky. … prodloužená lhůta pro podání nabídek v zadávacím řízení neběží už od okamžiku, kdy zadavatel zveřejnil změnu dokumentace, která může rozšířit okruh účastníků zadávacího řízení, ale až od okamžiku, kdy zadavatel výslovně oznámil prodloužení lhůty"
+
 #### Možnost změny ZD (odst. 1) — princip a meze
 
 Zadavatel **MŮŽE** měnit nebo doplnit ZD — ale pouze **před uplynutím lhůty pro podání nabídek** (žádostí o účast nebo předběžných nabídek). Po této lhůtě je ZD neměnná.
@@ -2399,6 +2424,11 @@ Důvod tohoto pravidla: noví potenciální účastníci, kteří se v důsledku
 > *- c) v zadávací dokumentaci uvede předpokládanou dobu a rozsah poskytnutí nových služeb nebo nových stavebních prací.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [6 A 16/2021 - 50](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/706475) — 30. 11. 2022
+  > „Ust. § 100 odst. 1 zákona o zadávání veřejných zakázek stanoví podmínky, které musí být všechny kumulativně naplněny, aby vyhrazená změna závazku byla platná, tak, že a) zadavatel si musel změnu závazku vyhradit již v zadávací dokumentaci, b) v zadávací dokumentaci musí být podmínky pro změnu a obsah této změny závazku vymezeny jednoznačně, c) změna nesmí měnit celkovou povahu veřejné zakázky"
 
 #### Tři typy vyhrazených změn
 

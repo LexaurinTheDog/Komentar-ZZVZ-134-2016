@@ -248,6 +248,11 @@ Pokud zadavatel **nerozhodne** ve lhůtě 15 dnů, nastává **fikce odmítnutí
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 133/2016 - 61](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/642760) — 28. 6. 2017
+  > „Novou právní úpravou tak zákonodárce uvedl obě lhůty do vzájemného souladu a zajistil, aby blokační lhůta plnila ochrannou funkci efektivně. Primární účel návrhového řízení (jímž je snaha neúspěšného uchazeče, aby smlouva na realizaci veřejné zakázky byla uzav[řena právě s ním]) sice stále může být zmařen nečinností žalovaného, pokud by ani v této lhůtě o návrhu nerozhodl a současně nevydal předběžné opatření zakazující uzavření smlouvy…"
+
 #### *Standstill* — koncepční jádro ochrany dodavatelů
 
 Ustanovení § 246 implementuje **klidovou (standstill) lhůtu** vyžadovanou čl. 2a směrnice 89/665/EHS. Cílem je zajistit, aby dodavatel měl reálný čas využít opravných prostředků, **dříve než** zadavatel uzavře smlouvu — neboť po uzavření smlouvy je faktický prostor pro nápravu drasticky zúžen (lze už jen návrh na zákaz plnění podle § 254 nebo náhrada škody).
@@ -567,6 +572,11 @@ V řízení podle § 254 **nelze** nařídit předběžné opatření — důvod
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 83/2023 - 39](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/736524) — 14. 11. 2024
+  > „[Krajský] soud však správně dovodil, že účelem kauce není 'pouze' omezení nelegitimních návrhů, ale že kauce má též regulační funkci v tom smyslu, že ekonomicky motivuje účastníky řízení, aby zvážili, do jaké míry mohou být se svým návrhem úspěšní. Kauce tedy slouží také k regulaci 'zátěže' žalovaného spojené s meritorním přezkumem nedůvodných návrhů. […] institut kauce byl přijat za účelem odrazení od podávání účelových, obstrukčních, či šikanózních návrhů, jejichž jediným účelem je zdržovat zadávací řízení"
+
 #### Funkce kauce — selekce a kompenzace nákladů
 
 Kauce plní **trojí funkci**:
@@ -849,6 +859,11 @@ Klíčová **pravost** elektronických dokumentů (odst. 2) — automatická, be
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [8 As 284/2022 - 32](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/715584) — 30. 10. 2023
+  > „Z textu zákona tedy neplyne, že by měl stěžovatel prostor pro uvážení, zda nápravné opatření uloží (či případně jaké). Zákon naopak jasně stanoví povinnost stěžovatele zrušit za dané situace zadávací řízení. Závěr, že takto formulované ustanovení neposkytuje správnímu orgánu prostor pro správní uvážení, potvrzuje i předchozí judikatura"
+
 #### Volba nápravného opatření — princip *iura novit curia* (odst. 1)
 
 ÚHOS **není vázán** návrhem navrhovatele co do druhu nápravného opatření. Navrhovatel může požadovat zrušení celého řízení, ÚHOS však může uložit jen zrušení dílčího úkonu — a naopak. Toto pravidlo reflektuje veřejnoprávní povahu řízení a princip, podle něhož ÚHOS hájí veřejný zájem na zákonnosti, nikoli jen subjektivní zájem navrhovatele.
@@ -1042,6 +1057,11 @@ Odst. 6 přebírá **obdobnou aplikací** základní procesní pravidla — kauc
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [29 Af 127/2016 - 70](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/439381) — 9. 5. 2019
+  > „Na rozdíl od § 269 zákona č. 134/2016 Sb., dle něhož je skutková podstata správního deliktu naplněna již samotným porušením zákonné povinnosti, v případě § 268 odst. 1 písm. a) zákona č. 134/2016 Sb., musí být naplněny tři znaky správního deliktu – zadavatel nedodrží pravidla stanovená zákonem pro zadání veřejné zakázky, přičemž tímto postupem ovlivní nebo může ovlivnit výběr dodavatele, a zadá veřejnou zakázku nebo uzavře rámcovou dohodu"
+
 #### Sedm skutkových podstat (odst. 1)
 
 Klíčový **katalog přestupků zadavatele** lze členit do tří funkčních kategorií:
@@ -1115,6 +1135,11 @@ Přestupek podle písm. b) nebo d) (porušení v soutěži o návrh nebo v její
 > *- b) 200 000 Kč, jde-li o přestupek podle odstavce 1.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [29 Af 127/2016 - 70](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/439381) — 9. 5. 2019
+  > „Na rozdíl od § 269 zákona č. 134/2016 Sb., dle něhož je skutková podstata správního deliktu naplněna již samotným porušením zákonné povinnosti, v případě § 268 odst. 1 písm. a) zákona č. 134/2016 Sb., musí být naplněny tři znaky správního deliktu – zadavatel nedodrží pravidla stanovená zákonem pro zadání veřejné zakázky, přičemž tímto postupem ovlivní nebo může ovlivnit výběr dodavatele, a zadá veřejnou zakázku nebo uzavře rámcovou dohodu"
 
 #### Samostatný režim uveřejňovacích přestupků
 
@@ -1277,6 +1302,11 @@ Tato povinnost zajišťuje **kontinuitu** procesního důkazního stavu mezi spr
 > *(4) Proti usnesení o předběžném opatření lze podat kasační stížnost.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 As 70/2024 - 69](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/722358) — 20. 6. 2024
+  > „Proto lze institut kauce chápat i jako obrannou normu proti kverulantským a šikanózním návrhům na vydání předběžného opatření, kterým by neúspěšné subjekty bez větší námahy blokovaly ukončená zadávací řízení a následná plnění veřejných zakázek. Prostřednictvím složení kauce zákonodárce tedy po navrhovateli předběžného opatření požaduje, aby i skrze peněžní výdaj prokázal kvalifikovaný zájem na skutečném věcném přezkumu veřejné zakázky správním soudem a své přesvědčení o nezákonnosti napadených úkonů zadavatele"
 
 #### Soudní kauce vedle správní kauce
 

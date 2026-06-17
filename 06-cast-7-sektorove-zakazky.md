@@ -30,6 +30,11 @@
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 Af 6/2016 - 175](https://vyhledavac.nssoud.cz/DokumentDetail/Index/462888) — 18. 12. 2017
+  > „Rozhodujícím kritériem je dle zákona č. 136/2016 Sb. při zadávání veřejných zakázek charakter činnosti zadavatele, nikoliv status zadavatele. Zákon č. 136/2016 Sb. užívá pojem „sektorová veřejná zakázka“, kdy podstata zadávání zakázek v sektorové oblasti zůstává zachována, avšak těžiště definice je přesunuto na konkrétní zakázky zadávané při výkonu relevantní činnosti"
+
 #### Konstrukce sektorové zakázky — pojem ovládaný účelem činnosti
 
 Sektorová zakázka **není dalším druhem zadávacího řízení**, nýbrž **kvalifikovanou modifikací** běžné veřejné zakázky podle § 2. Klíčovým a definičně nezastupitelným prvkem je **funkční vazba zakázky na výkon relevantní činnosti** ve smyslu § 153. Není rozhodné, kdo zakázku zadává, ale **za jakým účelem** a **v jakém věcném kontextu** — totiž zda je předmět zakázky zadáván „při výkonu" relevantní činnosti. Test „při výkonu" je test účelový: zakázka má sloužit (typicky alespoň převážně) zabezpečení provozu sektorového odvětví. Zadavatel, který je veřejným zadavatelem a současně sektorovým zadavatelem, **musí pro každou jednotlivou zakázku vyhodnotit**, zda souvisí s relevantní činností, či nikoliv — jinak hrozí špatná volba režimu a tím zatížení zadávacího řízení vadou.
@@ -292,6 +297,11 @@ Použití výjimek podle §§ 155 a 156 nezakládá **periodickou** ani automati
 > *(3) Ustanovení § 29 odst. 1 písm. d), § 29 odst. 1 písm. i) bod 1, § 29 odst. 1 písm. l) bod 2, § 29 odst. 1 písm. p), s) se nepoužijí.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 Af 6/2016 - 175](https://vyhledavac.nssoud.cz/DokumentDetail/Index/462888) — 18. 12. 2017
+  > „… žalobce je povinen zadat sektorovou veřejnou zakázku v zadávacím řízení pouze v případě, že její předpokládaná hodnota překročí finanční limit stanovený prováděcím právním předpisem (tzn. v případě tzv. nadlimitních veřejných zakázek). Naproti tomu v případě podlimitních sektorových veřejných zakázek bude žalobce postupovat mimo režim zákona č. 134/2016 Sb"
 
 #### Klíčové výjimky pro sektorové zakázky
 

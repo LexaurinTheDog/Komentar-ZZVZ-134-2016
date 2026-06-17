@@ -24,6 +24,11 @@
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 109/2022 - 81](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/722824) — 18. 6. 2024
+  > „[U]stanovení § 129 odst. 2 ZZVZ ukládá zadavateli při zadávání ve zjednodušeném režimu dodržovat základní zásady a některá další podstatná pravidla plynoucí ze ZZVZ, nikoli však všechna. Zadavatel je v tomto režimu oprávněn stanovit průběh zadávacího řízení volněji s ohledem na § 129 odst. 5 ZZVZ i na navazující odstavce. … Pokud se zadavatel zavázal postupovat podle pravidel stanovených zákonem pro otevřené řízení přiměřeně, neznamená to, že by byl povinen dodržet zcela veškerá ustanovení …"
+
 #### Původ a smysl zjednodušeného režimu
 
 Zjednodušený režim je transpozicí tzv. **light touch regime** zavedeného směrnicí 2014/24/EU (čl. 74–77) a směrnicí 2014/23/EU pro koncese (čl. 19). Unijní zákonodárce rozpoznal, že některé kategorie služeb mají natolik specifický kulturní, sociální či teritoriálně vázaný charakter, že na ně nelze beze zbytku aplikovat obecná pravidla zadávacích řízení formovaná pro „komoditní" plnění. Typicky jde o služby, jejichž poskytování závisí na úzké vazbě poskytovatele s konkrétními uživateli (klientem, pacientem, žákem), na konkrétním místě výkonu nebo na specifické komunitě.
@@ -1071,6 +1076,11 @@ Soutěž o návrh může proběhnout ve **více fázích** s postupným snižov�
 > *- b) který podal vybraný návrh, vyloučí ho zadavatel z účasti v soutěži o návrh; v takovém případě se za vybraný návrh považuje druhý návrh v pořadí, které vyplývá ze stanoviska poroty.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [22 As 233/2025 - 69](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769886) — 26. 2. 2026
+  > „[Z]ásada transparentnosti se projevuje i v požadavcích na obsah zprávy o hodnocení návrhu podle § 148 odst. 5 zákona č. 134/2016 Sb., o zadávání veřejných zakázek. Zpráva musí být dostatečně podrobná, tedy především obsahovat posouzení všech hodnotících kritérií předem stanovených v zadávací dokumentaci, aby byl postup zadavatele v otevřené soutěži o návrh přezkoumatelný, a tedy transparentní. … Jelikož je zadavatel stanoviskem poroty vázaný (§ 148 odst. 7 …), je nutné, aby v nich byl postup poroty při hodnocení zachycený"
 
 #### Funkce a složení poroty (odst. 1)
 

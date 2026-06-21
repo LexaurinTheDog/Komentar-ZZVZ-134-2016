@@ -58,6 +58,43 @@ Logika je založena na **přísnější ochraně hospodářské soutěže**: pok
 
 Odst. 4 představuje **invertní pravidlo** ve srovnání s odst. 2 a 3: pro aplikaci zvláštního režimu **obrany a bezpečnosti** (část devátá ZZVZ) musí být části zakázky **objektivně neoddělitelné**. Jsou-li oddělitelné, má zadavatel právo volby — buď zadávat samostatně, nebo jako jednu zakázku podle pravidel pro zbývající (civilní) část. Tato úprava transponuje čl. 16 směrnice 2009/81/ES o zadávání zakázek v oblasti obrany a bezpečnosti a chrání před zneužitím utajovaného režimu pro plnění, která by mohla být zadána za standardních podmínek hospodářské soutěže.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Statutární město hodlá pořídit dodávku a instalaci integrovaného parkovacího systému (závory, platební automaty, software pro řízení), jehož součástí má být dohledové centrum napojené na městský kamerový systém. Část plnění (kamerové napojení do bezpečnostního dispečinku městské policie) vykazuje znaky zakázky v oblasti bezpečnosti, zbytek je civilní dodávka s montáží. Účastníci: zadavatel (město, veřejný zadavatel dle § 4 odst. 1 písm. d), dodavatelé techniky. Důkazy: technická specifikace předmětu, projektová dokumentace prokazující funkční propojení komponent, znalecký posudek k oddělitelnosti, kalkulace předpokládané hodnoty jednotlivých částí.
+
+**2. Právní otázka.** Smí zadavatel celou zakázku zadat jako jednu zakázku v režimu obrany a bezpečnosti (část devátá ZZVZ s volnějšími pravidly), nebo musí postupovat podle obecného (nadlimitního) režimu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 210 — souběh činností, zejména odst. 4 (invertní pravidlo pro obranu a bezpečnost) a odst. 1 věta třetí (zákaz obcházení).
+- *Související ustanovení téhož zákona:* část devátá (zakázky v oblasti obrany a bezpečnosti), § 28 (vymezení režimů), § 16–18 (předpokládaná hodnota a její stanovení).
+- *Související předpisy:* čl. 16 směrnice 2009/81/ES; čl. 3 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr SD EU, že zvláštní (volnější) bezpečnostní režim je třeba vykládat restriktivně a nelze ho účelově rozšiřovat na civilní plnění; ÚOHS aplikuje materiální test objektivního hospodářského a technického důvodu spojení.
+
+**4. Subsumpce.** Pro aplikaci části deváté podle odst. 4 musí být části zakázky **objektivně neoddělitelné**. Kamerové napojení do dispečinku je technicky samostatně poptatelné (samostatná dodávka rozhraní); civilní parkovací technologie tvoří hospodářské těžiště (převažující hodnota). Podmínka neoddělitelnosti tedy splněna není; naopak je dán znak oddělitelnosti, takže zadavatel má volbu — buď zadávat samostatně, nebo jednu zakázku podle pravidel pro **zbývající (civilní) část** (tedy obecný režim), nikoli podle obrany a bezpečnosti.
+
+**5. Řešení.** Zadavatel nesmí celek zadat v režimu obrany a bezpečnosti. Buď rozdělí na dvě samostatné zakázky (bezpečnostní část v části deváté, civilní v obecném režimu), nebo zadá jednu zakázku podle obecných pravidel pro civilní část. Volba jediné zakázky v bezpečnostním režimu by byla obcházením zákona (odst. 1 věta třetí) a vystavila by zadavatele riziku nápravného opatření ÚOHS a neplatnosti. Praktický krok: zpracovat odůvodnění oddělitelnosti a kalkulaci hlavního předmětu do dokumentace.
+
+**6. Varianty.** (a) Pokud by kamerové napojení bylo technicky neoddělitelné (jediný integrovaný HW/SW celek, který nelze provozovat samostatně) a bezpečnostní složka by tvořila těžiště, mohl by zadavatel uplatnit část devátou dle odst. 4. (b) Šlo-li by o smíšenou zakázku zčásti sektorovou a zčásti koncesní (např. provoz parkování formou koncese u sektorového zadavatele), použil by se podle odst. 3 in fine režim **sektorové** zakázky.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „bezpečnostní citlivost odůvodňuje jednotný režim".* Zadavatel může tvrdit, že napojení na bezpečnostní systém vyžaduje utajení celé zakázky. Neutralizace: utajení lze zajistit i u samostatně zadané bezpečnostní části (§ 211 odst. 5 písm. d, § 103); citlivost dílčí komponenty neodůvodňuje rozšíření volnějšího režimu na civilní jádro.
+- *Protiargument „test hlavního předmětu svědčí pro bezpečnost".* Lze namítnout převahu bezpečnostní funkce. Slabé místo: test „především" je primárně kvantitativní (předpokládaná hodnota); je-li civilní část hodnotově dominantní, argument neobstojí. Riziko spočívá v nedostatečně doloženém ocenění částí — proto je nutné kalkulaci pečlivě podložit.
+- *Slabé místo argumentace:* hranice mezi „objektivně oddělitelné" a „neoddělitelné" je skutkově sporná; chybí-li znalecký posudek k technické (ne)oddělitelnosti, je subsumpce zranitelná. Doporučuje se posudek obstarat předem.
+
+#### H. Praktický závěr
+
+Souběh činností řešte jako kolizní otázku **před** zahájením řízení: nejprve urči, zda jsou části objektivně oddělitelné, poté aplikuj správné kolizní pravidlo (odst. 2 a 3 pro sektor/koncese, odst. 4 pro obranu/bezpečnost). Volba jediné zakázky nikdy nesmí sloužit k obejití přísnějšího režimu.
+
+**Checklist (advokát / zadavatel / ÚOHS):**
+- [ ] Identifikovat všechny části předmětu a režim, který by se na ně samostatně vztahoval.
+- [ ] Posoudit objektivní oddělitelnost (technicky, hospodářsky, funkčně) — ideálně znaleckým posudkem.
+- [ ] U sektoru/koncese aplikovat test hlavního předmětu (odst. 2) nebo negativní pravidlo (odst. 3).
+- [ ] U obrany/bezpečnosti ověřit podmínku neoddělitelnosti (odst. 4) — jinak volnější režim nelze.
+- [ ] Doložit odůvodnění volby a kalkulaci hodnot částí do dokumentace (zákaz obcházení dle odst. 1).
+
+**Typicky rozhodné důkazy / podklady:** technická specifikace předmětu, projektová dokumentace prokazující (ne)oddělitelnost, znalecký posudek, kalkulace předpokládané hodnoty jednotlivých částí, odůvodnění volby režimu.
+
 ---
 
 ### § 211 — Komunikace mezi zadavatelem a dodavatelem (povinná elektronizace)
@@ -165,6 +202,43 @@ Tyto úkony mají **konstitutivní povahu** (zakládají, mění nebo ruší pro
 
 **Odstavec 9** zakotvuje fikci doručení: u datové schránky **okamžikem dodání do schránky adresáta**, u elektronického nástroje **okamžikem přijetí datové zprávy na elektronickou adresu adresáta v nástroji**. Tato pravidla se odlišují od obecné fikce 10denního doručení podle zákona č. 300/2008 Sb. o elektronických úkonech a autorizované konverzi dokumentů, kde se za doručení do datové schránky považuje až přihlášení do schránky (resp. fikce po 10 dnech). Pro účely ZZVZ je doručení vázáno přímo na **technické dodání zprávy**, čímž se předchází sporům o okamžik počátku procesních lhůt.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel podal nabídku v nadlimitním otevřeném řízení prostřednictvím certifikovaného elektronického nástroje. Současně podal námitky proti zadávacím podmínkám, a to e-mailem opatřeným prostým (neuznávaným) podpisem, odeslaným mimo elektronický nástroj. Zadavatel námitky odmítl jako neúčinné pro nedostatek formy. Spor se přesouvá k otázce počátku lhůty: zadavatel odeslal oznámení o výběru do datové schránky účastníka; účastník tvrdí, že lhůta k podání návrhu k ÚOHS běží až od přihlášení do schránky. Účastníci: zadavatel, vyloučený dodavatel. Důkazy: log elektronického nástroje, doručenka datové schránky, obsah a forma podání.
+
+**2. Právní otázka.** Od kterého okamžiku byl dokument doručen do datové schránky účastníka a kdy tedy počala běžet procesní lhůta; a je e-mailové podání bez uznávaného elektronického podpisu, učiněné mimo elektronický nástroj, platné?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 211 — zejména odst. 5 (povinná elektronizace), odst. 7 (fikce podpisu u úkonů přes nástroj/datovou schránku), odst. 8 (taxativní výčet úkonů vyžadujících uznávaný podpis), odst. 9 (okamžik doručení).
+- *Související ustanovení téhož zákona:* § 213 (elektronické nástroje), § 241 a násl. (námitky), § 246 (stand-still), § 251 (návrh k ÚOHS a jeho lhůty).
+- *Související předpisy:* zákon č. 300/2008 Sb. (datové schránky) — obecná fikce doručení; zákon č. 297/2016 Sb. (služby vytvářející důvěru) — jeho § 5 a 6 se neuplatní; čl. 22 směrnice 2014/24/EU.
+- *Judikatura:* NSS 31 Af 20/2020-107 (19. 10. 2021) — datová zpráva je doručena okamžikem dodání do datové schránky adresáta; pravidlo platí symetricky pro zadavatele i dodavatele a usnadňuje počítání lhůt.
+
+**4. Subsumpce.** Doručení do datové schránky se podle § 211 odst. 9 váže na **dodání** do schránky adresáta, nikoli na přihlášení (odchylka od obecné fikce dle zákona č. 300/2008 Sb.) — argument účastníka o pozdějším počátku lhůty tedy neobstojí. Pokud jde o námitky: nejsou-li činěny přes elektronický nástroj ani datovou schránku, a nejde-li o úkon z taxativního výčtu odst. 8 (ten dopadá na úkony zadavatele vůči účastníkům, nikoli na námitky dodavatele), uplatní se obecný požadavek písemnosti a formy podání; prosté e-mailové podání zpravidla nesplňuje požadavky na řádný úkon v řízení.
+
+**5. Řešení.** Lhůta počala dodáním oznámení do datové schránky; podání mimo nástroj bez náležité formy je vadné. Správný postup dodavatele: činit veškeré úkony **přes certifikovaný elektronický nástroj** (kde platí fikce podpisu dle odst. 7) nebo datovou schránkou; jen tak má jistotu o formě i doručení. Riziko opačného výkladu: zmeškání prekluzivní lhůty k návrhu k ÚOHS.
+
+**6. Varianty.** (a) Kdyby dodavatel podal námitky přes elektronický nástroj, byla by díky fikci podpisu (odst. 7) forma splněna a námitky účinné. (b) Kdyby šlo o oznámení o vyloučení zaslané zadavatelem listinně mimo nástroj, muselo by být podepsáno uznávaným elektronickým podpisem (odst. 8 písm. d), jinak by bylo vadné — zde se výjimka obrací ve prospěch účastníka.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „obecná fikce 10 dnů dle zákona o datových schránkách".* Účastník tvrdí doručení až fikcí. Neutralizace: § 211 odst. 9 je lex specialis vážící doručení na dodání do schránky; NSS 31 Af 20/2020-107 výslovně potvrzuje přednost tohoto pravidla pro účely ZZVZ.
+- *Protiargument „elektronizace nás v daném případě nezavazuje".* Zadavatel může tvrdit výjimku dle odst. 5. Slabé místo: výjimky jsou taxativní a vykládají se restriktivně; nutnost je nutné doložit a odůvodnit v písemné zprávě (§ 217 odst. 2 písm. k). Pouhá nepohodlnost neobstojí.
+- *Slabé místo argumentace:* hranice mezi „zásadními prvky" (vyžadujícími písemnou/elektronickou formu) a „jinými sděleními" (odst. 2 písm. e, ústně přípustnými) je neostrá; u sporných sdělení hrozí dodatečné zpochybnění dokumentace. Řešením je důsledná dokumentace ústní komunikace (odst. 3).
+
+#### H. Praktický závěr
+
+Veškerou komunikaci v zadávacím řízení veďte elektronicky přes certifikovaný nástroj nebo datovou schránku — tím se řeší forma (fikce podpisu, odst. 7) i doručení (odst. 9). Listinnou komunikaci připusťte jen na základě některé z taxativních výjimek odst. 5 a odůvodněte ji.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit, zda úkon spadá pod povinnou elektronizaci (odst. 1, 5) — pokud ano, použít certifikovaný nástroj/NEN.
+- [ ] U úkonů mimo nástroj/datovou schránku z výčtu odst. 8 použít uznávaný elektronický podpis.
+- [ ] Počátek lhůt navázat na dodání do datové schránky / přijetí v nástroji (odst. 9), nikoli na přihlášení.
+- [ ] Ústní komunikaci dle odst. 2 zdokumentovat (zápis, záznam, souhrn — odst. 3).
+- [ ] Případnou listinnou výjimku odůvodnit a uvést v písemné zprávě (§ 217 odst. 2 písm. k).
+
+**Typicky rozhodné důkazy / podklady:** logy a doručenky elektronického nástroje, doručenky datové schránky, zadávací podmínky, odůvodnění případné výjimky z elektronizace, dokumentace ústní komunikace.
+
 ---
 
 ### § 212 — Uveřejňování formulářů
@@ -238,6 +312,43 @@ Formulář se **nepovažuje za odeslaný**, pokud jej provozovatel VVZ nebo TED 
 #### Dobrovolné oznámení o záměru (odst. 2)
 
 VEAT (Voluntary Ex Ante Transparency Notice) představuje **ochranný nástroj** pro zadavatele postupujícího mimo zadávací řízení — typicky v jednacím řízení bez uveřejnění (§§ 63–66 ZZVZ). Uveřejněním VEAT a uplynutím **10denní stand-still lhůty** podle § 246 odst. 2 zadavatel získává **ochranu před prohlášením neplatnosti smlouvy** (§ 254 odst. 1 písm. c) — sankce za uzavření smlouvy bez zákonného zadávacího řízení nemůže být uložena, pokud zadavatel postupoval v dobré víře a uveřejnil VEAT. Účinnost této ochrany podléhá kontrole ÚOHS a v unijní judikatuře byla potvrzena rozsudkem SD EU C-19/13 *Fastweb*.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zahájil nadlimitní řízení a omylem uveřejnil oznámení o zahájení ve Věstníku veřejných zakázek (VVZ) a na svém profilu **dříve**, než bylo oznámení uveřejněno v Úředním věstníku EU (TED). Vnitrostátní dodavatel získal několikadenní informační náskok. Konkurent z jiného členského státu, který se o zakázce dozvěděl později, podává námitky a tvrdí porušení časové priority. Účastníci: zadavatel, vnitrostátní dodavatel, zahraniční dodavatel. Důkazy: potvrzení o odeslání a uveřejnění v TED a VVZ s časovými razítky, obsah formulářů.
+
+**2. Právní otázka.** Zakládá předčasné uveřejnění ve VVZ/na profilu před uveřejněním v TED porušení zákona způsobilé ovlivnit výběr dodavatele, a jaké jsou jeho následky?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 212 — zejména odst. 7 (zákaz uveřejnění ve VVZ/na profilu před TED) a odst. 8 (shoda obsahu, zákaz uveřejnění na profilu před formulářem).
+- *Související ustanovení téhož zákona:* § 57 a násl. (lhůty pro podání nabídek), § 214 (profil zadavatele), § 6 (zásada transparentnosti a rovného zacházení), § 263 (nápravná opatření).
+- *Související předpisy:* prováděcí nařízení (EU) 2019/1780 (eForms); vyhláška č. 168/2016 Sb.; čl. 51 a 52 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr unijní judikatury, že povinnost unijního uveřejnění chrání přeshraniční hospodářskou soutěž; porušení časové priority zakládá nerovné zacházení. SD EU C-19/13 *Fastweb* k ochrannému účinku transparenčních nástrojů.
+
+**4. Subsumpce.** Odst. 7 výslovně zakazuje uveřejnění ve VVZ nebo na profilu před uveřejněním v TED (s úzkou výjimkou nepotvrzení do 48 hodin). Předčasné uveřejnění tedy naplňuje porušení zákona a zakládá nerovné zacházení s dodavateli z jiných členských států (porušení § 6). Vzhledem k informačnímu náskoku jde o porušení **způsobilé ovlivnit výběr** (potenciální vliv postačuje).
+
+**5. Řešení.** Zadavatel pochybil. Náprava: prodloužit lhůtu pro podání nabídek tak, aby byl náskok eliminován, případně řízení zrušit, je-li vada neodstranitelná. ÚOHS může uložit nápravné opatření (§ 263), případně sankci. Procesně je vhodné situaci dokumentovat a aktivně zhojit, dokud neuplynula lhůta pro nabídky.
+
+**6. Varianty.** (a) Pokud by provozovatel TED nepotvrdil uveřejnění do 48 hodin a zadavatel by uveřejnil ve VVZ s kopií potvrzení o přijetí TED, výjimka odst. 7 by jednání legalizovala. (b) Pokud by se údaje ve VVZ odlišovaly od TED (odst. 8), šlo by o samostatné porušení vyžadující opravný formulář dle odst. 4 ve všech kanálech.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „náskok byl bezvýznamný".* Zadavatel tvrdí marginální dopad. Neutralizace: u potenciálního vlivu na výběr není třeba prokázat skutečné ovlivnění; postačí způsobilost ovlivnit okruh dodavatelů, což přeshraniční náskok splňuje.
+- *Protiargument „lhůta běžela až od TED".* Zadavatel může tvrdit, že počátek lhůty se stejně odvíjí od TED. Slabé místo: i tak zůstává porušen zákaz předčasného uveřejnění a zásada rovnosti; samotné dřívější zpřístupnění informací zvýhodnilo část trhu.
+- *Slabé místo argumentace:* prokázání skutečného náskoku závisí na časových razítkách; chybí-li spolehlivé doklady o okamžiku uveřejnění v jednotlivých kanálech, je posouzení obtížné. Nutno zajistit potvrzení provozovatelů.
+
+#### H. Praktický závěr
+
+Dodržujte přísné pořadí uveřejnění u nadlimitních zakázek: nejprve TED, teprve poté VVZ a profil; obsah musí být shodný. Veškerá uveřejnění a jejich opravy provádějte standardizovanými formuláři (eForms/vyhláška) a uchovávejte doklady o odeslání pro účely počítání lhůt.
+
+**Checklist (advokát / zadavatel / ÚOHS):**
+- [ ] U nadlimitní zakázky odeslat do TED a teprve po uveřejnění uveřejnit ve VVZ a na profilu (odst. 7).
+- [ ] Ověřit shodu obsahu ve všech kanálech (odst. 8); změny řešit opravným formulářem (odst. 4) současně.
+- [ ] Uchovat potvrzení o odeslání a datu uveřejnění (důkaz počátku lhůt, odst. 3 věta třetí).
+- [ ] Při použití VEAT (odst. 2) vyčkat stand-still 10 dnů pro ochranu před neplatností (§ 254).
+- [ ] Při vadě formuláře (nevyplněné povinné údaje) počítat s tím, že se formulář nepovažuje za odeslaný.
+
+**Typicky rozhodné důkazy / podklady:** potvrzení o přijetí a uveřejnění v TED a VVZ s časovými razítky, obsah odeslaných formulářů, opravné formuláře, doklady o odeslání pro prokázání data.
 
 ---
 
@@ -322,6 +433,43 @@ Hlavní certifikované nástroje na českém trhu zahrnují **Národní elektron
 
 Detaily certifikace upravuje **vyhláška č. 260/2016 Sb.** o stanovení podrobnějších podmínek týkajících se elektronických nástrojů, elektronických úkonů při zadávání veřejných zakázek a certifikátu shody.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel provozuje vlastní elektronický nástroj pro příjem nabídek, který **není certifikovaný** (nemá certifikát shody). Pro přístup k zadávací dokumentaci a podání nabídky nástroj vyžaduje placenou registraci (poplatek 2 000 Kč) a běží pouze v jednom konkrétním internetovém prohlížeči. Dodavatel, jehož nabídka byla z technických důvodů odmítnuta, namítá diskriminaci a vady nástroje. Účastníci: zadavatel, dotčený dodavatel, provozovatel nástroje. Důkazy: technická dokumentace nástroje, absence certifikátu shody, doklad o poplatku, log o nemožnosti podání.
+
+**2. Právní otázka.** Splňuje použitý elektronický nástroj zákonné podmínky (nediskriminace, obecná dostupnost, bezplatnost) a je shoda nástroje s požadavky zákona prokázána?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 213 — odst. 1 (tři kumulativní podmínky), odst. 2 (osm funkčních požadavků), odst. 4 (certifikát shody jako důkaz shody).
+- *Související ustanovení téhož zákona:* § 211 (povinná elektronická komunikace), § 216 odst. 3 (fikce splnění archivace u certifikovaného nástroje), § 6 (zákaz diskriminace).
+- *Související předpisy:* vyhláška č. 260/2016 Sb.; zákon č. 22/1997 Sb. (akreditace, ČIA); čl. 22 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr, že podmínky přístupu k zadávacímu řízení nesmí diskriminovat ani fakticky vylučovat část dodavatelů; placený nebo technicky exkluzivní přístup k podání nabídky je v rozporu se zásadou rovnosti.
+
+**4. Subsumpce.** Poplatek za registraci/podání porušuje **bezplatnost pro dodavatele** (odst. 1 věta třetí). Vázanost na jediný prohlížeč porušuje **obecnou dostupnost a interoperabilitu** (slučitelnost s běžnými technologiemi). Absence certifikátu shody znamená, že shoda s požadavky není prezumována (odst. 4) a zadavatel by ji musel jinak prokázat ke všem osmi požadavkům odst. 2 — což je prakticky nesplnitelné. Podmínky odst. 1 tedy splněny nejsou.
+
+**5. Řešení.** Nástroj je nezpůsobilý. Správný postup: použít **certifikovaný** elektronický nástroj (NEN nebo komerční certifikovaný nástroj), bezplatný a interoperabilní. Odmítnutí nabídky pro vady nástroje na straně zadavatele je vadou řízení; ÚOHS může uložit nápravné opatření. Riziko: zrušení řízení, sankce, odpovědnost provozovatele nástroje.
+
+**6. Varianty.** (a) Kdyby nástroj byl certifikovaný, bezplatný a interoperabilní, byla by shoda prezumována a odmítnutí nabídky by se posuzovalo podle skutečné technické příčiny (na straně dodavatele). (b) Kdyby poplatek hradil pouze zadavatel a registrace byla bezplatná pro dodavatele, podmínka bezplatnosti by byla splněna.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „nástroj fakticky fungoval, dodavatelé podávali nabídky".* Zadavatel tvrdí, že vada je formální. Neutralizace: bezplatnost a interoperabilita jsou samostatné zákonné podmínky; jejich porušení je relevantní bez ohledu na to, že část trhu nástroj zvládla — chráněni jsou i potenciálně vyloučení dodavatelé.
+- *Protiargument „certifikát není výslovně podmínkou, jen důkazem".* Formálně správné — odst. 4 stanoví, že shoda se certifikátem „považuje za prokázanou". Slabé místo: bez certifikátu nese zadavatel důkazní břemeno ke všem požadavkům odst. 2, které je v praxi neunesitelné; absence certifikátu proto fakticky znamená nesplnění.
+- *Slabé místo argumentace:* posouzení interoperability je technické; bez znaleckého/IT posouzení může být sporné, zda omezení na jeden prohlížeč je „nedostupnost". Doporučuje se technické vyjádření.
+
+#### H. Praktický závěr
+
+Pro elektronické úkony používejte výhradně certifikovaný elektronický nástroj — certifikát shody zakládá prezumpci splnění zákonných i prováděcích požadavků a zároveň naplňuje fikci řádné archivace (§ 216 odst. 3). Přístup a podání nabídky musí být pro dodavatele bezplatné a technologicky neutrální.
+
+**Checklist (advokát / zadavatel / provozovatel):**
+- [ ] Ověřit, že nástroj je veden na seznamu MMR s platným certifikátem shody (odst. 4).
+- [ ] Zajistit bezplatnost přístupu, registrace i podání nabídky pro dodavatele (odst. 1).
+- [ ] Ověřit interoperabilitu (běžné prohlížeče, formáty, OS) a nediskriminaci (odst. 1).
+- [ ] Zkontrolovat funkční požadavky odst. 2 (časové razítko, šifrování do otevírání, audit trail, podpora).
+- [ ] Smluvně ošetřit export dokumentace pro případ zániku certifikace/provozovatele.
+
+**Typicky rozhodné důkazy / podklady:** certifikát shody nástroje, technická dokumentace a prohlášení o interoperabilitě, doklady o (bez)platnosti přístupu, logy o podání/odmítnutí nabídky, seznam certifikovaných nástrojů MMR.
+
 ---
 
 ### § 214 — Profil zadavatele
@@ -388,6 +536,43 @@ Odst. 4 zakotvuje pravidlo **strojové čitelnosti** (machine-readability) jako 
 
 Strukturované údaje (identifikace zadavatele, druh zakázky, předpokládaná hodnota, vybraný dodavatel, cena, datum atd.) **musí být strojově čitelné** podle struktury stanovené vyhláškou č. 168/2016 Sb.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Příjemce dotace z operačního programu provedl výběrové řízení a uveřejnil výzvu k podání nabídek pouze na **vlastní webové stránce**, jejíž adresu však neodeslal k uveřejnění (registraci) ve Věstníku veřejných zakázek. Po roce při kontrole řídící orgán krátí dotaci s tím, že informace na profilu nebyly řádně uveřejněny a postup nebyl transparentní. Účastníci: příjemce dotace (zadavatel), řídící orgán/poskytovatel dotace. Důkazy: výpis z VVZ o (ne)registraci adresy profilu, screenshoty webu, dokumentace výběrového řízení.
+
+**2. Právní otázka.** Mají informace umístěné na webu zadavatele právní účinky uveřejnění podle ZZVZ, jestliže adresa profilu nebyla registrována ve Věstníku?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 214 — zejména odst. 1 (konstitutivní účinek registrace adresy ve VVZ), odst. 2 (jediný aktivní profil), odst. 4 (strojově čitelný formát).
+- *Související ustanovení téhož zákona:* § 28 odst. 1 písm. j) (definice profilu), § 212 (postup uveřejnění ve VVZ), § 217, § 219 (co se na profilu uveřejňuje), § 6 (transparentnost).
+- *Související předpisy:* vyhláška č. 168/2016 Sb. (struktura strojově čitelného formátu); pravidla poskytovatele dotace; čl. 53 směrnice 2014/24/EU.
+- *Judikatura:* NSS 10 A 101/2021-42 (9. 11. 2022) — informace na profilu se považují za zveřejněné až zveřejněním (registrací) adresy profilu ve Věstníku; bez toho by ustanovení § 214 postrádalo smysl.
+
+**4. Subsumpce.** Podle odst. 1 se informace na profilu považují za uveřejněné **nejdříve od okamžiku uveřejnění internetové adresy profilu ve VVZ**. Adresa registrována nebyla; pouhé umístění výzvy na web tedy nemá účinky uveřejnění podle ZZVZ. Lhůty navázané na uveřejnění (lhůta pro podání nabídek) nezačaly běžet; postup je nezhojitelně vadný a neodpovídá zásadě transparentnosti.
+
+**5. Řešení.** Krácení dotace je opodstatněné — uveřejnění bylo neúčinné. Správný postup by vyžadoval registraci adresy profilu ve VVZ podle § 212 **před** během lhůt. Náprava ex post není možná pro již proběhlé řízení; do budoucna nutno řízení opakovat s řádně registrovaným profilem. Riziko: finanční korekce, neplatnost úkonů.
+
+**6. Varianty.** (a) Kdyby zadavatel adresu profilu registroval ve VVZ před zahájením běhu lhůt, byly by informace účinně uveřejněny a vada by odpadla. (b) Kdyby zadavatel používal jako profil elektronický nástroj provozovaný MMR (NEN) s řádnou registrací (odst. 2 věta druhá), povinnost by byla splněna.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „dodavatelé fakticky výzvu našli a podali nabídky".* Faktická dostupnost nesupluje zákonné účinky. Neutralizace: účinky uveřejnění jsou vázány konstitutivně na registraci ve VVZ (odst. 1, NSS 10 A 101/2021-42); faktická znalost nezhojuje absenci registrace ani nerovný přístup ostatních.
+- *Protiargument „registrace je administrativní formalita".* Slabé místo tohoto argumentu: jde o hmotněprávní podmínku účinnosti, nikoli pořádkovou náležitost; její nesplnění brání běhu lhůt.
+- *Slabé místo argumentace (zadavatele):* nelze doložit okamžik účinného uveřejnění; výpis z VVZ absenci registrace prokáže jednoznačně. Obrana zadavatele je proto velmi slabá.
+
+#### H. Praktický závěr
+
+Před spuštěním kteréhokoli řízení ověřte, že adresa profilu zadavatele je registrována ve Věstníku — bez toho nemají uveřejnění na profilu žádné právní účinky a lhůty neběží. Strukturované údaje uveřejňujte strojově čitelně dle vyhlášky; kontextové dokumenty (ZD, smlouva, písemná zpráva) jsou z toho vyňaty.
+
+**Checklist (advokát / zadavatel / poskytovatel dotace):**
+- [ ] Ověřit registraci adresy profilu ve VVZ (§ 214 odst. 1) — výpisem z VVZ.
+- [ ] Zajistit, že je aktivní pouze jeden profil (odst. 2), případně řádně registrovaný NEN jako profil.
+- [ ] Uveřejňovat strukturované údaje ve strojově čitelném formátu dle vyhlášky č. 168/2016 Sb. (odst. 4).
+- [ ] U provozních jednotek (§ 17 odst. 2) ověřit vlastní registrovaný profil (odst. 3).
+- [ ] Navázat běh lhůt až na okamžik účinného (registrovaného) uveřejnění.
+
+**Typicky rozhodné důkazy / podklady:** výpis z VVZ o registraci adresy profilu, dokumentace výběrového/zadávacího řízení, screenshoty a metadata uveřejnění, pravidla poskytovatele dotace.
+
 ---
 
 ### § 215 — Elektronické katalogy
@@ -435,6 +620,43 @@ Pro rámcovou dohodu s více účastníky zákon nabízí dvě procesní cesty:
 
 V obou případech platí pravidlo věcné kontroly: zadavatel před zadáním předloží vybrané údaje vybranému dodavateli **k věcné kontrole** — pojistka proti technickým chybám automatizovaného výběru.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Centrální zadavatel uzavřel rámcovou dohodu s pěti dodavateli na dodávky IT komponent a u dílčích zakázek připustil podání nabídky formou **elektronického katalogu**. Při zadání dílčí zakázky postupoval podle § 215 odst. 4 písm. b) — vybral údaje přímo z katalogů předložených při uzavírání dohody. Jeden účastník namítá, že systém automaticky vybral z jeho katalogu zastaralou (chybnou) cenovou položku a že nebyl vyzván k aktualizaci ani upozorněn na okamžik výběru. Účastníci: zadavatel, dotčený účastník rámcové dohody. Důkazy: zadávací podmínky a oznámení o způsobu výběru, předložené katalogy, log automatizovaného výběru, doklad o věcné kontrole.
+
+**2. Právní otázka.** Postupoval zadavatel při výběru z elektronického katalogu zákonně, zejména pokud jde o oznámení okamžiku výběru, možnost aktualizace katalogu a věcnou kontrolu vybraných údajů?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 215 — odst. 1 (definice katalogu a požadavky na nástroj), odst. 2 (povinné informace v ZD), odst. 4 (dvojí mechanismus výběru, věcná kontrola), odst. 5 (DNS obdobně).
+- *Související ustanovení téhož zákona:* § 131–135 (rámcová dohoda), § 138–142 (dynamický nákupní systém), § 213 (požadavky na elektronický nástroj), § 6 (transparentnost a rovnost).
+- *Související předpisy:* vyhláška č. 260/2016 Sb. (elektronické nástroje); čl. 36 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr, že automatizované zadávání pod rámcovou dohodou musí zachovat předvídatelnost a rovné zacházení; účastník musí mít reálnou možnost reagovat na podmínky dílčí zakázky.
+
+**4. Subsumpce.** Při postupu dle odst. 4 písm. b) zadavatel **musí v přiměřeném předstihu oznámit datum a čas výběru** údajů a umožnit účastníkovi katalog aktualizovat či vyjádřit nesouhlas. Před zadáním je povinen předložit vybrané údaje vybranému dodavateli **k věcné kontrole**. Pokud chybělo oznámení okamžiku výběru a věcná kontrola, nebyly splněny zákonné podmínky; výběr chybné položky byl důsledkem porušení procesní disciplíny zadavatele.
+
+**5. Řešení.** Postup byl vadný. Náprava: opakovat výběr po řádném oznámení okamžiku výběru a po umožnění aktualizace; před zadáním provést věcnou kontrolu vybraných údajů (pojistka proti chybám automatizace). Riziko: napadnutelnost dílčí zakázky, povinnost nového výběru. Praktický krok: nastavit v nástroji automatické notifikace o okamžiku výběru a fázi věcné kontroly.
+
+**6. Varianty.** (a) Kdyby zadavatel postupoval dle odst. 4 písm. a) (výzva k aktualizovanému katalogu pro konkrétní dílčí zakázku), účastník by aktuální ceny doplnil sám a chyba by nevznikla. (b) Kdyby katalog byl využit v rámci DNS, postupovalo by se obdobně (odst. 5) — stejné záruky oznámení a věcné kontroly.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „účastník měl katalog udržovat aktuální sám".* Zadavatel přenáší odpovědnost. Neutralizace: odst. 4 písm. b) ukládá zadavateli oznámit okamžik výběru a provést věcnou kontrolu; bez splnění těchto kroků nelze chybu přičítat výlučně účastníkovi.
+- *Protiargument „věcná kontrola je formalita".* Slabé místo: věcná kontrola je výslovná zákonná pojistka proti chybám automatizovaného výběru; její vynechání je porušením § 215 odst. 4 in fine.
+- *Slabé místo argumentace:* prokázání, zda a kdy bylo oznámeno datum výběru, závisí na logu nástroje; chybí-li auditní stopa, je posouzení sporné. Nutno doložit notifikace a protokol o věcné kontrole.
+
+#### H. Praktický závěr
+
+Při použití elektronických katalogů přesně popište v zadávací dokumentaci formát, technické prostředky a zvolený mechanismus výběru (odst. 2). Zvolíte-li výběr z původních katalogů (odst. 4 písm. b), vždy včas oznamte okamžik výběru, umožněte aktualizaci a před zadáním proveďte věcnou kontrolu vybraných údajů.
+
+**Checklist (advokát / zadavatel / účastník rámcové dohody):**
+- [ ] V ZD uvést formát katalogu, technické prostředky a způsob výběru (odst. 2 písm. a, b).
+- [ ] Ověřit, že nástroj splňuje požadavky § 213 (odst. 1 věta třetí).
+- [ ] U výběru dle odst. 4 písm. b) oznámit datum a čas výběru v přiměřeném předstihu.
+- [ ] Umožnit aktualizaci katalogu / přijmout nesouhlas účastníka před okamžikem výběru.
+- [ ] Před zadáním předložit vybrané údaje vybranému dodavateli k věcné kontrole.
+
+**Typicky rozhodné důkazy / podklady:** zadávací podmínky a oznámení o způsobu/okamžiku výběru, předložené elektronické katalogy, log automatizovaného výběru, protokol o věcné kontrole, notifikace účastníkům.
+
 ---
 
 ### § 216 — Uchovávání dokumentace o zadávacím řízení
@@ -481,6 +703,43 @@ Cílem je zajistit dostupnost dokumentace pro:
 - kontrolu ÚOHS (návrhové řízení může být zahájeno do 6 měsíců, dohledové do 3 let — viz § 270 ZZVZ),
 - audit Evropské komise (DG REGIO, OLAF),
 - soudní spory v civilním řízení.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel financovaný z fondů EU realizoval nadlimitní zakázku v roce 2019; dokumentaci, včetně originálů všech nabídek, ukládal výhradně v elektronickém nástroji, který byl v době řízení certifikovaný. V roce 2024 provozovatel nástroje ukončil činnost (insolvence) a data znepřístupnil. Při auditu Evropské komise v roce 2025 zadavatel není schopen předložit originály nevybraných nabídek. Účastníci: zadavatel, auditní orgán (Komise/řídící orgán), bývalý provozovatel nástroje. Důkazy: smlouva s provozovatelem nástroje, doklad o certifikaci nástroje v době řízení, datum ukončení provozu, případné zálohy.
+
+**2. Právní otázka.** Splnil zadavatel desetiletou archivační povinnost spoléháním se na fikci splnění u certifikovaného nástroje (§ 216 odst. 3), jestliže nástroj v průběhu lhůty zanikl a data jsou nedostupná?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 216 — odst. 1 (10letá lhůta, předmět archivace včetně originálů všech nabídek), odst. 3 (fikce splnění u certifikovaného nástroje), odst. 4 (rámcová dohoda/DNS obdobně).
+- *Související ustanovení téhož zákona:* § 213 odst. 4 (certifikát shody), § 222 (změna závazku — počátek lhůty), § 270 (přestupky a lhůty).
+- *Související předpisy:* zákon č. 499/2004 Sb. (archivnictví); pravidla kohezních fondů (delší lhůty); zákon č. 82/1998 Sb. (náhrada škody).
+- *Judikatura:* nosný závěr, že důkazní břemeno o průběhu a obsahu zadávacího řízení nese zadavatel; nedostupnost dokumentace jde k jeho tíži.
+
+**4. Subsumpce.** Fikce dle odst. 3 splnění předpokládá, že dokumenty jsou v certifikovaném nástroji **uloženy a dostupné**. Zanikl-li nástroj a data jsou nedostupná, fakticky není naplněn účel odst. 1 (schopnost doložit dokumentaci po 10 let). Odpovědnost za technickou trvalost úložiště sice nese provozovatel, avšak vůči auditu a kontrole zůstává povinným subjektem zadavatel — důkazní břemeno tíží jeho.
+
+**5. Řešení.** Spoléhání pouze na fikci bez zálohy bylo rizikové. Správný postup: smluvně si u provozovatele zajistit **export dokumentace** pro případ zániku/ztráty certifikace a vést záložní kopii. Při auditu se zadavatel může dovolávat fikce odst. 3 a odpovědnosti provozovatele, avšak praktický důsledek (neschopnost doložit nabídky) může vést k finanční korekci. Náprava ex post: pokusit se získat data z insolvenční správy či záloh.
+
+**6. Varianty.** (a) Kdyby zadavatel měl smluvně zajištěný a realizovaný export dokumentace, povinnost by byla materiálně splněna a audit by obstál. (b) Kdyby šlo o lhůtu navázanou na **změnu závazku** (§ 222) z roku 2021, posunul by se počátek 10leté lhůty a rozsah povinné archivace by trval déle.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „fikce odst. 3 mě zprošťuje odpovědnosti".* Zadavatel se dovolává zákonné fikce. Neutralizace: fikce řeší způsob plnění (uložení v certifikovaném nástroji), nikoli důsledky nedostupnosti dat při auditu; vůči poskytovateli dotace zůstává riziko korekce na zadavateli.
+- *Protiargument „odpovídá provozovatel nástroje".* Částečně správné. Slabé místo: odpovědnost provozovatele je soukromoprávní (regres), kdežto veřejnoprávní/auditní povinnost doložit dokumentaci leží na zadavateli; vymožení náhrady po insolventním provozovateli je nejisté.
+- *Slabé místo argumentace:* prokázat, že nástroj byl v době řízení certifikovaný, vyžaduje doklad o certifikaci k rozhodnému datu; bez něj nelze fikci ani dovodit.
+
+#### H. Praktický závěr
+
+Desetiletou archivaci ber jako materiální, nikoli formální povinnost: i při využití fikce u certifikovaného nástroje (§ 216 odst. 3) si smluvně zajisti export a veď zálohu dokumentace pro případ zániku provozovatele. Počátek lhůty správně urči podle ukončení řízení nebo podle poslední změny závazku dle § 222.
+
+**Checklist (advokát / zadavatel / auditní orgán):**
+- [ ] Identifikovat počátek 10leté lhůty (ukončení řízení nebo změna závazku dle § 222).
+- [ ] Archivovat úplné originály všech nabídek (i nevybraných) a výstupy ústní komunikace (odst. 1).
+- [ ] Při využití fikce odst. 3 ověřit certifikaci nástroje k rozhodnému datu.
+- [ ] Smluvně zajistit export dokumentace a zálohu pro případ zániku/ztráty certifikace provozovatele.
+- [ ] Zohlednit delší lhůty dle jiných předpisů (kohezní fondy, dotační pravidla).
+
+**Typicky rozhodné důkazy / podklady:** smlouva s provozovatelem nástroje (ujednání o exportu), doklad o certifikaci nástroje k datu řízení, originály nabídek a protokoly, zálohy dat, dokumentace ke změnám závazku dle § 222.
 
 ---
 
@@ -553,6 +812,43 @@ Katalog povinných informací odst. 2 je **minimální standard** (zákon použ�
 
 Odst. 5 obsahuje praktické zjednodušení: zadavatel splní povinnosti podle odst. 1 i odst. 5 (vyhotovit i uveřejnit) **jediným úkonem**, pokud uveřejní údaje na profilu **ve strojově čitelném formátu**. Tím se odbourává duplicita papírové/PDF zprávy a strukturovaných údajů; novela ZZVZ účinná od 16. 7. 2023 (č. 166/2023 Sb.) toto pravidlo doplnila pro podporu open data.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zadal nadlimitní zakázku na rekonstrukci budovy (předpokládaná hodnota 80 mil. Kč) jako **jediný celek a nerozdělil ji na části**. V písemné zprávě zadavatele uvedl pouze konstatování, že „rozdělení nebylo vhodné", bez bližšího odůvodnění; v zadávací dokumentaci odůvodnění nerozdělení neuvedl vůbec. Malý regionální stavební podnik podal podnět ÚOHS, že absence rozdělení a chybějící odůvodnění ho fakticky vyloučily z účasti. Účastníci: zadavatel, podnět podávající dodavatel, ÚOHS. Důkazy: písemná zpráva zadavatele, zadávací dokumentace, údaje o předpokládané hodnotě a předmětu.
+
+**2. Právní otázka.** Splnil zadavatel povinnost odůvodnit nerozdělení nadlimitní zakázky na části, a je obecná formulace v písemné zprávě dostatečná z hlediska zásady transparentnosti?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 217 — zejména odst. 2 písm. m) (odůvodnění nerozdělení nadlimitní zakázky), odst. 1 a 5 (vyhotovení a uveřejnění do 30 prac. dnů), odst. 2 obecně (minimální obsah).
+- *Související ustanovení téhož zákona:* § 35 a § 101 (rozdělení zakázky na části), § 6 (zásada transparentnosti), § 214 odst. 4 (písemná zpráva mimo strojově čitelný formát).
+- *Související předpisy:* čl. 46 a čl. 84 směrnice 2014/24/EU (comply or explain k rozdělení; písemná zpráva).
+- *Judikatura:* NSS 4 As 337/2018-84 (19. 11. 2020) — nerozdělí-li zadavatel nadlimitní zakázku na části, přibývá mu povinnost svůj postup odůvodnit v souladu se zásadou transparentnosti; z úkonů zadavatele musí být čitelné, proč je učinil.
+
+**4. Subsumpce.** Podle odst. 2 písm. m) musí zadavatel odůvodnění nerozdělení uvést, pokud je neuvedl v zadávací dokumentaci. Zde neuvedl odůvodnění ani v ZD, ani v písemné zprávě jinak než obecnou frází. Tato fráze nesplňuje požadavek transparentnosti dle NSS 4 As 337/2018-84 — z úkonu není čitelné, **proč** zadavatel zakázku nerozdělil (technické, ekonomické, organizační důvody). Povinnost tedy splněna nebyla.
+
+**5. Řešení.** Odůvodnění je nedostatečné a vadné. Náprava: doplnit do písemné zprávy konkrétní věcné odůvodnění (např. nutnost jednotné odpovědnosti za dílo, technická provázanost prací, neúčelnost koordinace více zhotovitelů). ÚOHS může konstatovat porušení zásady transparentnosti; samostatně však chybějící odůvodnění nemusí vést ke zrušení, není-li prokázán vliv na soutěž — zpravidla jde o pochybení s nápravou doplněním. Praktický krok: uvádět odůvodnění už v ZD.
+
+**6. Varianty.** (a) Kdyby zadavatel v ZD nebo v písemné zprávě uvedl konkrétní technicko-ekonomické důvody nerozdělení, povinnost dle písm. m) by byla splněna. (b) Kdyby zadavatel uveřejnil údaje dle odst. 2 ve **strojově čitelném formátu** na profilu (odst. 5), splnil by jediným úkonem povinnost vyhotovit i uveřejnit zprávu.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „obsah zprávy je jen minimální standard, fráze stačí".* Zadavatel tvrdí formální splnění. Neutralizace: písm. m) vyžaduje věcné odůvodnění, nikoli formální zmínku; NSS 4 As 337/2018-84 žádá čitelnost důvodů. Prázdná formulace standard nenaplňuje.
+- *Protiargument „odůvodnění patří do ZD, ne do zprávy".* Slabé místo: zákon dává alternativu — pokud odůvodnění není v ZD, musí být ve zprávě; chybí-li v obou, je povinnost porušena.
+- *Slabé místo argumentace (dodavatele):* samotná vada odůvodnění nemusí bez prokázaného vlivu na okruh dodavatelů vést ke zrušení řízení; jde spíše o transparentní pochybení. Pro silnější pozici je vhodné doložit, že rozdělení bylo objektivně možné a že nerozdělení reálně omezilo účast MSP.
+
+#### H. Praktický závěr
+
+Písemnou zprávu pojměte jako materiální odůvodnění klíčových rozhodnutí, nikoli formulář. Zejména u nadlimitních zakázek vždy věcně odůvodněte nerozdělení na části (písm. m), střet zájmů a přijatá opatření (písm. l) a požadavek na obrat (písm. n). Zprávu uveřejněte do 30 pracovních dnů, ideálně ve strojově čitelném formátu (odst. 5).
+
+**Checklist (advokát / zadavatel / ÚOHS):**
+- [ ] Vyhotovit písemnou zprávu o každém zadávacím řízení (odst. 1) s minimálním obsahem dle odst. 2.
+- [ ] Věcně odůvodnit nerozdělení nadlimitní zakázky na části (odst. 2 písm. m), není-li v ZD.
+- [ ] Uvést soupis osob ve střetu zájmů a přijatá opatření (písm. l), je-li střet zjištěn.
+- [ ] Uveřejnit zprávu na profilu do 30 pracovních dnů (odst. 5), ideálně strojově čitelně.
+- [ ] Na vyžádání odeslat zprávu Evropské komisi (odst. 4).
+
+**Typicky rozhodné důkazy / podklady:** písemná zpráva zadavatele, zadávací dokumentace (k odůvodnění nerozdělení/obratu), údaje o předmětu a předpokládané hodnotě, doklad o uveřejnění na profilu a jeho datu.
+
 ---
 
 ### § 218 — Ochrana informací
@@ -597,6 +893,43 @@ Ustanovení § 218 je **speciální vůči zákonu č. 106/1999 Sb. o svobodném
 #### Vztah k registru smluv
 
 Důvěrné informace v textu smlouvy uveřejněné v **registru smluv** podle zákona č. 340/2015 Sb. lze **anonymizovat/začernit** v rozsahu skutečně obchodního tajemství. Plošné začernění celé smlouvy však zákon o registru smluv neumožňuje a soudní praxe (NSS) ji odmítá. Smlouva s nadměrným začerněním nesplňuje povinnost zveřejnění a je sankčně neplatná od počátku.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Po skončení zadávacího řízení podá konkurenční dodavatel (neúspěšný účastník) žádost podle zákona o svobodném přístupu k informacím a požaduje od zadavatele **kompletní nabídku vybraného dodavatele**, včetně technického řešení. Vybraný dodavatel ve své nabídce označil za důvěrné (s odkazem na obchodní tajemství) konkrétní pasáže technologického postupu, avšak zadavatel obdržel od žadatele tvrzení, že „celá nabídka byla plošně označena jako důvěrná, takže označení je neplatné". Účastníci: zadavatel (povinný subjekt dle InfZ), žadatel (neúspěšný dodavatel), vybraný dodavatel (dotčená osoba). Důkazy: nabídka s vyznačením důvěrných pasáží, odůvodnění důvěrnosti, zpráva o hodnocení.
+
+**2. Právní otázka.** V jakém rozsahu je zadavatel povinen poskytnout informace z nabídky vybraného dodavatele po skončení řízení a které údaje musí naopak chránit jako důvěrné či obchodní tajemství?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 218 — odst. 1 (vznik důvěrnosti aktem dodavatele), odst. 2 (vyloučení poskytnutí dle InfZ, s výjimkou údajů povinně uváděných), odst. 3 (diskreční neuveřejnění).
+- *Související ustanovení téhož zákona:* § 6 (transparentnost), § 119 (zpráva o hodnocení), § 123 (oznámení o výběru), § 217 (písemná zpráva).
+- *Související předpisy:* zákon č. 106/1999 Sb. (InfZ) — § 218 je vůči němu lex specialis; § 504 občanského zákoníku (obchodní tajemství); GDPR; zákon č. 340/2015 Sb. (registr smluv).
+- *Judikatura:* nosný závěr NSS, že plošné začernění/utajení celé nabídky či smlouvy je nepřípustné; chránit lze jen skutečné obchodní tajemství v konkrétně vymezeném rozsahu.
+
+**4. Subsumpce.** Důvěrnost vzniká aktem dodavatele a musí být **vázána na konkrétní pasáže** a odůvodněna; plošné označení celé nabídky nezakládá účinky (rozpor s § 6). Po skončení řízení (odpadá ochrana dle odst. 2 písm. a) je zadavatel povinen poskytnout informace, které musí uvádět ve zprávě o hodnocení, oznámení o výběru, posouzení podmínek účasti a v písemné zprávě (výjimka z odst. 2 písm. b). Naopak řádně označené pasáže obchodního tajemství (technologický postup) chrání dle odst. 2 písm. b) a odst. 3.
+
+**5. Řešení.** Zadavatel poskytne informace v rozsahu povinně uváděných údajů a obecných částí nabídky, avšak **anonymizuje (začerní) konkrétní pasáže obchodního tajemství** řádně označené dodavatelem. Tvrzení žadatele o „plošném" označení je nutné posoudit věcně: označil-li dodavatel důvěrnost u vymezených pasáží (nikoli celé nabídky), je označení účinné a ochrana platí. Praktický krok: vyzvat dotčeného dodavatele k vyjádření k rozsahu obchodního tajemství před vyřízením žádosti.
+
+**6. Varianty.** (a) Kdyby dodavatel skutečně označil za důvěrnou **celou nabídku** bez vymezení a odůvodnění, zadavatel by takové označení odmítl a poskytl informace v širším rozsahu (mimo zákonné výjimky odst. 3). (b) Kdyby žádost směřovala na informace o obsahu nabídek **před** ukončením řízení, zadavatel by je neposkytl vůbec (odst. 2 písm. a).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „transparentnost vyžaduje poskytnout vše".* Žadatel se dovolává § 6 a InfZ. Neutralizace: § 218 je lex specialis vůči InfZ a výslovně chrání důvěrné informace a obchodní tajemství; transparentnost není absolutní a ustupuje řádně odůvodněné ochraně.
+- *Protiargument „obchodní tajemství je tvrzeno jen účelově".* Žadatel zpochybňuje povahu informací. Slabé místo: zadavatel musí posoudit naplnění znaků obchodního tajemství dle § 504 OZ (utajované, hospodářsky hodnotné, zajištěné); paušální tvrzení dodavatele bez naplnění znaků ochranu nezaloží.
+- *Slabé místo argumentace:* hranice mezi chráněným tajemstvím a údaji povinně uváděnými (cena, identifikace) je sporná; nadměrné začernění může samo porušit zákon (zejména v registru smluv). Nutno individuálně odůvodnit každou začerněnou pasáž.
+
+#### H. Praktický závěr
+
+Ochranu důvěrných informací řešte adresně: respektujte jen řádné, konkrétně vymezené a odůvodněné označení důvěrnosti dodavatelem; plošná označení odmítejte. Po skončení řízení poskytujte povinně uváděné údaje, ale chraňte vymezené obchodní tajemství. Nikdy neaplikujte plošné začernění smlouvy v registru smluv.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit, zda je důvěrnost označena u konkrétních pasáží a odůvodněna (odst. 1); plošné označení odmítnout.
+- [ ] Do ukončení řízení neposkytovat obsah nabídek a údaje o osobách v řízení (odst. 2 písm. a).
+- [ ] Po ukončení poskytnout údaje povinně uváděné (zpráva o hodnocení, oznámení o výběru, písemná zpráva).
+- [ ] Posoudit naplnění znaků obchodního tajemství (§ 504 OZ) u tvrzených pasáží; chránit jen v odůvodněném rozsahu.
+- [ ] Před vyřízením žádosti dle InfZ vyzvat dotčeného dodavatele k vyjádření; v registru smluv vyloučit plošné začernění.
+
+**Typicky rozhodné důkazy / podklady:** nabídka s vyznačením a odůvodněním důvěrných pasáží, zpráva o hodnocení a oznámení o výběru, vyjádření dotčeného dodavatele k obchodnímu tajemství, případná žádost dle InfZ a její vyřízení.
 
 ---
 
@@ -670,6 +1003,43 @@ Tato fikce má zásadní praktický význam: zadavatel nemusí pro náhradní sm
 2. zrušení bylo důsledkem porušení povinnosti uveřejnění v registru smluv,
 3. nová smlouva neobsahuje podstatné změny.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec (veřejný zadavatel a současně povinný subjekt podle zákona o registru smluv) uzavřela smlouvu na dodávku služeb v hodnotě 1,5 mil. Kč bez DPH. Smlouvu uveřejnila pouze na svém **profilu zadavatele** podle § 219, nikoli však v **registru smluv**. Po čtyřech měsících druhá smluvní strana zjistí, že nebyla uhrazena žádná faktura, a obec namítá, že smlouva nikdy nenabyla účinnosti. Souběžně se ukáže, že obec neuveřejnila ani skutečně uhrazenou cenu po splnění. Účastníci: obec (zadavatel), dodavatel. Důkazy: smlouva, výpis z profilu zadavatele, výpis z registru smluv (absence záznamu), doklady o plnění.
+
+**2. Právní otázka.** Nahrazuje uveřejnění smlouvy na profilu zadavatele dle § 219 povinnost uveřejnit ji v registru smluv, a jaký je následek neuveřejnění v registru smluv u smlouvy nad 50 tis. Kč?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 219 — odst. 1 (uveřejnění na profilu nad 1 mil. Kč), písm. d) (subsidiarita vůči registru smluv), odst. 3 (skutečně uhrazená cena), odst. 5 (náhradní smlouva po neplatnosti z registru smluv).
+- *Související ustanovení téhož zákona:* § 222 odst. 2 až 10 (nepodstatné změny — relevantní pro odst. 5), § 214 (profil).
+- *Související předpisy:* zákon č. 340/2015 Sb. o registru smluv — § 6 (účinnost až uveřejněním), § 7 (zrušení od počátku při neuveřejnění do 3 měsíců); vyhláška č. 168/2016 Sb.
+- *Judikatura:* nosný závěr, že uveřejnění v registru smluv je podmínkou účinnosti a jeho zmeškání ve lhůtě vede k zrušení smlouvy od počátku; profil zadavatele tuto povinnost nenahrazuje.
+
+**4. Subsumpce.** Vztah obou režimů je jednosměrný: uveřejnění **v registru smluv nahrazuje** povinnost uveřejnit na profilu (§ 219 odst. 1 písm. d), nikoli naopak. Smlouva nad 50 tis. Kč povinného subjektu nabývá účinnosti až uveřejněním v registru smluv (§ 6 zák. č. 340/2015 Sb.); neuveřejnění do 3 měsíců způsobuje **zrušení od počátku** (§ 7). Uveřejnění na profilu dle § 219 tedy účinnost nezaложило a smlouva je zrušena ex tunc.
+
+**5. Řešení.** Smlouva je od počátku zrušena pro neuveřejnění v registru smluv; obec má pravdu, že nenabyla účinnosti. Řešení dle § 219 odst. 5: obec může uzavřít **náhradní smlouvu** odpovídající původní (s nepodstatnými změnami dle § 222 odst. 2 až 10), aniž by musela opakovat zadávací řízení, pokud původní byla zákonně zadána. Tuto náhradní smlouvu řádně uveřejní v registru smluv. Skutečně uhrazenou cenu po splnění uveřejní dle odst. 3.
+
+**6. Varianty.** (a) Kdyby smlouva byla pod 1 mil. Kč, odpadla by povinnost dle § 219 odst. 1 (písm. a), avšak povinnost registru smluv (práh 50 tis. Kč) by trvala — opět by rozhodovalo uveřejnění v registru. (b) Kdyby obec uveřejnila smlouvu v registru smluv, byla by tím splněna i povinnost dle § 219 (subsidiarita písm. d) a smlouva by nabyla účinnosti.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „uveřejnění na profilu je rovnocenné".* Obec/dodavatel tvrdí ekvivalenci kanálů. Neutralizace: subsidiarita je jednostranná (§ 219 odst. 1 písm. d) — jen registr nahrazuje profil; profil nikdy nenahrazuje registr, kde je sankcí absolutní neplatnost.
+- *Protiargument „náhradní smlouvu nelze uzavřít bez nového řízení".* Slabé místo: § 219 odst. 5 výslovně umožňuje náhradní smlouvu bez nového řízení, je-li obsahově odpovídající a obsahuje jen nepodstatné změny (§ 222 odst. 2 až 10) a původní byla zákonně zadána.
+- *Slabé místo argumentace:* posouzení, zda náhradní smlouva neobsahuje **podstatnou** změnu (jinak by šlo o nezákonné nové zadání), je citlivé; je třeba pečlivě porovnat plnění s § 222.
+
+#### H. Praktický závěr
+
+Rozlišujte dva uveřejňovací režimy a jejich prahy: profil zadavatele (§ 219, práh 1 mil. Kč) a registr smluv (50 tis. Kč, sankce neplatnosti). U povinných subjektů vždy primárně uveřejněte v registru smluv (tím splníte i § 219). Po splnění uveřejněte skutečně uhrazenou cenu. Při zrušení smlouvy z registru smluv využijte institut náhradní smlouvy dle odst. 5.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Určit, zda je zadavatel povinným subjektem dle zákona o registru smluv (práh 50 tis. Kč).
+- [ ] Uveřejnit smlouvu v registru smluv do 30 dnů (účinnost; tím se splní i § 219 — písm. d).
+- [ ] Smlouvy nad 1 mil. Kč mimo registr smluv uveřejnit na profilu do 30 dnů (odst. 1).
+- [ ] Po splnění uveřejnit skutečně uhrazenou cenu (odst. 3) ve struktuře dle vyhlášky.
+- [ ] Při zrušení smlouvy z registru posoudit náhradní smlouvu dle odst. 5 (jen nepodstatné změny dle § 222).
+
+**Typicky rozhodné důkazy / podklady:** smlouva a dodatky, výpis z registru smluv a z profilu zadavatele s daty uveřejnění, doklady o plnění a skutečně uhrazené ceně, srovnání původní a náhradní smlouvy s § 222.
+
 ---
 
 ### § 220 — Citlivá činnost
@@ -700,6 +1070,43 @@ se schválení zadávací dokumentace a samotné zadání veřejné zakázky pov
 
 Účelem je předcházet **korupci, klientelismu a manipulaci** u zakázek s vysokou hodnotou, které tvoří lukrativní cíl pro netransparentní praktiky. Rozhodnutí o zadávací dokumentaci a o výsledku zadávacího řízení mají pro fiskální dopad strategický význam, proto je zákonodárce ukládá osobám prověřeným bezpečnostním aparátem státu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo (organizační složka státu, veřejný zadavatel dle § 4 odst. 1 písm. a) zadává nadlimitní zakázku na dodávku speciální techniky s předpokládanou hodnotou 350 mil. Kč. Zadávací dokumentaci schválil a o výběru dodavatele rozhodl vedoucí odboru, který **nedisponuje osvědčením o bezpečnostní způsobilosti** podle zákona o ochraně utajovaných informací. Po výběru jiný účastník namítá, že úkony schválení ZD a zadání byly učiněny osobou bez bezpečnostní způsobilosti. Účastníci: zadavatel (stát), oprávněná úřední osoba, NBÚ, namítající dodavatel. Důkazy: doklad o předpokládané hodnotě, pověření a osvědčení (či jeho absence) u osoby vykonávající úkony, schvalovací akty.
+
+**2. Právní otázka.** Musí fyzická osoba schvalující zadávací dokumentaci a rozhodující o zadání zakázky nad 300 mil. Kč u státu/ÚSC splňovat bezpečnostní způsobilost, a jaký je následek, pokud ji nesplňuje?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 220 — odst. 1 (citlivá činnost u zakázek státu/ÚSC nad 300 mil. Kč: schválení ZD a zadání), odst. 2 (požadavek bezpečnostní způsobilosti fyzické osoby).
+- *Související ustanovení téhož zákona:* § 4 odst. 1 písm. a) a c) (vymezení zadavatelů), § 16–18 (předpokládaná hodnota).
+- *Související předpisy:* zákon č. 412/2005 Sb. o ochraně utajovaných informací a o bezpečnostní způsobilosti — § 81 a násl. (osvědčení o bezpečnostní způsobilosti vydávané NBÚ).
+- *Judikatura:* nosný závěr, že porušení personálních bezpečnostních požadavků u strategických zakázek představuje vadu, kterou je třeba posuzovat z hlediska zákonnosti úkonů zadavatele.
+
+**4. Subsumpce.** Předpokládaná hodnota (350 mil. Kč) překračuje limit 300 mil. Kč, zadavatelem je stát (§ 4 odst. 1 písm. a). Schválení ZD a zadání jsou tedy **citlivými činnostmi** dle odst. 1. Osoba, která je vykonává, musí splňovat bezpečnostní způsobilost dle zákona č. 412/2005 Sb. (odst. 2). Vedoucí odboru osvědčení nemá — personální podmínka splněna nebyla a úkony byly učiněny osobou bez požadované způsobilosti.
+
+**5. Řešení.** Úkony schválení ZD a zadání měla učinit (nebo aprobovat) osoba s osvědčením o bezpečnostní způsobilosti. Náprava: nechat úkony učinit/potvrdit oprávněnou osobou s platným osvědčením NBÚ a zajistit, aby personální obsazení odpovídalo zákonu. Riziko: zpochybnění zákonnosti úkonů, organizační a personální odpovědnost; v krajním případě nutnost zopakovat dotčené úkony. Praktický krok: předem identifikovat „citlivé" úkony a přiřadit je prověřeným osobám.
+
+**6. Varianty.** (a) Kdyby předpokládaná hodnota byla pod 300 mil. Kč, § 220 by se neaplikoval a běžná osoba by úkony činit mohla. (b) Kdyby zadavatelem byl jiný veřejný zadavatel než stát či ÚSC (např. státní podnik dle § 4 odst. 1 písm. e), režim citlivé činnosti dle odst. 1 by se neuplatnil.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „úkon fakticky schválil i nadřízený s osvědčením".* Zadavatel tvrdí zhojení aprobací. Neutralizace: rozhodné je, kdo úkon **vykonal** ve smyslu odst. 1; následnou aprobaci je třeba doložit a posoudit, zda nahrazuje zákonný požadavek na osobu vykonávající citlivou činnost.
+- *Protiargument „§ 220 chrání jen utajované informace, zde žádné nebyly".* Slabé místo: § 220 váže citlivou činnost na **hodnotu a typ zadavatele**, nikoli na existenci utajovaných informací; aplikuje se i u zakázek bez utajení, pokud překročí 300 mil. Kč.
+- *Slabé místo argumentace:* prokázání, kdo přesně úkon „vykonal" (na rozdíl od administrativní přípravy), může být sporné; nutno doložit schvalovací akty a podpisová oprávnění.
+
+#### H. Praktický závěr
+
+U zakázek státu nebo ÚSC nad 300 mil. Kč předem identifikujte „citlivé činnosti" (schválení ZD a zadání) a zajistěte, aby je vykonávaly výhradně osoby s platným osvědčením o bezpečnostní způsobilosti NBÚ. Personální obsazení a jeho prověření zdokumentujte.
+
+**Checklist (advokát / zadavatel / NBÚ):**
+- [ ] Ověřit, že zadavatelem je stát nebo ÚSC (§ 4 odst. 1 písm. a nebo c).
+- [ ] Ověřit, že předpokládaná hodnota přesahuje 300 mil. Kč (odst. 1).
+- [ ] Identifikovat úkony schválení ZD a zadání jako citlivé činnosti.
+- [ ] Přiřadit tyto úkony osobám s platným osvědčením o bezpečnostní způsobilosti (odst. 2, zák. č. 412/2005 Sb.).
+- [ ] Dokumentovat podpisová oprávnění a osvědčení osob vykonávajících citlivé úkony.
+
+**Typicky rozhodné důkazy / podklady:** doklad o předpokládané hodnotě, organizační/podpisový řád, osvědčení o bezpečnostní způsobilosti dotčených osob, schvalovací akty k ZD a zadání.
+
 ---
 
 ### § 221 — Fakturace za plnění veřejné zakázky
@@ -723,6 +1130,43 @@ V ČR jsou tyto formáty implementovány zejména v rámci **národní strukturo
 #### Praktický význam
 
 Ustanovení odstraňuje **technickou bariéru** pro dodavatele: zadavatel nemůže vyžadovat specifický „vlastní" formát (excel, PDF) ani odmítnout strukturovanou e-fakturu odkazem na neschopnost svého ekonomického systému ji zpracovat. Naopak — zadavatel je povinen vlastní systém přizpůsobit standardu EN 16931. Toto pravidlo podporuje plnou elektronizaci celého životního cyklu zakázky, od zadání po fakturaci a platbu.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel vystavil zadavateli za plnění veřejné zakázky **strukturovanou elektronickou fakturu ve formátu UBL 2.1** odpovídajícím evropskému standardu EN 16931. Ekonomický odbor zadavatele fakturu odmítl s odůvodněním, že jejich účetní software „zpracovává pouze PDF faktury" a vyzval dodavatele, aby fakturu zaslal v PDF. Dodavatel trvá na přijetí strukturované faktury. Účastníci: zadavatel, dodavatel. Důkazy: vystavená e-faktura a její formát, sdělení o odmítnutí, technická charakteristika formátu (soulad s EN 16931).
+
+**2. Právní otázka.** Smí zadavatel odmítnout elektronickou fakturu z důvodu jejího (strukturovaného) formátu, odpovídá-li tento formát evropskému standardu elektronické faktury?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 221 — zákaz odmítnout e-fakturu z důvodu formátu, který je v souladu s evropským standardem.
+- *Související ustanovení téhož zákona:* § 211 (elektronická komunikace v zadávacím řízení — § 221 navazuje na fázi plnění), § 219 (uveřejnění ceny).
+- *Související předpisy:* směrnice 2014/55/EU o elektronické fakturaci ve veřejných zakázkách; norma EN 16931 (CEN); formáty UBL 2.1 a CII; národní formát ISDOC.
+- *Judikatura:* nosný závěr, že povinnost přijmout strukturovanou e-fakturu odpovídající standardu je nepodmíněná a zadavatel je povinen přizpůsobit vlastní systémy, nikoli přenášet bariéru na dodavatele.
+
+**4. Subsumpce.** Faktura odpovídá EN 16931 (formát UBL 2.1). Podle § 221 zadavatel **nesmí** takovou fakturu odmítnout z důvodu jejího formátu. Neschopnost účetního systému zpracovat standardní formát není zákonným důvodem odmítnutí; jde o překážku na straně zadavatele, kterou je povinen odstranit. Podmínky zákazu odmítnutí jsou tedy naplněny — odmítnutí je protiprávní.
+
+**5. Řešení.** Zadavatel je povinen strukturovanou e-fakturu přijmout a zpracovat; nesmí podmiňovat úhradu zasláním PDF. Náprava: zajistit, aby ekonomický systém uměl zpracovat formáty dle EN 16931 (UBL/CII), případně využít modul fakturace v elektronickém nástroji (např. NEN). Riziko pro zadavatele: prodlení s úhradou (úrok z prodlení), porušení § 221. Praktický krok: nastavit příjem e-faktur a interní postup jejich zpracování.
+
+**6. Varianty.** (a) Kdyby dodavatel zaslal fakturu v proprietárním nestandardním formátu neodpovídajícím EN 16931, zadavatel by ji z důvodu formátu odmítnout mohl. (b) Kdyby si strany ve smlouvě dohodly konkrétní standardní formát (např. ISDOC implementující EN 16931), zadavatel by jej musel přijmout, ale mohl by požadovat soulad s dohodnutým standardem.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „náš systém formát neumí, nelze nás nutit".* Zadavatel se dovolává technické nemožnosti. Neutralizace: § 221 i směrnice 2014/55/EU kladou povinnost přizpůsobit systém na zadavatele; technická nepřipravenost není zákonným důvodem odmítnutí.
+- *Protiargument „faktura neodpovídá standardu".* Zadavatel zpochybňuje soulad s EN 16931. Slabé místo: jde o ověřitelnou technickou otázku; odpovídá-li faktura sémantickému modelu EN 16931 (UBL/CII), argument neobstojí. Důkazní pozici posiluje validace formátu.
+- *Slabé místo argumentace:* spornou může být otázka, zda konkrétní formát skutečně naplňuje EN 16931 (verze, profil); doporučuje se validace a doložení souladu.
+
+#### H. Praktický závěr
+
+Zadavatel musí přijmout strukturovanou elektronickou fakturu odpovídající evropskému standardu EN 16931 (UBL 2.1 nebo CII, v ČR i ISDOC) a nesmí ji odmítat z důvodu formátu ani vyžadovat PDF. Vlastní ekonomický systém je třeba na standard přizpůsobit; tím se dovršuje elektronizace celého cyklu zakázky.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit, zda faktura odpovídá evropskému standardu EN 16931 (formát UBL 2.1 / CII / ISDOC).
+- [ ] Nepodmiňovat úhradu zasláním faktury v PDF, odpovídá-li e-faktura standardu (§ 221).
+- [ ] Zajistit, aby ekonomický systém uměl přijmout a zpracovat standardní e-fakturu.
+- [ ] Při sporu validovat formát faktury proti EN 16931 a doložit soulad.
+- [ ] Sledovat lhůty splatnosti, aby odmítnutím nevzniklo prodlení a úrok.
+
+**Typicky rozhodné důkazy / podklady:** vystavená e-faktura a její technický formát, validační protokol souladu s EN 16931, sdělení o (od)mítnutí faktury, smluvní ujednání o fakturaci.
 
 ---
 
@@ -880,6 +1324,44 @@ Pokud zadavatel uskuteční **podstatnou změnu** bez nového zadávacího říz
 
 Doktrína *pressetext* a § 222 ZZVZ patří k nejčastěji aplikovaným ustanovením v rozhodovací praxi ÚOHS a jsou ohniskem soudních sporů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel (kraj) uzavřel po nadlimitním řízení smlouvu o dílo na rekonstrukci silnice za 100 mil. Kč bez DPH. V průběhu stavby se ukázalo, že je nutné provést dodatečné práce: (a) sanaci nepředvídatelně zjištěného nestabilního podloží za 8 mil. Kč, kterou nelze technicky oddělit od probíhajícího díla a kterou může provést jen stávající zhotovitel bez rizika sporů o odpovědnost za dílo; (b) rozšíření předmětu o vybudování nového parkoviště za 25 mil. Kč, které s rekonstrukcí přímo nesouvisí, na výslovné přání objednatele. Zadavatel hodlá obojí pokrýt jediným dodatkem se stávajícím zhotovitelem. Účastníci: kraj (zadavatel), zhotovitel, potenciální konkurenti. Důkazy: smlouva, soupis prací, geologický průzkum (a jeho rozsah před zadáním), znalecké posouzení nezbytnosti a neoddělitelnosti, kalkulace cenového nárůstu.
+
+**2. Právní otázka.** Lze dodatečné práce (sanaci podloží a nové parkoviště) realizovat dodatkem se stávajícím zhotovitelem jako nepodstatnou změnu závazku, nebo jde o podstatnou změnu vyžadující nové zadávací řízení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 222 — odst. 1 (zákaz podstatné změny), odst. 3 (definice podstatné změny), odst. 4 (de minimis), odst. 5 (nezbytné dodatečné plnění od původního dodavatele), odst. 6 (nepředvídatelné okolnosti), odst. 8 (oznamovací povinnost), odst. 9 (cenový strop 30 %).
+- *Související ustanovení téhož zákona:* § 100 (vyhrazené změny), § 212 (uveřejnění oznámení o změně), § 268 odst. 1 písm. d) (přestupek), § 263 (nápravná opatření).
+- *Související předpisy:* čl. 72 směrnice 2014/24/EU; čl. 2d směrnice 2007/66/ES (Remedies); § 2586 a násl. občanského zákoníku (smlouva o dílo).
+- *Judikatura:* SD EU C-454/06 *pressetext* (podstatná změna = nové zadání); NSS 8 Afs 157/2021-35 (30. 3. 2023) — zákaz podstatných změn platí po celou dobu účinnosti smlouvy; i faktické změny mohou být změnou závazku dle § 222 odst. 1; NSS 3 Afs 284/2024-42 (17. 7. 2025) — lze-li skutkové okolnosti podřadit pod výjimky odst. 4 až 7, o podstatnou změnu nejde.
+
+**4. Subsumpce.** Obě plnění je nutné posuzovat **samostatně**. (a) *Sanace podloží* — potřeba vznikla z okolností, které zadavatel s náležitou péčí nemohl předvídat (nepředvídatelné geologické podmínky), nemění celkovou povahu zakázky; alternativně jde o nezbytné dodatečné práce od původního dodavatele, kde změna dodavatele není možná z technických důvodů a způsobila by obtíže. Splňuje tedy znaky odst. 6 (resp. odst. 5), při dodržení cenového stropu 30 % (odst. 9) — zde 8 % původní hodnoty. (b) *Nové parkoviště* — jde o **významné rozšíření rozsahu** plnění (odst. 3 písm. c), které s rekonstrukcí věcně nesouvisí a vzniklo z vůle objednatele, nikoli z nepředvídatelné okolnosti či nezbytnosti; nesplňuje odst. 5 ani 6 a hodnota 25 % překračuje de minimis (odst. 4). Jde o **podstatnou změnu**.
+
+**5. Řešení.** Sanaci podloží lze realizovat dodatkem jako nepodstatnou změnu dle odst. 6 (nepředvídatelné okolnosti), resp. odst. 5; zadavatel je povinen do 30 dnů odeslat **oznámení o změně závazku** dle odst. 8 (§ 212). Naopak nové parkoviště **nelze** přidat dodatkem — vyžaduje samostatné zadávací řízení. Spojení obou do jediného dodatku by způsobilo nezákonnou podstatnou změnu (přestupek dle § 268 odst. 1 písm. d, pokuta až 10 % hodnoty zakázky; riziko nápravného opatření a neplatnosti v rozsahu rozšíření). Praktický krok: rozdělit — dodatek na sanaci, nové řízení na parkoviště.
+
+**6. Varianty.** (a) Kdyby zadavatel parkoviště **předem vyhradil** v zadávací dokumentaci jako opci jasně a přesně (§ 100 odst. 1), bylo by jeho uplatnění nepodstatnou změnou (odst. 2). (b) Kdyby sanace podloží přesáhla v součtu s dalšími změnami dle odst. 5 a 6 hranici **30 % původní hodnoty** (odst. 9), nebylo by ji možné realizovat jako nepodstatnou změnu ani z titulu nepředvídatelnosti.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „obě plnění spolu stavebně souvisejí, jde o jeden technický celek".* Zadavatel hájí jednotný dodatek. Neutralizace: věcná souvislost se posuzuje materiálně; parkoviště je samostatně poptatelné a vzniklo z vůle objednatele, nikoli z nezbytnosti — § 222 vyžaduje posouzení každé změny zvlášť (NSS 3 Afs 284/2024-42).
+- *Protiargument „šlo o nepředvídatelnou potřebu i u parkoviště".* Zadavatel rozšiřuje výjimku odst. 6. Slabé místo: test náležité péče je objektivní; přání objednatele rozšířit předmět není „nepředvídatelnou okolností" ve smyslu odst. 6 a nemění to, že jde o významné rozšíření rozsahu (odst. 3 písm. c).
+- *Slabé místo argumentace:* aplikace odst. 6 u sanace stojí a padá s prokázáním, že geologické podmínky **nešlo** předvídat při náležité přípravě (rozsah provedeného průzkumu); nedostatečný předprojektový průzkum by výjimku vyloučil. Nutný je doložený geologický průzkum a znalecké posouzení nepředvídatelnosti.
+
+#### H. Praktický závěr
+
+Každou změnu smlouvy posuzujte izolovaně proti katalogu § 222: nejprve zda nejde o vyhrazenou změnu (odst. 2 / § 100), pak zda spadá pod de minimis (odst. 4), nezbytné dodatečné plnění (odst. 5), nepředvídatelné okolnosti (odst. 6) či záměnu položek (odst. 7), a hlídejte cenový strop 30 % (odst. 9). Co těmito výjimkami neprojde, je podstatná změna vyžadující nové řízení. Změny dle odst. 5 a 6 uveřejněte oznámením o změně závazku do 30 dnů (odst. 8).
+
+**Checklist (advokát / zadavatel / ÚOHS):**
+- [ ] Posoudit každou změnu samostatně proti definici podstatné změny (odst. 3 písm. a–c).
+- [ ] Ověřit, zda změnu pokrývá výjimka odst. 2 (vyhrazení), 4 (de minimis), 5, 6 nebo 7 — kumulativní podmínky.
+- [ ] Sčítat hodnoty více změn (odst. 4) a hlídat cenový strop 30 % u změn dle odst. 5 a 6 (odst. 9).
+- [ ] U změn dle odst. 5 a 6 odeslat oznámení o změně závazku do 30 dnů (odst. 8, § 212).
+- [ ] Při změně dodavatele ověřit titul dle odst. 10 (vyhrazení / právní nástupnictví + splnění kvalifikace).
+- [ ] Co nelze podřadit pod výjimku, zadat v novém zadávacím řízení (riziko přestupku dle § 268).
+
+**Typicky rozhodné důkazy / podklady:** smlouva a soupis prací, předprojektový (geologický) průzkum a jeho rozsah, znalecké posouzení nezbytnosti, neoddělitelnosti a nepředvídatelnosti, kalkulace cenového nárůstu a součtu změn, oznámení o změně závazku, případné vyhrazení změn v ZD.
+
 ---
 
 ### § 223 — Ukončení závazku ze smlouvy na veřejnou zakázku
@@ -936,6 +1418,43 @@ Odstoupení podle § 223 je **mimořádný veřejnoprávní institut**; nahrazuj
 - vzájemnému vypořádání podle obecných pravidel (vrácení plnění, náhrada za již poskytnuté plnění),
 - nutnosti zadat zbývající plnění novým zadávacím řízením (s případnou aplikací § 64 JŘBU pro krajní naléhavost).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel po uzavření smlouvy na dodávku služeb zjistí z médií a následně ověří, že vybraný dodavatel uvedl v evidenci skutečných majitelů **nepravdivé údaje** o své vlastnické struktuře (zatajil skutečného majitele, který je osobou propojenou s konkurenčním zájmem). Současně se ukáže, že tentýž dodavatel měl být již v zadávacím řízení vyloučen, neboť předložil padělanou referenci, která ovlivnila hodnocení. Smlouva zatím byla plněna z 20 %. Dodavatel se brání tím, že smlouva obsahuje ujednání vylučující právo zadavatele od ní odstoupit z jiných než výslovně sjednaných důvodů. Účastníci: zadavatel, dodavatel, evidence skutečných majitelů. Důkazy: výpis z evidence skutečných majitelů, doklad o nepravdivosti reference, smluvní ujednání, dokumentace zadávacího řízení.
+
+**2. Právní otázka.** Může zadavatel od smlouvy odstoupit (nebo ji vypovědět) z veřejnoprávních důvodů podle § 223, přestože smlouva taková práva smluvně omezuje?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 223 — odst. 2 písm. a) a b) (vady řízení: měl být vyloučen, předložil nepravdivé údaje s vlivem na výběr), odst. 3 (nepravdivé údaje v evidenci skutečných majitelů), odst. 6 (zákaz odchylných ujednání).
+- *Související ustanovení téhož zákona:* § 48 (vyloučení účastníka), § 222 (změna závazku — odst. 1 § 223), § 48a (zákaz zadání).
+- *Související předpisy:* zákon č. 37/2021 Sb. o evidenci skutečných majitelů (transpozice směrnice 2015/849/EU); § 2002 a násl., § 553 občanského zákoníku (odstoupení; zdánlivost).
+- *Judikatura:* nosný závěr, že veřejnoprávní důvody ukončení smlouvy chrání veřejný zájem a nelze je smluvně vyloučit; ujednání odchylná od kogentní úpravy jsou zdánlivá (nepřihlíží se).
+
+**4. Subsumpce.** Padělaná reference zakládá důvod dle odst. 2 písm. b) (nepravdivé údaje s vlivem na výběr) i písm. a) (dodavatel měl být vyloučen). Zatajení skutečného majitele naplňuje odst. 3 (nepravdivé údaje v evidenci skutečných majitelů); výjimka (nevědomost, chyba psaní) se neuplatní, šlo-li o úmyslné zatajení. Smluvní vyloučení práva odstoupit je odchylkou od odstavců 1 až 5, k níž se podle odst. 6 **nepřihlíží** (zdánlivost dle § 553 OZ).
+
+**5. Řešení.** Zadavatel je oprávněn (nikoli povinen) od smlouvy odstoupit nebo ji vypovědět **bez zbytečného odkladu** poté, co se o důvodech dozvěděl, a to bez ohledu na odchylné smluvní ujednání (odst. 6). Po ukončení proběhne vzájemné vypořádání podle obecných pravidel (náhrada za již poskytnuté plnění); zbývající plnění zadá novým zadávacím řízením, případně s využitím § 64 JŘBU při krajní naléhavosti. Riziko: zachovat lhůtu „bez zbytečného odkladu" — otálení oslabuje právo na ukončení.
+
+**6. Varianty.** (a) Kdyby nepravdivost v evidenci skutečných majitelů spočívala jen v chybě psaní nebo by si jí dodavatel nebyl a nemohl být vědom, právo dle odst. 3 by zadavateli nevzniklo. (b) Kdyby důvodem byla nemožnost pokračovat bez podstatné změny závazku v rozporu s § 222 (odst. 1), zadavatel by smlouvu ukončil rovněž, ale z titulu odst. 1, a zbytek zadal nově.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „smlouva odstoupení z těchto důvodů vylučuje".* Dodavatel se dovolává smluvní autonomie. Neutralizace: odst. 6 je kogentní — k odchylkám od odst. 1 až 5 se nepřihlíží; smluvní vyloučení je zdánlivé a nemůže právo zadavatele omezit.
+- *Protiargument „zadavatel otálel, právo zaniklo".* Dodavatel namítá zmeškání. Slabé místo (zadavatele): právo je vázáno na ukončení „bez zbytečného odkladu" od zjištění; je proto třeba doložit okamžik zjištění a neprodlené konání. Tomuto riziku čelí zadavatel pečlivou evidencí okamžiku, kdy se o důvodu dozvěděl.
+- *Slabé místo argumentace:* u odst. 3 je sporná subjektivní stránka (vědomost dodavatele); je třeba doložit, že nešlo o nevědomou chybu. U odst. 2 písm. b) je nutné prokázat **vliv** nepravdivého údaje na výběr.
+
+#### H. Praktický závěr
+
+Veřejnoprávní důvody ukončení smlouvy podle § 223 jsou kogentní a smluvně neomezitelné (odst. 6). Zjistí-li zadavatel některý ze zákonných důvodů (vady řízení, nepravdivé údaje v evidenci skutečných majitelů, sankcionovaný dodavatel dle § 48a, nemožnost pokračovat bez porušení § 222), musí jednat bez zbytečného odkladu. Současně může využít obecné soukromoprávní důvody (odst. 5).
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Identifikovat zákonný důvod dle odst. 1 až 4 a zdokumentovat okamžik jeho zjištění.
+- [ ] Reagovat „bez zbytečného odkladu" — připravit odstoupení/výpověď neprodleně.
+- [ ] U odst. 3 ověřit subjektivní stránku (vědomost) a vyloučit výjimku (chyba psaní/nevědomost).
+- [ ] U odst. 2 písm. b) doložit vliv nepravdivých údajů/dokladů na výběr dodavatele.
+- [ ] Nepřihlížet k odchylným smluvním ujednáním (odst. 6); zajistit vypořádání a nové zadání zbytku.
+
+**Typicky rozhodné důkazy / podklady:** výpis z evidence skutečných majitelů, doklady o nepravdivosti údajů/referencí a jejich vlivu na výběr, dokumentace zadávacího řízení, smluvní text (k posouzení zdánlivých ujednání), záznam o okamžiku zjištění důvodu.
+
 ---
 
 ## Část jedenáctá — Informační systém o veřejných zakázkách
@@ -985,6 +1504,43 @@ MMR může část IS VZ provozovat samo nebo **pověřit právnickou osobu**. V 
 
 Pověření provozovatele musí být uveřejněno **sdělením ve Sbírce zákonů**, čímž získává **veřejnoprávní transparentnost**.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel se opakovaně potýká s technickými výpadky při odesílání formulářů do Věstníku veřejných zakázek a chce uplatnit nárok vůči provozovateli systému. Zjišťuje, kdo je za provoz odpovědný — zda Ministerstvo pro místní rozvoj přímo, nebo jím pověřená právnická osoba, a jaký právní režim se na systém vztahuje (zejména z hlediska kybernetické bezpečnosti a interoperability se základními registry). Účastníci: zadavatel/dodavatel, MMR jako správce, případně pověřený provozovatel. Důkazy: sdělení o pověření provozovatele ve Sbírce zákonů, provozní řád, dokumentace výpadku.
+
+**2. Právní otázka.** Kdo je správcem a provozovatelem IS VZ, jaký právní režim se na něj vztahuje a jak je zajištěna transparentnost pověření provozovatele?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 224 — odst. 1 (IS VZ jako ISVS, tři komponenty), odst. 2 (provozování MMR nebo pověřenou osobou, schválení provozního řádu, sdělení ve Sbírce zákonů).
+- *Související ustanovení téhož zákona:* § 225 (Věstník), § 226 a násl. (seznam kvalifikovaných dodavatelů), § 248 (působnost MMR).
+- *Související předpisy:* zákon č. 365/2000 Sb. o ISVS (atestace, interoperabilita se základními registry — ROB, ROS, RÚIAN); zákon č. 181/2014 Sb. o kybernetické bezpečnosti.
+- *Judikatura:* nosný závěr, že informační systémy veřejné správy podléhají standardům dostupnosti a bezpečnosti; odpovědnost za řádný provoz nese správce, resp. pověřený provozovatel dle veřejnoprávního pověření.
+
+**4. Subsumpce.** IS VZ je informačním systémem veřejné správy (odst. 1) a podléhá zákonu č. 365/2000 Sb. i zákonu o kybernetické bezpečnosti. Správcem je MMR; provoz může MMR vykonávat samo nebo jej **pověřit právnické osobě**, jejíž provozní řád schvaluje a jejíž pověření uveřejní **sdělením ve Sbírce zákonů** (odst. 2). Identifikaci odpovědného subjektu lze tedy zjistit z uveřejněného sdělení a provozního řádu.
+
+**5. Řešení.** Dodavatel zjistí z uveřejněného sdělení ve Sbírce zákonů, zda provoz zajišťuje MMR přímo či pověřená osoba, a podle toho směřuje nárok (vůči MMR jako správci, resp. pověřenému provozovateli dle provozního řádu). Provozní řád upravuje postup při vadách plnění provozovatele; nápravu vad uveřejněných formulářů řeší § 212 odst. 9 písm. g) a vyhláška. Praktický krok: doložit výpadek logem a uplatnit postup dle provozního řádu.
+
+**6. Varianty.** (a) Kdyby provoz vykonávalo MMR přímo (bez pověření), odpovědnost a postup by se řídily přímo vůči MMR jako správci. (b) Kdyby šlo o vadu týkající se **seznamu kvalifikovaných dodavatelů** (komponenta dle odst. 1 písm. b), aplikovala by se zvláštní pravidla § 226 a násl., nikoli pravidla pro Věstník.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „za výpadek nikdo neodpovídá, jde o stát".* Dodavatel naráží na nejasnost odpovědnosti. Neutralizace: odst. 2 určuje správce (MMR) i možnost pověřeného provozovatele s veřejně uveřejněným pověřením a schváleným provozním řádem; odpovědný subjekt je tedy identifikovatelný.
+- *Protiargument „IS VZ je jen technická platforma bez zvláštního režimu".* Slabé místo: jako ISVS podléhá zákonu č. 365/2000 Sb. a kybernetické bezpečnosti (zák. č. 181/2014 Sb.), z čehož plynou standardy dostupnosti a bezpečnosti.
+- *Slabé místo argumentace:* prokázání příčiny a důsledků výpadku (zda znemožnil řádné odeslání) vyžaduje logy a součinnost provozovatele; bez nich je nárok obtížně doložitelný.
+
+#### H. Praktický závěr
+
+IS VZ je informačním systémem veřejné správy spravovaným MMR; skládá se z Věstníku, seznamu kvalifikovaných dodavatelů a dalších informací k elektronické komunikaci. Provoz může zajišťovat pověřená osoba, jejíž pověření je transparentně uveřejněno ve Sbírce zákonů. Odpovědný subjekt a postup při vadách zjistíte z uveřejněného sdělení a provozního řádu.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Zjistit z uveřejněného sdělení ve Sbírce zákonů, kdo je provozovatelem dané části IS VZ.
+- [ ] Ověřit, kterou ze tří komponent (odst. 1) se věc týká — režim se liší.
+- [ ] Při vadě formuláře/výpadku postupovat dle provozního řádu a vyhlášky (§ 212 odst. 9 písm. g).
+- [ ] Zohlednit režim ISVS (zák. č. 365/2000 Sb.) a kybernetické bezpečnosti (zák. č. 181/2014 Sb.).
+- [ ] Doložit výpadek logy a uchovat doklady o odeslání pro účely lhůt.
+
+**Typicky rozhodné důkazy / podklady:** sdělení MMR o pověření provozovatele ve Sbírce zákonů, schválený provozní řád, dokumentace technického výpadku (logy), doklady o odeslání formulářů.
+
 ---
 
 ### § 225 — Provozování Věstníku veřejných zakázek
@@ -1013,6 +1569,43 @@ VVZ je **agregátorem** údajů, nikoli prvotním úložištěm. Zadavatel uveř
 - v registru smluv — uzavřenou smlouvu nad 50 tis. Kč bez DPH.
 
 Mezi VVZ, profily zadavatelů a TED existují **technické vazby** (XML přenosy, API), umožňující automatizovanou výměnu dat a tvorbu open dat (např. portál hlidacstatu.cz nebo zindex.cz).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zahájil nadlimitní řízení. Po jeho zahájení (uveřejnění formuláře ve Věstníku) zjistil v zadávací dokumentaci chybu a chce ji opravit. Současně novinář žádá, na jaké úrovni (celostátní) se zakázka uveřejňuje a kde lze veřejně dohledat údaje o zahájených řízeních v ČR. Zadavatel řeší, zda smí opravený údaj uveřejnit na profilu dříve než ve Věstníku a jaký je vztah Věstníku k profilu a TED. Účastníci: zadavatel, veřejnost/dodavatelé, provozovatel VVZ. Důkazy: formuláře ve VVZ, profil zadavatele, časová razítka uveřejnění.
+
+**2. Právní otázka.** Jakou funkci plní Věstník veřejných zakázek jako část IS VZ a jak se vztahuje k profilu zadavatele a k unijnímu uveřejňování (TED)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 225 — vymezení Věstníku jako části IS VZ sloužící k uveřejňování informací o zadávacích řízeních na celostátní úrovni.
+- *Související ustanovení téhož zákona:* § 212 (uveřejňování formulářů, pořadí TED/VVZ/profil), § 214 (profil zadavatele), § 224 (IS VZ).
+- *Související předpisy:* prováděcí nařízení (EU) 2019/1780 (eForms); vyhláška č. 168/2016 Sb.; TED dle čl. 51 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr, že uveřejnění ve Věstníku slouží transparentnosti a zpřístupu dodavatelů; jeho funkce je provázaná s profilem zadavatele (srov. NSS 10 A 101/2021-42 k roli Věstníku při registraci profilu).
+
+**4. Subsumpce.** Věstník je národní uveřejňovací platformou na celostátní úrovni (§ 225). Funguje jako (i) místo uveřejnění zákonných formulářů (§ 212), (ii) brána pro předání dat do TED u nadlimitních zakázek a (iii) veřejný informační zdroj. Z pravidel § 212 odst. 7 a 8 plyne, že informace o zahájení nesmí být na profilu uveřejněna před uveřejněním formuláře a u nadlimitní zakázky před TED; opravu řeší opravný formulář (§ 212 odst. 4).
+
+**5. Řešení.** Opravu údaje provede zadavatel **opravným formulářem** ve Věstníku (a u nadlimitní zakázky synchronně ve vztahu k TED); na profilu nesmí opravený údaj o zahájení uveřejnit dříve než formulář. Novinář dohledá údaje veřejně ve Věstníku (neomezený bezplatný dálkový přístup). Praktický krok: provádět opravy konzistentně ve všech kanálech a hlídat pořadí TED → VVZ → profil.
+
+**6. Varianty.** (a) Kdyby šlo o podlimitní zakázku, uveřejňuje se jen ve Věstníku (bez TED) — pořadí vůči TED odpadá. (b) Kdyby zadavatel chtěl uveřejnit informaci pouze na profilu bez formuláře ve Věstníku, šlo by o porušení § 212 odst. 8 (informace o zahájení nesmí být na profilu před uveřejněním formuláře).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „Věstník je jen úložiště, prvotní je profil".* Neutralizace: Věstník je agregátorem a uveřejňovací platformou na celostátní úrovni; § 212 odst. 8 výslovně podmiňuje uveřejnění na profilu předchozím uveřejněním formuláře — profil tedy není nezávislý prvotní kanál pro zahájení.
+- *Protiargument „oprava na profilu je rychlejší a postačí".* Slabé místo: oprava se provádí opravným formulářem ve Věstníku; samostatná oprava na profilu by založila informační asymetrii a porušení shody obsahu (§ 212 odst. 8).
+- *Slabé místo argumentace:* hranice mezi „uveřejněním informace o zahájení" a jinými informacemi na profilu může být sporná; doporučuje se veškeré údaje o zahájení vázat na formulář ve Věstníku.
+
+#### H. Praktický závěr
+
+Věstník veřejných zakázek je celostátní uveřejňovací platforma a brána do TED; je provázán s profilem zadavatele. Veškeré zákonné formuláře a jejich opravy provádějte ve Věstníku (u nadlimitních synchronně s TED) a teprve poté či shodně na profilu. Veřejnost má k Věstníku neomezený bezplatný dálkový přístup.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Uveřejňovat zákonné formuláře (§ 212) ve Věstníku; u nadlimitních dodržet pořadí TED → VVZ → profil.
+- [ ] Opravy provádět opravným formulářem ve Věstníku, nikoli samostatně na profilu (§ 212 odst. 4 a 8).
+- [ ] Neuveřejnit informaci o zahájení na profilu před uveřejněním formuláře (§ 212 odst. 8).
+- [ ] Využít Věstník jako veřejný zdroj (neomezený bezplatný dálkový přístup).
+- [ ] Sledovat formát eForms (nařízení 2019/1780) při odesílání do Věstníku.
+
+**Typicky rozhodné důkazy / podklady:** formuláře a opravné formuláře ve Věstníku, obsah profilu zadavatele, časová razítka uveřejnění ve VVZ/TED/profilu, potvrzení o přijetí k uveřejnění.
 
 ---
 
@@ -1044,6 +1637,43 @@ SKD je **veřejně přístupný** — kdokoli může nahlížet do seznamu (typi
 - **kontrolní** (zadavatel nebo jiný dodavatel může konzistentně ověřit údaje).
 
 SKD je dostupný na adrese **www.mmr.gov.cz/skd** (nebo přes přístupový bod IS VZ).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel se pravidelně účastní mnoha zadávacích řízení a chce snížit administrativní zátěž spojenou s opakovaným předkládáním dokladů o základní a profesní způsobilosti (rejstřík trestů, potvrzení finančního úřadu, ČSSZ, výpisy z rejstříků). Zvažuje zápis do seznamu kvalifikovaných dodavatelů (SKD). Současně řeší, zda zápis pokryje i ekonomickou a technickou kvalifikaci požadovanou v konkrétní zakázce. Účastníci: dodavatel, MMR (správce SKD), zadavatelé. Důkazy: doklady o způsobilosti, výpis ze SKD, zadávací podmínky konkrétních zakázek.
+
+**2. Právní otázka.** K prokázání kterých kategorií kvalifikace slouží seznam kvalifikovaných dodavatelů a v čem spočívá jeho administrativní přínos?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 226 — odst. 1 (SKD slouží k prokázání základní způsobilosti dle § 74 a profesní způsobilosti dle § 77), odst. 2 (neomezený dálkový přístup).
+- *Související ustanovení téhož zákona:* § 74 (základní způsobilost), § 77 (profesní způsobilost), § 78–79 (ekonomická a technická kvalifikace — nepokryté SKD), § 228 (výpis nahrazuje doklady).
+- *Související předpisy:* čl. 64 směrnice 2014/24/EU (úřední seznamy schválených hospodářských subjektů).
+- *Judikatura:* nosný závěr, že nástroje pro zjednodušené prokazování kvalifikace snižují zátěž dodavatelů a podporují účast MSP, avšak nenahrazují prokázání těch kritérií, na něž se nevztahují.
+
+**4. Subsumpce.** SKD slouží k prokázání **základní způsobilosti (§ 74)** a **profesní způsobilosti (§ 77)** — nikoli ekonomické (§ 78) a technické (§ 79) kvalifikace. Zápis do SKD tedy umožní dodavateli nahradit výpisem doklady o bezúhonnosti, bezdlužnosti a profesním oprávnění, ale ekonomickou a technickou kvalifikaci bude muset v konkrétní zakázce prokázat samostatně (k tomu slouží spíše certifikát dle § 233 a násl.).
+
+**5. Řešení.** Dodavateli se zápis do SKD vyplatí pro opakované prokazování základní a profesní způsobilosti (jediný výpis nahradí desítky dokladů — § 228). Pro zakázky vyžadující ekonomickou/technickou kvalifikaci využije buď samostatné doklady, nebo certifikát SCD. Praktický krok: podat žádost o zápis dle § 230, udržovat zápis aktuální (§ 231) a obnovovat ho ročně (§ 231a).
+
+**6. Varianty.** (a) Pokud konkrétní zakázka vyžaduje pouze základní a profesní způsobilost, výpis ze SKD pokryje celou kvalifikaci. (b) Pokud zakázka vyžaduje navíc technickou kvalifikaci (reference, kvalifikace techniků), SKD nepostačí a vhodnějším nástrojem může být certifikát SCD (§ 234).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „SKD pokryje veškerou kvalifikaci".* Nesprávné očekávání dodavatele. Neutralizace: § 226 odst. 1 výslovně omezuje funkci SKD na základní a profesní způsobilost; ekonomickou a technickou kvalifikaci nelze výpisem ze SKD prokázat.
+- *Protiargument „zápis je jednorázový, dále se o nic nestarám".* Slabé místo: zápis vyžaduje aktualizaci do 15 prac. dnů (§ 231 odst. 2) a roční obnovu do 31. 3. (§ 231a); zanedbání vede k zániku či vyřazení.
+- *Slabé místo argumentace:* rozsah profesní způsobilosti pokryté výpisem je dán rozsahem zápisu (předmět podnikání); pro zakázku mimo zapsaný předmět výpis profesní způsobilost neprokáže.
+
+#### H. Praktický závěr
+
+Seznam kvalifikovaných dodavatelů je veřejnoprávní evidence sloužící k zjednodušenému prokázání základní (§ 74) a profesní (§ 77) způsobilosti; nepokrývá ekonomickou a technickou kvalifikaci. Zapsaný dodavatel nahrazuje desítky dokladů jediným výpisem (§ 228), avšak musí zápis udržovat aktuální a ročně obnovovat.
+
+**Checklist (advokát / dodavatel / zadavatel):**
+- [ ] Vyhodnotit, zda zakázky vyžadují jen základní a profesní způsobilost (pak SKD postačí).
+- [ ] Pro ekonomickou/technickou kvalifikaci zvolit jiný nástroj (samostatné doklady, certifikát SCD).
+- [ ] Podat žádost o zápis dle § 230 v odpovídajícím rozsahu předmětu podnikání.
+- [ ] Udržovat zápis aktuální (§ 231 odst. 2) a obnovovat ho ročně do 31. 3. (§ 231a).
+- [ ] Ověřit veřejnou dostupnost výpisu (odst. 2) pro účely kontroly i přístupu zadavatele.
+
+**Typicky rozhodné důkazy / podklady:** doklady o základní a profesní způsobilosti, výpis ze SKD, zadávací podmínky konkrétní zakázky (rozsah požadované kvalifikace), žádost o zápis a její rozsah.
 
 ---
 
@@ -1090,6 +1720,43 @@ Zápis v SKD obsahuje dvě skupiny údajů:
 - **písm. i) a j)** — časové údaje pro výpočet platnosti (3 měsíce u výpisu — § 228 odst. 2),
 - **písm. k)** — vyznačení **probíhajícího řízení** o změně nebo vyřazení (§ 231 odst. 3) — důležité pro zadavatele, který může výpis s tímto vyznačením odmítnout.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel obdrží od dodavatele výpis ze seznamu kvalifikovaných dodavatelů. Ve výpisu je u dodavatele **vyznačeno zahájení řízení o změně údajů** (podle § 231 odst. 3) — MMR zahájilo řízení poté, co se objevily pochybnosti o aktuálnosti zapsaného statutárního orgánu. Zadavatel váhá, zda smí výpis odmítnout a požadovat doložení způsobilosti jinými doklady. Účastníci: zadavatel, dodavatel, MMR. Důkazy: výpis ze SKD s vyznačením dle písm. k), údaje o zahájeném řízení, doklady o aktuálním stavu.
+
+**2. Právní otázka.** Jaké údaje musí výpis ze SKD obsahovat a jaký význam má vyznačení zahájeného řízení (§ 227 písm. k) pro možnost zadavatele výpis odmítnout?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 227 — zejména písm. f) (osoby dle § 74), písm. g) (předmět zápisu), písm. h) (seznam dokladů), písm. i) a j) (data zápisu/aktualizace), písm. k) (údaj dle § 231 odst. 3).
+- *Související ustanovení téhož zákona:* § 228 odst. 2 (zadavatel nemusí přijmout výpis s vyznačeným řízením), § 231 odst. 3 (vyznačení zahájení řízení), § 74 (osoby relevantní pro bezúhonnost).
+- *Související předpisy:* základní registry (ROS, obchodní a živnostenský rejstřík) — interoperabilita identifikačních údajů.
+- *Judikatura:* nosný závěr, že údaje v úředním seznamu mají sloužit spolehlivému ověření kvalifikace; vyznačení probíhajícího řízení zpochybňuje aktuálnost a opravňuje zadavatele výpis nepřijmout.
+
+**4. Subsumpce.** Výpis musí obsahovat identifikační a kvalifikační údaje dle § 227, včetně **vyznačení zahájeného řízení** (písm. k ve spojení s § 231 odst. 3). Toto vyznačení má dvojí účinek: vůči veřejnosti je viditelné v každém výpisu a vůči zadavateli zakládá oprávnění výpis **odmítnout** (§ 228 odst. 2 věta druhá). Podmínka pro odmítnutí je zde naplněna.
+
+**5. Řešení.** Zadavatel **smí** výpis s vyznačeným řízením odmítnout a vyzvat dodavatele, aby způsobilost prokázal jiným způsobem (aktuálními doklady). Tím se chrání před uznáním kvalifikace dodavatele, u něhož je probíhající pochybnost o správnosti zápisu. Praktický krok: požádat o aktuální doklady dle § 74 a § 77; rozhodnutí o (ne)přijetí výpisu transparentně odůvodnit.
+
+**6. Varianty.** (a) Kdyby výpis vyznačení zahájeného řízení neobsahoval a byl ne starší 3 měsíců, zadavatel by byl povinen jej přijmout (§ 228 odst. 2 věta první). (b) Kdyby chyběl některý povinný údaj dle § 227 (např. seznam dokladů dle písm. h), výpis by neprokazoval způsobilost v plném rozsahu a zadavatel by mohl požadovat doplnění.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „vyznačení řízení je jen informativní, musíte výpis přijmout".* Dodavatel trvá na akceptaci. Neutralizace: § 228 odst. 2 věta druhá výslovně opravňuje zadavatele výpis s vyznačeným řízením nepřijmout — jde o zákonnou výjimku z povinnosti akceptace.
+- *Protiargument „řízení se mě fakticky netýká, údaje jsou správné".* Slabé místo (dodavatele): správnost údajů se teprve prověřuje; do skončení řízení trvá pochybnost, kterou vyznačení reflektuje. Dodavatel může způsobilost doložit aktuálními doklady.
+- *Slabé místo argumentace:* odmítnutí výpisu nesmí být svévolné mimo zákonné důvody; mimo vyznačené řízení (a podmínku stáří 3 měsíců) je zadavatel povinen výpis přijmout. Nutno odůvodnit, který zákonný důvod odmítnutí je dán.
+
+#### H. Praktický závěr
+
+Výpis ze SKD obsahuje identifikační a kvalifikační údaje dle § 227, včetně vyznačení probíhajícího řízení (písm. k). Je-li takové řízení vyznačeno, smí zadavatel výpis odmítnout a požadovat doložení způsobilosti jinak; jinak je povinen výpis (ne starší 3 měsíce) přijmout.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Zkontrolovat úplnost povinných údajů ve výpisu dle § 227 (zejm. písm. f–k).
+- [ ] Ověřit, zda je ve výpisu vyznačeno zahájené řízení (písm. k / § 231 odst. 3).
+- [ ] Je-li řízení vyznačeno, zvážit odmítnutí výpisu (§ 228 odst. 2) a vyžádat aktuální doklady.
+- [ ] Ověřit rozsah předmětu zápisu (písm. g) vůči předmětu zakázky.
+- [ ] Rozhodnutí o (ne)přijetí výpisu transparentně odůvodnit.
+
+**Typicky rozhodné důkazy / podklady:** výpis ze SKD (s vyznačením dle písm. k), údaje o zahájeném řízení MMR, aktuální doklady o základní a profesní způsobilosti, zadávací podmínky (rozsah požadované způsobilosti).
+
 ---
 
 ### § 228 — Výpis ze seznamu kvalifikovaných dodavatelů
@@ -1129,6 +1796,43 @@ Zadavatel je **povinen přijmout** výpis, je-li **ne starší než 3 měsíce**
 
 Zadavatel je povinen přijmout zahraniční osvědčení v rozsahu jeho obsahové ekvivalence s českým výpisem ze SKD.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Slovenský dodavatel se chce zúčastnit českého zadávacího řízení a namísto českého výpisu ze SKD předkládá **osvědčení z národního ekvivalentu** — zápis v zoznamu hospodárskych subjektov vedeném Úradem pre verejné obstarávanie SR. Zadavatel zvažuje, zda jej musí přijmout a v jakém rozsahu. Současně řeší, zda je výpis ze SKD ne starší 3 měsíce. Účastníci: zadavatel, slovenský dodavatel. Důkazy: slovenské osvědčení, jeho obsah a ekvivalence s českým výpisem, datum vydání.
+
+**2. Právní otázka.** Nahrazuje výpis ze SKD doklady o základní a profesní způsobilosti, za jakých podmínek je zadavatel povinen jej přijmout a lze místo něj použít obdobné osvědčení z jiného členského státu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 228 — odst. 1 (výpis nahrazuje doklady o profesní a základní způsobilosti), odst. 2 (povinnost přijmout výpis ne starší 3 měsíce; výjimka při vyznačeném řízení), odst. 3 (obdoba výpisu z jiného členského státu).
+- *Související ustanovení téhož zákona:* § 74, § 77 (rozsah způsobilosti), § 226 (funkce SKD), § 231 odst. 3 (vyznačené řízení).
+- *Související předpisy:* čl. 64 směrnice 2014/24/EU (vzájemné uznávání úředních seznamů a osvědčení).
+- *Judikatura:* nosný závěr o principu vzájemného uznávání — zadavatel musí přijmout zahraniční osvědčení v rozsahu jeho obsahové ekvivalence s tuzemským výpisem.
+
+**4. Subsumpce.** Výpis ze SKD nahrazuje doklady o **profesní (v rozsahu prokázaných kritérií) a základní způsobilosti** (odst. 1). Slovenské osvědčení je obdobou výpisu ze SKD (odst. 3) — zadavatel je proto povinen jej přijmout v rozsahu jeho obsahové ekvivalence. Podmínka stáří: musí být splněna analogicky (aktuálnost k poslednímu dni prokazování); u vlastního výpisu ze SKD nesmí být starší 3 měsíce.
+
+**5. Řešení.** Zadavatel přijme slovenské osvědčení v rozsahu, v jakém prokazuje shodná kritéria jako český výpis; pro kritéria, která osvědčení nepokrývá, může požadovat doložení jednotlivými doklady. U českého výpisu ověří, že není starší 3 měsíce a že na něm není vyznačeno řízení (§ 231 odst. 3). Praktický krok: porovnat obsah zahraničního osvědčení s rozsahem § 74 a § 77 a transparentně vymezit, co je a co není pokryto.
+
+**6. Varianty.** (a) Kdyby slovenské osvědčení nepokrývalo některé kritérium základní způsobilosti (např. bezdlužnost vůči ČSSZ), zadavatel by k tomuto kritériu vyžádal samostatný doklad. (b) Kdyby byl předložen český výpis starší 3 měsíců, zadavatel by jej nemusel přijmout a vyžádal by aktuální výpis nebo doklady.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „zahraniční osvědčení nemusím přijmout, není to český výpis".* Zadavatel odmítá ekvivalent. Neutralizace: odst. 3 a čl. 64 směrnice 2014/24/EU ukládají přijmout obdobné osvědčení z jiného členského státu v rozsahu jeho ekvivalence — odmítnutí by bylo diskriminační.
+- *Protiargument „výpis nahrazuje veškerou kvalifikaci".* Dodavatel přeceňuje výpis. Slabé místo: výpis nahrazuje jen základní a (v prokázaném rozsahu) profesní způsobilost; ekonomickou a technickou kvalifikaci nenahrazuje.
+- *Slabé místo argumentace:* posouzení obsahové ekvivalence zahraničního osvědčení je náročné; rozdíly v rozsahu mohou vést ke sporu. Doporučuje se obsah osvědčení porovnat položku po položce s § 74 a § 77.
+
+#### H. Praktický závěr
+
+Výpis ze SKD ne starší 3 měsíce nahrazuje doklady o základní a (v prokázaném rozsahu) profesní způsobilosti a zadavatel je povinen jej přijmout (nejde-li o výpis s vyznačeným řízením). Obdobné osvědčení z jiného členského státu je třeba přijmout v rozsahu jeho ekvivalence (zásada vzájemného uznávání).
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit, zda výpis ze SKD není starší 3 měsíce k poslednímu dni prokazování způsobilosti (odst. 2).
+- [ ] Zkontrolovat, zda na výpisu není vyznačeno řízení (§ 231 odst. 3) — pak lze odmítnout.
+- [ ] Určit rozsah, v němž výpis prokazuje profesní způsobilost (odst. 1 písm. a).
+- [ ] U zahraničního osvědčení posoudit obsahovou ekvivalenci s výpisem ze SKD (odst. 3).
+- [ ] K nepokrytým kritériím vyžádat samostatné doklady (ekonomická/technická kvalifikace).
+
+**Typicky rozhodné důkazy / podklady:** výpis ze SKD (datum, rozsah, vyznačení řízení), zahraniční osvědčení a jeho obsah, srovnání ekvivalence s § 74 a § 77, zadávací podmínky.
+
 ---
 
 ### § 229 — Vydání výpisu ze seznamu kvalifikovaných dodavatelů
@@ -1156,6 +1860,43 @@ Klíčové pravidlo: **výpis je vydán tomu, kdo o výpis požádá**. Žadatel
 - **Listinná nebo elektronická podoba** — alternativně podle žádosti,
 - **Uznávaný elektronický podpis nebo elektronická značka** — autentizace dokumentu,
 - **Český jazyk** — výpis se vydává pouze česky; pro užití v cizině je nutný úřední překlad.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Konkurenční dodavatel chce ověřit způsobilost jiného dodavatele zapsaného v SKD a požádá MMR o vydání výpisu z tohoto seznamu. MMR výpis odmítne s tím, že žadatelem není sám zapsaný dodavatel. Současně dodavatel se sídlem v ČR potřebuje výpis pro použití v zahraničí a řeší jazyk výpisu. Účastníci: žadatel (konkurent / dodavatel), MMR, případně Czech POINT. Důkazy: žádost o výpis, odpověď MMR, lhůta vyřízení.
+
+**2. Právní otázka.** Komu se výpis ze SKD vydává (jen dodavateli, nebo komukoli), v jaké lhůtě, formě a jazyce?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 229 — odst. 1 (výpis vydává MMR nebo ISVS v listinné/elektronické podobě, vydá se tomu, kdo o něj požádá, v českém jazyce), odst. 2 (lhůta 5 pracovních dnů).
+- *Související ustanovení téhož zákona:* § 226 odst. 2 (neomezený dálkový přístup k SKD), § 227 (obsah výpisu).
+- *Související předpisy:* zákon č. 365/2000 Sb. (Czech POINT jako kontaktní místo veřejné správy); GDPR (veřejný registr — omezení ochrany).
+- *Judikatura:* nosný závěr, že u veřejných registrů je přístup k výpisu zásadně otevřený a neváže se na postavení žadatele.
+
+**4. Subsumpce.** Podle odst. 1 se výpis vydá **tomu, kdo o něj požádá** — žadatelem nemusí být sám dodavatel. SKD je veřejný registr s neomezeným dálkovým přístupem (§ 226 odst. 2). Odmítnutí výpisu z důvodu, že žadatelem není zapsaný dodavatel, je tedy v rozporu s odst. 1. Lhůta pro vydání je 5 pracovních dnů; výpis se vydává v českém jazyce.
+
+**5. Řešení.** MMR je povinno výpis vydat i konkurenčnímu dodavateli (komukoli) do 5 pracovních dnů. Pro použití v zahraničí si dodavatel obstará úřední překlad (výpis se vydává pouze česky). Alternativně lze výpis získat přes Czech POINT. Praktický krok: podat žádost (písemně/elektronicky), u zahraničního užití zajistit úřední překlad a případně apostilu/superlegalizaci dle cílové země.
+
+**6. Varianty.** (a) Kdyby žadatel požadoval výpis v cizím jazyce přímo od MMR, nárok by neměl — výpis se vydává jen česky (odst. 1 věta třetí). (b) Kdyby šlo o údaje neveřejné povahy (na rozdíl od SKD), otevřený přístup „komukoli" by se neuplatnil; SKD je však veřejný.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „výpis náleží jen dodavateli (ochrana údajů)".* MMR/dodavatel se dovolává ochrany. Neutralizace: SKD je veřejný registr (§ 226 odst. 2) a výpis se vydává tomu, kdo o něj požádá (§ 229 odst. 1); režim GDPR zde nezakládá omezení přístupu.
+- *Protiargument „výpis lze vydat i v jiném jazyce".* Slabé místo: zákon stanoví vydání pouze v českém jazyce; pro cizinu je nutný úřední překlad — to nese žadatel.
+- *Slabé místo argumentace:* lhůta 5 pracovních dnů je pořádková; při jejím nedodržení je obrana spíše stížnostní/správní než přímo sankční. Doporučuje se uchovat doklad o podání žádosti.
+
+#### H. Praktický závěr
+
+Výpis ze SKD je veřejně dostupný — MMR jej vydá komukoli, kdo o něj požádá, do 5 pracovních dnů, v listinné nebo elektronické podobě a v českém jazyce. Výpis lze získat i přes Czech POINT; pro užití v cizině je nutný úřední překlad.
+
+**Checklist (advokát / dodavatel / žadatel):**
+- [ ] Podat žádost o výpis MMR nebo přes Czech POINT (písemně/elektronicky).
+- [ ] Počítat s lhůtou vydání 5 pracovních dnů (odst. 2).
+- [ ] Pro užití v zahraničí zajistit úřední překlad (výpis je jen v češtině — odst. 1).
+- [ ] Využít, že výpis se vydá komukoli (odst. 1) — i pro ověření jiného dodavatele.
+- [ ] Uchovat doklad o podání žádosti a o vydání výpisu.
+
+**Typicky rozhodné důkazy / podklady:** žádost o vydání výpisu a doklad o jejím podání, vydaný výpis (forma, jazyk, datum), případný úřední překlad pro zahraniční užití.
 
 ---
 
@@ -1196,6 +1937,43 @@ Tento mechanismus výrazně snižuje administrativní zátěž a předchází du
 
 Pro zahraniční doklady platí **§ 45 odst. 3 a 4 ZZVZ obdobně**: zadavatel (zde MMR) může požadovat předložení dokladů v českém jazyce s **úředně ověřeným překladem**. Výjimkou je doklad ve slovenském jazyce — bez překladu — a doklad o vzdělání v latině.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel podává žádost o zápis do SKD. Některé doklady (výpis z obchodního a živnostenského rejstříku) nechce předkládat v listinné podobě a navrhuje místo nich **odkaz na veřejně přístupné registry**. Jiný doklad pochází z registru, který neumožňuje dálkový přístup; dodavatel zvažuje zmocnit MMR k jeho obstarání. Část dokladů je v anglickém jazyce. Účastníci: dodavatel, MMR. Důkazy: žádost a doklady o způsobilosti (stáří max. 3 měsíce), odkazy na ISVS, plná moc pro MMR, překlady.
+
+**2. Právní otázka.** Jaké náležitosti musí mít žádost o zápis do SKD, lze doklady nahradit odkazem na ISVS či zmocněním MMR a jak naložit s cizojazyčnými doklady?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 230 — odst. 1 (originály/úředně ověřené kopie dokladů, stáří max. 3 měsíce), odst. 2 (nahrazení odkazem na ISVS s dálkovým přístupem nebo zmocněním MMR u bezplatných výpisů — princip „once only"), odst. 3 (cizojazyčné doklady — § 45 odst. 3 a 4 obdobně).
+- *Související ustanovení téhož zákona:* § 74, § 77 (rozsah způsobilosti), § 45 odst. 3 a 4 (jazyk dokladů), § 227 (obsah zápisu).
+- *Související předpisy:* základní registry a ISVS (obchodní/živnostenský rejstřík, ROS, evidence skutečných majitelů); čl. 64 směrnice 2014/24/EU.
+- *Judikatura:* nosný závěr, že princip „once only" brání vyžadovat údaje, které veřejná správa již má; doklady lze nahradit odkazem na veřejné registry.
+
+**4. Subsumpce.** Žádost musí obsahovat originály/úředně ověřené kopie dokladů prokazujících způsobilost ne starší 3 měsíce (odst. 1). Doklady **lze nahradit** odkazem na ISVS s neomezeným dálkovým přístupem (odst. 2) — to platí pro obchodní a živnostenský rejstřík. U registru bez dálkového přístupu lze MMR **zmocnit** k obstarání výpisu, je-li bezplatný. Cizojazyčné doklady se předkládají s úředně ověřeným překladem (odst. 3, § 45 odst. 3 a 4), s výjimkou slovenštiny a dokladů o vzdělání v latině.
+
+**5. Řešení.** Dodavatel doklady z obchodního a živnostenského rejstříku nahradí odkazem na příslušné registry; doklad z registru bez dálkového přístupu zajistí zmocněním MMR (je-li bezplatný). Anglické doklady doloží s úředně ověřeným překladem. Praktický krok: u odkazu uvést internetovou adresu a údaje nezbytné pro přihlášení a vyhledání; ověřit stáří všech dokladů (max. 3 měsíce).
+
+**6. Varianty.** (a) Kdyby registr neumožňoval dálkový přístup a výpis z něj byl zpoplatněn, nelze MMR zmocnit dle odst. 2 písm. b) — dodavatel by doklad obstaral sám. (b) Kdyby doklady byly ve slovenštině, překlad by se nevyžadoval (§ 45 odst. 4 obdobně).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „MMR musí všechny doklady obstarat samo".* Dodavatel přeceňuje „once only". Neutralizace: zmocnění MMR dle odst. 2 písm. b) je vázáno na **bezplatnost** výpisu a na registr bez dálkového přístupu; jinak je nahrazení možné jen odkazem na ISVS s dálkovým přístupem, případně dodavatel doklad obstará sám.
+- *Protiargument „překlad je zbytečný, doklad je srozumitelný".* Slabé místo: § 230 odst. 3 (přes § 45) vyžaduje u cizojazyčných dokladů úředně ověřený překlad (mimo slovenštinu a latinu u vzdělání); jeho absence je vadou žádosti.
+- *Slabé místo argumentace:* stáří dokladů se počítá ke dni podání žádosti; opožděné podání může způsobit, že doklad je starší 3 měsíců a žádost je vadná. Nutno hlídat aktuálnost.
+
+#### H. Praktický závěr
+
+Žádost o zápis do SKD doložte doklady o základní a profesní způsobilosti ne staršími 3 měsíců; využijte princip „once only" — nahrazení odkazem na ISVS s dálkovým přístupem nebo zmocněním MMR u bezplatných výpisů z registrů bez dálkového přístupu. Cizojazyčné doklady doložte s úředně ověřeným překladem (mimo slovenštinu).
+
+**Checklist (advokát / dodavatel / MMR):**
+- [ ] Doložit originály/úředně ověřené kopie dokladů o způsobilosti ne starší 3 měsíce (odst. 1).
+- [ ] Nahradit doklady odkazem na ISVS s dálkovým přístupem (adresa + přihlašovací/vyhledávací údaje) (odst. 2).
+- [ ] U registru bez dálkového přístupu zvážit zmocnění MMR, je-li výpis bezplatný (odst. 2 písm. b).
+- [ ] Cizojazyčné doklady doložit s úředně ověřeným překladem (odst. 3, § 45) — mimo slovenštinu.
+- [ ] Vymezit rozsah předmětu podnikání pro zápis (vazba na § 227 písm. g).
+
+**Typicky rozhodné důkazy / podklady:** žádost o zápis, doklady o základní a profesní způsobilosti (stáří max. 3 měsíce), odkazy na ISVS, plná moc pro MMR, úředně ověřené překlady cizojazyčných dokladů.
+
 ---
 
 ### § 231 — Změny v seznamu kvalifikovaných dodavatelů
@@ -1219,6 +1997,43 @@ Dodavatel je povinen **udržovat zápis v SKD v aktuálním stavu**. Při změn�
 MMR vyznačí v SKD **probíhající řízení o změně nebo vyřazení**. Tato informace má dva účinky:
 - **vůči veřejnosti** — viditelná v každém výpise (§ 227 písm. k),
 - **vůči zadavateli** — výpis s tímto vyznačením může zadavatel **odmítnout** (§ 228 odst. 2 věta druhá).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel zapsaný v SKD jmenoval nového jednatele (změna statutárního orgánu) k 1. dubnu. Žádost o zápis této změny podal až po 30 kalendářních dnech. Mezitím se účastnil zadávacího řízení a předložil výpis ze SKD, na němž starý jednatel ještě figuroval. MMR po zjištění nesouladu zahájilo řízení o změně údajů a vyznačilo je v SKD. Účastníci: dodavatel, MMR, zadavatel. Důkazy: doklad o jmenování nového jednatele a datu změny, datum podání žádosti o zápis změny, výpis s vyznačeným řízením.
+
+**2. Právní otázka.** V jaké lhůtě je dodavatel povinen oznámit změnu zapsaných údajů, jaké jsou důsledky jejího nedodržení a jaký účinek má vyznačení zahájeného řízení v SKD?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 231 — odst. 1 (žádost o zápis změny — postup obdobně jako u zápisu), odst. 2 (lhůta 15 pracovních dnů od změny), odst. 3 (vyznačení zahájení řízení o změně/vyřazení).
+- *Související ustanovení téhož zákona:* § 230 (zápis), § 232 písm. c) (vyřazení při porušení § 231 odst. 2), § 228 odst. 2 (odmítnutí výpisu s vyznačeným řízením), § 227 písm. k).
+- *Související předpisy:* obchodní rejstřík (zápis statutárního orgánu) — vazba aktuálnosti údajů.
+- *Judikatura:* nosný závěr, že úřední seznam musí odrážet aktuální stav; porušení aktualizační povinnosti oslabuje důvěryhodnost zápisu a opravňuje k jeho korekci.
+
+**4. Subsumpce.** Dodavatel byl povinen podat žádost o zápis změny **do 15 pracovních dnů** od změny (odst. 2). Podáním po 30 kalendářních dnech tuto lhůtu porušil. Porušení zakládá důvod **vyřazení** dle § 232 písm. c) a opravňuje MMR vyznačit zahájení řízení (odst. 3), což zadavateli umožní výpis odmítnout (§ 228 odst. 2). Výpis se starým jednatelem navíc neodrážel skutečný stav.
+
+**5. Řešení.** Dodavatel by měl bezodkladně doplnit žádost o zápis změny a očekávat, že do skončení řízení bude v SKD vyznačeno probíhající řízení (zadavatelé mohou výpis odmítat). Riziko: vyřazení dle § 232 písm. c) a zpochybnění kvalifikace v probíhajícím řízení. Praktický krok: nastavit interní hlídání 15denní lhůty navázané na zápisy změn v obchodním rejstříku; do skončení řízení prokazovat způsobilost aktuálními doklady.
+
+**6. Varianty.** (a) Kdyby dodavatel podal žádost o zápis změny do 15 pracovních dnů, k vyznačení řízení o porušení povinnosti by nedošlo a výpis by zůstal použitelný. (b) Kdyby šlo o změnu nezakládající nezpůsobilost (např. změna adresy), aktualizace by proběhla obdobně jako zápis (odst. 1), bez dopadu na způsobilost.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „lhůta je jen pořádková, nic se neděje".* Dodavatel bagatelizuje. Neutralizace: porušení § 231 odst. 2 je výslovným důvodem vyřazení dle § 232 písm. c) a vede k vyznačení řízení (odst. 3) s dopadem na použitelnost výpisu.
+- *Protiargument „vyznačení řízení mi nemůže bránit v účasti".* Slabé místo: vyznačení opravňuje zadavatele výpis odmítnout (§ 228 odst. 2); dodavatel pak musí způsobilost prokázat jinak.
+- *Slabé místo argumentace:* počítání 15 pracovních dnů od „dne, kdy ke změně došlo" může být sporné (např. okamžik účinnosti změny statutárního orgánu); doporučuje se vázat lhůtu na nejdřívější rozhodný okamžik.
+
+#### H. Praktický závěr
+
+Dodavatel zapsaný v SKD musí změnu zapsaných údajů oznámit do 15 pracovních dnů (§ 231 odst. 2); jinak hrozí vyřazení (§ 232 písm. c) a vyznačení řízení v SKD, které zadavateli umožní výpis odmítnout. Aktualizaci řešte obdobně jako zápis a do skončení řízení prokazujte způsobilost aktuálními doklady.
+
+**Checklist (advokát / dodavatel / zadavatel):**
+- [ ] Sledovat změny zapsaných údajů (zejm. statutární orgán, sídlo, odsouzení) a jejich rozhodný okamžik.
+- [ ] Podat žádost o zápis změny do 15 pracovních dnů od změny (odst. 2).
+- [ ] Počítat s vyznačením řízení v SKD (odst. 3) a jeho dopadem na použitelnost výpisu (§ 228 odst. 2).
+- [ ] Do skončení řízení prokazovat způsobilost aktuálními doklady dle § 74 a § 77.
+- [ ] Předcházet vyřazení dle § 232 písm. c) včasnou aktualizací.
+
+**Typicky rozhodné důkazy / podklady:** doklad o změně údajů a jejím rozhodném okamžiku, žádost o zápis změny a datum jejího podání, výpis ze SKD s případným vyznačením řízení, dokumentace zadávacího řízení.
 
 ---
 
@@ -1263,6 +2078,43 @@ Nesplnění obnovovací povinnosti vede k **automatickému zániku zápisu k 31.
 
 Dodavatel může kdykoliv požádat o vyřazení ze SKD — zápis zaniká **doručením žádosti** MMR. Tento mechanismus chrání dodavatele, který již nechce být ve veřejně přístupné evidenci (například ukončení činnosti, restrukturalizace).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel zapsaný v SKD od roku 2023 opomněl do **31. března 2025** doručit MMR roční prohlášení o nezměnnosti údajů a doklady o bezdlužnosti vůči daňové správě a ČSSZ a o absenci úpadku. Dne 10. dubna 2025 podal nabídku v zadávacím řízení a předložil výpis ze SKD vydaný v únoru 2025. Zadavatel řeší, zda byl zápis k datu prokazování způsobilosti platný. Účastníci: dodavatel, MMR, zadavatel. Důkazy: datum zápisu, doklad o (ne)doručení ročního prohlášení a dokladů do 31. 3., datum vydání výpisu, informace MMR o zániku.
+
+**2. Právní otázka.** Jaké jsou důsledky nesplnění roční obnovovací povinnosti dle § 231a a od kdy nastávají účinky zániku zápisu vůči třetím osobám (zadavateli)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 231a — odst. 1 (do 31. 3. doručit prohlášení o nezměnnosti a doklady dle § 74 odst. 1 písm. b až d), odst. 2 (automatický zánik zápisu k 31. 3. při nesplnění), odst. 3 (zánik na žádost doručením), odst. 4 (účinky vůči třetím osobám od vyškrtnutí).
+- *Související ustanovení téhož zákona:* § 74 odst. 1 písm. b) až d) (bezdlužnost vůči daňové správě, ČSSZ, absence úpadku), § 228 odst. 2 (tříměsíční platnost výpisu).
+- *Související předpisy:* obecné principy správního práva (zánik ex lege vs. rozhodnutí).
+- *Judikatura:* nosný závěr, že právní účinky vůči třetím osobám se u veřejných registrů zpravidla váží na okamžik viditelné změny (vyškrtnutí), nikoli na samotný hmotněprávní důvod zániku.
+
+**4. Subsumpce.** Nedoručením ročního prohlášení a dokladů do 31. 3. 2025 nastal **automatický zánik zápisu k 31. 3. 2025** (odst. 2) — ex lege, bez rozhodnutí MMR (které pouze informuje). Účinky vůči třetím osobám (zadavateli) však nastávají **vyškrtnutím** v SKD (odst. 4). Výpis vydaný v únoru 2025 byl ke dni vydání platný; jeho použitelnost se posuzuje dle tříměsíční platnosti (§ 228 odst. 2) a okamžiku vyškrtnutí.
+
+**5. Řešení.** Zápis zanikl k 31. 3. 2025; vůči zadavateli jsou účinky vázány na vyškrtnutí (odst. 4). Předložil-li dodavatel 10. 4. 2025 výpis z února, je třeba posoudit, zda byl k poslednímu dni prokazování způsobilosti splněn požadavek aktuálnosti a zda již došlo k vyškrtnutí. Bezpečným řešením pro dodavatele je prokázat způsobilost **aktuálními doklady** (mimo zaniklý zápis). Praktický krok: hlídat termín 31. 3. a obnovu provést s předstihem.
+
+**6. Varianty.** (a) Kdyby dodavatel doklady a prohlášení doručil do 31. 3., zápis by trval a výpis by zůstal použitelný. (b) Kdyby dodavatel sám požádal o vyřazení (odst. 3), zápis by zanikl již doručením žádosti MMR — dříve než k 31. 3.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „zánik nenastal, dokud o něm MMR nerozhodlo".* Dodavatel namítá konstitutivní rozhodnutí. Neutralizace: zánik je dle odst. 2 automatický (ex lege) k 31. 3.; MMR pouze informuje — rozhodnutí se nevydává.
+- *Protiargument „výpis z února platí 3 měsíce, tedy způsobilost je prokázána".* Slabé místo: tříměsíční platnost výpisu (§ 228 odst. 2) je třeba vykládat ve spojení s účinky zániku vůči třetím osobám (vyškrtnutí, odst. 4); po vyškrtnutí ztrácí výpis podklad. Bezpečné je doložit aktuální doklady.
+- *Slabé místo argumentace:* okamžik vyškrtnutí (odst. 4) nemusí být totožný s datem zániku (31. 3.); přesné posouzení použitelnosti výpisu vyžaduje doložit datum vyškrtnutí v SKD.
+
+#### H. Praktický závěr
+
+Zápis v SKD je třeba každoročně obnovit doručením prohlášení o nezměnnosti a dokladů dle § 74 odst. 1 písm. b) až d) do 31. března; jinak zápis zaniká automaticky (ex lege) k tomuto dni. Účinky vůči zadavateli nastávají vyškrtnutím (odst. 4). Při pochybnostech prokazujte způsobilost aktuálními doklady.
+
+**Checklist (advokát / dodavatel / zadavatel):**
+- [ ] Hlídat termín 31. 3. pro roční obnovu zápisu (odst. 1) a provést ji s předstihem.
+- [ ] Doručit prohlášení o nezměnnosti a doklady dle § 74 odst. 1 písm. b) až d).
+- [ ] Zohlednit, že nesplnění vede k automatickému zániku k 31. 3. (odst. 2).
+- [ ] Vůči třetím osobám vázat účinky zániku na vyškrtnutí v SKD (odst. 4).
+- [ ] Při pochybnostech o platnosti zápisu doložit způsobilost aktuálními doklady.
+
+**Typicky rozhodné důkazy / podklady:** datum zápisu a doklad o (ne)doručení ročního prohlášení a dokladů do 31. 3., informace MMR o zániku, datum vyškrtnutí v SKD, předložený výpis a datum jeho vydání.
+
 ---
 
 ### § 232 — Vyřazení ze seznamu kvalifikovaných dodavatelů
@@ -1295,6 +2147,43 @@ Rozhodnutí o vyřazení je správním rozhodnutím; aplikují se obecná pravid
 
 Před vydáním rozhodnutí MMR vyznačí v SKD **zahájení řízení** podle § 231 odst. 3 — zadavatel může od tohoto okamžiku odmítat výpis (§ 228 odst. 2).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** MMR při kontrole zjistí, že dodavatel zapsaný v SKD použil pro zápis **potvrzení finančního úřadu o bezdlužnosti, které neodpovídalo skutečnosti** (ve skutečnosti měl dodavatel nedoplatek). Současně dodavatel nesplnil povinnost oznámit změnu (nového jednatele) do 15 pracovních dnů. MMR zvažuje vyřazení ze SKD. Dodavatel namítá, že o nepravdivosti potvrzení nevěděl a že proti vyřazení se chce bránit. Účastníci: dodavatel, MMR. Důkazy: doklady použité při zápisu, zjištění o jejich nepravdivosti/neúplnosti, doklad o nesplnění aktualizační povinnosti, rozhodnutí o vyřazení.
+
+**2. Právní otázka.** Z jakých důvodů MMR rozhodne o vyřazení dodavatele ze SKD a jaké jsou procesní možnosti obrany dodavatele?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 232 — písm. a) (nesplnění podmínek pro zápis), písm. b) (nepravdivé/neúplné podklady), písm. c) (porušení aktualizační povinnosti dle § 231 odst. 2).
+- *Související ustanovení téhož zákona:* § 231 odst. 2 a 3 (aktualizace, vyznačení řízení), § 231a (automatický zánik — odlišný od vyřazení), § 74, § 77 (podmínky zápisu).
+- *Související předpisy:* zákon č. 500/2004 Sb. (správní řád) — rozklad, lhůty; soudní řád správní (správní žaloba).
+- *Judikatura:* nosný závěr, že vyřazení z úředního seznamu je správním rozhodnutím podléhajícím přezkumu; lze je opřít i o nedbalostní opomenutí (nepravdivé/neúplné podklady).
+
+**4. Subsumpce.** Použití nepravdivého potvrzení naplňuje **písm. b)** (podklady, které se ukázaly jako nepravdivé/neúplné) — aplikovatelné i při nedbalostním opomenutí; nevědomost dodavatele zde nevylučuje vyřazení (na rozdíl od § 223 odst. 3 nebo § 231a se výjimka pro nevědomost nestanoví). Nesplnění oznámení změny do 15 prac. dnů naplňuje **písm. c)** (porušení § 231 odst. 2). Důvody vyřazení jsou tedy dány.
+
+**5. Řešení.** MMR vyřazení rozhodne; před vydáním vyznačí v SKD zahájení řízení (§ 231 odst. 3), od čehož mohou zadavatelé výpis odmítat (§ 228 odst. 2). Dodavatel se brání **rozkladem** k ministrovi pro místní rozvoj a následně **správní žalobou**. Praktický krok: v řízení doložit, zda šlo o pravdivé podklady a zda byla aktualizační povinnost splněna; po pravomocném vyřazení lze požádat o nový zápis po nápravě.
+
+**6. Varianty.** (a) Kdyby dodavatel nesplnil pouze **roční obnovovací povinnost** dle § 231a, nešlo by o vyřazení rozhodnutím dle § 232, ale o **automatický zánik** zápisu (ex lege k 31. 3.). (b) Kdyby se ukázalo, že podklady byly pravdivé a aktualizace splněna, důvody dle § 232 by odpadly a vyřazení by bylo nezákonné.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „o nepravdivosti jsem nevěděl, nelze mě vyřadit".* Dodavatel se dovolává nevědomosti. Neutralizace: § 232 písm. b) nestanoví výjimku pro nevědomost (na rozdíl od § 223 odst. 3); vyřazení lze opřít i o nedbalostní opomenutí.
+- *Protiargument „vyřazení je nepřezkoumatelné rozhodnutí státu".* Slabé místo tohoto argumentu: jde o správní rozhodnutí podléhající rozkladu a soudnímu přezkumu; obrana je tedy zajištěna procesně.
+- *Slabé místo argumentace (MMR):* rozhodnutí musí být řádně odůvodněno a opřeno o zjištěný skutkový stav; paušální tvrzení o nepravdivosti bez důkazu by v přezkumu neobstálo. Nutno doložit konkrétní zjištění.
+
+#### H. Praktický závěr
+
+MMR vyřadí dodavatele ze SKD rozhodnutím, zjistí-li nesplnění podmínek zápisu, nepravdivé/neúplné podklady (i z nedbalosti) nebo porušení aktualizační povinnosti (§ 231 odst. 2). Vyřazení je správní rozhodnutí — brání se rozkladem a správní žalobou. Od vyřazení je třeba odlišovat automatický zánik dle § 231a.
+
+**Checklist (advokát / dodavatel / MMR):**
+- [ ] Identifikovat důvod vyřazení dle § 232 písm. a), b) nebo c) a doložit jej skutkově.
+- [ ] Před rozhodnutím vyznačit zahájení řízení v SKD (§ 231 odst. 3).
+- [ ] Odlišit vyřazení (rozhodnutí dle § 232) od automatického zániku (§ 231a).
+- [ ] Využít opravné prostředky: rozklad k ministrovi, poté správní žalobu.
+- [ ] Po pravomocném vyřazení a nápravě zvážit nový zápis dle § 230.
+
+**Typicky rozhodné důkazy / podklady:** doklady použité při zápisu a zjištění o jejich nepravdivosti/neúplnosti, doklad o (ne)splnění aktualizační povinnosti (§ 231 odst. 2), rozhodnutí o vyřazení a jeho odůvodnění, případný rozklad a žaloba.
+
 ---
 
 ## Část dvanáctá — Systém certifikovaných dodavatelů
@@ -1326,6 +2215,43 @@ SCD je flexibilnější — umožňuje certifikovat **i technické a ekonomické
 #### Soukromoprávní povaha systému
 
 SCD je provozován **soukromou právnickou osobou (správcem systému)**, kterou schvaluje MMR (§ 235). Certifikáty vydává **akreditovaný subjekt posuzování shody** (§ 238) — tedy obvykle jiná osoba než správce systému. Touto strukturou je zajištěna **separace certifikační činnosti od správy systému** a soulad s mezinárodními standardy akreditace (ČSN EN ISO/IEC 17065 — Posuzování shody — Požadavky na orgány certifikující produkty, procesy a služby).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Stavební dodavatel se opakovaně účastní zakázek na pozemní stavby, u nichž zadavatelé požadují vedle základní a profesní způsobilosti i **technickou kvalifikaci** (reference, kvalifikovaní stavbyvedoucí) a **ekonomickou kvalifikaci** (obrat). Zápis v SKD mu tyto kategorie nepokrývá. Zvažuje proto získání **certifikátu** v systému certifikovaných dodavatelů (SCD), který by certifikoval i technickou a ekonomickou kvalifikaci pro kategorii „pozemní stavby". Účastníci: dodavatel, správce systému SCD, akreditovaný vydavatel certifikátu, zadavatelé. Důkazy: pravidla použití systému, doklady o kvalifikaci, certifikát.
+
+**2. Právní otázka.** Co lze prokázat certifikátem v systému certifikovaných dodavatelů a v čem se SCD liší od seznamu kvalifikovaných dodavatelů (SKD)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 233 — v SCD se vydávají certifikáty, jimiž lze prokázat splnění kvalifikace nebo její části.
+- *Související ustanovení téhož zákona:* § 234 (prokazování certifikátem — domněnka), § 235 (schválení systému, vymezení certifikovaných kategorií), § 238 (akreditovaný vydavatel), § 239 (obsah a platnost certifikátu); § 77–79 (profesní, ekonomická, technická kvalifikace); § 226 (SKD).
+- *Související předpisy:* zákon č. 22/1997 Sb. (akreditace); ČSN EN ISO/IEC 17065 (certifikace produktů/procesů/služeb).
+- *Judikatura:* nosný závěr, že certifikační schémata snižují zátěž prokazování kvalifikace a podporují soutěž, jsou-li nediskriminační a transparentní.
+
+**4. Subsumpce.** Certifikátem lze prokázat **kvalifikaci nebo její část** (§ 233) — na rozdíl od SKD i ekonomickou a technickou kvalifikaci (v rozsahu vymezeném pravidly systému dle § 235 odst. 3 písm. f). Systém je soukromoprávní, schvalovaný MMR; certifikát vydává akreditovaný subjekt posuzování shody (§ 238) s maximální platností 1 rok (§ 239 odst. 3). Dodavatelův záměr certifikovat technickou a ekonomickou kvalifikaci pro „pozemní stavby" je tedy v rámci SCD realizovatelný.
+
+**5. Řešení.** Dodavatel získá certifikát pro kategorii „pozemní stavby" v rozsahu profesní, ekonomické a technické kvalifikace; v zadávacích řízeních jím prokáže kvalifikaci s domněnkou dle § 234. Praktický krok: ověřit, že schválený systém pokrývá požadovanou kategorii a kritéria (§ 235 odst. 3 písm. e, f), podat žádost u akreditovaného vydavatele a hlídat roční platnost certifikátu.
+
+**6. Varianty.** (a) Kdyby dodavatel potřeboval prokázat jen základní a profesní způsobilost, postačil by levnější výpis ze SKD (§ 226–228). (b) Kdyby žádný schválený systém nepokrýval danou kategorii zakázek či kritérium, certifikát by tuto kvalifikaci prokázat nemohl a dodavatel by ji doložil jednotlivými doklady.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „certifikát i výpis ze SKD jsou totéž".* Zaměňování nástrojů. Neutralizace: SCD (soukromoprávní, vydává akreditovaný subjekt, platnost 1 rok) prokazuje i ekonomickou a technickou kvalifikaci, zatímco SKD (veřejnoprávní, výpis MMR, 3 měsíce) jen základní a profesní způsobilost.
+- *Protiargument „certifikace je zbytečný náklad".* Slabé místo: u dodavatele s vysokou frekvencí účasti a opakovaně požadovanou technickou/ekonomickou kvalifikací certifikace zátěž naopak snižuje a posiluje procesní pozici (domněnka dle § 234).
+- *Slabé místo argumentace:* rozsah prokázané kvalifikace je dán pravidly konkrétního systému a obsahem certifikátu; mimo certifikovanou kategorii/rozsah certifikát neprokazuje nic. Nutno ověřit pokrytí kategorie a kritérií.
+
+#### H. Praktický závěr
+
+Systém certifikovaných dodavatelů umožňuje prokázat kvalifikaci nebo její část (i ekonomickou a technickou) certifikátem vydaným akreditovaným subjektem; je flexibilnější, ale nákladnější než SKD a certifikát platí maximálně 1 rok. Volba mezi SKD a SCD závisí na rozsahu kvalifikace, kterou je třeba opakovaně prokazovat.
+
+**Checklist (advokát / dodavatel / zadavatel):**
+- [ ] Vyhodnotit, které kategorie kvalifikace zakázky vyžadují (základní/profesní vs. ekonomická/technická).
+- [ ] Pro ekonomickou/technickou kvalifikaci zvolit SCD (certifikát), pro základní/profesní postačí SKD.
+- [ ] Ověřit, že schválený systém pokrývá požadovanou kategorii a kritéria (§ 235 odst. 3 písm. e, f).
+- [ ] Podat žádost u akreditovaného vydavatele (§ 238) a sledovat roční platnost certifikátu (§ 239 odst. 3).
+- [ ] Ověřit rozsah prokázané kvalifikace uvedený na certifikátu (§ 239 odst. 1 písm. i).
+
+**Typicky rozhodné důkazy / podklady:** pravidla použití schváleného systému, doklady o kvalifikaci, certifikát (rozsah, kategorie, platnost), zadávací podmínky konkrétní zakázky.
 
 ---
 
@@ -1365,6 +2291,43 @@ I po prokázání kvalifikace certifikátem může zadavatel **před uzavřením
 #### Vzájemné uznávání (odst. 3)
 
 Stejně jako u SKD platí **princip vzájemného uznávání**: certifikát z jiného členského státu, který je obdobou českého certifikátu SCD, musí být zadavatelem přijat.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel prokázal v nadlimitním řízení kvalifikaci platným certifikátem ze schváleného systému. Konkurenční účastník podá námitky a tvrdí, že certifikát neodpovídá skutečnosti, neboť dodavatel údajně nedisponuje deklarovanou technickou kapacitou — k tvrzení však přikládá jen obecnou domněnku bez konkrétních indicií. Zadavatel zvažuje, zda má certifikát zpochybnit a požadovat doložení kvalifikace jednotlivými doklady. Před podpisem smlouvy navíc vyšlo najevo, že u dodavatele mohl vzniknout daňový nedoplatek. Účastníci: zadavatel, certifikovaný dodavatel, namítající účastník. Důkazy: certifikát a jeho rozsah, obsah námitek, případné aktuální doklady dle § 74 odst. 1 písm. b) až d).
+
+**2. Právní otázka.** Za jakých podmínek smí zadavatel zpochybnit údaje v certifikátu a může před uzavřením smlouvy požadovat doplňující doklady?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 234 — odst. 1 (platným certifikátem lze prokázat kvalifikaci; domněnka kvalifikace v rozsahu certifikátu), odst. 2 (bez zvláštních důvodů nezpochybňovat; před uzavřením smlouvy lze požadovat doklady dle § 74 odst. 1 písm. b až d), odst. 3 (obdoba certifikátu z jiného členského státu).
+- *Související ustanovení téhož zákona:* § 233 (rozsah prokázání), § 239 (obsah/platnost certifikátu), § 241 a násl. (námitky), § 74 odst. 1 písm. b) až d) (bezdlužnost, úpadek).
+- *Související předpisy:* zákon č. 22/1997 Sb.; obecná pravidla o domněnkách (praesumptio iuris) a důkazním břemenu.
+- *Judikatura:* nosný závěr, že domněnka založená certifikátem přenáší důkazní břemeno na toho, kdo ji zpochybňuje; pouhá obecná nedůvěra nepostačuje.
+
+**4. Subsumpce.** Certifikát zakládá **vyvratitelnou domněnku** kvalifikace v rozsahu certifikátu (odst. 1) — zadavatel je povinen ji uznat, dokud není vyvrácena. Zpochybnit ji smí jen ze **zvláštních důvodů** (odst. 2): konkrétní indicie, věrohodné upozornění, známé skutečnosti. Obecná domněnka namítajícího účastníka bez konkrétních indicií „zvláštní důvod" nenaplňuje. Před uzavřením smlouvy však může zadavatel požadovat aktuální doklady dle § 74 odst. 1 písm. b) až d) — to k řešení daňového nedoplatku slouží.
+
+**5. Řešení.** Zadavatel certifikát nezpochybní (chybí zvláštní důvod) a kvalifikaci uzná. K riziku daňového nedoplatku využije oprávnění dle odst. 2 věty druhé a před uzavřením smlouvy si vyžádá aktuální potvrzení o bezdlužnosti a absenci úpadku. Praktický krok: námitky vypořádat odkazem na domněnku dle § 234 odst. 1 a absenci zvláštních důvodů; doklady dle § 74 odst. 1 písm. b) až d) vyžádat standardně před podpisem.
+
+**6. Varianty.** (a) Kdyby namítající doložil **konkrétní indicie** nepravdivosti (např. veřejně známou ztrátu klíčové reference), vznikl by „zvláštní důvod" a zadavatel by byl povinen údaje prověřit. (b) Kdyby dodavatel předložil obdobu certifikátu z jiného členského státu (odst. 3), zadavatel by ji přijal stejně jako tuzemský certifikát.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „certifikát je třeba vždy prověřit doklady".* Namítající/zadavatel zpochybňuje hodnotu certifikátu. Neutralizace: odst. 1 zakládá domněnku a odst. 2 ukládá nezpochybňovat bez zvláštních důvodů; plošné prověřování by odporovalo smyslu certifikace.
+- *Protiargument „obecné pochybnosti postačují ke zpochybnění".* Slabé místo: „zvláštní důvody" vyžadují konkrétní indicie, věrohodné upozornění či známé skutečnosti; pouhý dohad nepostačuje (odst. 2).
+- *Slabé místo argumentace:* hranice mezi „obecnou nedůvěrou" a „věrohodným upozorněním" je neostrá; zadavatel musí pečlivě posoudit obsah námitek. Doporučuje se vyžádat doklady dle § 74 odst. 1 písm. b) až d) před podpisem vždy (preventivně).
+
+#### H. Praktický závěr
+
+Platný certifikát zakládá vyvratitelnou domněnku kvalifikace; zadavatel jej smí zpochybnit jen ze zvláštních důvodů (konkrétní indicie), nikoli na základě obecné nedůvěry. Před uzavřením smlouvy je oprávněn vyžádat aktuální doklady o bezdlužnosti a absenci úpadku (§ 74 odst. 1 písm. b až d). Obdobu certifikátu z jiného členského státu přijme stejně jako tuzemský.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Uznat kvalifikaci v rozsahu certifikátu na základě domněnky (odst. 1).
+- [ ] Zpochybnit údaje pouze při zvláštních důvodech (konkrétní indicie, věrohodné upozornění) — odst. 2.
+- [ ] Před uzavřením smlouvy vyžádat doklady dle § 74 odst. 1 písm. b) až d) (aktuálnost).
+- [ ] Posoudit obdobu certifikátu z jiného členského státu jako rovnocennou (odst. 3).
+- [ ] Vypořádat námitky odkazem na domněnku a absenci zvláštních důvodů.
+
+**Typicky rozhodné důkazy / podklady:** certifikát a jeho rozsah, obsah námitek (indicie nepravdivosti), aktuální doklady dle § 74 odst. 1 písm. b) až d), případná obdoba certifikátu z jiného členského státu.
 
 ---
 
@@ -1431,6 +2394,43 @@ Klíčová pojistka: SCD **nesmí požadovat více dokladů, než by mohl požad
 
 SCD musí umožnit **využití kvalifikace jiných osob (subdodavatelů, mateřských společností)** podle § 82 a § 83 ZZVZ — obdobně jako v obvyklém zadávacím řízení. Tím se zajišťuje neutralita SCD vůči volbě dodavatele, zda kvalifikuje sám nebo s podporou jiné osoby.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Právnická osoba hodlá provozovat systém certifikovaných dodavatelů pro kategorii „dodávky zdravotnické techniky" a podává MMR žádost o schválení. V pravidlech použití systému stanoví, že pro prokázání kvalifikace bude vyžadovat **širší okruh dokladů, než jaký může požadovat zadavatel** (např. doklady nad rámec § 79), a po dodavatelích se sídlem v jiném členském státě bude požadovat doklady navíc oproti tuzemským. Současně pravidla neumožňují prokázat kvalifikaci prostřednictvím jiných osob (subdodavatelů). Účastníci: žadatel (správce systému), MMR. Důkazy: žádost a pravidla použití systému, seznam vyžadovaných dokladů, srovnání s rozsahem dle ZZVZ.
+
+**2. Právní otázka.** Splňuje navržený systém podmínky pro schválení MMR, zejména pokud jde o rozsah vyžadovaných dokladů, zákaz diskriminace zahraničních dodavatelů a možnost využití jiných osob?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 235 — odst. 3 (povinný minimální obsah pravidel — deset bodů), odst. 5 (doklady nesmí přesáhnout rozsah, který může požadovat zadavatel; zákaz diskriminace zahraničních dodavatelů), odst. 6 (umožnit prokázání kvalifikace jinými osobami dle § 82/83), odst. 7 (schválení, splňuje-li systém podmínky).
+- *Související ustanovení téhož zákona:* § 77–79 (rozsah kvalifikace), § 82, § 83 (prokázání kvalifikace jinými osobami), § 6 (zákaz diskriminace).
+- *Související předpisy:* vyhláška č. 168/2016 Sb.; čl. 64 směrnice 2014/24/EU; zásada rovného zacházení a zákazu diskriminace dle SFEU.
+- *Judikatura:* nosný závěr, že certifikační schéma nesmí klást přísnější či diskriminační podmínky než samotné zadávací řízení.
+
+**4. Subsumpce.** Podle odst. 5 doklady vyžadované systémem **nesmí přesahovat** rozsah, který může požadovat zadavatel, a od zahraničních dodavatelů nelze žádat více než od tuzemských. Navržená pravidla obě hranice porušují (širší doklady, diskriminace cizinců). Podle odst. 6 musí systém umožnit prokázání kvalifikace **jinými osobami** (§ 82/83) — což pravidla neumožňují. Systém tedy nesplňuje podmínky pro schválení (odst. 7).
+
+**5. Řešení.** MMR systém v navržené podobě neschválí. Žadatel musí pravidla upravit: omezit doklady na rozsah dle ZZVZ, odstranit diskriminaci zahraničních dodavatelů a doplnit možnost prokázání kvalifikace jinými osobami (§ 82/83). Praktický krok: revidovat pravidla použití podle desetibodového katalogu odst. 3 a antidiskriminačních pojistek odst. 5 a 6; teprve poté podat (upravenou) žádost.
+
+**6. Varianty.** (a) Kdyby pravidla omezila doklady na rozsah dle § 77–79 a nediskriminovala, MMR by systém při splnění ostatních náležitostí schválilo (odst. 7). (b) Kdyby systém certifikoval jen profesní způsobilost (užší rozsah), požadavky na doklady by byly nižší, ale antidiskriminační a „jiné osoby" pojistky by platily stejně.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „přísnější doklady zvyšují důvěryhodnost certifikátu".* Žadatel hájí přísnost. Neutralizace: odst. 5 výslovně zakazuje překročit rozsah, který může požadovat zadavatel; vyšší nároky by diskriminovaly a systém by nebyl schválen.
+- *Protiargument „prokázání jinými osobami komplikuje certifikaci".* Slabé místo: odst. 6 ukládá umožnit využití jiných osob (§ 82/83) obdobně jako v zadávacím řízení; jeho vyloučení je v rozporu se zákonem.
+- *Slabé místo argumentace:* posouzení, zda konkrétní doklad „přesahuje rozsah, který může požadovat zadavatel", vyžaduje srovnání s § 77–79; hraniční doklady mohou být sporné. Doporučuje se pravidla mapovat položku po položce na zákonný rozsah.
+
+#### H. Praktický závěr
+
+Systém certifikovaných dodavatelů schvaluje MMR jen tehdy, splňuje-li zákonné podmínky: pravidla použití musí obsahovat všech deset povinných bodů (odst. 3), nesmí vyžadovat více dokladů, než může požadovat zadavatel, ani diskriminovat zahraniční dodavatele (odst. 5), a musí umožnit prokázání kvalifikace jinými osobami (odst. 6).
+
+**Checklist (advokát / správce systému / MMR):**
+- [ ] Zpracovat pravidla použití se všemi deseti povinnými body (odst. 3 písm. a–j).
+- [ ] Omezit vyžadované doklady na rozsah dle § 77–79 (odst. 5) — nepřekročit rozsah zadavatele.
+- [ ] Zajistit rovné zacházení se zahraničními dodavateli (odst. 5 věta druhá).
+- [ ] Umožnit prokázání kvalifikace jinými osobami dle § 82/83 (odst. 6).
+- [ ] Podat žádost o schválení MMR (odst. 1, 7) a doložit soulad s vyhláškou č. 168/2016 Sb.
+
+**Typicky rozhodné důkazy / podklady:** žádost o schválení a pravidla použití systému, seznam vyžadovaných dokladů, srovnání s rozsahem dle § 77–79, vymezení certifikovaných kategorií a kritérií, rozhodnutí MMR o schválení.
+
 ---
 
 ### § 236 — Změna a zrušení systému
@@ -1460,6 +2460,43 @@ SCD musí umožnit **využití kvalifikace jiných osob (subdodavatelů, mateřs
 #### Ochrana platnosti vydaných certifikátů (odst. 4)
 
 Klíčová pojistka **právní jistoty dodavatelů**: zrušení systému **nemá za následek ztrátu platnosti certifikátů**, které byly vydány **před zrušením**. Certifikát zůstává platný do uplynutí své zákonné platnosti (max. 1 rok od vydání podle § 239 odst. 3) i v případě, že systém v mezidobí zanikne. Dodavatel tedy není sankcionován za zánik systému, který si nezavinil.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Správce schváleného systému certifikovaných dodavatelů se z ekonomických důvodů rozhodne systém ukončit a oznámí to písemně MMR. V té době má řada dodavatelů platné certifikáty (vydané před zrušením) s několikaměsíční zbývající platností. Jeden z nich se v probíhajícím zadávacím řízení obává, že zrušením systému pozbude certifikát platnosti, a zadavatel rovněž váhá, zda certifikát ze zrušeného systému uznat. Účastníci: správce systému, MMR, certifikovaní dodavatelé, zadavatel. Důkazy: oznámení o zrušení a jeho doručení MMR, certifikáty s daty vydání a platnosti.
+
+**2. Právní otázka.** Má zrušení systému certifikovaných dodavatelů za následek ztrátu platnosti certifikátů vydaných před jeho zrušením?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 236 — odst. 3 (dobrovolné zrušení oznámením MMR; účinnost dnem doručení nebo uvedeným dnem), odst. 4 (zrušení systému nemá za následek ztrátu platnosti dříve vydaných certifikátů), odst. 1 (změna systému), odst. 2 (sanační a zrušovací řízení MMR).
+- *Související ustanovení téhož zákona:* § 234 (prokazování certifikátem), § 239 odst. 3 (platnost certifikátu max. 1 rok), § 235 (schválení systému).
+- *Související předpisy:* obecné principy právní jistoty a ochrany nabytých práv.
+- *Judikatura:* nosný závěr, že zánik schématu nesmí jít k tíži dodavatele, který certifikát nabyl v dobré víře; ochrana platnosti vydaných certifikátů slouží právní jistotě.
+
+**4. Subsumpce.** Zrušení systému nastalo dobrovolně oznámením (odst. 3). Podle **odst. 4** zrušení **nemá** za následek ztrátu platnosti certifikátů vydaných **před** zrušením — ty zůstávají platné do uplynutí své zákonné platnosti (max. 1 rok od vydání, § 239 odst. 3). Certifikáty dodavatelů se zbývající platností tedy zůstávají v platnosti i po zániku systému; dodavatel jimi může nadále prokazovat kvalifikaci dle § 234.
+
+**5. Řešení.** Certifikovaný dodavatel může v probíhajícím řízení certifikát i nadále použít; zadavatel jej musí uznat (s domněnkou dle § 234) až do konce zbývající platnosti. Praktický krok: dodavatel doloží datum vydání a platnost certifikátu; zadavatel ověří, že certifikát byl vydán před zrušením systému a že jeho platnost trvá. Po uplynutí platnosti bude třeba kvalifikaci prokázat jinak (zaniklý systém již nový certifikát nevydá).
+
+**6. Varianty.** (a) Kdyby MMR zrušilo systém v sanačním řízení (odst. 2) pro neodstraněné nedostatky, ochrana platnosti dříve vydaných certifikátů dle odst. 4 by platila rovněž. (b) Kdyby šlo jen o **změnu** systému (odst. 1), systém by nezanikl a certifikáty by se posuzovaly podle (změněných) pravidel.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „zrušený systém znamená neplatné certifikáty".* Zadavatel/účastník zpochybňuje certifikát. Neutralizace: odst. 4 výslovně zachovává platnost certifikátů vydaných před zrušením; jejich platnost běží dál do zákonného limitu (§ 239 odst. 3).
+- *Protiargument „dodavatel měl předvídat zánik systému".* Slabé místo: ochrana dle odst. 4 chrání právě dobrou víru dodavatele; zánik systému, který dodavatel nezavinil, mu nelze přičítat.
+- *Slabé místo argumentace:* je nutné doložit, že certifikát byl vydán **před** zrušením a že jeho platnost dosud trvá; bez data vydání a platnosti nelze ochranu dle odst. 4 dovodit.
+
+#### H. Praktický závěr
+
+Zrušení systému certifikovaných dodavatelů (dobrovolné dle odst. 3 i v sanačním řízení dle odst. 2) nemá za následek ztrátu platnosti certifikátů vydaných před zrušením — ty platí do uplynutí zákonné platnosti (max. 1 rok). Po jejím uplynutí je nutné kvalifikaci prokázat jinak. Změna systému (odst. 1) se schvaluje obdobně jako jeho zřízení.
+
+**Checklist (advokát / správce systému / dodavatel / zadavatel):**
+- [ ] U dobrovolného zrušení doručit písemné oznámení MMR; účinnost dnem doručení/uvedeným dnem (odst. 3).
+- [ ] Ověřit, že certifikát byl vydán před zrušením systému (ochrana dle odst. 4).
+- [ ] Uznávat certifikát do uplynutí jeho platnosti (max. 1 rok, § 239 odst. 3), i po zániku systému.
+- [ ] Po uplynutí platnosti zajistit prokázání kvalifikace jiným způsobem.
+- [ ] U změny systému (odst. 1) postupovat obdobně podle § 235.
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zrušení systému a doklad o jeho doručení MMR, certifikáty s daty vydání a platnosti, případné rozhodnutí MMR o zrušení v sanačním řízení, dokumentace zadávacího řízení.
 
 ---
 
@@ -1492,6 +2529,43 @@ Evidence slouží transparenci i kontrole. Z evidence vyplývá, kdo komu kdy a 
 
 **Neomezený dálkový přístup** k evidenci i k pravidlům použití systému — analogie s § 226 odst. 2 (SKD). Tím je zajištěna možnost kontroly veřejnosti, dodavatelů i zadavatelů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel chce ověřit, zda certifikát předložený dodavatelem skutečně pochází ze schváleného systému a kdo jej vydal. Na internetové adrese správce systému však nenajde aktuální evidenci vydaných certifikátů ani vydavatelů; přístup je navíc podmíněn registrací. Současně se objeví pochybnost, zda správce systému nadále splňuje zákonné podmínky. Účastníci: zadavatel, správce systému, vydavatel certifikátu (akreditovaný subjekt), MMR. Důkazy: certifikát, internetová evidence (či její absence), pravidla použití systému.
+
+**2. Právní otázka.** Jaké povinnosti má správce systému ohledně trvalého souladu systému se zákonem, vedení evidence a jejího veřejného zpřístupnění?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 237 — odst. 1 (trvalý soulad systému se zákonem), odst. 2 (evidence vydavatelů, vydaných certifikátů a dodavatelů), odst. 3 (neomezený dálkový přístup k evidenci a pravidlům použití).
+- *Související ustanovení téhož zákona:* § 235 (schválení a pravidla použití), § 236 odst. 2 (sanační/zrušovací řízení MMR při nesouladu), § 238 (vydavatel), § 226 odst. 2 (analogie veřejnosti u SKD).
+- *Související předpisy:* zákon č. 22/1997 Sb. (akreditace vydavatelů); zásada transparentnosti.
+- *Judikatura:* nosný závěr, že veřejná dostupnost evidence certifikačního schématu je podmínkou jeho kontrolovatelnosti a důvěryhodnosti.
+
+**4. Subsumpce.** Správce je povinen zajistit **trvalý soulad** systému se zákonem (odst. 1) — nestačí jednorázové schválení. Musí vést **tříblokovou evidenci** (vydavatelé, vydané certifikáty, dodavatelé — odst. 2) a umožnit k ní i k pravidlům použití **neomezený dálkový přístup** (odst. 3). Podmínka registrace pro přístup a absence aktuální evidence porušují odst. 3 (a tím i trvalý soulad dle odst. 1).
+
+**5. Řešení.** Správce musí zpřístupnit evidenci i pravidla použití bez registrace, neomezeným dálkovým přístupem, a udržovat je aktuální. Nesplnění je důvodem pro **sanační a zrušovací řízení MMR** (§ 236 odst. 2). Zadavatel mezitím ověří původ certifikátu dotazem na správce/vydavatele a u MMR (schválené systémy). Praktický krok: zadavatel zdokumentuje ověření vydavatele a platnosti certifikátu; nedostupnost evidence ohlásí MMR.
+
+**6. Varianty.** (a) Kdyby evidence byla veřejně a bezbariérově dostupná a aktuální, zadavatel by původ a rozsah certifikátu ověřil přímo z ní. (b) Kdyby správce nesoulad neodstranil ani po výzvě MMR, MMR by systém zrušilo (§ 236 odst. 2), avšak dříve vydané certifikáty by zůstaly platné (§ 236 odst. 4).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „registrace k evidenci je přiměřená".* Správce hájí omezení přístupu. Neutralizace: odst. 3 vyžaduje **neomezený** dálkový přístup; podmínění registrací odporuje veřejnosti evidence (analogicky § 226 odst. 2 u SKD).
+- *Protiargument „soulad stačí prokázat při schválení".* Slabé místo: odst. 1 ukládá **trvalý** soulad; jeho porušení je důvodem sanačního/zrušovacího řízení (§ 236 odst. 2).
+- *Slabé místo argumentace:* prokázání, že evidence není aktuální či dostupná, vyžaduje doložit stav internetové evidence k rozhodnému okamžiku (screenshot, log); bez toho je výtka obtížně doložitelná.
+
+#### H. Praktický závěr
+
+Správce systému odpovídá za trvalý soulad systému se zákonem, vede evidenci vydavatelů, certifikátů a dodavatelů a umožňuje k ní i k pravidlům použití neomezený dálkový přístup. Nedostupnost či neaktuálnost evidence je porušením § 237 a důvodem pro zásah MMR (§ 236 odst. 2).
+
+**Checklist (advokát / správce systému / zadavatel / MMR):**
+- [ ] Zajistit trvalý soulad systému se zákonem a prováděcími předpisy (odst. 1).
+- [ ] Vést evidenci vydavatelů, vydaných certifikátů a certifikovaných dodavatelů (odst. 2).
+- [ ] Umožnit neomezený dálkový přístup k evidenci a pravidlům použití, bez registrace (odst. 3).
+- [ ] Při ověřování certifikátu využít evidenci správce a seznam schválených systémů.
+- [ ] Nedostupnost/neaktuálnost evidence ohlásit MMR (podnět k řízení dle § 236 odst. 2).
+
+**Typicky rozhodné důkazy / podklady:** certifikát a jeho údaje, stav internetové evidence správce (dostupnost, aktuálnost — screenshot/log), pravidla použití systému, doklad o akreditaci vydavatele.
+
 ---
 
 ### § 238 — Vydavatel certifikátu
@@ -1512,6 +2586,43 @@ Akreditovaný subjekt musí splňovat:
 - standardy ČSN EN ISO/IEC 17065 (certifikace produktů, procesů, služeb) nebo ISO/IEC 17021 (certifikace systémů řízení).
 
 **Oddělení vydavatele od správce systému**: zákon výslovně předpokládá, že vydavatelem certifikátu může být **jiná osoba** než správce systému. Jeden systém může mít více akreditovaných vydavatelů; jeden akreditovaný subjekt může působit v několika systémech.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel předloží v zadávacím řízení certifikát, který byl vydán subjektem, jenž v době vydání **nedisponoval platnou akreditací** Českého institutu pro akreditaci (ČIA) pro daný typ certifikace. Konkurenční účastník to namítá a tvrdí, že certifikát je neúčinný, neboť nebyl vydán akreditovaným subjektem posuzování shody. Zadavatel řeší, zda smí certifikát uznat. Účastníci: zadavatel, dodavatel, vydavatel certifikátu, namítající účastník, ČIA. Důkazy: certifikát s identifikací vydavatele, doklad o (ne)akreditaci vydavatele k datu vydání.
+
+**2. Právní otázka.** Kdo je oprávněn vydat certifikát v systému certifikovaných dodavatelů a jaký je důsledek, byl-li certifikát vydán subjektem bez platné akreditace?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 238 — certifikát vydává **akreditovaný subjekt posuzování shody** podle zákona upravujícího technické požadavky na výrobky.
+- *Související ustanovení téhož zákona:* § 234 (prokazování certifikátem — domněnka platí jen u platného certifikátu), § 235 (vydavatel jako součást systému), § 237 odst. 2 (evidence vydavatelů), § 239 (obsah/platnost certifikátu).
+- *Související předpisy:* zákon č. 22/1997 Sb. o technických požadavcích na výrobky; nařízení (ES) č. 765/2008; akreditace ČIA; ČSN EN ISO/IEC 17065.
+- *Judikatura:* nosný závěr, že doklad vydaný neoprávněným (neakreditovaným) subjektem nemá účinky, které zákon spojuje s dokladem vydaným oprávněně.
+
+**4. Subsumpce.** Podle § 238 musí certifikát vydat **akreditovaný** subjekt posuzování shody. Byl-li vydán subjektem bez platné akreditace pro daný typ certifikace, nejde o certifikát vydaný oprávněně; domněnka kvalifikace dle § 234 odst. 1 se váže jen na **platný certifikát vydaný ve schváleném systému** akreditovaným vydavatelem. Certifikát tedy nemá zákonem předpokládané účinky a kvalifikaci jím prokázat nelze.
+
+**5. Řešení.** Zadavatel certifikát neuzná a vyzve dodavatele, aby kvalifikaci prokázal jiným způsobem (jiný platný certifikát, jednotlivé doklady). Namítaný „zvláštní důvod" zde spočívá v ověřitelné absenci akreditace vydavatele. Praktický krok: ověřit akreditaci vydavatele u ČIA (resp. v evidenci vydavatelů dle § 237 odst. 2) k datu vydání certifikátu; rozhodnutí transparentně odůvodnit.
+
+**6. Varianty.** (a) Kdyby vydavatel byl k datu vydání řádně akreditovaný, certifikát by byl platný a kvalifikace prokázána (s domněnkou dle § 234). (b) Kdyby jeden systém měl více akreditovaných vydavatelů, dodavatel by mohl získat certifikát od kteréhokoli z nich; absence akreditace jednoho vydavatele se nedotýká certifikátů vydaných ostatními.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „certifikát vypadá formálně bezvadně, musí se uznat".* Dodavatel se dovolává formy. Neutralizace: § 238 váže oprávnění vydat certifikát na akreditaci; bez ní certifikát nemá účinky bez ohledu na formální vzhled.
+- *Protiargument „ověřovat akreditaci vydavatele není povinnost zadavatele".* Slabé místo: vyvstane-li věrohodné upozornění na absenci akreditace (zvláštní důvod dle § 234 odst. 2), je zadavatel povinen údaj prověřit; pasivita by mohla vést k uznání neúčinného certifikátu.
+- *Slabé místo argumentace:* je třeba doložit stav akreditace vydavatele **k datu vydání** certifikátu (nikoli k pozdějšímu okamžiku); akreditace mohla být později získána či pozbyta. Nutný je doklad ČIA k rozhodnému datu.
+
+#### H. Praktický závěr
+
+Certifikát v systému certifikovaných dodavatelů smí vydat pouze akreditovaný subjekt posuzování shody (§ 238). Certifikát vydaný neakreditovaným subjektem nemá zákonné účinky a kvalifikaci jím prokázat nelze. Při pochybnostech ověřte akreditaci vydavatele u ČIA k datu vydání certifikátu.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit, že vydavatel certifikátu je akreditovaný subjekt posuzování shody (§ 238).
+- [ ] Při pochybnostech prověřit akreditaci vydavatele u ČIA k datu vydání certifikátu.
+- [ ] Ověřit, že certifikát pochází ze schváleného systému (evidence dle § 237 odst. 2).
+- [ ] Neuznat certifikát vydaný neakreditovaným subjektem; vyžádat jiný doklad kvalifikace.
+- [ ] Rozhodnutí o (ne)uznání certifikátu transparentně odůvodnit.
+
+**Typicky rozhodné důkazy / podklady:** certifikát s identifikací vydavatele a daty, doklad ČIA o akreditaci vydavatele k datu vydání, evidence vydavatelů správce systému (§ 237 odst. 2), obsah případných námitek.
 
 ---
 
@@ -1567,6 +2678,43 @@ Roční platnost odpovídá ročnímu obnovovacímu cyklu základní způsobilos
 
 Certifikát v **listinné nebo elektronické podobě** v **českém jazyce**. Pro zahraniční dodavatele platí, že mohou prokázat kvalifikaci obdobou certifikátu z jiného členského státu (§ 234 odst. 3).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel předloží v zadávacím řízení certifikát, na němž je uvedeno **datum vydání 15. dubna 2024 a platnost „2 roky"** (tedy do 15. dubna 2026). Zadavatel zjišťuje, zda je takový certifikát platný, neboť zákon stanoví maximální platnost. Současně řeší, zda certifikát obsahuje všechny povinné náležitosti (zejména rozsah prokázané kvalifikace a údaj o jiných osobách). Účastníci: zadavatel, dodavatel, vydavatel certifikátu. Důkazy: certifikát s vyznačeným datem vydání a platností, jeho obsahové náležitosti.
+
+**2. Právní otázka.** Jaké povinné náležitosti musí certifikát obsahovat a je platný certifikát, jehož doba platnosti přesahuje zákonný limit?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 239 — odst. 1 (jedenáct povinných náležitostí, zejm. písm. i rozsah prokázání kvalifikace, písm. h údaj o jiných osobách dle § 83 odst. 1 písm. d, písm. j datum vydání, písm. k platnost), odst. 2 (český jazyk, listinná/elektronická podoba), odst. 3 (nejdelší přípustná platnost 1 rok od vydání).
+- *Související ustanovení téhož zákona:* § 234 (prokazování certifikátem), § 238 (vydavatel), § 83 (kvalifikace jinými osobami), § 240 (změny a odejmutí).
+- *Související předpisy:* zákon č. 22/1997 Sb.; obecné principy posuzování platnosti dokladů.
+- *Judikatura:* nosný závěr, že doklad s vadou v zákonem stanovené době platnosti nelze považovat za platný nad rámec zákonného limitu.
+
+**4. Subsumpce.** Podle odst. 3 je **nejdelší přípustná platnost certifikátu 1 rok** od vydání; tato hranice je pevná a nelze ji prodloužit. Certifikát s deklarovanou platností 2 roky je platný **nejvýše do 15. dubna 2025**; po tomto dni je neúčinný bez ohledu na text certifikátu. Po uplynutí 1 roku musí dodavatel získat nový certifikát. Současně musí certifikát obsahovat všech jedenáct náležitostí odst. 1 (zejm. rozsah kvalifikace a údaj o jiných osobách).
+
+**5. Řešení.** Zadavatel uzná certifikát jen do uplynutí zákonné roční platnosti (do 15. 4. 2025); je-li prokazování způsobilosti po tomto dni, certifikát neobstojí a dodavatel musí kvalifikaci prokázat jinak (nový certifikát/doklady). Praktický krok: ověřit datum vydání (písm. j) a počítat platnost max. 1 rok (odst. 3), bez ohledu na delší údaj na certifikátu; zkontrolovat úplnost náležitostí odst. 1.
+
+**6. Varianty.** (a) Kdyby certifikát byl vydán 15. 4. 2024 s platností „do 15. 4. 2025", odpovídal by zákonu a byl by platný po celou tuto dobu. (b) Kdyby na certifikátu chyběl rozsah prokázání kvalifikace (písm. i), nebylo by zřejmé, v jakém rozsahu kvalifikaci prokazuje, a zadavatel by musel vyžádat doplnění/jiný doklad.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „na certifikátu je uvedena dvouletá platnost, musí platit".* Dodavatel se dovolává textu certifikátu. Neutralizace: odst. 3 stanoví kogentní limit 1 rok; delší údaj na certifikátu nemůže zákonný limit prodloužit — po roce je certifikát neúčinný.
+- *Protiargument „drobné chybějící náležitosti nevadí".* Slabé místo: náležitosti odst. 1 jsou povinné; chybí-li údaje vymezující rozsah kvalifikace (písm. i) nebo platnost (písm. k), je zpochybnitelná samotná použitelnost certifikátu.
+- *Slabé místo argumentace:* počátek roční platnosti se odvíjí od **data vydání** (písm. j); není-li datum vydání jednoznačné, je obtížné určit konec platnosti. Nutno trvat na čitelném datu vydání.
+
+#### H. Praktický závěr
+
+Certifikát musí obsahovat všech jedenáct náležitostí § 239 odst. 1 (zejm. rozsah prokázané kvalifikace a platnost), vydává se v českém jazyce a jeho platnost nesmí přesáhnout 1 rok od vydání (odst. 3) — delší údaj na certifikátu je neúčinný nad rámec limitu. Po roce je nutný nový certifikát.
+
+**Checklist (advokát / zadavatel / dodavatel):**
+- [ ] Ověřit datum vydání certifikátu (písm. j) a počítat platnost max. 1 rok (odst. 3).
+- [ ] Neuznat certifikát po uplynutí roční platnosti, byť na něm je uvedena delší doba.
+- [ ] Zkontrolovat úplnost povinných náležitostí odst. 1 (zejm. rozsah kvalifikace písm. i, jiné osoby písm. h).
+- [ ] Ověřit jazyk (český) a podobu certifikátu (odst. 2).
+- [ ] Po uplynutí platnosti vyžádat nový certifikát nebo jiné doklady kvalifikace.
+
+**Typicky rozhodné důkazy / podklady:** certifikát s datem vydání a údajem o platnosti, kontrola náležitostí dle § 239 odst. 1, zadávací podmínky (rozhodný den prokazování způsobilosti).
+
 ---
 
 ### § 240 — Změny v kvalifikaci dodavatele a odejmutí certifikátu
@@ -1610,6 +2758,43 @@ Vydavatel **odejme certifikát i bez oznámení dodavatele**, pokud:
 - zjistí, že **podklady pro vydání certifikátu neodpovídaly skutečnosti** (například falešný doklad, neúplné prohlášení).
 
 Toto pravidlo zajišťuje **kontrolní funkci vydavatele** — jako akreditovaný subjekt nese odpovědnost za pravdivost vydaných certifikátů a nesmí pasivně setrvávat při zjištění vad.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Dodavatel je držitelem platného certifikátu, jímž prokázal mimo jiné **technickou kvalifikaci** opřenou o kapacitu jiné osoby (subdodavatele) podle § 83. V průběhu platnosti certifikátu **smlouva se subdodavatelem zanikla** a dodavatel zároveň ztratil autorizaci klíčového technika. Dodavatel tyto změny vydavateli neoznámil a certifikát nadále používal v novém zadávacím řízení. Po upozornění konkurenta vydavatel věc prošetří. Účastníci: dodavatel, vydavatel certifikátu, subdodavatel, zadavatel. Důkazy: certifikát a jeho rozsah, doklad o zániku smlouvy se subdodavatelem a ztrátě autorizace, datum, kdy se změny staly.
+
+**2. Právní otázka.** Jaké povinnosti má dodavatel při změně okolností ovlivňujících rozsah certifikované kvalifikace a jak má vydavatel reagovat (odejmutí vs. vydání nového certifikátu)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 240 — odst. 1 (bezodkladná oznamovací povinnost dodavatele při změnách ovlivňujících kvalifikaci), odst. 2 (posouzení vydavatelem; odejmutí nebo vydání nového certifikátu), odst. 3 (odejmutí ex officio při nesplnění podmínek nebo nepravdivých podkladech).
+- *Související ustanovení téhož zákona:* § 83 (kvalifikace jinými osobami), § 234 (prokazování certifikátem), § 48 (vyloučení pro nepravdivé prokázání kvalifikace), § 223 odst. 2 písm. b) (odstoupení zadavatele).
+- *Související předpisy:* § 1958 odst. 2 občanského zákoníku (bez zbytečného odkladu); zákon č. 22/1997 Sb. (odpovědnost akreditovaného subjektu).
+- *Judikatura:* nosný závěr, že prokázání kvalifikace musí odpovídat skutečnosti po celou dobu relevance; opomenutí oznámit ztrátu kvalifikace zakládá odpovědnost dodavatele.
+
+**4. Subsumpce.** Zánik smlouvy se subdodavatelem a ztráta autorizace jsou změny, které **mohou mít za následek**, že dodavatel již není kvalifikovaný v rozsahu certifikátu — vznikla tedy bezodkladná **oznamovací povinnost** (odst. 1), kterou dodavatel porušil. Vydavatel po zjištění změny **posoudí** její vliv (odst. 2) a buď certifikát **odejme** (zakládá-li nezpůsobilost), nebo vydá **nový** v užším rozsahu; při zjištění, že podklady neodpovídají skutečnosti, odejme certifikát i bez oznámení (odst. 3).
+
+**5. Řešení.** Vydavatel certifikát v dotčeném rozsahu odejme (nebo vydá nový užší certifikát, lze-li kvalifikaci jinak udržet). Dodavatel nese důsledky porušení oznamovací povinnosti: hrozí mu vyloučení dle § 48 (nepravdivé prokázání kvalifikace) a zadavatel může odstoupit od smlouvy dle § 223 odst. 2 písm. b). Praktický krok: dodavatel by měl změny bezodkladně oznámit a kvalifikaci v řízení prokázat aktuálně (jiná osoba, nový certifikát/doklady).
+
+**6. Varianty.** (a) Kdyby dodavatel nahradil subdodavatele jinou kvalifikovanou osobou a oznámil to, vydavatel by mohl vydat nový certifikát zachovávající rozsah kvalifikace. (b) Kdyby změna ovlivnila jen část kvalifikace (ztráta jedné reference), vydavatel by mohl vydat nový certifikát s užším rozsahem namísto úplného odejmutí (odst. 2).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „certifikát platí rok, do té doby se nic nemění".* Dodavatel se dovolává doby platnosti. Neutralizace: § 240 odst. 1 ukládá bezodkladně oznámit změny i během platnosti; platnost certifikátu nezbavuje dodavatele povinnosti reagovat na ztrátu kvalifikace.
+- *Protiargument „neoznámení nemá následky, dokud to nikdo nezjistí".* Slabé místo: vydavatel odejme certifikát i ex officio (odst. 3); navíc hrozí vyloučení dle § 48 a odstoupení zadavatele dle § 223 odst. 2 písm. b).
+- *Slabé místo argumentace:* posouzení, zda změna „může mít za následek" ztrátu kvalifikace, je odhadové; dodavatel může význam změny podcenit. Doporučuje se oznámit každou podstatnou změnu a ponechat posouzení vydavateli.
+
+#### H. Praktický závěr
+
+Dodavatel musí bezodkladně oznámit vydavateli každou změnu, která může ovlivnit rozsah certifikované kvalifikace (odst. 1); vydavatel ji posoudí a certifikát odejme nebo vydá nový (odst. 2), případně odejme ex officio při nesplnění podmínek či nepravdivých podkladech (odst. 3). Opomenutí oznámení vystavuje dodavatele vyloučení (§ 48) a riziku odstoupení zadavatele (§ 223).
+
+**Checklist (advokát / dodavatel / vydavatel / zadavatel):**
+- [ ] Sledovat změny ovlivňující certifikovanou kvalifikaci (subdodavatelé, autorizace, ekonomické ukazatele, statutární orgány).
+- [ ] Bezodkladně oznámit takové změny vydavateli certifikátu (odst. 1).
+- [ ] Vydavatel: posoudit vliv změny a certifikát odejmout nebo vydat nový (odst. 2).
+- [ ] Vydavatel: odejmout certifikát ex officio při nesplnění podmínek/nepravdivých podkladech (odst. 3).
+- [ ] Při ztrátě kvalifikace prokázat ji v řízení aktuálně; zohlednit rizika dle § 48 a § 223 odst. 2 písm. b).
+
+**Typicky rozhodné důkazy / podklady:** certifikát a jeho rozsah, doklady o změně (zánik smlouvy se subdodavatelem, ztráta autorizace, finanční ukazatele), datum vzniku změny a oznámení vydavateli, rozhodnutí vydavatele o odejmutí/novém certifikátu.
 
 ---
 

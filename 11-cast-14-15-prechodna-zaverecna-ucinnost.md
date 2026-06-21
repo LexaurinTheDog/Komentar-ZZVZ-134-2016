@@ -113,6 +113,44 @@ Předběžná oznámení (§ 86 starého ZVZ a § 34 ZZVZ) a pravidelná předb�
 
 Analogická fikce pro dobrovolné oznámení o záměru uzavřít smlouvu — z § 146 odst. 2 starého ZVZ se přepíná do § 212 odst. 2 ZZVZ. Význam: takové oznámení slouží ke zkrácení lhůty pro podání návrhu na zákaz plnění smlouvy (§ 254 ZZVZ); fikce zajišťuje, že dobrovolné oznámení uveřejněné podle starého ZVZ má i v režimu ZZVZ stejné účinky (omezuje napadnutelnost smlouvy).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Statutární město zahájilo dne 28. září 2016 otevřené řízení na stavební práce (rekonstrukce zimního stadionu) odesláním oznámení o zahájení zadávacího řízení k uveřejnění ve Věstníku veřejných zakázek podle § 26 a § 146 starého ZVZ. Řízení se protáhlo (námitky, dvě výzvy k objasnění nabídek) a smlouva o dílo byla uzavřena až v dubnu 2017. V říjnu 2018 zadavatel přistoupil k uzavření dodatku o vícepracích ve výši 18 % původní ceny díla. Účastníky jsou zadavatel (město), vybraný dodavatel (stavební firma) a neúspěšný uchazeč, který v roce 2019 podal podnět k ÚOHS, že celé řízení i dodatek měly podléhat ZZVZ. Důkazy: datum a doklad o odeslání oznámení k uveřejnění, profil zadavatele, smlouva o dílo a dodatek.
+
+**2. Právní otázka.** Podle kterého zákona (starý ZVZ č. 137/2006 Sb., nebo ZZVZ č. 134/2016 Sb.) se posuzuje (a) průběh a dokončení zadávacího řízení zahájeného 28. 9. 2016 a (b) dodatek o vícepracích uzavřený v říjnu 2018?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 273 odst. 1 ZZVZ — zadávací řízení zahájené přede dnem nabytí účinnosti se dokončí podle starého ZVZ; § 273 odst. 6 — změny závazků ze starých smluv se posuzují podle ZZVZ.
+- *Související ustanovení téhož zákona:* § 222 ZZVZ (podstatná/nepodstatná změna závazku), § 279 odst. 1 ZZVZ (účinnost k 1. 10. 2016), § 274 odst. 1 ZZVZ (dohled ÚOHS).
+- *Související předpisy:* § 26 a § 82 zákona č. 137/2006 Sb. (zahájení řízení a uzavření smlouvy); § 23 odst. 5 a § 82 odst. 7 starého ZVZ k vícepracím.
+- *Judikatura:* ustálená rozhodovací praxe ÚOHS a NSS k intertemporalitě zadávacích řízení — rozhodný je okamžik zahájení řízení, nikoli okamžik uzavření smlouvy či zahájení dohledu; pravidlo dokončení podle staré úpravy je bezpodmínečné a nelze je obejít volbou účastníků (popis nosného závěru bez uvedení smyšlené spisové značky).
+
+**4. Subsumpce.** Znak „zahájení přede dnem nabytí účinnosti" je splněn — řízení bylo zahájeno 28. 9. 2016, tedy před 1. 10. 2016 (§ 279 odst. 1). Celé řízení včetně dokončení (uzavření smlouvy v dubnu 2017) proto spadá pod starý ZVZ (odst. 1). Naproti tomu dodatek z října 2018 je „změnou závazku ze smlouvy uzavřené podle starého ZVZ" — splňuje hypotézu odst. 6 věty první, a posuzuje se proto podle § 222 ZZVZ, nikoli podle starého ZVZ.
+
+**5. Řešení.** Samotné řízení i smlouva jsou bez výjimky režimu starého ZVZ; podnět neúspěšného uchazeče, že řízení mělo probíhat podle ZZVZ, je nedůvodný. Dodatek však ÚOHS i zadavatel posoudí podle § 222 ZZVZ — město muselo prověřit, zda 18 % nárůst (spolu s případnými dřívějšími změnami) nepřekračuje limity § 222 odst. 5 a 7 ZZVZ a zda nejde o podstatnou změnu. Procesně: ověřit doklad o odeslání oznámení k uveřejnění (rozhodný den), zkontrolovat kumulaci změn dle odst. 6 věty druhé. Riziko: záměna „dokončení řízení" (starý ZVZ) se „změnou závazku" (ZZVZ) — to jsou dva odlišné režimy v rámci jediného kontraktu.
+
+**6. Varianty.** (a) Kdyby město odeslalo oznámení k uveřejnění až 3. října 2016, řídilo by se celé řízení ZZVZ (§ 279 odst. 1). (b) Kdyby šlo o zakázku zadávanou na základě rámcové smlouvy uzavřené podle starého ZVZ, dokončila by se podle starého ZVZ i tehdy, byla-li zahájena až po 1. 10. 2016 (§ 273 odst. 4) — avšak její pozdější dodatek by se opět posuzoval podle § 222 ZZVZ (odst. 6).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Smlouva byla uzavřena až v dubnu 2017, tedy za účinnosti ZZVZ, proto celé řízení podléhá ZZVZ." Neutralizace: § 273 odst. 1 váže režim na okamžik *zahájení* řízení, ne na okamžik uzavření smlouvy; jinak by se v polovině řízení měnila pravidla, což zákonodárce vylučuje (tempus regit actum).
+- *Protiargument 2:* „Změny starých smluv se mají posuzovat podle staré úpravy, protože podle ní vznikl celý smluvní vztah." Neutralizace: odst. 6 věta první výslovně stanoví opak — od 1. 10. 2016 se změny posuzují podle ZZVZ; jde o vědomé prospektivní pravidlo cílící na ochranu hospodářské soutěže.
+- *Slabé místo:* hraniční je určení přesného dne „zahájení" u jednacího řízení bez uveřejnění (odeslání výzvy k jednání) a prokazatelnost odeslání oznámení k uveřejnění; bez bezpečného důkazu data odeslání je subsumpce zranitelná.
+
+#### H. Praktický závěr
+
+V praxi platí dvojkolejnost: *procesní průběh* starého řízení dobíhá podle starého ZVZ (odst. 1, 2, 5 věta druhá), zatímco *změny dosavadních smluv* a vybrané institucionální prvky (DNS, předběžná a dobrovolná oznámení) se přepínají do ZZVZ (odst. 4–8). Vždy nejprve urči přesné datum zahájení každé jednotlivé aktivity.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Zjištěn a doložen přesný den zahájení řízení (odeslání oznámení k uveřejnění / výzvy k jednání)?
+- [ ] Posouzeno samostatně: režim *řízení* (odst. 1/2) vs. režim *změny závazku* (odst. 6 → § 222 ZZVZ)?
+- [ ] U zakázek z rámcové smlouvy ověřeno pravidlo „přežití" podle odst. 4 (i pro zakázky zahájené po 1. 10. 2016)?
+- [ ] U DNS rozlišeno: systém jako takový (přepnut do ZZVZ — odst. 5 věta první) vs. konkrétní zahájené zakázky (starý ZVZ — odst. 5 věta druhá)?
+- [ ] U kumulace změn dle § 222 odst. 5/7 započteny i změny provedené před 1. 10. 2016 (odst. 6 věta druhá)?
+- [ ] Ověřeno, že předběžné/dobrovolné oznámení podle starého ZVZ je uznáno jako oznámení podle ZZVZ (odst. 7, 8)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o odeslání oznámení o zahájení zadávacího řízení k uveřejnění (datum), profil zadavatele, rámcová smlouva a dodatky, evidence dřívějších změn závazku, zápisy o zahájení zakázek v DNS.
+
 ---
 
 ### § 274 — Přechodná ustanovení k dohledu nad dodržováním zákona
@@ -152,6 +190,43 @@ Specifické pravidlo o důsledcích **dříve uloženého zákazu plnění**:
 
 Smysl: zákaz plnění uložený v rámci starého režimu se vyčerpává v rámci tohoto režimu (zaniká, byly-li splněny podmínky, nebo přetrvává v rámci pokračujících starých zakázek). Nelze ho však mechanicky přenášet do nového ZZVZ. Pokud by mělo dojít k uložení zákazu plnění **na novou veřejnou zakázku podle ZZVZ**, musela by se aplikovat příslušná ustanovení ZZVZ (§ 254 a § 264 a násl. ZZVZ).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec v srpnu 2016 zadala veřejnou zakázku malého rozsahu na nadlimitní stavební práce mimo zadávací řízení (tzv. „rozdělení zakázky" tak, aby se vyhnula otevřenému řízení), tedy postupem podle starého ZVZ. Pochybení vyšlo najevo až v roce 2019 z auditu poskytovatele dotace. ÚOHS proto zahájil v roce 2019 — tedy již za účinnosti ZZVZ — řízení o přestupku (dříve správním deliktu). Účastníci: obec (obviněný zadavatel) a ÚOHS. Důkazy: zadávací dokumentace z roku 2016, smlouvy, doklady o předpokládané hodnotě, auditní zpráva.
+
+**2. Právní otázka.** Podle kterého zákona ÚOHS posoudí a sankcionuje jednání zadavatele uskutečněné v roce 2016 podle starého ZVZ, jestliže samotné řízení o přestupku zahájil až v roce 2019 za účinnosti ZZVZ?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 274 odst. 1 ZZVZ — v řízeních zahájených ÚOHS po nabytí účinnosti, jež se týkají starých aktivit zadavatele, se postupuje podle starého ZVZ (resp. koncesního zákona).
+- *Související ustanovení téhož zákona:* § 273 odst. 1 (dokončení řízení zahájených před účinností), § 274 odst. 2 (zákaz plnění), § 268–270 ZZVZ (přestupky podle nové úpravy — zde se neaplikují).
+- *Související předpisy:* § 120 a § 120a zákona č. 137/2006 Sb. (správní delikty a zákaz plnění); čl. 40 odst. 6 Listiny a § 2 odst. 1 přestupkového zákona (č. 250/2016 Sb.) — zásada použití pozdější příznivější úpravy.
+- *Judikatura:* ustálená praxe NSS k zákazu retroaktivity v neprospěch a k zásadě, že trestnost a sankce se posuzují podle úpravy účinné v době spáchání, není-li pozdější úprava pro pachatele příznivější (nosný závěr bez smyšlené spisové značky).
+
+**4. Subsumpce.** Znak „řízení zahájené Úřadem po dni nabytí účinnosti" je splněn (rok 2019). Znak „týká se zadávání veřejných zakázek podle starého ZVZ" [písm. a)] je splněn — posuzované jednání proběhlo v roce 2016 podle starého ZVZ. Hypotéza § 274 odst. 1 písm. a) je tedy naplněna; ÚOHS aplikuje hmotné právo starého ZVZ. Korektivem zůstává zásada příznivější pozdější úpravy (§ 2 přestupkového zákona), kterou nutno posoudit zvlášť.
+
+**5. Řešení.** ÚOHS vede řízení procesně podle správního řádu a přestupkového zákona, avšak *hmotněprávně* (znaky deliktu, jeho existence) posuzuje podle starého ZVZ účinného v době jednání (§ 274 odst. 1). Sankci stanoví podle starého ZVZ, ledaže by pozdější úprava (ZZVZ + přestupkový zákon) byla pro zadavatele příznivější — pak se použije ona. Procesní kroky: vymezit přesně skutek a dobu jeho spáchání, porovnat sazby a skutkové podstaty starého ZVZ a ZZVZ, zvolit příznivější. Riziko: mechanická aplikace ZZVZ na staré jednání jen proto, že řízení bylo zahájeno za jeho účinnosti — to § 274 odst. 1 vylučuje.
+
+**6. Varianty.** (a) Kdyby jednání zadavatele proběhlo až v listopadu 2016 (tj. již podle ZZVZ), aplikoval by ÚOHS přímo ZZVZ a § 274 by se neuplatnil. (b) Kdyby byl zadavateli za staré jednání pravomocně uložen zákaz plnění podle § 120a starého ZVZ, nevztahoval by se tento zákaz na jeho *nové* zakázky podle ZZVZ (§ 274 odst. 2).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Řízení bylo zahájeno za účinnosti ZZVZ, proto se použije ZZVZ i hmotněprávně." Neutralizace: § 274 odst. 1 výslovně přikazuje aplikovat starý ZVZ podle data *jednání* zadavatele; opačný výklad by byl nepřípustnou retroaktivitou v neprospěch.
+- *Protiargument 2:* „Zásada příznivější pozdější úpravy nutí vždy použít ZZVZ." Neutralizace: příznivost se posuzuje konkrétně (skutková podstata + sazba) — ZZVZ nemusí být příznivější; § 274 odst. 1 stanoví základní pravidlo a zásada lex mitior je jen korektivem, který je třeba prokázat.
+- *Slabé místo:* hranice mezi „procesním" (vždy nové právo) a „hmotněprávním" (právo doby jednání) posouzením bývá v praxi sporná, zejména u trvajících či pokračujících deliktů, kde určení doby spáchání není triviální.
+
+#### H. Praktický závěr
+
+§ 274 zajišťuje, že dohled ÚOHS nad starými zakázkami probíhá v hmotněprávním režimu starého ZVZ i tehdy, je-li řízení zahájeno po 1. 10. 2016; rozhodný je vždy okamžik jednání zadavatele, nikoli okamžik zahájení řízení. Odst. 2 brání přelévání zákazu plnění ze starých zakázek na nové.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určen přesně skutek a doba spáchání (jednání zadavatele) — před nebo po 1. 10. 2016?
+- [ ] Zařazeno pod správné písmeno odst. 1 [a) zakázky/rámcové smlouvy, b) zakázky z rámcové smlouvy, c) koncese, d) soutěž o návrh]?
+- [ ] Provedeno samostatné posouzení příznivější pozdější úpravy (§ 2 přestupkového zákona) — porovnány skutkové podstaty a sazby starého ZVZ a ZZVZ?
+- [ ] U dříve uloženého zákazu plnění ověřeno, že se nevztahuje na nové zakázky podle ZZVZ (odst. 2)?
+- [ ] Odlišeno procesní právo (vždy aktuální) od hmotného práva (právo doby jednání)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace a smlouvy z rozhodné doby, doklady o předpokládané hodnotě, auditní/kontrolní zprávy, datum oznámení o zahájení správního řízení ÚOHS, srovnávací tabulka sankčních sazeb obou zákonů.
+
 ---
 
 ### § 275 — Přechodná ustanovení pro informační systém a uveřejňování
@@ -178,6 +253,42 @@ Praktický dopad: zadavatelé, dodavatelé i veřejnost mohou nadále vyhledáva
 Klíčový rozlišovací prvek: zatímco **vlastní zadávací řízení** zahájené před 1. říjnem 2016 se dokončí podle starého ZVZ (§ 273 odst. 1), **samotné uveřejnění údajů** se po 1. říjnu 2016 provádí podle nového ZZVZ (§ 212 ZZVZ a navazující prováděcí vyhláška o formulářích).
 
 Důvod: uveřejňování má technickou povahu (struktura formulářů, lhůty pro uveřejnění, určení místa uveřejnění). Po nabytí účinnosti ZZVZ se sjednotila technická infrastruktura uveřejňování pod ZZVZ a § 275 odst. 2 zajišťuje, že i pro „doběhové" činnosti starých řízení (např. uveřejnění oznámení o výsledku zadávacího řízení proběhlého podle starého ZVZ) se použijí nové formuláře a postupy. Tento postup je výjimkou z obecného principu dokončení podle starého ZVZ; je výslovně stanovena.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj zahájil v srpnu 2016 podle starého ZVZ otevřené řízení na dodávku zdravotnické techniky. Řízení proběhlo, smlouva byla uzavřena v listopadu 2016. Zadavatel měl podle § 147 starého ZVZ povinnost uveřejnit ve Věstníku veřejných zakázek oznámení o výsledku zadávacího řízení. Tuto „doběhovou" uveřejňovací povinnost plní až po 1. říjnu 2016. Pracovník zadavatele neví, zda má použít starý formulář podle vyhlášky č. 133/2012 Sb., nebo nový formulář podle ZZVZ. Účastníci: zadavatel (kraj) a provozovatel informačního systému (MMR). Důkazy: protokoly o řízení, doklad o uveřejnění.
+
+**2. Právní otázka.** Provede se uveřejnění údajů o výsledku zadávacího řízení, které bylo zahájeno a vedeno podle starého ZVZ, po 1. říjnu 2016 podle starého ZVZ, nebo podle ZZVZ?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 275 odst. 2 ZZVZ — uveřejnění údajů a informací podle § 146 až 147a starého ZVZ týkajících se starých řízení se provede podle ZZVZ; odst. 1 — kontinuita informačního systému.
+- *Související ustanovení téhož zákona:* § 212 ZZVZ (uveřejňování ve Věstníku), § 213 a násl. ZZVZ (informační systém — Část desátá), § 273 odst. 1 (dokončení řízení podle starého ZVZ).
+- *Související předpisy:* § 146 až 147a a § 157 zákona č. 137/2006 Sb.; vyhláška č. 133/2012 Sb. (zrušená — položka 30 § 278) vs. vyhláška č. 168/2016 Sb. o uveřejňování formulářů.
+- *Judikatura:* k povaze uveřejňovací povinnosti jako technicko-pořádkové (oddělitelné od hmotného režimu řízení) — výkladová praxe ÚOHS a MMR; samostatné nosné rozhodnutí se zpravidla necituje, jde o aplikaci výslovného přechodného pravidla.
+
+**4. Subsumpce.** Znak „uveřejnění údajů podle § 146 až 147a starého ZVZ" je splněn (oznámení o výsledku dle § 147 starého ZVZ). Znak „týká se zadávacího řízení zahájeného podle starého ZVZ" je splněn (zahájeno 8/2016). Hypotéza § 275 odst. 2 je tedy naplněna — přestože *řízení* se dokončuje podle starého ZVZ (§ 273 odst. 1), *uveřejnění* se provede podle ZZVZ.
+
+**5. Řešení.** Zadavatel použije nové formuláře a postup podle § 212 ZZVZ a vyhlášky č. 168/2016 Sb. — tedy uveřejní ve Věstníku veřejných zakázek strukturou předepsanou ZZVZ. Starý formulář dle vyhlášky č. 133/2012 Sb. již nelze použít (byla zrušena). Informace zůstávají dohledatelné v jednom informačním systému (odst. 1 — fikce kontinuity systému i obsahu). Procesní krok: ověřit aktuální technické rozhraní VVZ a správné mapování polí starého řízení do nového formuláře. Riziko: chybná domněnka, že „celé staré řízení = staré formuláře" — odst. 2 je výjimkou z principu dokončení podle staré úpravy.
+
+**6. Varianty.** (a) Kdyby šlo o samotné *vedení* řízení (např. posouzení námitek), aplikoval by se starý ZVZ (§ 273 odst. 1), nikoli ZZVZ. (b) Kdyby zadavatel chtěl po 1. 10. 2016 dohledat historické oznámení uveřejněné v roce 2015, najde je v témže informačním systému, neboť odst. 1 zaručuje, že stará data jsou obsahem nového systému.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Řízení se dokončuje podle starého ZVZ (§ 273 odst. 1), proto i uveřejnění musí být podle starého ZVZ." Neutralizace: § 275 odst. 2 je *lex specialis* a výslovná výjimka — uveřejnění má technickou povahu a sjednocuje se pod ZZVZ; obecné pravidlo § 273 odst. 1 zde ustupuje.
+- *Protiargument 2:* „Stará data se ztratí přechodem na nový systém." Neutralizace: odst. 1 obsahuje dvojí fikci (systému i obsahu) — historické informace jsou ze zákona obsahem nového informačního systému, nový systém se nezakládá nově.
+- *Slabé místo:* praktická obtíž je v mapování polí starých formulářů do nové struktury; nesprávné vyplnění může vést k formálnímu pochybení při uveřejnění, byť hmotný režim řízení zůstává nedotčen.
+
+#### H. Praktický závěr
+
+§ 275 odděluje *hmotný režim řízení* (starý ZVZ pro stará řízení) od *technického aktu uveřejnění* (vždy podle ZZVZ od 1. 10. 2016) a současně zaručuje kontinuitu informačního systému i historických dat. Doběhové uveřejňování starých řízení se provádí novými formuláři.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Rozlišeno: vedení/dokončení řízení (starý ZVZ — § 273 odst. 1) vs. uveřejnění údajů (ZZVZ — § 275 odst. 2)?
+- [ ] Pro uveřejnění po 1. 10. 2016 použity nové formuláře (vyhláška č. 168/2016 Sb.), nikoli zrušené staré?
+- [ ] Ověřeno, že historická data starého řízení jsou dohledatelná v jednom (novém) informačním systému?
+- [ ] U starých oznámení (předběžných apod.) zohledněno i pravidlo § 273 odst. 7?
+
+**Typicky rozhodné důkazy / podklady:** protokoly a rozhodnutí ze starého zadávacího řízení, doklady o uveřejnění ve Věstníku veřejných zakázek (datum, forma), výpis z informačního systému, srovnání staré a nové formulářové vyhlášky.
 
 ---
 
@@ -239,6 +350,43 @@ použitím **výpisu ze starého seznamu** (podle § 128 starého ZVZ) v zadáva
 
 Smysl: poskytnout dodavatelům přechodnou možnost využít stávající (validní) výpisy v prvních zadávacích řízeních zahájených podle ZZVZ, než stihnou doložit chybějící kvalifikaci a obdržet nový výpis podle § 229 ZZVZ. Po uplynutí 3 měsíců (po 1. lednu 2017) musí dodavatelé používat výhradně nové výpisy podle ZZVZ.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Stavební společnost byla od roku 2014 zapsána v seznamu kvalifikovaných dodavatelů podle § 125 starého ZVZ a měla platný výpis vydaný v dubnu 2016. Po 1. říjnu 2016 chce v listopadu 2016 podat nabídku do otevřeného řízení zahájeného již podle ZZVZ a kvalifikaci prokázat výpisem. Společnost neprovedla doložení chybějící kvalifikace podle nové úpravy (širší okruh trestných činů dle Přílohy č. 3 ZZVZ). Účastníci: dodavatel, zadavatel a provozovatel seznamu (MMR). Důkazy: výpis ze seznamu z 4/2016, datum zahájení řízení podle ZZVZ, podaná nabídka.
+
+**2. Právní otázka.** Může dodavatel zapsaný ve starém seznamu prokázat kvalifikaci v zadávacím řízení podle ZZVZ zahájeném v listopadu 2016 starým výpisem, aniž doložil chybějící kvalifikaci, a do kdy mu zápis ve starém seznamu „přežívá"?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 276 ZZVZ — odst. 1 (kontinuita seznamu), odst. 2 (doložení chybějící kvalifikace před vydáním nového výpisu), odst. 3 (tříměsíční lhůta a fikce nezapsání), odst. 4 (přechodné použití starého výpisu po dobu 3 měsíců).
+- *Související ustanovení téhož zákona:* § 74 a násl. (základní/profesní způsobilost), § 229–231 ZZVZ (výpis, zápis, změna zápisu), Příloha č. 3 ZZVZ.
+- *Související předpisy:* § 125 a § 128 zákona č. 137/2006 Sb. (starý seznam a výpis z něj).
+- *Judikatura:* k povaze prekluzivních lhůt a zákonných fikcí v přechodných ustanoveních — výklad, že marným uplynutím lhůty nastává fikce *ex lege* bez nutnosti konstitutivního rozhodnutí (obecný nosný závěr).
+
+**4. Subsumpce.** Řízení bylo zahájeno v listopadu 2016, tj. méně než 3 měsíce po 1. 10. 2016 — lhůta podle odst. 4 (do 1. 1. 2017) ještě běží. Skutečnosti, na jejichž základě byl starý výpis vydán, se nezměnily. Hypotéza odst. 4 je tedy naplněna: dodavatel může v tomto řízení nahradit prokázání základní způsobilosti v plném rozsahu a profesní způsobilosti v rozsahu uvedeném ve výpisu *starým* výpisem. Současně dosud nenastala fikce nezapsání podle odst. 3 (ta nastává až prvním dnem 4. měsíce, tj. 1. 1. 2017).
+
+**5. Řešení.** V listopadové nabídce je starý výpis použitelný (odst. 4). Chce-li však dodavatel získat *nový* výpis podle § 229 ZZVZ, musí nejprve doložit chybějící kvalifikaci podle § 230 a počkat na změnu zápisu podle § 231 (odst. 2). Pokud chybějící kvalifikaci nedoloží do 1. 1. 2017, od tohoto dne *ze zákona* platí, že v seznamu zapsán není (odst. 3) a po 1. 1. 2017 už ani starý výpis použít nelze. Procesní kroky: do 31. 12. 2016 podat doplnění dle § 230, sledovat změnu zápisu. Riziko: spoléhání na starý výpis i po 1. 1. 2017 — nabídka by byla v dalších řízeních zatížena neprokázáním kvalifikace.
+
+**6. Varianty.** (a) Kdyby řízení bylo zahájeno až v únoru 2017, starý výpis by již nebyl použitelný (odst. 4 lhůta vypršela) a dodavatel by musel mít nový výpis dle § 229. (b) Kdyby se po vydání starého výpisu změnily rozhodné skutečnosti (např. nový záznam v rejstříku trestů), nebylo by možné starý výpis použít ani v rámci tříměsíční lhůty (podmínka „nezměnily se skutečnosti" v odst. 4 by nebyla splněna).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Zápis ve starém seznamu platí trvale, dokud dodavatele někdo nevyškrtne rozhodnutím." Neutralizace: odst. 3 zavádí fikci nezapsání *ex lege* marným uplynutím tříměsíční lhůty — žádné konstitutivní rozhodnutí o vyškrtnutí není třeba.
+- *Protiargument 2:* „Probíhající řízení o zápisu zahájené před 1. 10. 2016 se dokončí podle starého ZVZ (analogicky § 273 odst. 1)." Neutralizace: odst. 1 věta druhá výslovně stanoví dokončení *podle ZZVZ* — seznam je trvalý institut spravovaný jednotně podle nové úpravy.
+- *Slabé místo:* běh tříměsíční lhůty se počítá podle obecných pravidel; sporné může být přesné určení posledního dne a okamžiku „doložení" (podání vs. doručení dokladů), což má přímý dopad na nástup fikce dle odst. 3.
+
+#### H. Praktický závěr
+
+§ 276 přepíná starý seznam do režimu ZZVZ (odst. 1), ale váže zachování zápisu na aktivní doložení chybějící kvalifikace do 3 měsíců (odst. 2, 3) a dočasně (rovněž 3 měsíce) umožňuje použít starý výpis (odst. 4). Po 1. 1. 2017 je nutný výhradně nový výpis podle § 229.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřeno, zda dodavatel doložil chybějící kvalifikaci podle § 230 ZZVZ do 3 měsíců (do 1. 1. 2017)?
+- [ ] Zkontrolováno, zda nenastala fikce nezapsání podle odst. 3 (od 1. dne 4. měsíce)?
+- [ ] U nabídek podaných do 1. 1. 2017 prověřeno použití starého výpisu dle odst. 4 (a podmínka neměnnosti rozhodných skutečností)?
+- [ ] Probíhající řízení o zápisu/změně/vyškrtnutí dokončeno podle ZZVZ (odst. 1 věta druhá), ne podle starého ZVZ?
+- [ ] Pro získání nového výpisu zachována posloupnost § 230 → § 231 → § 229?
+
+**Typicky rozhodné důkazy / podklady:** výpis ze starého seznamu (datum vydání), doklady o doložení chybějící kvalifikace (datum podání), záznam o změně zápisu dle § 231, datum zahájení zadávacího řízení, rejstříkové výpisy prokazující neměnnost skutečností.
+
 ---
 
 ### § 277 — Přechodná ustanovení pro systémy certifikovaných dodavatelů
@@ -283,6 +431,43 @@ Smysl: poskytnout dodavatelům i správcům systémů tříměsíční přechodn
 Po uplynutí 3 měsíců (po 1. lednu 2017) lze používat výhradně certifikáty vydané v rámci systému schváleného podle ZZVZ.
 
 > **Souhrn k §§ 276 a 277:** Obě ustanovení vykazují **paralelní strukturu** se třemi prvky: (i) kontinuita institucionálního prvku, (ii) tříměsíční přechodná lhůta pro splnění nových požadavků, (iii) sankce za nedodržení (vyškrtnutí ze seznamu, resp. nemožnost vydat či používat certifikáty). Zákonodárce tím sledoval **rychlý, ale uspořádaný přechod** registračních a certifikačních infrastruktur do režimu ZZVZ.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Profesní komora provozovala od roku 2015 systém certifikovaných dodavatelů schválený MMR podle § 133 starého ZVZ; v rámci systému vydávala dodavatelům certifikáty osvědčující splnění kvalifikace. Po 1. říjnu 2016 zjistila, že rozsah kvalifikace certifikované systémem neodpovídá širším požadavkům ZZVZ (zejména základní způsobilost dle Přílohy č. 3). Správce systému přesto v prosinci 2016 vydal dva nové certifikáty. Dodavatel s certifikátem z června 2016 jím chce v únoru 2017 prokázat kvalifikaci v řízení podle ZZVZ. Účastníci: správce systému (komora), dodavatelé, zadavatel. Důkazy: schválení systému, certifikáty s daty vydání, žádost o změnu systému.
+
+**2. Právní otázka.** (a) Směl správce po 1. 10. 2016 vydávat certifikáty, neodpovídá-li systém ZZVZ a nepodal-li dosud žádost o změnu? (b) Do kdy lze certifikátem vydaným před 1. 10. 2016 prokazovat kvalifikaci?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 277 ZZVZ — odst. 1 (kontinuita schválených systémů), odst. 2 (povinnost správce podat žádost o změnu do 3 měsíců + zákaz vydávat certifikáty do rozhodnutí), odst. 3 (použitelnost starých certifikátů jen po dobu 3 měsíců).
+- *Související ustanovení téhož zákona:* § 233–235 ZZVZ (systémy certifikovaných dodavatelů), § 74 a násl. a Příloha č. 3 (rozsah kvalifikace), § 276 ZZVZ (paralelní úprava seznamu).
+- *Související předpisy:* § 133 zákona č. 137/2006 Sb. (starý systém certifikovaných dodavatelů).
+- *Judikatura:* k povaze zákonných zákazů a lhůt v přechodných ustanoveních a k tomu, že úkon učiněný v rozporu se zákonným zákazem (vydání certifikátu navzdory odst. 2) nemůže založit řádné prokázání kvalifikace (obecný nosný závěr).
+
+**4. Subsumpce.** Systém není v souladu se ZZVZ (širší rozsah kvalifikace) — hypotéza odst. 2 věty první je naplněna, vzniká povinnost podat žádost o změnu do 3 měsíců (do 1. 1. 2017) a *do rozhodnutí o ní se certifikáty nevydávají* (odst. 2 věta druhá). Vydání dvou certifikátů v prosinci 2016 je tedy v rozporu se zákonným zákazem. Pokud jde o certifikát z června 2016, znak „certifikát vydaný před nabytím účinnosti" je splněn — dle odst. 3 jím lze prokazovat kvalifikaci pouze po dobu 3 měsíců, tj. do 1. 1. 2017; v únoru 2017 je již nepoužitelný.
+
+**5. Řešení.** (a) Certifikáty vydané v prosinci 2016 jsou stiženy porušením zákazu podle odst. 2 — neměly být vydány a nezakládají řádné prokázání kvalifikace; zadavatel by k nim neměl přihlížet. Správce měl nejprve podat žádost o změnu a vyčkat rozhodnutí. (b) Certifikát z června 2016 je v únoru 2017 nepoužitelný (uplynula tříměsíční lhůta odst. 3); dodavatel musí kvalifikaci prokázat jinak (doklady, výpis ze seznamu, certifikát z již změněného systému). Procesní kroky: ověřit datum schválení změny systému a data vydání certifikátů. Riziko pro správce: vydáním certifikátů v rozporu s odst. 2 vystavuje dodavatele neúspěchu v zadávacích řízeních.
+
+**6. Varianty.** (a) Kdyby byl systém již při účinnosti ZZVZ plně v souladu s novou úpravou, zákaz vydávání podle odst. 2 by nenastoupil a certifikáty by bylo možné vydávat dál. (b) Kdyby dodavatel použil certifikát z června 2016 ještě v prosinci 2016 (uvnitř tříměsíční lhůty), bylo by prokázání kvalifikace platné.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Schválený systém platí dál, dokud ho MMR nezruší, takže certifikáty lze vydávat bez omezení." Neutralizace: odst. 2 věta druhá zavádí *ex lege* zákaz vydávání certifikátů po dobu od vzniku povinnosti podat žádost až do rozhodnutí o ní; není potřeba žádné rušící rozhodnutí.
+- *Protiargument 2:* „Na rozdíl od § 276 odst. 3 chybí v § 277 sankce, takže nedodržení lhůty je bez následku." Neutralizace: byť chybí automatická fikce zániku, systém nesouladný se ZZVZ, u nějž správce nepožádá o změnu, lze zrušit postupem dle § 235 ZZVZ; navíc trvá zákaz vydávat certifikáty dle odst. 2.
+- *Slabé místo:* posouzení „souladu se ZZVZ" je výkladově náročné (které odchylky rozsahu kvalifikace zakládají nesoulad); od něj se odvíjí, zda vůbec nastoupil zákaz vydávání certifikátů.
+
+#### H. Praktický závěr
+
+§ 277 přepíná schválené systémy do ZZVZ (odst. 1), ale při nesouladu se ZZVZ ukládá správci povinnost podat do 3 měsíců žádost o změnu a zakazuje do rozhodnutí vydávat certifikáty (odst. 2); staré certifikáty jsou použitelné jen 3 měsíce (odst. 3). Struktura je paralelní s § 276, avšak bez automatické fikce zániku.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Posouzeno, zda starý systém je/není v souladu se ZZVZ (rozsah certifikované kvalifikace)?
+- [ ] Při nesouladu: podal správce žádost o změnu systému do 3 měsíců (do 1. 1. 2017)?
+- [ ] Ověřeno, že do rozhodnutí o žádosti správce nevydával certifikáty (odst. 2 věta druhá)?
+- [ ] U starého certifikátu zkontrolováno, zda byl použit nejpozději do 1. 1. 2017 (odst. 3)?
+- [ ] U nesouladného systému bez žádosti zváženo zrušení postupem dle § 235 ZZVZ?
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o schválení systému dle § 133 starého ZVZ, certifikáty s daty vydání, žádost o změnu systému a datum jejího podání/rozhodnutí, porovnání rozsahu certifikované kvalifikace s požadavky ZZVZ a Přílohy č. 3.
 
 ---
 
@@ -410,6 +595,43 @@ Od těchto dat jsou zadavatelé v příslušné skupině povinni přijímat elek
 > 5. **18. duben 2020** — § 221 (elektronická faktura) pro ostatní zadavatele.
 >
 > Po dubnu 2020 je tedy ZZVZ plně účinný ve všech svých ustanoveních. Toto poznání má praktický dopad pro výklad starších zadávacích řízení — některá ustanovení ZZVZ se v letech 2016–2020 nemohla aplikovat na všechna řízení.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Příspěvková organizace zřízená obcí (tedy „ostatní zadavatel", nikoli zadavatel podle § 4 odst. 1 písm. a) ZZVZ) vedla v lednu 2018 nadlimitní otevřené řízení a komunikovala s dodavateli částečně listinně (výzvy k objasnění nabídek zasílala poštou). Jeden z dodavatelů namítl, že zadavatel porušil povinnost výhradně elektronické komunikace podle § 211 odst. 3 ZZVZ. Účastníci: zadavatel (příspěvková organizace), dodavatel, ÚOHS. Důkazy: zařazení zadavatele do kategorie podle § 4, datum úkonů komunikace, doklady o formě doručování.
+
+**2. Právní otázka.** Byla pro tohoto zadavatele v lednu 2018 povinná výhradně elektronická písemná komunikace podle § 211 odst. 3 ZZVZ, nebo se na něj ještě vztahovalo odložení účinnosti tohoto ustanovení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 279 odst. 2 ZZVZ — § 211 odst. 3 nabývá účinnosti pro stát, ČNB a centrální zadavatele 18. 4. 2017, pro ostatní zadavatele až 18. 10. 2018; odst. 3 (výjimky z odložení), odst. 1 (obecná účinnost 1. 10. 2016).
+- *Související ustanovení téhož zákona:* § 211 odst. 3 (elektronická komunikace), § 4 odst. 1 písm. a) (vymezení zadavatele — stát), § 86 odst. 1 (ESPD — odst. 4), § 221 (elektronická faktura — odst. 5), § 96 (uveřejnění dokumentace).
+- *Související předpisy:* čl. 22 směrnice 2014/24/EU, čl. 40 směrnice 2014/25/EU (elektronizace); rozhodnutí Komise (EU) 2017/1870 (norma EN 16931).
+- *Judikatura:* k povaze povinnosti elektronické komunikace a k dopadům odložené účinnosti — výkladová praxe ÚOHS, podle níž porušení neexistující (dosud neúčinné) povinnosti nemůže založit pochybení zadavatele (obecný nosný závěr).
+
+**4. Subsumpce.** Zadavatel je příspěvková organizace obce — *není* zadavatelem podle § 4 odst. 1 písm. a), ČNB ani centrálním zadavatelem. Spadá tedy do kategorie „ostatní zadavatelé", pro něž § 211 odst. 3 nabyl účinnosti až 18. 10. 2018 (odst. 2). V lednu 2018 tato povinnost vůči němu ještě nebyla účinná. Úkony komunikace navíc nespadají do žádné z výjimek odst. 3 (nešlo o DNS, elektronickou aukci, elektronické katalogy, zasílání formulářů do Věstníku/TED ani o uveřejnění dokumentace dle § 96).
+
+**5. Řešení.** Námitka dodavatele je nedůvodná: povinnost výhradně elektronické komunikace podle § 211 odst. 3 se na tohoto zadavatele před 18. 10. 2018 nevztahovala, listinné výzvy k objasnění nabídek v lednu 2018 proto nejsou porušením zákona. Procesní kroky: doložit kategorii zadavatele podle § 4 a datum jednotlivých úkonů; ověřit, že úkon nespadá pod výjimky odst. 3 (tam by elektronizace platila již od 1. 10. 2016). Riziko: zaměnit centrálního zadavatele s běžným veřejným zadavatelem, čímž by se nesprávně určil rozhodný den účinnosti.
+
+**6. Varianty.** (a) Kdyby týž úkon proběhl po 18. 10. 2018, byla by listinná komunikace porušením § 211 odst. 3 (s výjimkami v tomtéž ustanovení). (b) Kdyby šlo o organizační složku státu [§ 4 odst. 1 písm. a)] nebo centrálního zadavatele, platila by povinnost již od 18. 4. 2017, a lednová listinná komunikace 2018 by byla pochybením. (c) Kdyby se komunikace týkala elektronické aukce, platila by elektronizace již od 1. 10. 2016 bez ohledu na kategorii zadavatele (odst. 3 písm. b).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „ZZVZ je účinný od 1. 10. 2016, tedy i elektronická komunikace platí od tohoto data pro všechny." Neutralizace: § 279 odst. 2 zavádí *odloženou* účinnost § 211 odst. 3 (18. 4. 2017 / 18. 10. 2018); obecná účinnost odst. 1 se na toto ustanovení nevztahuje.
+- *Protiargument 2:* „Pozdější účinnost je v rozporu s transpoziční lhůtou směrnic, proto je třeba aplikovat povinnost dříve." Neutralizace: směrnice 2014/24/EU samy umožnily odklad povinné elektronizace (do 18. 4. 2017 / 18. 10. 2018); český zákon tyto termíny přesně přejímá, k eurokonformnímu předsunutí proto není důvod.
+- *Slabé místo:* správné zařazení zadavatele do kategorie podle § 4 odst. 1 písm. a) vs. „ostatní" bývá u hybridních subjektů (státní podniky, centrální zadavatelé) sporné a přímo určuje rozhodné datum; rovněž je třeba pečlivě vyloučit výjimky odst. 3.
+
+#### H. Praktický závěr
+
+Účinnost ZZVZ je postupná: obecně od 1. 10. 2016, povinná elektronizace (§ 211 odst. 3) od 18. 4. 2017 (stát/ČNB/centrální zadavatelé) a od 18. 10. 2018 (ostatní), ESPD (§ 86 odst. 1) od 18. 10. 2018, elektronická faktura (§ 221) od 18. 4. 2019 / 18. 4. 2020. Vyjmenované elektronické instituty (odst. 3) platily bez odkladu od 1. 10. 2016. Vždy nutno zkombinovat *datum úkonu* + *kategorii zadavatele* + *druh institutu*.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určeno přesné datum posuzovaného úkonu a porovnáno s relevantním termínem účinnosti?
+- [ ] Zařazen zadavatel do kategorie podle § 4 odst. 1 písm. a)/ČNB/centrální vs. „ostatní" (rozhoduje o termínu § 211 odst. 3 a § 221)?
+- [ ] Ověřeno, zda úkon nespadá pod výjimky odst. 3 (DNS, e-aukce, e-katalogy, formuláře do VVZ/TED, § 96) — tam elektronizace od 1. 10. 2016?
+- [ ] U povinnosti přijmout ESPD zohledněna účinnost § 86 odst. 1 od 18. 10. 2018 (odst. 4)?
+- [ ] U elektronické faktury aplikován správný termín § 221 (18. 4. 2019 / 18. 4. 2020) odvozený od zveřejnění normy EN 16931 (odst. 5)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o zařazení zadavatele do kategorie podle § 4, datace jednotlivých úkonů komunikace a jejich forma, profil zadavatele, povaha institutu (DNS/aukce/katalog), datum vyhlášení ZZVZ (29. 4. 2016) a zveřejnění normy EN 16931 (17. 10. 2017).
 
 ---
 
@@ -552,6 +774,43 @@ Zákon je opatřen třemi podpisovými doložkami:
 - **Hamáček v. r.** — Jan Hamáček, předseda Poslanecké sněmovny PČR v době přijetí (od listopadu 2013 do listopadu 2017)
 - **Zeman v. r.** — Miloš Zeman, prezident republiky
 - **Sobotka v. r.** — Bohuslav Sobotka, předseda vlády (vláda Sobotky II, leden 2014 – prosinec 2017)
+
+#### F. Kazuistika
+
+**1. Modelová situace.** V roce 2019 vede advokát obhajobu zadavatele v řízení o přestupku týkajícím se veřejné zakázky zadané v srpnu 2016 podle starého ZVZ. Protistrana (ÚOHS) i soud potřebují aplikovat text zákona č. 137/2006 Sb. ve znění k 30. září 2016, ačkoli tento zákon byl k 1. říjnu 2016 zrušen § 278 bodem 1. Advokát zároveň zjišťuje, zda lze pro výpočet finančních limitů použít nařízení vlády č. 77/2008 Sb. (zrušené bodem 34), nebo nové nařízení vlády č. 172/2016 Sb. Účastníci: zadavatel, ÚOHS, soud. Důkazy: konsolidované znění starého ZVZ k 30. 9. 2016, derogační výčet § 278.
+
+**2. Právní otázka.** Lze po formálním zrušení starého ZVZ a jeho prováděcích předpisů (§ 278) tyto předpisy nadále aplikovat na řízení a zakázky zahájené před 1. říjnem 2016, a jak se liší „zrušení" od „neaplikovatelnosti"?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 278 ZZVZ — taxativní zrušení 39 předpisů (bod 1 starý ZVZ, bod 2 koncesní zákon, body 3–22 novely a změnové části, body 23–39 prováděcí předpisy).
+- *Související ustanovení téhož zákona:* § 273 a § 274 ZZVZ (přechodná ustanovení udržující aplikovatelnost zrušených předpisů pro stará řízení), § 279 (účinnost zrušení k 1. 10. 2016).
+- *Související předpisy:* zrušené zákon č. 137/2006 Sb. a č. 139/2006 Sb. ve znění k 30. 9. 2016; nová generace prováděcích předpisů (nařízení vlády č. 172/2016 Sb., vyhlášky č. 168/2016 Sb., č. 169/2016 Sb., č. 248/2016 Sb.); doprovodný zákon č. 135/2016 Sb. (mimo derogační výčet).
+- *Judikatura:* k rozlišení „platnosti/účinnosti" a „aplikovatelnosti" zrušeného předpisu — ustálená praxe NSS, podle níž zrušený zákon zůstává rozhodným pramenem pro poměry vzniklé za jeho účinnosti, odkáží-li na něj přechodná ustanovení (obecný nosný závěr).
+
+**4. Subsumpce.** Starý ZVZ je bodem 1 § 278 zrušen s účinností k 1. 10. 2016 — pozbyl platnosti i účinnosti. Současně však § 273 odst. 1 a § 274 odst. 1 ZZVZ na něj odkazují jako na rozhodný režim pro řízení a zakázky zahájené/uskutečněné před 1. 10. 2016. Hypotéza „aplikovatelnosti zrušeného předpisu prostřednictvím přechodných ustanovení" je tedy naplněna: text starého ZVZ k 30. 9. 2016 zůstává relevantním pramenem práva, byť je formálně zrušen. Pro finanční limity naopak platí nové nařízení vlády č. 172/2016 Sb., neboť řízení o přestupku samo neoživuje zrušené prováděcí nařízení nad rámec konkrétního starého řízení.
+
+**5. Řešení.** Advokát i soud aplikují na *hmotné posouzení* starý ZVZ ve znění k 30. 9. 2016 (titul: § 274 odst. 1 ZZVZ ve spojení s § 278 — formální zrušení neznamená nedostupnost pro stará řízení). Procesně se postupuje podle aktuálních předpisů. Pro nové zakázky se použijí výhradně nové prováděcí předpisy. Důležitý krok: ověřit, že jde skutečně o znění starého ZVZ k 30. 9. 2016 (tedy po jeho poslední novele, zák. č. 40/2015 Sb. — bod 22 derogace). Riziko: záměna „zrušeno" za „nepoužitelné" — derogace nevylučuje aplikaci na základě přechodných ustanovení.
+
+**6. Varianty.** (a) Kdyby se posuzovala zcela nová zakázka zahájená v roce 2019, žádné zrušené předpisy by se neaplikovaly — výhradně ZZVZ a jeho prováděcí předpisy. (b) Kdyby šlo o ustanovení doprovodného zákona č. 135/2016 Sb. (např. novela živnostenského zákona), nebylo by součástí derogačního výčtu § 278 a platilo by dál — § 135/2016 Sb. není aktem zrušeným přijetím ZZVZ.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument 1:* „Zrušený zákon nelze vůbec použít, protože pozbyl platnosti." Neutralizace: § 273 a § 274 ZZVZ na zrušený starý ZVZ výslovně odkazují; v české právní teorii i praxi je zrušený předpis nadále rozhodným pramenem pro poměry vzniklé za jeho účinnosti (rozlišení platnosti/účinnosti vs. aplikovatelnosti).
+- *Protiargument 2:* „Doprovodný zákon č. 135/2016 Sb. je zrušen spolu se starým ZVZ." Neutralizace: § 278 ho v taxativním výčtu *neuvádí*; jde o samostatný novelizační zákon provázející ZZVZ, který zůstává v platnosti.
+- *Slabé místo:* u změnových částí komplexních novel (body 3, 4, 7, 8, 11, 13, 15–17, 19, 20) je třeba přesně identifikovat, *která část* daného zákona se ruší — zbytek „mateřského" novelizačního zákona (insolvenční, trestní, archivní apod.) platí dál; chybná identifikace části vede k nesprávnému závěru o platnosti.
+
+#### H. Praktický závěr
+
+§ 278 je rozsáhlým taxativním derogačním výčtem (39 položek): ruší oba hlavní zákony, jejich samostatné novely, vybrané změnové části komplexních novel a 17 prováděcích předpisů. Zrušení k 1. 10. 2016 však nebrání aplikaci zrušených předpisů na stará řízení a smluvní vztahy prostřednictvím § 273 a § 274. Doprovodný zákon č. 135/2016 Sb. mezi zrušenými není.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Rozlišeno „zrušení" (k 1. 10. 2016) od „aplikovatelnosti" zrušeného předpisu na stará řízení (§ 273, § 274)?
+- [ ] U starého ZVZ/koncesního zákona ověřeno správné znění k 30. 9. 2016 (po poslední novele)?
+- [ ] U změnových částí (body 3, 4, 7, 8, 11, 13, 15–17, 19, 20) identifikována přesně jen zrušená část, nikoli celý „mateřský" zákon?
+- [ ] Pro nové zakázky použity nové prováděcí předpisy (nař. vl. č. 172/2016 Sb., vyhl. č. 168/2016 Sb. aj.) místo zrušených (body 23–39)?
+- [ ] Ověřeno, že doprovodný zákon č. 135/2016 Sb. není součástí derogace a platí dál?
+
+**Typicky rozhodné důkazy / podklady:** konsolidované znění starého ZVZ a koncesního zákona k 30. 9. 2016, úplný text § 278 (derogační výčet), Sbírka zákonů u jednotlivých rušených novel, nové prováděcí předpisy k ZZVZ, text zákona č. 135/2016 Sb.
 
 ---
 

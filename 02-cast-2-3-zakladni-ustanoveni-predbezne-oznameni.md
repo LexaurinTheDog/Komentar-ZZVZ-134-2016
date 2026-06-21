@@ -60,6 +60,43 @@ Tato povinnost transparence (viz výklad k § 36) je nezbytnou protiváhou liber
 
 Účast dodavatele v PTK není sama o sobě důvodem pro jeho vyloučení z navazujícího zadávacího řízení (princip rovného přístupu k trhu). Zadavatel však může (a v některých případech musí, jde-li o vybraného dodavatele) vyloučit účastníka, u něhož **prokáže**, že došlo k narušení hospodářské soutěže předchozí účastí při přípravě zadávacího řízení, jiné opatření k nápravě není možné a účastník na písemnou výzvu neprokázal, že k narušení nedošlo. Důkazní břemeno nese primárně zadavatel; účastníkovi po výzvě přechází břemeno tvrzení a důkazu, že jeho účast v PTK soutěž neovlivnila.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Statutární město připravuje zakázku na dodávku a implementaci nemocničního informačního systému (NIS) za odhadovaných 80 mil. Kč. Před zahájením řízení uspořádá tři konzultační schůzky výhradně s jediným dodavatelem X, jehož produkt město již dílem provozuje. Z konzultací vzejdou technické požadavky, které jsou poté beze změny převzaty do zadávací dokumentace, aniž by město v dokumentaci uvedlo, že jde o výstup PTK a kdo se jich účastnil. Dodavatel X poté v řízení zvítězí; neúspěšný uchazeč Y podá námitky a návrh k ÚOHS. Důkazy: zápisy ze schůzek, e-mailová korespondence, srovnání verzí zadávací dokumentace, znalecké posouzení, zda parametry odpovídají výlučně produktu X.
+
+**2. Právní otázka.** Vede způsob vedení PTK výhradně s jedním dodavatelem a absence transparenčního označení dle § 36 odst. 4 k narušení hospodářské soutěže a k důvodu pro nápravu, případně pro vyloučení dodavatele X dle § 48 odst. 5 písm. c)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 33 — PTK jsou přípustné, „pokud to nenarušuje hospodářskou soutěž"; § 211 odst. 3 se použije obdobně (písemnost a archivace).
+- *Související ustanovení téhož zákona:* § 36 odst. 4 (povinnost označit výstupy PTK a identifikovat účastníky); § 48 odst. 5 písm. c) (vyloučení pro narušení soutěže předchozí účastí); § 6 odst. 1 a 2 (transparentnost, zákaz diskriminace); § 49 (opatření k nápravě).
+- *Související předpisy:* čl. 40 a 41 směrnice 2014/24/EU (PTK a předchozí účast uchazečů); zákon č. 143/2001 Sb., o ochraně hospodářské soutěže.
+- *Judikatura:* NSS 3 As 92/2020-59 — samotné PTK jsou legitimní a zákonem předvídaný nástroj a jejich uskutečnění samo o sobě není indicií protisoutěžního jednání; rozsudky SDEU ve věcech Fabricom (C-21/03 a C-34/03) — uchazeč podílející se na přípravě nesmí být automaticky vyloučen, musí dostat příležitost prokázat, že jeho účast soutěž nenarušila.
+
+**4. Subsumpce.** Vedení PTK je samo o sobě legitimní (znak „oprávněn vést" je naplněn). Problémem není existence PTK, nýbrž (i) jejich vedení jen s jediným dodavatelem, (ii) převzetí jeho parametrů a (iii) absence označení dle § 36 odst. 4. Informační náskok dodavatele X tak nebyl dorovnán a transparenční protiváha chybí — znak „nenarušuje hospodářskou soutěž" je sporný a důkazní břemeno o nenarušení leží po výzvě na X.
+
+**5. Řešení.** ÚOHS pravděpodobně shledá porušení § 36 odst. 4 ve spojení s § 6. Vyloučení dle § 48 odst. 5 písm. c) je až *ultima ratio* — zadavatel musí nejprve prokázat narušení soutěže, vyzvat X k vysvětlení a zvážit mírnější opatření k nápravě (§ 49): doplnění transparenčního označení, přiměřené prodloužení lhůty, úprava parametrů zúžených na produkt X. Pokud nápravu nelze provést, přichází vyloučení. Praktický krok: rekonstruovat dokumentaci PTK a doložit, že parametry mají věcné opodstatnění.
+
+**6. Varianty.** (a) Město vede PTK s pěti dodavateli, vše dokumentuje a v zadávací dokumentaci řádně označí dle § 36 odst. 4 — narušení soutěže se neprokáže, X smí v řízení zůstat. (b) Parametry jsou nastaveny tak, že je splňuje jen produkt X bez věcného důvodu — pak jde i o porušení § 36 odst. 1 (bezdůvodná překážka soutěže) bez ohledu na PTK.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „PTK je zákonem aprobovaná a NSS ji označil za legitimní, takže účast X nelze sankcionovat." Neutralizace: legitimní je institut, nikoli každé jeho provedení; rozhodné je dodržení § 36 odst. 4 a faktické (ne)narušení soutěže.
+- *Protiargument:* „Trh je úzký, jiní dodavatelé reálně neexistují." Neutralizace: úzkost trhu nezbavuje povinnosti transparence a snahy o dorovnání náskoku; je třeba doložit průzkum trhu.
+- *Slabé místo:* dokazování narušení soutěže nese zadavatel a je obtížné; bez kvalitní dokumentace PTK (§ 211 odst. 3) hrozí, že neunese důkazní břemeno a vyloučení X neobstojí.
+
+#### H. Praktický závěr
+
+PTK jsou nástrojem přípravy, nikoli skrytého ovlivnění zadání. Klíčem k zákonnosti je široké a dokumentované zapojení trhu a důsledné transparenční označení výstupů dle § 36 odst. 4.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byly PTK písemně zdokumentovány (§ 211 odst. 3 obdobně) — zápisy, podklady, otázky, odpovědi?
+- [ ] Byl zapojen přiměřeně široký okruh dodavatelů, nebo jen jeden?
+- [ ] Jsou výstupy PTK promítnuté do zadávací dokumentace označeny a jsou identifikováni účastníci PTK (§ 36 odst. 4)?
+- [ ] Byla mezi PTK a zahájením řízení přiměřená prodleva k dorovnání informačního náskoku?
+- [ ] Lze prokázat věcný (nikoli „na míru" šitý) důvod technických parametrů vzešlých z PTK?
+
+**Typicky rozhodné důkazy / podklady:** zápisy a prezenční listiny z konzultací, e-mailová a listinná korespondence s dodavateli, srovnání verzí zadávací dokumentace, znalecký posudek k parametrům, doklad o průzkumu trhu.
+
 ---
 
 ### § 34 — Předběžné oznámení
@@ -94,6 +131,43 @@ Zadavatel **nemůže** publikovat předběžné oznámení jen na svém profilu 
 
 Předběžné oznámení je odlišné od dokumentů uveřejněných na **profilu zadavatele**. Profil zadavatele (§ 214 ZZVZ) je elektronickým nástrojem zadavatele, kde se uveřejňují zadávací dokumentace, písemné zprávy zadavatele, smlouvy a další dokumenty, jejichž uveřejnění zákon vyžaduje. Profil je obecným transparenčním kanálem; předběžné oznámení míří do VVZ/TED jakožto centralizovaného notifikačního systému pro celý vnitřní trh EU.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajská správa a údržba silnic plánuje na příští rok rozsáhlou rekonstrukci úseku silnice II. třídy (podlimitní stavební zakázka, předpokládaná hodnota 40 mil. Kč). Aby získala kratší lhůty a včas zazávazkovala stavební sezónu, odešle 1. března předběžné oznámení k uveřejnění ve VVZ. Oznámení o zahájení otevřeného řízení odešle 10. dubna a lhůtu pro podání nabídek zkrátí o 5 pracovních dnů (z 20 na 15). Důkazy: doklad VVZ o datu odeslání předběžného oznámení, oznámení o zahájení řízení, výpočet lhůt v pracovních dnech.
+
+**2. Právní otázka.** Splnil zadavatel podmínky § 54 odst. 4 (návaznost na § 34) pro zkrácení lhůty pro podání nabídek, tj. časové okno mezi 16 pracovními dny a 12 měsíci, a byl předběžné oznámení uveřejněn předepsaným způsobem dle § 212?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 34 — fakultativní avíz úmyslu zahájit řízení; odeslání k uveřejnění dle § 212.
+- *Související ustanovení téhož zákona:* § 54 odst. 4 (zkrácení lhůty v podlimitním režimu o 5 pracovních dnů); § 57 odst. 2 (zkrácení v nadlimitním režimu); § 212 (uveřejňování ve VVZ/TED); § 214 (profil zadavatele); § 161 (předběžné oznámení jako výzva u sektorových zadavatelů).
+- *Související předpisy:* čl. 48 směrnice 2014/24/EU (prior information notice); prováděcí nařízení Komise (EU) 2019/1780 (eForms).
+- *Judikatura:* k formálním podmínkám uveřejnění a počítání lhůt — ustálená rozhodovací praxe ÚOHS, podle níž uveřejnění jen na profilu zadavatele nezakládá procesní výhody předběžného oznámení.
+
+**4. Subsumpce.** Mezi 1. březnem a 10. dubnem uplynulo více než 16 pracovních dnů a méně než 12 měsíců — časové okno § 54 odst. 4 je naplněno. Předběžné oznámení bylo odesláno do VVZ (§ 212), nikoli pouze na profil. Zkrácení o 5 pracovních dnů je proto přípustné a výsledná 15denní lhůta odpovídá zákonnému minimu.
+
+**5. Řešení.** Postup je zákonný; zadavatel získal procesní výhodu zkrácení lhůty i možnost dříve uzavřít smlouvu. Praktický krok: pečlivě archivovat doklad o datu odeslání předběžného oznámení do VVZ, neboť právě toto datum je rozhodné pro běh časového okna; ve výpočtu lhůt důsledně rozlišovat pracovní a kalendářní dny.
+
+**6. Varianty.** (a) Předběžné oznámení by bylo odesláno jen 10 pracovních dnů před zahájením — okno 16 prac. dnů by nebylo dodrženo, zkrácení by bylo nezákonné a lhůta vadná. (b) Zadavatel by avízo zveřejnil pouze na svém profilu (§ 214) — nešlo by o předběžné oznámení dle § 34 ve spojení s § 212 a nárok na zkrácení by nevznikl.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument uchazeče:* „Zkrácení lhůty zkrátilo přípravu nabídky a omezilo soutěž." Neutralizace: zkrácení je výslovně dovoleno zákonem za splnění objektivních podmínek a výsledná lhůta neklesla pod zákonné minimum (§ 54 odst. 1 a 2).
+- *Protiargument:* „Předběžné oznámení nebylo dostatečně určité co do předmětu." Neutralizace: zákon nevyžaduje detailní vymezení; postačí strukturovaný formulář eForms s identifikací plánované zakázky.
+- *Slabé místo:* chyba ve výpočtu časového okna (záměna kalendářních a pracovních dnů) snadno způsobí vadu lhůty; rozhodné je doložitelné datum odeslání, nikoli datum reálného zveřejnění ve VVZ.
+
+#### H. Praktický závěr
+
+Předběžné oznámení je dobrovolné, ale ekonomicky výhodné — za jeho včasné uveřejnění zákon odměňuje zadavatele zkrácením lhůt. Podmínkou je uveřejnění předepsaným kanálem (VVZ/TED) a dodržení časového okna.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo předběžné oznámení odesláno k uveřejnění do VVZ (a u nadlimitních i do TED) dle § 212, nikoli jen na profil?
+- [ ] Je doloženo datum odeslání předběžného oznámení?
+- [ ] Spadá interval mezi odesláním předběžného oznámení a zahájením řízení do okna 16 prac. dnů–12 měsíců (podlimit) / 35 dnů–12 měsíců (nadlimit)?
+- [ ] Neklesla zkrácená lhůta pod zákonné minimum?
+- [ ] Je-li zadavatel sektorový, využívá předběžné oznámení správně jako výzvu dle § 161?
+
+**Typicky rozhodné důkazy / podklady:** výpis z VVZ/TED s datem odeslání a uveřejnění předběžného oznámení, oznámení o zahájení zadávacího řízení, výpočet lhůt v pracovních dnech, formulář eForms.
+
 ---
 
 ### § 35 — Veřejné zakázky rozdělené na části
@@ -124,6 +198,43 @@ Druhá věta § 35 řeší **vícelotové zadávací řízení**: jedna soutěž
 - **pravidla pro zadání těchto částí** — kdo bude vybrán pro každou část, zda existuje preference pro kombinované nabídky, zda zadavatel hodlá kombinovat dílčí výsledky.
 
 Tato úprava zachovává transparentnost vůči dodavatelům i v případě, kdy zadavatel kombinuje různé strategie pro různé části (např. lot A — výběr na základě nejnižší ceny, lot B — výběr na základě poměru cena/kvalita; nebo: lot A přístupný neomezenému počtu dodavatelů, lot B vyhrazen pro chráněné zaměstnavatele dle § 38).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec potřebuje během roku zajistit (a) opravu místní komunikace za 4 mil. Kč, (b) opravu chodníků za 2,5 mil. Kč a (c) opravu mostku za 1,5 mil. Kč. Místostarosta navrhne zadat každou akci samostatně jako veřejnou zakázku malého rozsahu (limit pro stavební práce 6 mil. Kč), čímž by se obec vyhnula soutěži. Všechny tři akce mají být realizovány týmž zhotovitelem ve stejném období a jde o opravu téže dopravní infrastruktury v obci. Důkazy: investiční plán obce, časový harmonogram akcí, projektová dokumentace, usnesení zastupitelstva o rozpočtu.
+
+**2. Právní otázka.** Jde o tři samostatné veřejné zakázky malého rozsahu, nebo o jednu funkčně spojenou veřejnou zakázku, jejíž rozdělení by obcházelo povinnosti dle § 35 ve spojení s § 18 (sčítání předpokládaných hodnot)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 35 — rozdělení je přípustné, „pokud tím neobejde povinnosti stanovené tímto zákonem"; pravidla pro vícelotové řízení.
+- *Související ustanovení téhož zákona:* § 18 (stanovení předpokládané hodnoty u funkčně spojených plnění — sčítání); § 27 (limity zakázek malého rozsahu); § 16 (předpokládaná hodnota); § 101 (povinnost „rozdělit nebo odůvodnit" u nadlimitu); § 6 (zásady).
+- *Související předpisy:* recitál 78 a čl. 46 směrnice 2014/24/EU (podpora MSP rozdělením); recitál ke sčítání hodnot u funkčně souvisejících zakázek.
+- *Judikatura:* ustálená praxe ÚOHS a NSS k tzv. dělení zakázek — rozhodující je funkční, místní, časová a věcná souvislost plnění; účelové dělení k obejití limitů je zakázáno.
+
+**4. Subsumpce.** Tři akce vykazují jeden hospodářský účel (oprava dopravní infrastruktury obce), jeden časový horizont (tentýž rok/sezónu), týž okruh dodavatelů (stavební firmy) a místní souvislost. Jsou tedy funkčně spojené ve smyslu § 18 — jejich předpokládané hodnoty se sčítají (4 + 2,5 + 1,5 = 8 mil. Kč), čímž je překročen limit malého rozsahu pro stavební práce (6 mil. Kč). Rozdělení by obešlo povinnost soutěže — znak „neobejde povinnosti" by nebyl naplněn.
+
+**5. Řešení.** Obec musí akce posoudit jako jednu podlimitní stavební zakázku (8 mil. Kč) a zadat ji v odpovídajícím režimu (např. zjednodušené podlimitní řízení dle § 53, neboť hodnota nepřesahuje 50 mil. Kč). Legitimní rozdělení na části dle věty druhé § 35 je možné *uvnitř* jednoho zadávacího řízení (lot A komunikace, lot B chodníky, lot C mostek) — to umožní účast menších firem a zároveň neobchází zákon. Praktický krok: vymezit rozsah částí a pravidla účasti/zadání.
+
+**6. Varianty.** (a) Akce by spolu nesouvisely (oprava komunikace, nákup softwaru, úklidové služby) — nešlo by o funkčně spojené plnění, hodnoty by se nesčítaly a samostatné zadání by bylo v pořádku. (b) Akce by byly realizovány v různých letech bez vzájemné souvislosti a na základě samostatných rozhodnutí — časová souvislost by oslabovala závěr o jednom funkčním celku.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument obce:* „Každá akce má vlastní projekt a vlastní rozhodnutí zastupitelstva, jde tedy o samostatné zakázky." Neutralizace: formální samostatnost dokumentů nerozhoduje; § 18 váže sčítání na funkční, nikoli administrativní souvislost.
+- *Protiargument:* „Rozdělení slouží podpoře místních malých firem." Neutralizace: tento legitimní cíl se dosahuje rozdělením na části v jednom řízení (věta druhá § 35), nikoli rozsekáním na samostatné podlimitní/malé zakázky.
+- *Slabé místo:* hranice „funkční souvislosti" je hodnotová a v hraničních případech sporná; je vhodné mít předem odůvodnění (analogicky principu „rozděl nebo vysvětli" dle § 101).
+
+#### H. Praktický závěr
+
+Rozdělit zakázku na části je dovolené a žádoucí — uvnitř jednoho zadávacího řízení. Naopak rozsekání funkčně jednotného plnění na samostatné drobné zakázky za účelem útěku ze soutěže je zakázaným obcházením zákona (§ 35 věta první ve spojení s § 18).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Tvoří plnění jeden funkční celek (jeden účel, čas, místo, okruh dodavatelů)? Pokud ano, hodnoty se sčítají dle § 18.
+- [ ] Nepřekročí součet předpokládaných hodnot limit pro zvolený režim (malý rozsah / podlimit / nadlimit)?
+- [ ] Je-li zvoleno vícelotové řízení, je vymezen rozsah jednotlivých částí?
+- [ ] Jsou stanovena pravidla účasti dodavatele v částech a pravidla pro zadání částí (vč. případného limitu počtu částí na jednoho dodavatele)?
+- [ ] Je u nadlimitní zakázky případné nerozdělení odůvodněno dle § 101?
+
+**Typicky rozhodné důkazy / podklady:** investiční/rozpočtový plán, harmonogram akcí, projektová dokumentace, kalkulace předpokládaných hodnot, zadávací dokumentace s vymezením částí a pravidel.
 
 ---
 
@@ -229,6 +340,43 @@ Zásadní změna, která mění samotnou povahu zakázky, okruh případných do
 
 **Odst. 9 — ceny a platby** — zadavatel může poskytnout účastníkům **ceny nebo platby** za účast v zadávacím řízení. To je vhodné zejména u soutěžních řízení s předkládáním rozsáhlých návrhů (architektonické soutěže, soutěž o návrh dle § 143 a násl., komplexní inženýrské studie). Pravidla pro udělení musí být součástí zadávací dokumentace. Druhá věta odst. 9 (zákaz udělení v rozporu s mezinárodními sankcemi) je odrazem režimu zákona č. 69/2006 Sb., o provádění mezinárodních sankcí — viz výklad k § 48a.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Nemocnice poptává dodávku zdravotnického přístroje (CT skener) v otevřeném nadlimitním řízení. V technických podmínkách stanoví kombinaci parametrů (konkrétní šíře gantry, specifická rotační rychlost a softwarová funkce pojmenovaná v podstatě obchodním názvem), kterou splňuje jediný výrobce. Odůvodnění potřebnosti zadavatel neuvede. Současně v zadávací dokumentaci vloží klauzuli, že „případné rozpory v zadávací dokumentaci jdou k tíži dodavatele". Konkurenční dodavatel podá námitky pro nepřímou diskriminaci a pro nepřípustné přenášení odpovědnosti za úplnost zadávacích podmínek. Důkazy: zadávací dokumentace, technické katalogy výrobců, znalecký posudek k zaměnitelnosti parametrů, klinické odůvodnění potřeby.
+
+**2. Právní otázka.** Jsou technické podmínky stanoveny v rozporu s § 36 odst. 1 (bezdůvodná překážka soutěže / bezdůvodné zvýhodnění) a je alibistická klauzule v rozporu s § 36 odst. 3 (zákaz přenášení odpovědnosti za úplnost zadávacích podmínek)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 36 odst. 1 (zákaz bezdůvodného zvýhodnění a bezdůvodných překážek), odst. 3 (úplnost zadávacích podmínek, zákaz přenosu odpovědnosti).
+- *Související ustanovení téhož zákona:* § 6 odst. 1 a 2 (transparentnost, rovné zacházení, zákaz diskriminace); §§ 89–95 (technické podmínky, zákaz odkazu na konkrétní výrobek bez „nebo rovnocenný"); § 241 a § 250 a násl. (námitky a návrh k ÚOHS); § 99 (změna zadávací dokumentace).
+- *Související předpisy:* čl. 42 směrnice 2014/24/EU (technické specifikace); § 557 a contra proferentem v občanském zákoníku.
+- *Judikatura:* NSS 31 Af 44/2020-88 — nepřiměřené/zcela specifické technické parametry mohou být nepřímou diskriminací; rozhodné jsou důvody (potřebnost a nutnost) požadavků a jejich přiměřenost k těmto důvodům.
+
+**4. Subsumpce.** Kombinace parametrů má diskriminační účinek (vede k jedinému výrobci). Druhým krokem testu je existence legitimního a přiměřeného důvodu — ten zadavatel neuvedl a podle posudku jde o zaměnitelné parametry. Znak „bezdůvodně" v § 36 odst. 1 je tak naplněn. Klauzule o rozporech jdoucích k tíži dodavatele je přesně typem alibistického přenosu odpovědnosti zakázaného § 36 odst. 3 a koliduje se zásadou contra proferentem.
+
+**5. Řešení.** ÚOHS pravděpodobně shledá porušení § 36 odst. 1 i odst. 3. Zadavatel by měl ještě před vypršením lhůty provést opatření k nápravě: doplnit věcné odůvodnění parametrů, případně je rozvolnit a připustit rovnocenná řešení (§ 90), a odstranit alibistickou klauzuli. Nejistota zadávacích podmínek jde k tíži zadavatele. Praktický krok: u technických podmínek vždy doložit klinickou/provozní nezbytnost a u odkazů použít „nebo rovnocenný".
+
+**6. Varianty.** (a) Zadavatel doloží, že daná kombinace parametrů je klinicky nezbytná (např. pro konkrétní typ vyšetření) a posudek to potvrdí — pak je požadavek odůvodněný a přiměřený, byť zužuje okruh dodavatelů. (b) Klauzule by se týkala jen výslovně specifikovaných místních podmínek řádně popsaných v dokumentaci a umožněné prohlídky místa plnění — pak by nešlo o nepřípustný přenos, ale o legitimní rozdělení rizik.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Mám právo definovat předmět zakázky podle svých potřeb." Neutralizace: ano, ale jen z věcných a přiměřených důvodů; samotná potřeba neospravedlní parametry šité na míru jednomu výrobci bez odůvodnění.
+- *Protiargument:* „Klauzule o tíži rozporů je standardní a chrání zadavatele před spekulacemi." Neutralizace: § 36 odst. 3 výslovně zakazuje přenášet odpovědnost za správnost a úplnost zadávacích podmínek; nejasnost jde k tíži zadavatele.
+- *Slabé místo:* posouzení „přiměřenosti" je hodnotové a závisí na znaleckém posouzení zaměnitelnosti parametrů; bez posudku je důkazní pozice namítajícího slabší.
+
+#### H. Praktický závěr
+
+§ 36 je materiálně-procesní jádro řízení. Každá zužující podmínka musí projít dvoukrokovým testem: má diskriminační účinek? je pro něj legitimní a přiměřený důvod? Odpovědnost za úplnost a srozumitelnost podmínek nese vždy zadavatel.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Mají technické/kvalifikační podmínky doložené věcné odůvodnění potřebnosti a přiměřenosti (§ 36 odst. 1)?
+- [ ] Neobsahuje dokumentace odkaz na konkrétní výrobek/dodavatele bez dovětku „nebo rovnocenný" (§§ 89–90)?
+- [ ] Nepřenáší dokumentace odpovědnost za správnost/úplnost na dodavatele (§ 36 odst. 3)?
+- [ ] Jsou označeny části zpracované externí osobou a výstupy PTK (§ 36 odst. 4)?
+- [ ] Jsou lhůty přiměřené (§ 36 odst. 5) a případná změna podmínek provedena jen zákonem dovoleným způsobem (§ 36 odst. 7, § 99)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace, technické katalogy a srovnání produktů na trhu, znalecký posudek k zaměnitelnosti parametrů, klinické/provozní odůvodnění požadavků, doklad o průzkumu trhu.
+
 ---
 
 ### § 37 — Podmínky účasti v zadávacím řízení
@@ -305,6 +453,43 @@ Odst. 5 promítá obecnou zásadu vnitřního trhu — zákaz diskriminace na z�
 
 Odst. 6 je odkazem na § 38 (vyhrazené veřejné zakázky pro sociální podniky a chráněné zaměstnavatele). Odst. 7 obsahuje **zmocnění pro vládu** stanovit nařízením buď závazné podmínky účasti, nebo bližší podmínky pro posuzování přiměřenosti. Toto zmocnění bylo aktivováno mj. nařízením vlády upravujícím závazné podmínky účasti u některých zakázek na potraviny (v návaznosti na § 37a) a u některých kategorií stavebních prací.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo zadává nadlimitní zakázku na komplexní úklidové a facility služby. V zadávací dokumentaci stanoví jako podmínku účasti, že dodavatelem musí být obchodní společnost (vyloučí tedy OSVČ), a současně požaduje, aby společně podávající dodavatelé již ve fázi podání nabídky předložili zakladatelské právní jednání založené společné s.r.o. Mezi hodnotící kritéria zařadí „úroveň zkušeností realizačního týmu", přičemž stanoví minimální (vstupní) prahovou úroveň, bez jejíhož dosažení nabídka nepostoupí. Důkazy: zadávací dokumentace, nabídky vyloučených OSVČ a konsorcií, hodnoticí tabulka.
+
+**2. Právní otázka.** Porušuje zadavatel zákaz požadovat určitou právní formu dodavatele (§ 37 odst. 3) a určitou formu spolupráce již ve fázi účasti (§ 37 odst. 4), a smí prahová úroveň hodnoticího kritéria fakticky působit jako podmínka účasti dle § 37 odst. 1?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 37 odst. 1 (katalog podmínek účasti), odst. 3 (zákaz požadovat právní formu), odst. 4 (zákaz požadovat formu spolupráce ve fázi účasti; výjimka pro fázi plnění), odst. 5 (přeshraniční dodavatelé).
+- *Související ustanovení téhož zákona:* § 6 (zásady); §§ 73–88 (kvalifikace); § 116 a násl. (kritéria hodnocení/kvality); § 103 (společná účast).
+- *Související předpisy:* čl. 18, 19, 58 směrnice 2014/24/EU; čl. 18 a 49 SFEU (zákaz diskriminace, svoboda usazování).
+- *Judikatura:* NSS 30 Af 34/2024-53 — zadavatel může mezi hodnotící kritéria zahrnout i taková, jejichž splnění v jasně stanovené minimální úrovni fakticky představuje podmínku účasti dle § 37 odst. 1.
+
+**4. Subsumpce.** Požadavek na obchodní společnost je zakázaným požadavkem určité právní formy (§ 37 odst. 3) — plnění úklidových služeb je dostupné i OSVČ. Požadavek na předložení založené s.r.o. již v nabídce je zakázaným požadavkem formy spolupráce ve fázi účasti (§ 37 odst. 4 věta první); přípustné by bylo pouze požadovat určitou formu spolupráce až pro fázi plnění, je-li to nezbytné. Prahová úroveň hodnoticího kritéria je naopak dle judikatury přípustná, je-li stanovena jasně a objektivně.
+
+**5. Řešení.** Zadavatel musí podmínku právní formy odstranit a umožnit účast OSVČ i všech forem právnických osob (i přeshraničních dle odst. 5). Požadavek na založení s.r.o. lze přesunout do fáze plnění (podmínit jím uzavření/plnění smlouvy u vybraných společně podávajících dodavatelů), je-li nezbytný pro odpovědnostní rámec. Prahové hodnoticí kritérium může zůstat, je-li transparentní. Praktický krok: oddělit podmínky účasti od podmínek plnění.
+
+**6. Varianty.** (a) Jde o zakázku, u níž zvláštní předpis vyžaduje konkrétní právní formu (např. bankovní služby) — pak je požadavek formy přípustný, avšak je třeba připustit zahraniční subjekty s ekvivalentním oprávněním (odst. 5). (b) Prahová úroveň by byla formulována vágně a ponechávala by zadavateli neomezenou diskreci — pak by kolidovala se zásadou transparentnosti a § 39 odst. 3 (objektivní a ověřitelná kritéria).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Společná s.r.o. už v nabídce zajišťuje jistotu řádného plnění." Neutralizace: tohoto cíle lze dosáhnout podmínkou pro fázi plnění (odst. 4 věta druhá); ve fázi účasti je požadavek zakázán.
+- *Protiargument:* „Prahová úroveň kritéria obchází zákaz podmínek účasti." Neutralizace: judikatura (30 Af 34/2024-53) tento postup výslovně připouští, je-li úroveň stanovena jasně.
+- *Slabé místo:* hranice mezi „formou spolupráce pro plnění" (dovoleno) a „pro účast" (zakázáno) bývá v dokumentaci nejasná; je nutné explicitně rozlišit fázi účasti a fázi plnění.
+
+#### H. Praktický závěr
+
+Podmínky účasti musí zapadat do uzavřeného katalogu odst. 1 a respektovat zákaz vázat účast na určitou právní formu (odst. 3) a formu spolupráce (odst. 4). Co je zakázáno žádat ve fázi účasti, lze za podmínky nezbytnosti žádat až pro fázi plnění.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Spadají všechny podmínky účasti do kategorií § 37 odst. 1 písm. a)–d)?
+- [ ] Nepožaduje dokumentace určitou právní formu dodavatele (§ 37 odst. 3)?
+- [ ] Nepožaduje dokumentace formu spolupráce již ve fázi účasti? Je případný požadavek vázán až na fázi plnění a odůvodněn nezbytností (§ 37 odst. 4)?
+- [ ] Je umožněna účast přeshraničních dodavatelů s ekvivalentním oprávněním (§ 37 odst. 5)?
+- [ ] Jsou případné prahové úrovně hodnoticích kritérií stanoveny jasně a objektivně?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace, nabídky vyloučených OSVČ/konsorcií, hodnoticí tabulky a protokol o hodnocení, doklady o oprávnění zahraničních dodavatelů.
+
 ---
 
 ### § 37a — Podmínka účasti v zadávacím řízení na dodávku potravin
@@ -351,6 +536,43 @@ Tato podmínka účasti je v napětí s pravidly o **technických specifikacích
 
 Národní implementační rámec doplnily provádějící předpisy a metodika Ministerstva pro místní rozvoj a Ministerstva zemědělství; veřejní zadavatelé v sektoru stravovacích služeb (zejména školství) jsou postupně vedeni k aktivnímu využití této možnosti.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Školní jídelna kraje (veřejný zadavatel) zadává zakázku na pravidelné dodávky čerstvé zeleniny a brambor pro krajské školy. V zadávací dokumentaci stanoví jako podmínku účasti, že nabízené potraviny musí pocházet „výhradně z Kraje Vysočina". Dodavatel z jiného kraje, který provozuje krátký dodavatelský řetězec a nabízí bioprodukty, je vyloučen. Podá námitky pro diskriminaci na základě geografického původu. Důkazy: zadávací dokumentace, doklad o sídle a původu produkce dodavatelů, certifikáty kvality/bio.
+
+**2. Právní otázka.** Je podmínka „výhradně z Kraje Vysočina" přípustnou podmínkou účasti dle § 37a písm. a) (místní/regionální potraviny z krátkého dodavatelského řetězce), nebo jde o nepřípustnou geografickou diskriminaci v rozporu s § 36 odst. 1 a § 6 odst. 2?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 37a — tři přípustné kvalitativní podmínky (písm. a) krátký dodavatelský řetězec, písm. b) schémata kvality dle nař. 1151/2012, písm. c) ekologické zemědělství).
+- *Související ustanovení téhož zákona:* § 36 odst. 1 (zákaz bezdůvodných překážek); § 6 odst. 2 (zákaz diskriminace); §§ 89–95 (technické podmínky).
+- *Související předpisy:* nařízení (EU) č. 1151/2012 (PDO/PGI/TSG, horský produkt); nařízení (EU) 2018/848 (ekologická produkce); nařízení (EU) č. 1305/2013 (vymezení krátkého dodavatelského řetězce); čl. 34 a 36 SFEU (volný pohyb zboží).
+- *Judikatura:* ustálená praxe SDEU k zákazu zvýhodňování domácích/regionálních produktů ve veřejných zakázkách (zákaz opatření s účinkem rovnocenným množstevnímu omezení).
+
+**4. Subsumpce.** Písm. a) § 37a dovoluje podmínku „místní nebo regionální potraviny z krátkého dodavatelského řetězce", ale jako funkční kvalitativní kritérium, nikoli jako geografickou preferenci vůči konkrétnímu regionu zadavatele. Formulace „výhradně z Kraje Vysočina" je geografickým omezením vázaným na region zadavatele a vylučuje dodavatele z jiných krajů bez kvalitativního důvodu — znak přípustné podmínky dle § 37a není naplněn, jde o porušení § 36 odst. 1 a § 6 odst. 2.
+
+**5. Řešení.** Zadavatel musí podmínku přeformulovat funkčně — místo geografického omezení požadovat krátký dodavatelský řetězec (omezený počet zprostředkovatelů), případně schémata kvality dle nař. 1151/2012 nebo bioprodukci dle nař. 2018/848. Takto formulovaná podmínka je otevřena všem dodavatelům splňujícím standard bez ohledu na region. Praktický krok: opřít podmínku o objektivní a přezkoumatelná kritéria kvality, nikoli o místo původu.
+
+**6. Varianty.** (a) Zadavatel by požadoval „potraviny s chráněným zeměpisným označením (PGI)" — přípustné, neboť schéma je otevřeno všem výrobcům splňujícím standard. (b) Zadavatel by požadoval „bioprodukty dle nař. 2018/848" — rovněž přípustné, geograficky neutrální podmínka kvality.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „§ 37a výslovně umožňuje požadovat místní a regionální potraviny." Neutralizace: umožňuje to skrze kritérium krátkého dodavatelského řetězce, nikoli skrze vázanost na region zadavatele; rozdíl je mezi funkčním a geografickým vymezením.
+- *Protiargument:* „Podpora lokální produkce je legitimní veřejná politika." Neutralizace: legitimní cíl nelze dosahovat prostředkem porušujícím volný pohyb zboží; nástrojem je krátký řetězec a schémata kvality.
+- *Slabé místo:* pojem „krátký dodavatelský řetězec" vyžaduje upřesnění (počet zprostředkovatelů); bez jasné definice v dokumentaci hrozí spor o jeho splnění.
+
+#### H. Praktický závěr
+
+§ 37a otevírá veřejnému zadavateli cestu k podpoře kvalitních, lokálních a ekologických potravin — ale jen prostřednictvím geograficky neutrálních, funkčních kvalitativních kritérií. Vázat účast na konkrétní region zadavatele je nepřípustná diskriminace.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o veřejného zadavatele a zakázku na dodávku potravin?
+- [ ] Je podmínka formulována funkčně (krátký dodavatelský řetězec / schéma kvality / bio), nebo geograficky vůči regionu zadavatele?
+- [ ] Je u písm. a) jasně definováno, co se rozumí krátkým dodavatelským řetězcem (počet zprostředkovatelů)?
+- [ ] Odkazuje podmínka u písm. b)/c) na konkrétní unijní režim (1151/2012, 2018/848)?
+- [ ] Je podmínka přiměřená a nevylučuje bezdůvodně dodavatele z jiných regionů/států?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace, certifikáty schémat kvality a ekologické produkce, doklady o struktuře dodavatelského řetězce, doklady o původu a sídle dodavatelů.
+
 ---
 
 ### § 38 — Vyhrazené veřejné zakázky
@@ -396,6 +618,43 @@ Výhrada musí být **stanovena v oznámení o zahájení zadávacího řízení
 Odst. 4 vylučuje, aby splnění podmínky výhrady bylo prokázáno **prostřednictvím jiných osob** (poddodavatelů). Důvod je strukturální: smyslem vyhrazené zakázky je, aby plnění bylo realizováno právě integračním sociálním podnikem nebo chráněným zaměstnavatelem; pokud by tito dodavatelé pouze formálně „zastřešovali" plnění realizované běžnými poddodavateli, smysl institutu by se vyprázdnil.
 
 Současně se uplatňuje pravidlo individuálního prokazování: **každý účastník** společné účasti musí splnit podmínky vyhrazené zakázky samostatně (nelze sčítat — společné účastnictví v zadávacím řízení musí být tvořeno pouze způsobilými subjekty).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec zadává ve zjednodušeném podlimitním řízení zakázku na úklidové služby pro obecní budovy a v oznámení o zahájení stanoví výhradu dle § 38 — účastnit se může pouze zaměstnavatel na chráněném trhu práce nebo integrační sociální podnik. Nabídku podá běžná úklidová firma A (bez statusu) a chráněný zaměstnavatel B. Firma A doloží status formálně tak, že zamýšlí plnění realizovat prostřednictvím poddodavatele — chráněné dílny. Zadavatel nabídku A vyřadí. Důkazy: oznámení o zahájení s výhradou, potvrzení ÚP ČR u B, poddodavatelská smlouva u A, výpis z registru integračních sociálních podniků.
+
+**2. Právní otázka.** Lze splnění podmínky vyhrazené zakázky dle § 38 prokázat prostřednictvím poddodavatele (chráněné dílny), nebo musí status splňovat sám účastník?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 38 odst. 1 (výhrada pro integrační sociální podnik / chráněného zaměstnavatele), odst. 2 a 3 (důkazní prostředky), odst. 4 (zákaz prokazování skrze jiné osoby; samostatné prokazování při společné účasti; § 88 přiměřeně).
+- *Související ustanovení téhož zákona:* § 6 (zásady); § 83 (prokazování kvalifikace jinými osobami — zde vyloučeno); § 53 (zjednodušené podlimitní řízení); § 48 (vyloučení).
+- *Související předpisy:* zákon č. 435/2004 Sb., o zaměstnanosti (chráněný trh práce); úprava sociálního podnikání; čl. 20 směrnice 2014/24/EU (vyhrazené zakázky).
+- *Judikatura:* k účelu vyhrazených zakázek — výklad, že institut směřuje k reálné realizaci plnění chráněnými subjekty, nikoli k jejich formálnímu „zastřešení".
+
+**4. Subsumpce.** Odst. 4 výslovně vylučuje prokázání podmínky výhrady prostřednictvím jiných osob (poddodavatelů). Firma A status sama nemá a chce jej „dodat" poddodavatelem — to je přesně zakázaný postup. Znak „splnění podmínek nelze prokázat prostřednictvím jiných osob" je naplněn v neprospěch A. Vyřazení A je důvodné; B status doložil potvrzením ÚP, podmínku tedy splňuje.
+
+**5. Řešení.** Zadavatel správně vyřadil A. Smysl vyhrazené zakázky (reálná integrace znevýhodněných osob) by se vyprázdnil, kdyby běžná firma jen formálně zastřešovala plnění chráněné dílny. Praktický krok: u vyhrazených zakázek ověřit status každého účastníka samostatně z registru/potvrzení ÚP a u společné účasti u každého člena zvlášť (sčítání není možné).
+
+**6. Varianty.** (a) Firma A by sama měla status zaměstnavatele na chráněném trhu práce a doložila potvrzení ÚP — pak by se mohla účastnit bez ohledu na poddodavatele. (b) Šlo by o společnou účast A+B, kde status má jen B — i tak by účast neobstála, neboť každý účastník musí splnit podmínku samostatně (odst. 4 věta druhá).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument firmy A:* „Plnění fakticky zajistí chráněná dílna jako poddodavatel, účel je tedy naplněn." Neutralizace: odst. 4 prokazování skrze jiné osoby výslovně zakazuje; rozhodný je status účastníka, nikoli poddodavatele.
+- *Protiargument:* „Zákaz poddodavatelského prokázání je nepřiměřený." Neutralizace: jde o strukturální podmínku institutu — bez ní by vyhrazená zakázka pozbyla smyslu.
+- *Slabé místo:* zadavatel musí výhradu jednoznačně stanovit již v zahajovacím dokumentu; absence výslovné výhrady by znemožnila vyřazení dodavatelů bez statusu.
+
+#### H. Praktický závěr
+
+Vyhrazená zakázka je dovolená pozitivní diskriminace ve prospěch chráněných zaměstnavatelů a integračních sociálních podniků. Status musí mít sám účastník (u společné účasti každý zvlášť) a nelze jej „dodat" poddodavatelem.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je výhrada dle § 38 výslovně stanovena v oznámení o zahájení / výzvě k podání nabídek?
+- [ ] Doložil každý účastník status předepsaným dokladem (registr integračních sociálních podniků / potvrzení ÚP ČR)?
+- [ ] Není status prokazován prostřednictvím poddodavatele (zakázáno odst. 4)?
+- [ ] Je u společné účasti status doložen každým členem samostatně?
+- [ ] U zahraničního dodavatele — předložen výpis z obdobné evidence, příp. postup dle § 81?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení / výzva s výhradou, výpis z registru integračních sociálních podniků, potvrzení ÚP ČR, poddodavatelské a společenské smlouvy, doklady zahraničních evidencí.
 
 ---
 
@@ -470,6 +729,43 @@ ZZVZ liberálně dovoluje zadavateli rozhodnout, zda nejprve provede **posouzen�
 Zadavatel primárně vychází z údajů, dokladů, vzorků a modelů poskytnutých účastníkem. Současně **může ověřovat věrohodnost** (např. dotazem do veřejných rejstříků, ověřením u třetích osob, opětovným laboratorním testem vzorku). Údaje, doklady, vzorky a modely, **které mají být hodnoceny podle kritérií hodnocení**, si však zadavatel **nesmí opatřovat sám** — jsou pevnou součástí nabídky a jejich obsah je v rukou účastníka.
 
 Vzorky jsou na žádost účastníka **vraceny** nebo **uhrazeny**. Zadavatel si může v zadávací dokumentaci vyhradit, že vzorky bude muset účastník po ukončení zadávacího řízení převzít (např. u rozsáhlých nebo speciálních modelů, jejichž skladování by bylo nákladné).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel v otevřeném nadlimitním řízení využije model „flip-it" (§ 39 odst. 4): nejprve vyhodnotí nabídky podle ceny a kvality, vybere ekonomicky nejvýhodnější nabídku dodavatele V a teprve u něj provede posouzení splnění podmínek účasti. Posouzení kvalifikace u ostatních (hůře umístěných) účastníků neprovede vůbec. U vybraného dodavatele V však opomene ověřit část kvalifikace a uzavře smlouvu. Neúspěšný účastník namítá, že u V nebyly úplně posouzeny podmínky účasti. Důkazy: protokol o hodnocení, doklady o kvalifikaci V, oznámení o výběru, posloupnost úkonů zadavatele.
+
+**2. Právní otázka.** Je při využití modelu „flip-it" dle § 39 odst. 4 zadavatel povinen provést úplné posouzení splnění podmínek účasti u vybraného dodavatele, i když u ostatních účastníků posouzení neprovedl?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 39 odst. 1 (vázanost zadavatele zadávacími podmínkami, subsidiární pravidlo dle § 6), odst. 2 (kritéria výběru), odst. 4 (pořadí posouzení a hodnocení; u vybraného dodavatele posouzení a hodnocení vždy povinné).
+- *Související ustanovení téhož zákona:* § 6 (zásady); §§ 73–88 (kvalifikace); § 114 a násl. (hodnocení); § 48 (vyloučení); § 122 (výběr a součinnost vybraného dodavatele).
+- *Související předpisy:* čl. 56 odst. 2 směrnice 2014/24/EU (možnost obrátit pořadí posouzení a hodnocení).
+- *Judikatura:* NSS 18 A 50/2020-70 — zadavatel vybírá dodavatele na základě posouzení podmínek účasti a hodnocení nabídek; u vybraného dodavatele je posouzení splnění podmínek účasti dle § 39 odst. 4 povinné vždy.
+
+**4. Subsumpce.** Model „flip-it" je dle § 39 odst. 4 dovolen — zadavatel nemusel posuzovat kvalifikaci hůře umístěných účastníků. Avšak věta druhá § 39 odst. 4 ukládá, že u vybraného dodavatele se posouzení splnění podmínek účasti a hodnocení provede vždy. Opomenutí části kvalifikace u V tuto povinnost porušuje — znak „u vybraného dodavatele vždy" není naplněn.
+
+**5. Řešení.** Postup je nezákonný v části, kde u V chybí úplné posouzení kvalifikace. Před uzavřením smlouvy musel zadavatel ověřit splnění všech podmínek účasti V. Náprava: pokud řízení dosud trvá, provést opatření k nápravě (§ 49) — doplnit posouzení V, případně jej vyzvat dle § 46; pokud V podmínky nesplní, vyloučit jej (§ 48 odst. 8) a postoupit k dalšímu v pořadí. Praktický krok: u vybraného dodavatele vždy kompletní posouzení před výběrem.
+
+**6. Varianty.** (a) Zadavatel by u V provedl úplné posouzení a teprve poté uzavřel smlouvu — postup zcela zákonný. (b) V by při posouzení neuspěl — zadavatel jej vyloučí a posoudí druhého v pořadí (řetězení), čímž model „flip-it" funguje korektně.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Model flip-it mě zbavuje povinnosti posuzovat kvalifikaci, proto stačí hodnocení." Neutralizace: zbavuje povinnosti jen u neúspěšných účastníků; u vybraného dodavatele je posouzení vždy povinné (§ 39 odst. 4 věta druhá).
+- *Protiargument:* „Drobná mezera v kvalifikaci je formalita." Neutralizace: u vybraného dodavatele jde o zákonnou podmínku uzavření smlouvy; mezeru lze řešit dle § 46, nikoli ji ignorovat.
+- *Slabé místo:* subsidiární pravidlo § 39 odst. 1 dává zadavateli prostor jen „v mantinelech § 6"; svévolné dotváření procesních pravidel je napadnutelné.
+
+#### H. Praktický závěr
+
+§ 39 je rámcovou normou průběhu řízení. Zadavatel je vázán vlastními podmínkami (*non venire contra factum proprium*) a u vybraného dodavatele musí vždy provést úplné posouzení podmínek účasti i hodnocení — bez ohledu na zvolené pořadí úkonů.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Postupuje zadavatel v souladu s vlastními zadávacími podmínkami (§ 39 odst. 1)?
+- [ ] Jsou kritéria pro snížení počtu/hodnocení objektivní a ověřitelná (§ 39 odst. 3)?
+- [ ] Bylo u vybraného dodavatele provedeno úplné posouzení podmínek účasti i hodnocení (§ 39 odst. 4)?
+- [ ] Neopatřuje si zadavatel sám údaje, které mají být hodnoceny podle kritérií hodnocení (§ 39 odst. 5)?
+- [ ] Byly vzorky na žádost vráceny/uhrazeny, příp. byla vyhrazena povinnost převzetí (§ 39 odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** protokol/zpráva o hodnocení nabídek, doklady o kvalifikaci vybraného dodavatele, oznámení o výběru, dokumentace o pořadí a obsahu jednotlivých úkonů zadavatele.
 
 ---
 
@@ -547,6 +843,43 @@ Pokud zadavatel **neodešle oznámení o výběru** v zadávací lhůtě, zadáv
 Pokud zadavatel sám zruší rozhodnutí o výběru opatřením k nápravě (§ 49) nebo na základě rozhodnutí ÚOHS (§ 245), hledí se na původní odeslání oznámení tak, jako by nebylo. To znamená, že tříměsíční lhůta v takovém případě běží od skončení zadávací lhůty bez ohledu na to, že původní oznámení o výběru bylo odesláno.
 
 Účastníkům, jejichž nabídky byly v takto ukončeném řízení vázány, vzniká **právo na úhradu účelně vynaložených nákladů** spojených s účastí. Toto právo je třeba uplatnit u zadavatele písemně **do 6 měsíců** od uveřejnění oznámení o ukončení řízení; jinak právo zaniká.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel stanoví zadávací lhůtu na 60 dnů od konce lhůty pro podání nabídek. Po odeslání oznámení o výběru podá neúspěšný účastník námitky a posléze návrh k ÚOHS; ÚOHS uloží předběžným opatřením zákaz uzavřít smlouvu. Vybraný dodavatel po 60 dnech tvrdí, že zadávací lhůta uplynula, přestal být vázán nabídkou a odmítá uzavřít smlouvu. Zadavatel naopak tvrdí, že lhůta se prodloužila o dobu zákazu uzavření smlouvy. Důkazy: zadávací dokumentace se zadávací lhůtou, oznámení o výběru, rozhodnutí ÚOHS o předběžném opatření, výpočet běhu lhůty.
+
+**2. Právní otázka.** Prodlužuje se zadávací lhůta dle § 40 odst. 2 o dobu, po kterou zadavatel nesmí uzavřít smlouvu na základě předběžného opatření ÚOHS, takže vybraný dodavatel zůstává vázán nabídkou?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 40 odst. 1 (zadávací lhůta a vázanost nabídkou), odst. 2 písm. c) (prodloužení o dobu zákazu uzavřít smlouvu dle rozhodnutí ÚOHS / předběžného opatření), odst. 3 (zákaz odstoupení).
+- *Související ustanovení téhož zákona:* § 246 (zákaz uzavřít smlouvu — blokační lhůty); § 245 a § 263 (přezkum ÚOHS); § 122 a § 124 (součinnost a odmítnutí uzavřít smlouvu); § 41 odst. 7 (propadnutí jistoty při odmítnutí uzavřít smlouvu).
+- *Související předpisy:* správní řád (předběžné opatření); nařízení (EU) 2022/2560 (FSR) k odst. 2 písm. b) a odst. 3.
+- *Judikatura:* NSS 55 Af 25/2022-127 — smyslem stavení zadávací lhůty je, aby neuběhla v době, kdy může vzniknout nebo již vznikl spor o správnost a zákonnost postupu zadavatele.
+
+**4. Subsumpce.** Předběžné opatření ÚOHS je důvodem, pro který zadavatel nesmí uzavřít smlouvu (§ 246, § 40 odst. 2 písm. c). Po tuto dobu se zadávací lhůta prodlužuje — počítáno bez doby zákazu. Tvrzení dodavatele, že po 60 kalendářních dnech lhůta uplynula, neobstojí: o dobu blokace se lhůta automaticky prodloužila. Znak „zadávací lhůta se prodlužuje o dobu, ve které zadavatel nesmí uzavřít smlouvu" je naplněn; dodavatel zůstává vázán.
+
+**5. Řešení.** Vybraný dodavatel je nadále vázán nabídkou; odmítne-li po odpadnutí zákazu uzavřít smlouvu, jde o důvod vyloučení dle § 124 odst. 2 a o právo zadavatele na plnění z jistoty (§ 41 odst. 7). Náprava na straně zadavatele: účastníkům na žádost sdělit dobu zákazu uzavření smlouvy (§ 40 odst. 4) do 5 prac. dnů. Praktický krok: vést přesnou evidenci běhu a prodloužení zadávací lhůty.
+
+**6. Varianty.** (a) Šlo by o probíhající hloubkové šetření FSR Komisí — pak by dle § 40 odst. 3 účastník výjimečně odstoupit mohl (jeho nabídka je ohrožena unijním přezkumem mimo jeho vliv). (b) Zadavatel by zadávací lhůtu vůbec nestanovil — vázanost nabídkou by se řídila obecným závazkovým právem bez procesního rámce ZZVZ a bez možnosti propadnutí jistoty dle § 41.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument dodavatele:* „Stanovená lhůta 60 dnů uplynula, nejsem vázán." Neutralizace: § 40 odst. 2 písm. c) lhůtu o dobu zákazu prodlužuje; cílem je podle NSS zabránit jejímu uplynutí v době sporu.
+- *Protiargument:* „Prodloužení nebylo dodavateli oznámeno." Neutralizace: informační povinnost dle odst. 4 vzniká na žádost; její nesplnění nemá za následek zánik prodloužení, jen porušení informační povinnosti.
+- *Slabé místo:* nestanoví-li zadavatel zadávací lhůtu, ztrácí oporu pro prodloužení i pro jistotu; přesný výpočet prodloužené lhůty bývá administrativně náročný.
+
+#### H. Praktický závěr
+
+Zadávací lhůta váže účastníky jejich nabídkou a v případě sporu se automaticky prodlužuje o dobu, kdy zadavatel nesmí uzavřít smlouvu (§ 40 odst. 2). Bez stanovené zadávací lhůty nelze požadovat jistotu ani sankcionovat odstoupení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla zadávací lhůta stanovena a je přiměřená druhu řízení a předmětu (§ 40 odst. 1)?
+- [ ] Byly identifikovány všechny důvody prodloužení dle § 40 odst. 2 (§ 246, FSR, ÚOHS, dohoda)?
+- [ ] Je správně vypočten běh prodloužené lhůty (bez doby zákazu uzavření smlouvy)?
+- [ ] Byla na žádost účastníka splněna informační povinnost dle § 40 odst. 4 do 5 prac. dnů?
+- [ ] Nebyla překročena hranice 3 měsíců dle § 40 odst. 5 (samozánik řízení) bez odeslání oznámení o výběru?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace se zadávací lhútou, oznámení o výběru, rozhodnutí/předběžná opatření ÚOHS, korespondence o době zákazu uzavření smlouvy, výpočet běhu lhůty.
 
 ---
 
@@ -636,6 +969,43 @@ Zadavatel má právo na plnění z jistoty pouze v případě, že účastníkov
 
 Mimo tyto dva taxativně vymezené důvody zadavatel **nemá právo na plnění z jistoty**. Jistota tedy nepropadá za prosté vyloučení účastníka v průběhu řízení (např. pro nesplnění kvalifikace) — propadá pouze za **kvalifikované porušení smluvní disciplíny** ze strany dodavatele, který už byl vybrán a měl uzavřít smlouvu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel stanoví zadávací lhůtu a v zadávací dokumentaci požaduje jistotu ve výši 1,8 % předpokládané hodnoty (zakázka bez elektronické aukce, předpokládaná hodnota 50 mil. Kč; jistota tedy 900 000 Kč) ve formě bankovní záruky. Vybraný dodavatel po výběru odmítne uzavřít smlouvu (rozmyslel si cenu). Bankovní záruka přitom byla sjednána jen na původně předpokládanou délku zadávací lhůty a v mezidobí (po prodloužení lhůty kvůli námitkám) její platnost vypršela. Zadavatel chce čerpat jistotu. Důkazy: zadávací dokumentace s výší a formou jistoty, záruční listina banky, doklad o odmítnutí uzavřít smlouvu, evidence běhu zadávací lhůty.
+
+**2. Právní otázka.** Má zadavatel právo na plnění z jistoty dle § 41 odst. 7, odmítl-li vybraný dodavatel uzavřít smlouvu (§ 124 odst. 2), a jaké důsledky má skutečnost, že platnost bankovní záruky nebyla zajištěna po celou (prodlouženou) zadávací lhůtu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 41 odst. 1 (vázanost jistoty na zadávací lhůtu), odst. 2 (max. 2 %, resp. 5 % při e-aukci), odst. 3 (formy jistoty), odst. 5 (platnost po celou zadávací lhůtu), odst. 7 (právo na plnění z jistoty při zániku účasti dle § 122 odst. 8 nebo § 124 odst. 2).
+- *Související ustanovení téhož zákona:* § 40 (zadávací lhůta a její prodloužení); § 122 odst. 8 a § 124 odst. 2 (neposkytnutí součinnosti / odmítnutí smlouvy); § 48 odst. 3 (vyloučení pro nezajištění jistoty).
+- *Související předpisy:* § 2029 a násl. občanského zákoníku (finanční/bankovní záruka).
+- *Judikatura:* k taxativnímu charakteru důvodů propadnutí jistoty — výklad, že jistota propadá jen za kvalifikované porušení smluvní disciplíny vybraného dodavatele, nikoli za běžné vyloučení.
+
+**4. Subsumpce.** Odmítnutí uzavřít smlouvu vybraným dodavatelem je důvodem dle § 124 odst. 2, na který odst. 7 váže právo zadavatele na plnění z jistoty — tento znak je naplněn. Problémem je, že dodavatel nezajistil platnost bankovní záruky po celou (prodlouženou) zadávací lhůtu (§ 41 odst. 5); záruka vypršela, takže zadavatel fakticky nemá z čeho čerpat. Nezajištění platnosti je navíc samostatným důvodem vyloučení dle § 48 odst. 3 písm. b).
+
+**5. Řešení.** Materiálně právo na plnění z jistoty vzniklo (odst. 7), ale je zmařeno tím, že záruka vypršela; zadavatel by se musel domáhat náhrady jinak (vůči dodavateli). Z toho plyne praktický význam odst. 5: zadavatel měl v zadávací dokumentaci požadovat platnost záruky pokrývající i prodloužení zadávací lhůty (rezerva, automatická prolongace). Praktický krok: ověřit dobu platnosti záruční listiny a včas vyzvat k jejímu prodloužení.
+
+**6. Varianty.** (a) Záruka by byla sjednána s dostatečnou rezervou/prolongací — zadavatel by jistotu (900 000 Kč) bez problémů vyčerpal. (b) Dodavatel by byl vyloučen v průběhu řízení pro nesplnění kvalifikace (nikoli odmítnutí smlouvy) — pak by jistota nepropadla, neboť odst. 7 dopadá jen na § 122 odst. 8 a § 124 odst. 2.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument dodavatele:* „Jistota propadá jen taxativně; běžné vyloučení ji nezakládá." Neutralizace: souhlas — zde však jde právě o odmítnutí uzavřít smlouvu dle § 124 odst. 2, který odst. 7 výslovně pokrývá.
+- *Protiargument:* „Výše jistoty 1,8 % je nepřiměřená." Neutralizace: strop je 2 % (bez e-aukce), 1,8 % je pod limitem a stanoveno v absolutní částce — zákonné.
+- *Slabé místo:* zadavatel ručí za to, aby si v dokumentaci ošetřil platnost záruky po celé prodloužení lhůty; jinak mu materiální právo na plnění nepomůže, neboť záruka fakticky zanikne.
+
+#### H. Praktický závěr
+
+Jistota je ekonomickou pojistkou závaznosti nabídky, navázanou na zadávací lhůtu. Propadá jen taxativně (§ 41 odst. 7 — neposkytnutí součinnosti dle § 122 odst. 8 nebo odmítnutí smlouvy dle § 124 odst. 2). Zadavatel musí dbát, aby záruka platila po celou (i prodlouženou) zadávací lhůtu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je požadavek jistoty navázán na stanovenou zadávací lhůtu (§ 41 odst. 1)?
+- [ ] Nepřesahuje výše jistoty 2 % (resp. 5 % při e-aukci) a je stanovena v absolutní částce (§ 41 odst. 2)?
+- [ ] Má jistota přípustnou formu (peněžní / bankovní záruka / pojištění záruky — § 41 odst. 3)?
+- [ ] Pokrývá platnost záruky celou zadávací lhůtu vč. možného prodloužení (§ 41 odst. 5, § 40 odst. 2)?
+- [ ] Existuje pro čerpání jistoty některý z taxativních důvodů dle § 41 odst. 7?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace s výší a formou jistoty, doklad o platbě / záruční listina banky či pojišťovny, doklad o odmítnutí uzavřít smlouvu nebo neposkytnutí součinnosti, evidence běhu a prodloužení zadávací lhůty.
+
 ---
 
 ### § 42 — Komise a přizvaní odborníci
@@ -674,6 +1044,43 @@ Zadavatel může používat i **vyjádření přizvaných odborníků** — konz
 
 Odpovědnost zadavatele zůstává opět nedotčena — zadavatel je povinen vyjádření přizvaných odborníků kriticky vyhodnotit a nemůže jejich názorem omluvit vlastní pochybení.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo zadává nadlimitní zakázku na dodávku a integraci IT systému s předpokládanou hodnotou 350 mil. Kč. Hodnocení provede tříčlenná komise složená ze tří úředníků odboru veřejných zakázek bez odborného IT vzdělání; pouze externí poradce (mimo komisi) je IT odborník. Neúspěšný účastník namítá, že hodnocení neprovedla komise splňující požadavky § 42 odst. 2. Důkazy: jmenování komise, životopisy/kvalifikace členů, předpokládaná hodnota zakázky, protokol o hodnocení.
+
+**2. Právní otázka.** Splnil zadavatel u zakázky s předpokládanou hodnotou nad 300 mil. Kč povinnost zajistit hodnocení komisí o min. 5 členech, z nichž většina má odbornost ve vztahu k předmětu zakázky (§ 42 odst. 2)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 42 odst. 1 (komise jako pomocný orgán, úkony komise = úkony zadavatele, odpovědnost zadavatele nedotčena), odst. 2 (povinná hodnotící komise nad 300 mil. Kč: min. 5 členů, většina odborná), odst. 3 (přizvaní odborníci).
+- *Související ustanovení téhož zákona:* § 6 (zásady); § 44 (střet zájmů — čestná prohlášení členů); § 114 a násl. (hodnocení); § 119 (protokol o hodnocení).
+- *Související předpisy:* obecné předpisy o rozhodování zadavatele (zřizovací předpisy, organizační řády).
+- *Judikatura:* k povaze komise jako pomocného orgánu a k nepřenosné odpovědnosti zadavatele za zákonnost hodnocení.
+
+**4. Subsumpce.** Předpokládaná hodnota 350 mil. Kč překračuje limit 300 mil. Kč — povinnost dle § 42 odst. 2 se uplatní. Komise má pouze 3 členy (méně než minimum 5) a žádný z nich nemá IT odbornost (požadavek „většina s příslušnou odborností" není splněn). To, že IT odborník je toliko externím poradcem mimo komisi (odst. 3), požadavek na složení komise nenahrazuje. Znaky „min. 5 členů" a „většina odborná" nejsou naplněny — postup je v rozporu s § 42 odst. 2.
+
+**5. Řešení.** Hodnocení je zatíženo vadou; ÚOHS by mohl uložit nápravu. Zadavatel musí ustavit hodnotící komisi o min. 5 členech s většinou odborně způsobilou ve vztahu k předmětu (IT) a hodnocení provést znovu (opatření k nápravě dle § 49). Přizvaný odborník může komisi doplnit svým vyjádřením, ale nemůže nahradit zákonné složení komise. Praktický krok: u zakázek nad 300 mil. Kč předem ověřit počet a odbornost členů.
+
+**6. Varianty.** (a) Předpokládaná hodnota by byla 250 mil. Kč — povinné kvalifikované složení dle odst. 2 by se neuplatnilo a zadavatel by mohl použít i menší/nespecializovanou komisi (s ohledem na § 6). (b) Komise by měla 5 členů, z nichž 3 by byli IT odborníci — požadavek by byl splněn, externí poradce by sloužil jen jako doplňkový podklad.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „IT odbornost zajistil přizvaný odborník, hodnocení je tedy kvalifikované." Neutralizace: odst. 2 váže odbornost na členy komise; externí poradce (odst. 3) složení komise nenahrazuje.
+- *Protiargument:* „Odpovědnost za hodnocení nese komise." Neutralizace: úkony komise jsou úkony zadavatele a jeho odpovědnost za soulad se zákonem zůstává nedotčena (odst. 1).
+- *Slabé místo:* pojem „příslušná odbornost" je hodnotový; zadavatel by měl odbornost členů doložit (vzdělání/praxe v oboru předmětu zakázky).
+
+#### H. Praktický závěr
+
+Komise je pomocným orgánem, jehož úkony se přičítají zadavateli a jehož odpovědnost nesnižují. U zakázek nad 300 mil. Kč je hodnotící komise s min. 5 členy a většinou odborně způsobilých členů obligatorní; přizvaný odborník ji nenahrazuje.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Přesahuje předpokládaná hodnota 300 mil. Kč? Pokud ano, je hodnotící komise povinná dle § 42 odst. 2.
+- [ ] Má komise alespoň 5 členů a má většina z nich odbornost ve vztahu k předmětu zakázky?
+- [ ] Je odbornost členů doložitelná (vzdělání/praxe)?
+- [ ] Mají členové komise i přizvaní odborníci čestná prohlášení o neexistenci střetu zájmů (§ 44)?
+- [ ] Je zřejmé, že přizvaný odborník poskytuje pouze podklad a nenahrazuje rozhodování/složení komise?
+
+**Typicky rozhodné důkazy / podklady:** jmenování/ustavení komise, doklady o kvalifikaci a odbornosti členů, předpokládaná hodnota zakázky, protokol/zpráva o hodnocení, čestná prohlášení o střetu zájmů.
+
 ---
 
 ### § 43 — Smluvní zastoupení zadavatele
@@ -707,6 +1114,43 @@ Tyto úkony mají **kvalitativně vyšší povahu** než běžné administrativn
 
 - **Prokurista** — má všeobecné zástupčí oprávnění pro obchodní jednání podle § 450 a násl. občanského zákoníku a může proto i v zadávacím řízení činit veškeré úkony jménem zadavatele.
 - **Zřizovatel zastupující příspěvkovou organizaci** — pokud obec, kraj nebo stát jako zřizovatel zastupuje svou příspěvkovou organizaci, může jednat v celém rozsahu, neboť zde nejde o klasické smluvní zastoupení, ale o zákonné zastoupení v rámci hierarchické vazby zřizovatel–příspěvková organizace.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Malá obec nemá vlastní oddělení veřejných zakázek a smluvně si najme administrátorskou společnost A, aby vedla podlimitní zadávací řízení na rekonstrukci školy. Ředitel společnosti A v rámci administrace nejen připraví dokumentaci a vede komunikaci, ale jménem obce též podepíše rozhodnutí o vyloučení jednoho z účastníků pro nesplnění kvalifikace. Vyloučený účastník namítá, že rozhodnutí o vyloučení nesměl učinit smluvní zástupce. Důkazy: mandátní/příkazní smlouva mezi obcí a A, rozhodnutí o vyloučení a kdo je podepsal, plná moc.
+
+**2. Právní otázka.** Mohl smluvní zástupce (administrátor) jménem zadavatele rozhodnout o vyloučení účastníka, nebo jde o úkon vyhrazený výlučně zadavateli dle § 43 odst. 2?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 43 odst. 1 (možnost smluvního zastoupení; odpovědnost zadavatele nedotčena), odst. 2 (výhrada úkonů: výběr, vyloučení, zrušení řízení, rozhodnutí o námitkách; výjimka pro prokuristu a zřizovatele příspěvkové organizace).
+- *Související ustanovení téhož zákona:* § 6 (zásady); § 48 (vyloučení); § 42 (komise); § 44 (střet zájmů — čestné prohlášení i u zástupce); § 245 (námitky).
+- *Související předpisy:* § 436 a násl. a § 450 a násl. (prokura) občanského zákoníku; úprava příspěvkových organizací (zákon č. 250/2000 Sb.).
+- *Judikatura:* k neplatnosti/vadnosti úkonů učiněných zástupcem nad rámec dovolený § 43 odst. 2.
+
+**4. Subsumpce.** Příprava dokumentace a vedení komunikace jsou běžné administrativní úkony, které zástupce činit smí. Rozhodnutí o vyloučení účastníka je však úkonem výslovně vyhrazeným zadavateli dle § 43 odst. 2. Ředitel společnosti A není prokuristou zadavatele ani zřizovatelem příspěvkové organizace (výjimky se neuplatní). Znak „zástupce nesmí vyloučit účastníka" je naplněn — úkon byl učiněn neoprávněnou osobou a je vadný.
+
+**5. Řešení.** Rozhodnutí o vyloučení musí učinit sám zadavatel (statutární orgán obce / kompetentní osoba). Náprava: zadavatel buď rozhodnutí o vyloučení sám potvrdí/znovu vydá, nebo provede opatření k nápravě (§ 49). Odpovědnost za řízení nese vůči ÚOHS i účastníkům stále obec, nikoli administrátor. Praktický krok: ve smlouvě o administraci výslovně vyhradit zadavateli úkony dle § 43 odst. 2 a zajistit jejich podpis oprávněnou osobou zadavatele.
+
+**6. Varianty.** (a) Administrátor by jen připravil podklad pro vyloučení a samotné rozhodnutí by podepsal starosta — postup zákonný. (b) Zástupcem by byl prokurista zadavatele — pak by mohl činit i vyhrazené úkony (výjimka v odst. 2).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument administrátora:* „Plná moc byla generální, mohl jsem činit vše." Neutralizace: § 43 odst. 2 je kogentní výhrada; generální plná moc ji nepřebíjí (s výjimkou prokuristy/zřizovatele).
+- *Protiargument:* „Šlo jen o formální podpis, věcně rozhodla obec." Neutralizace: u vyhrazených úkonů zákon vyžaduje, aby úkon učinil sám zadavatel; rozhodnutí musí být přičitatelné jeho oprávněné osobě.
+- *Slabé místo:* hranice mezi „přípravou podkladu" (dovoleno) a „učiněním rozhodnutí" (vyhrazeno) je v praxi tenká; je třeba jasně oddělit autorství rozhodnutí.
+
+#### H. Praktický závěr
+
+Zadavatel může administraci řízení outsourcovat, ale čtyři klíčové úkony — výběr, vyloučení, zrušení řízení a rozhodnutí o námitkách — musí učinit sám (mimo výjimky prokuristy a zřizovatele příspěvkové organizace). Odpovědnost za zákonnost zůstává vždy zadavateli.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je rozsah smluvního zastoupení vymezen tak, aby nezahrnoval úkony vyhrazené dle § 43 odst. 2?
+- [ ] Učinil výběr, vyloučení, zrušení řízení a rozhodnutí o námitkách sám zadavatel (jeho oprávněná osoba)?
+- [ ] Nejde-li o prokuristu nebo zřizovatele příspěvkové organizace (výjimky)?
+- [ ] Má smluvní zástupce čestné prohlášení o neexistenci střetu zájmů (§ 44)?
+- [ ] Je zřejmé, že odpovědnost za soulad se zákonem nese zadavatel, nikoli administrátor?
+
+**Typicky rozhodné důkazy / podklady:** smlouva o administraci (mandátní/příkazní), plné moci, jednotlivá rozhodnutí zadavatele s identifikací podepisující osoby, čestná prohlášení o střetu zájmů.
 
 ---
 
@@ -767,6 +1211,43 @@ Pokud zadavatel **zjistí, že ke střetu zájmů došlo**, je povinen přijmout
 
 Pokud opatření k nápravě **nelze realizovat** jiným způsobem, lze účastníka **vyloučit pro nezpůsobilost** dle § 48 odst. 5 písm. b) — důsledek pro účastníka, na jehož straně je důvod střetu zájmů (typicky účastník, jehož spojené osoby se podílely na přípravě zadávací dokumentace).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** V hodnotící komisi nadlimitní zakázky na dodávku zdravotnické techniky zasedá jako člen lékař — primář oddělení, který současně dlouhodobě a pravidelně přednáší na odborných akcích sponzorovaných jedním z účastníků (společností M) a pobírá od něj honoráře. Tuto skutečnost v čestném prohlášení o neexistenci střetu zájmů zatají. Společnost M v řízení zvítězí. Neúspěšný účastník se o vazbě dozví a podá námitky. Důkazy: čestná prohlášení členů komise, smlouvy/honoráře mezi primářem a M, protokol o hodnocení, doklady o sponzoringu.
+
+**2. Právní otázka.** Jde o střet zájmů dle § 44 odst. 2 a 3, který ohrožuje nestrannost člena komise, a jaké důsledky to má pro zákonnost hodnocení a pro postavení vítězné společnosti M?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 44 odst. 1 (povinnost předcházet střetu zájmů, čestná prohlášení, opatření k nápravě), odst. 2 (definice střetu zájmů — ohrožení nestrannosti/nezávislosti osob podílejících se na řízení), odst. 3 (zájem = získat osobní výhodu nebo snížit prospěch zadavatele).
+- *Související ustanovení téhož zákona:* § 42 (komise); § 49 (opatření k nápravě); § 48 odst. 5 písm. b) (vyloučení účastníka pro neodstranitelný střet zájmů); § 127 (zrušení řízení).
+- *Související předpisy:* zákon č. 159/2006 Sb., o střetu zájmů; čl. 24 směrnice 2014/24/EU.
+- *Judikatura:* k objektivnímu pojetí nestrannosti (apparence d'impartialité) — rozhodující je, zda by rozumný pozorovatel mohl mít pochybnost o nestrannosti, nikoli subjektivní přesvědčení dotčené osoby.
+
+**4. Subsumpce.** Primář je osobou podílející se na průběhu řízení (člen hodnotící komise) a má majetkovou/ekonomickou vazbu na účastníka M (honoráře, sponzoring). Tato vazba objektivně ohrožuje jeho nestrannost (znak odst. 2) a směřuje k osobní výhodě / zvýhodnění M (znak odst. 3). Zatajení v čestném prohlášení porušuje povinnost dle odst. 1. Střet zájmů je dán.
+
+**5. Řešení.** Zadavatel musí přijmout opatření k nápravě (§ 49): vyloučit dotčeného člena z hodnocení a provést nové hodnocení bez jeho účasti; v krajním případě zrušit řízení (§ 127). Vůči M přichází vyloučení dle § 48 odst. 5 písm. b) jen tehdy, nelze-li střet odstranit jinak (ultima ratio) — typicky postačí nové hodnocení bez dotčeného člena. Praktický krok: čestná prohlášení doplnit konkrétními dotazy na ekonomické vazby a ověřit je.
+
+**6. Varianty.** (a) Primář by vazbu uvedl a byl by z hodnocení té části předem vyloučen — střet by se preventivně odstranil a hodnocení by obstálo. (b) Vazba by byla bezvýznamná a dávno ukončená (jednorázová přednáška před lety bez honoráře) — objektivně by nestrannost neohrožovala a o střet zájmů by nešlo.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Primář se cítil nestranný a rozhodoval objektivně." Neutralizace: rozhodné je objektivní hledisko (apparence d'impartialité), nikoli subjektivní pocit dotčené osoby.
+- *Protiargument:* „Honoráře nesouvisely s touto zakázkou." Neutralizace: odst. 3 nevyžaduje přímou souvislost s konkrétní zakázkou; postačí zájem ohrožující nestrannost.
+- *Slabé místo:* vyloučení účastníka M je až ultima ratio; pokud lze střet odstranit novým hodnocením, vyloučení M by bylo nepřiměřené a napadnutelné.
+
+#### H. Praktický závěr
+
+Střet zájmů se posuzuje objektivně. Zadavatel mu předchází vyžádáním čestných prohlášení a při jeho zjištění přijímá opatření k nápravě (vyřazení dotčené osoby, nové hodnocení); vyloučení účastníka je krajním řešením, není-li jiná náprava možná.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla u všech členů komise, přizvaných odborníků a zástupců vyžádána písemná čestná prohlášení o neexistenci střetu zájmů (§ 44 odst. 1)?
+- [ ] Obsahují prohlášení dostatečně konkrétní dotazy na ekonomické/rodinné/majetkové vazby k účastníkům?
+- [ ] Je posouzení nestrannosti provedeno z objektivního hlediska?
+- [ ] Bylo při zjištění střetu přijato přiměřené opatření k nápravě (§ 49), např. nové hodnocení bez dotčené osoby?
+- [ ] Bylo vyloučení účastníka (§ 48 odst. 5 písm. b) použito jen jako ultima ratio?
+
+**Typicky rozhodné důkazy / podklady:** čestná prohlášení členů komise a odborníků, doklady o ekonomických/personálních vazbách (smlouvy, honoráře, sponzoring, výpisy z rejstříků), protokol o hodnocení, dokumentace opatření k nápravě.
+
 ---
 
 ### § 45 — Předložení dokladů
@@ -816,6 +1297,43 @@ V českém prostředí jsou klíčovými registry zejména:
 - **Obchodní rejstřík** (https://or.justice.cz) — pro doklady o existenci a oprávněních právnické osoby;
 - **Registr živnostenského podnikání** — pro oprávnění k živnostenskému podnikání;
 - **Registr plátců DPH** (vedený Generálním finančním ředitelstvím) — pro doklad o registraci plátce.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Slovenský dodavatel podá nabídku v českém nadlimitním řízení. K prokázání profesní způsobilosti předloží slovenský výpis z obchodního registru (v slovenštině) a místo českého potvrzení o bezdlužnosti, které se v jeho státě v dané podobě nevydává, předloží čestné prohlášení. Doklad o vzdělání odpovědné osoby je v latině. Zadavatel nabídku vyřadí s tím, že dodavatel nepředložil „české doklady" a slovenské listiny nedoložil s úředním překladem. Důkazy: nabídka, slovenský výpis, čestné prohlášení, diplom v latině, výzva/oznámení o vyřazení.
+
+**2. Právní otázka.** Postupoval zadavatel správně, požadoval-li výlučně české doklady a úřední překlad slovenských a latinských listin, nebo tím porušil § 45 odst. 3 a 4 (přeshraniční přístup, jazykový režim, náhrada neexistujícího dokladu)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 45 odst. 1 (postačující kopie), odst. 2 (rovnocenný doklad), odst. 3 (obdobný zahraniční doklad; slovenština a latina bez překladu; náhrada neexistujícího dokladu čestným prohlášením), odst. 4 (náhrada odkazem do veřejného rejstříku).
+- *Související ustanovení téhož zákona:* § 6 (zásady, přiměřenost); § 46 (objasnění/doplnění); § 81 (doklady zahraničních dodavatelů); §§ 73–88 (kvalifikace).
+- *Související předpisy:* čl. 18 a 49 SFEU (zákaz diskriminace, vzájemné uznávání); čl. 60 směrnice 2014/24/EU; zákon č. 254/2019 Sb., o znalcích a tlumočnících.
+- *Judikatura:* k zásadě vzájemného uznávání dokladů a k zákazu nadměrného formalismu při posuzování zahraničních dokladů.
+
+**4. Subsumpce.** Slovenský výpis je „obdobný doklad podle práva státu sídla" — § 45 odst. 3 jej připouští namísto českého. Slovenština se dle odst. 3 předkládá bez překladu, stejně jako doklad o vzdělání v latině. Potvrzení o bezdlužnosti, které se v daném státě nevydává, lze nahradit čestným prohlášením (odst. 3 poslední věta). Požadavek zadavatele na výlučně české doklady a na úřední překlad slovenských/latinských listin tedy znaky § 45 odst. 3 porušuje — vyřazení je nezákonné.
+
+**5. Řešení.** Zadavatel měl zahraniční doklady akceptovat. Měl-li pochybnosti o správnosti (nikoli o jazyku) překladu jiných listin, mohl si vyžádat úředně ověřený překlad tlumočníkem; u slovenštiny a latiny však překlad vyžadovat nesměl. Náprava: zrušit vyřazení (opatření k nápravě dle § 49), případně postupem dle § 46 vyzvat k objasnění/doplnění. Praktický krok: nastavit jazykový režim dokumentace souladně s odst. 3.
+
+**6. Varianty.** (a) Dodavatel by mohl povinnost dokladu splnit odkazem do slovenského veřejného registru s neomezeným dálkovým přístupem (odst. 4) — pak by listinu nemusel předkládat vůbec. (b) Doklad by byl v jiném (např. polském) jazyce — pak by překlad byl namístě, ledaže by jej zadavatel prominul.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Pro jistotu vyžaduji vždy české doklady a úřední překlady." Neutralizace: odst. 3 výslovně připouští obdobné zahraniční doklady a u slovenštiny/latiny překlad nevyžaduje; plošný požadavek je nepřiměřený a diskriminační.
+- *Protiargument:* „Čestné prohlášení nemůže nahradit úřední potvrzení." Neutralizace: nahradit lze jen doklad, který se v daném státě nevydává — pak je čestné prohlášení zákonnou náhradou (odst. 3).
+- *Slabé místo:* dodavatel musí doložit, že požadovaný doklad se v jeho státě skutečně nevydává; bez tohoto doložení je náhrada čestným prohlášením zpochybnitelná.
+
+#### H. Praktický závěr
+
+Pro účast postačí kopie dokladů; zahraniční dodavatel předkládá obdobné doklady svého státu. Slovenské doklady a doklady o vzdělání v latině se předkládají bez překladu a neexistující doklad lze nahradit čestným prohlášením. Trvání na výlučně českých dokladech je nepřípustný formalismus.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Akceptuje zadavatel kopie dokladů (originál/ověřená kopie jen postupem dle § 46 odst. 1)?
+- [ ] Připouští zadavatel obdobné doklady podle práva státu sídla zahraničního dodavatele (§ 45 odst. 3)?
+- [ ] Nepožaduje zadavatel překlad u slovenských dokladů a u dokladů o vzdělání v latině?
+- [ ] Umožňuje zadavatel nahradit neexistující doklad čestným prohlášením a doklad odkazem do veřejného rejstříku (odst. 3 a 4)?
+- [ ] Žádá-li úředně ověřený překlad, je to jen při pochybnostech o správnosti překladu a tlumočníkem ze seznamu?
+
+**Typicky rozhodné důkazy / podklady:** nabídka a předložené doklady, zahraniční výpisy a osvědčení, čestná prohlášení, doklad o tom, že požadovaný doklad se v daném státě nevydává, odkazy do veřejných rejstříků.
 
 ---
 
@@ -867,6 +1385,43 @@ Opravu položkového rozpočtu zákon výslovně zahrnuje pod pojem „objasněn
 #### Speciální postup u zahraničních finančních příspěvků (odst. 4)
 
 Pokud nabídka neobsahuje **oznámení nebo prohlášení o zahraničních finančních příspěvcích** (povinné podle nařízení FSR č. 2022/2560), zadavatel **musí** (nikoli může) požádat o doplnění **ve lhůtě 10 pracovních dnů**. Tato povinnost je výslovně formulována, neboť plnění FSR je esenciální pro umožnění případného přezkumu Komisí — bez příslušného oznámení nelze přezkum provést a Komise nemůže ověřit, zda zahraniční subvence nenarušují vnitřní trh.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** V otevřeném podlimitním řízení na dodávku kancelářské techniky účastník D omylem nedoloží k nabídce výpis z obchodního rejstříku (profesní způsobilost) a chybně uvede jednotkovou cenu jedné položky v položkovém rozpočtu, ačkoli celková nabídková cena (která je jediným hodnoticím kritériem) je správná. Zadavatel chce nabídku bez dalšího vyřadit. Hodnoticím kritériem je pouze celková cena. Důkazy: nabídka, položkový rozpočet, zadávací dokumentace s hodnoticím kritériem, výpis z obchodního rejstříku.
+
+**2. Právní otázka.** Smí (musí) zadavatel vyzvat účastníka D dle § 46 k doplnění chybějícího výpisu a k objasnění (opravě) položkového rozpočtu, aniž by šlo o nepřípustnou změnu nabídky dle § 46 odst. 2?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 46 odst. 1 (objasnění/doplnění, i opakovaně; prodloužení/prominutí lhůty), odst. 2 (zákaz měnit nabídku; doplnění podmínek účasti není změnou; rozhodné skutečnosti mohou nastat i po lhůtě), odst. 3 (oprava položkového rozpočtu jako objasnění, není-li dotčena celková cena), odst. 4 (doplnění FSR).
+- *Související ustanovení téhož zákona:* § 6 (zásady); § 45 (předkládání dokladů); § 48 odst. 2 písm. b) (vyloučení při nedoplnění); § 73 a násl. (kvalifikace); § 114 a násl. (hodnocení).
+- *Související předpisy:* čl. 56 odst. 3 směrnice 2014/24/EU; nařízení (EU) 2022/2560 (FSR) k odst. 4.
+- *Judikatura:* NSS 9 As 7/2022-85 — § 46 dává zadavateli široké možnosti odstraňovat nejasnosti i nedostatky v podaných nabídkách; je na úvaze zadavatele, zda práva využije; limitem je dodržení § 6 a zákaz doplňovat údaje hodnocené podle kritérií hodnocení. Srov. též SDEU Manova (C-336/12).
+
+**4. Subsumpce.** Chybějící výpis z obchodního rejstříku se týká podmínek účasti (profesní způsobilost) — jeho doplnění se dle § 46 odst. 2 za změnu nabídky nepovažuje a lze je vyzvat. Oprava jednotkové ceny v rozpočtu při zachování správné celkové ceny je dle § 46 odst. 3 objasněním (celková cena = jediné hodnoticí kritérium není dotčena). Ani jedno nezasahuje do údajů hodnocených podle kritérií. Vyřazení bez výzvy by bylo nadměrným formalismem.
+
+**5. Řešení.** Zadavatel by měl (s ohledem na zásady § 6) účastníka D vyzvat dle § 46 k doplnění výpisu a k objasnění rozpočtu; využití výzvy je sice na jeho úvaze, ale plošné vyřazení bez výzvy je rizikové a v rozporu s účelem § 46. Pokud D ve lhůtě doplní, nabídka zůstává; nedoplní-li, lze vyloučit dle § 48 odst. 2 písm. b). Praktický krok: rozlišit, co je „podmínka účasti" (lze doplnit) a co je „hodnocený údaj" (doplnit nelze).
+
+**6. Varianty.** (a) Chyba by se týkala přímo celkové nabídkové ceny (hodnoticí kritérium) — pak by oprava byla nepřípustnou změnou nabídky (§ 46 odst. 2 věta první) a postupem dle § 46 by ji opravit nešlo. (b) Nabídka by neobsahovala povinné oznámení FSR — zadavatel by musel (nikoli jen mohl) vyzvat k doplnění ve lhůtě 10 prac. dnů (§ 46 odst. 4).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Využití § 46 je na mé úvaze, mohu rovnou vyřadit." Neutralizace: úvaha je limitována zásadami § 6; plošné vyřazení odstranitelné formální vady je nepřiměřené a napadnutelné.
+- *Protiargument:* „Oprava rozpočtu je zlepšením nabídky." Neutralizace: dle odst. 3 jde o objasnění, není-li dotčena celková cena ani jiné hodnoticí kritérium.
+- *Slabé místo:* hranice mezi „doplněním podmínek účasti" a „změnou hodnocené části nabídky" je klíčová; chybné zařazení vede buď k nezákonnému vyřazení, nebo k nezákonnému zvýhodnění.
+
+#### H. Praktický závěr
+
+§ 46 je hlavní pojistkou proti nadměrnému formalismu — umožňuje doplnit chybějící doklady k podmínkám účasti a objasnit nejasnosti (vč. opravy rozpočtu bez dopadu na cenu). Doplňovat nelze údaje hodnocené podle kritérií hodnocení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Týká se nedostatek podmínek účasti (lze doplnit), nebo údajů hodnocených podle kritérií (doplnit nelze)?
+- [ ] Byla zvážena výzva dle § 46 odst. 1 (případně opakovaná) před vyřazením nabídky?
+- [ ] Nemění oprava položkového rozpočtu celkovou nabídkovou cenu / jiné hodnoticí kritérium (§ 46 odst. 3)?
+- [ ] Je dodržena zásada rovného zacházení (stejný přístup ke všem účastníkům dle § 6)?
+- [ ] Bylo u chybějícího oznámení FSR postupováno obligatorně dle § 46 odst. 4 (10 prac. dnů)?
+
+**Typicky rozhodné důkazy / podklady:** nabídka a její přílohy, položkový rozpočet, zadávací dokumentace s hodnoticími kritérii, výzvy k objasnění/doplnění a odpovědi účastníka, doklady o kvalifikaci.
 
 ---
 
@@ -924,6 +1479,43 @@ Odst. 3 přitom dovoluje zadavateli **prakticky ignorovat** vyloučeného účas
 
 - **Odstoupení účastníka** — pokud není v rozporu s § 40 odst. 3 (tj. mimo zadávací lhůtu, anebo v zadávací lhůtě jen za podmínek tam stanovených);
 - **Nepodání nabídky** v případě, že účastník vyjádřil předběžný zájem nebo podal žádost o účast, ale ve lhůtě pro podání nabídek nabídku nepodal.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel v otevřeném řízení vyloučí účastníka E pro nesplnění technické kvalifikace a odešle mu oznámení o vyloučení. E s vyloučením nesouhlasí a ve lhůtě podá námitky, posléze (po jejich odmítnutí) návrh k ÚOHS. Mezitím zadavatel pokračuje v hodnocení a E do hodnocení nezahrne. Po měsíci ÚOHS vyloučení E zruší jako nezákonné. Zadavatel však mezitím skartoval část podkladů E. Důkazy: oznámení o vyloučení, námitky a návrh, rozhodnutí ÚOHS, archiv nabídky E.
+
+**2. Právní otázka.** Zanikla E účast v zadávacím řízení již vyloučením, nebo trvá až do vyčerpání obrany (§ 47 odst. 2), a jaké důsledky má pro zadavatele zrušení vyloučení, pokud E mezitím nezahrnul do hodnocení a skartoval jeho podklady?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 47 odst. 1 (vznik účastnictví), odst. 2 (odložený zánik účasti vyloučeného účastníka — po marném uplynutí lhůt pro námitky/návrh nebo po právní moci rozhodnutí ÚOHS), odst. 3 (možnost nezohlednit vyloučeného účastníka; neplatí, je-li vyloučení zrušeno), odst. 4 (další způsoby zániku účasti).
+- *Související ustanovení téhož zákona:* § 48 (vyloučení); § 242 (lhůty pro námitky); § 251 (návrh k ÚOHS); § 49 a § 245 (opatření k nápravě / přezkum); § 211 odst. 3 (dokumentace a archivace).
+- *Související předpisy:* správní řád (právní moc rozhodnutí ÚOHS).
+- *Judikatura:* k povaze odloženého zániku účasti jako podmínce procesní obrany vyloučeného účastníka.
+
+**4. Subsumpce.** Vyloučení E nemělo okamžitý zánikový účinek — E zůstal účastníkem až do vyčerpání obrany (§ 47 odst. 2). Zadavatel jej sice mohl nezohlednit při hodnocení (odst. 3), ale s výhradou, že je-li vyloučení zrušeno, E se zpětně vrací do hry (odst. 3 in fine). Zrušením vyloučení ÚOHS se E stal opět plnohodnotným účastníkem; skartací jeho podkladů zadavatel porušil povinnost archivace (§ 211 odst. 3) a znemožnil korektní pokračování řízení.
+
+**5. Řešení.** Po zrušení vyloučení musí zadavatel E znovu zařadit do posouzení a hodnocení; protože jeho podklady skartoval, hrozí, že nebude schopen řízení zákonně dokončit a bude nucen je zrušit (§ 127) nebo provést rozsáhlé opatření k nápravě (§ 49). Praktický krok: po celou dobu, dokud účast vyloučeného účastníka nezanikla (a i poté, hrozí-li přezkum), uchovávat veškeré jeho podklady.
+
+**6. Varianty.** (a) E by námitky nepodal — po marném uplynutí lhůty by jeho účast zanikla (§ 47 odst. 2 písm. a) a zadavatel by mohl podklady řešit standardně. (b) E by v zadávací lhůtě odstoupil v rozporu s § 40 odst. 3 — odstoupení by bylo neúčinné (§ 47 odst. 4 písm. a) a účast by trvala.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Vyloučeného účastníka jsem nemusel zohledňovat (odst. 3), proto jsem mohl jeho podklady skartovat." Neutralizace: odst. 3 dovoluje jen nezohlednit při hodnocení, nikoli zrušit archivaci; při zrušení vyloučení se účastník vrací (odst. 3 in fine, § 211 odst. 3).
+- *Protiargument:* „Účast E zanikla vyloučením." Neutralizace: § 47 odst. 2 stanoví odložený zánik až po vyčerpání obrany.
+- *Slabé místo:* zadavatel musí kontinuálně sledovat běh lhůt pro námitky a návrh; nesprávné určení okamžiku zániku účasti vede k vadám (předčasné skartace, předčasné uzavření smlouvy).
+
+#### H. Praktický závěr
+
+Účast vzniká podáním nabídky/žádosti, vyjádřením předběžného zájmu nebo zahájením jednání (§ 47 odst. 1). Vyloučení nemá okamžitý zánikový účinek — účast trvá až do vyčerpání obrany (odst. 2). Vyloučeného účastníka lze nezohlednit, ale jeho podklady je nutné archivovat pro případ zrušení vyloučení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je správně určen okamžik vzniku účasti dodavatele (§ 47 odst. 1)?
+- [ ] U vyloučeného účastníka — běží/uplynuly lhůty pro námitky (§ 242) a návrh (§ 251)? Nabylo rozhodnutí ÚOHS právní moci?
+- [ ] Jsou podklady vyloučeného účastníka archivovány pro případ zrušení vyloučení (§ 47 odst. 3 in fine, § 211 odst. 3)?
+- [ ] Je odstoupení účastníka v souladu s § 40 odst. 3 (jinak je neúčinné)?
+- [ ] Nezanikla účast nepodáním nabídky po vyjádření předběžného zájmu / podání žádosti (§ 47 odst. 4)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o vyloučení s odůvodněním, námitky a návrh k ÚOHS, rozhodnutí ÚOHS s doložkou právní moci, kompletní archiv nabídek a podkladů účastníků, evidence běhu lhůt.
 
 ---
 
@@ -1056,6 +1648,43 @@ Vybraný dodavatel je tedy pod přísnější kontrolou — protože po jeho vý
 
 Vyloučení musí být účastníkovi **bezodkladně oznámeno** s **odůvodněním**. Odůvodnění musí obsahovat skutkové důvody (konkrétní zjištění zadavatele) a právní kvalifikaci (na který odstavec a písmeno § 48 se vyloučení opírá). Vady odůvodnění jsou důvodem pro úspěšné námitky (§ 241) a následně návrh k ÚOHS (§ 250 a násl.).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel posuzuje v nadlimitním řízení vybraného dodavatele F. Zjistí, že F v posledních dvou letech předčasně ukončil dvě smlouvy s jinými veřejnými zadavateli z důvodu opakovaného neplnění (vznikla škoda a byly uplatněny sankce). F je navíc akciovou společností, u níž z obchodního rejstříku vyplývá, že nemá výlučně zaknihované akcie. Zadavatel chce F vyloučit. Důkazy: doklady o předčasném ukončení dřívějších smluv a sankcích, výpis z obchodního rejstříku k podobě akcií, výzva F k vyjádření.
+
+**2. Právní otázka.** Jsou u vybraného dodavatele F naplněny důvody pro vyloučení dle § 48 odst. 5 písm. d) (závažná/dlouhodobá pochybení v dřívějších vztazích) a dle § 48 odst. 7 (nezaknihované akcie), a stávají se u vybraného dodavatele tyto důvody obligatorními?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 48 odst. 1 (uzavřený katalog důvodů), odst. 5 písm. d) (pochybení v dřívějších vztazích za 3 roky; možnost self-cleaning), odst. 7 a 9 (zaknihované akcie; ověření u vybraného dodavatele, čestné prohlášení u zahraniční a.s.), odst. 8 (povinné vyloučení vybraného dodavatele u vybraných důvodů), odst. 10 (výjimka pro a.s. 100% vlastněné státem/obcí/krajem), odst. 11 (odůvodněné oznámení o vyloučení).
+- *Související ustanovení téhož zákona:* § 46 (výzva k vyjádření = žádost dle § 46); § 122 (výběr a součinnost); § 6 (zásady); § 241 a § 250 a násl. (námitky, návrh).
+- *Související předpisy:* čl. 57 odst. 4 a 7 směrnice 2014/24/EU (fakultativní důvody vyloučení a self-cleaning); zákon o obchodních korporacích (podoba akcií); zákon č. 143/2001 Sb. (koluze — odst. 6).
+- *Judikatura:* NSS 7 As 223/2020-51 — pro § 48 odst. 5 písm. d) postačí, aby zadavatel v rozhodnutí o vyloučení uvedl a v případném řízení dostatečně spolehlivě prokázal pochybení způsobilá naplnit intenzitu a následky předvídané ZZVZ; účelem je chránit zadavatele před nezpůsobilými/nespolehlivými dodavateli.
+
+**4. Subsumpce.** Dvě předčasně ukončené smlouvy se škodou a sankcemi v posledních třech letech naplňují znaky „závažná nebo dlouhodobá pochybení […], která vedla k vzniku škody, předčasnému ukončení smluvního vztahu nebo jiným srovnatelným sankcím" (§ 48 odst. 5 písm. d). Nezaknihované akcie naplňují § 48 odst. 7; u vybraného dodavatele se ověřují z obchodního rejstříku (odst. 9) a vyloučení je obligatorní (odst. 8 a 9). Výjimka odst. 10 se neuplatní (F není 100% veřejně vlastněná a.s.).
+
+**5. Řešení.** U důvodu dle odst. 5 písm. d) musí zadavatel F vyzvat a umožnit self-cleaning (prokázání nápravných opatření); neobstojí-li, F vyloučí. U nezaknihovaných akcií (odst. 7) je vyloučení vybraného dodavatele obligatorní dle odst. 8 a 9. Vyloučení musí být bezodkladně oznámeno s odůvodněním (skutkové důvody + právní kvalifikace, odst. 11). Praktický krok: u vybraného dodavatele provést kontrolu rejstříku k podobě akcií a prověřit historii plnění.
+
+**6. Varianty.** (a) F by doložil účinná nápravná opatření (self-cleaning) k pochybením dle odst. 5 písm. d) — tento důvod by odpadl; nezaknihované akcie by však samy o sobě k obligatornímu vyloučení stačily. (b) F by byl akciovou společností 100% vlastněnou krajem — pravidlo o zaknihovaných akciích by se dle odst. 10 neuplatnilo.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument dodavatele F:* „Dřívější pochybení nebyla závažná a netýkala se tohoto zadavatele." Neutralizace: odst. 5 písm. d) dopadá i na vztahy s jinými veřejnými zadavateli; rozhodná je intenzita a následky (škoda, předčasné ukončení, sankce) — NSS 7 As 223/2020-51.
+- *Protiargument:* „Vyloučení pro podobu akcií je formalismus." Neutralizace: jde o zákonné transparenční pravidlo; u vybraného dodavatele je vyloučení obligatorní (odst. 8 a 9).
+- *Slabé místo:* u odst. 5 nese zadavatel důkazní břemeno a musí pochybení „dostatečně spolehlivě prokázat"; musí též umožnit self-cleaning, jinak vyloučení neobstojí.
+
+#### H. Praktický závěr
+
+Vyloučit lze jen z důvodů stanovených zákonem nebo právem EU (uzavřený katalog, odst. 1). Část důvodů je u vybraného dodavatele obligatorní (odst. 8 a 9). U nezpůsobilosti (odst. 5) nese důkazní břemeno zadavatel a musí umožnit self-cleaning; vyloučení musí být vždy odůvodněno (odst. 11).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Opírá se vyloučení o důvod uvedený v ZZVZ nebo v přímo použitelném předpisu EU (§ 48 odst. 1)?
+- [ ] U odst. 5 — prokázal zadavatel naplnění důvodu a umožnil účastníkovi self-cleaning / vyjádření (vč. výzvy dle § 46)?
+- [ ] U vybraného dodavatele — byly ověřeny obligatorní důvody dle odst. 8, vč. podoby akcií dle odst. 7 a 9 (a výjimky odst. 10)?
+- [ ] Obsahuje oznámení o vyloučení skutkové důvody i právní kvalifikaci (odst. 11)?
+- [ ] Bylo vyloučení provedeno bez zbytečného odkladu po zjištění důvodu?
+
+**Typicky rozhodné důkazy / podklady:** doklady o dřívějších pochybeních (ukončení smluv, škoda, sankce), výpis z obchodního rejstříku k podobě akcií, čestné prohlášení o vlastnících akcií u zahraniční a.s., výzvy a vyjádření účastníka, oznámení o vyloučení.
+
 ---
 
 ### § 48a — Zákaz zadání veřejné zakázky
@@ -1105,6 +1734,43 @@ Pokud účastník (typicky vybraný dodavatel) v přiměřené lhůtě nenahrad�
 
 § 48a doplňuje katalog důvodů vyloučení v § 48 — důvody dle § 48a se považují za „důvody stanovené tímto zákonem nebo přímo použitelným předpisem EU" ve smyslu § 48 odst. 1.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** V nadlimitním řízení na dodávku průmyslových komponent je vybraným dodavatelem společnost G, jejímž klíčovým poddodavatelem (dodávajícím kritickou součástku) je subjekt usazený v Rusku, na nějž dopadají sankce dle čl. 5k nařízení (EU) 833/2014. Zadavatel po zjištění tohoto stavu vyzve G k nahrazení sankcionovaného poddodavatele v přiměřené lhůtě 20 dnů. G poddodavatele ve lhůtě nenahradí. Důkazy: seznam poddodavatelů v nabídce, doklady o usazení a sankčním zařazení poddodavatele, výzva k nahrazení, evidence lhůty.
+
+**2. Právní otázka.** Jaký je důsledek toho, že vybraný dodavatel G ve stanovené přiměřené lhůtě nenahradí poddodavatele zasaženého mezinárodními sankcemi (§ 48a odst. 3 a 4)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 48a odst. 1 (zákaz zadat v rozporu se sankcemi), odst. 2 (sankce vůči účastníku/vybranému dodavateli — fakultativní/obligatorní vyloučení), odst. 3 (sankce vůči poddodavateli — fakultativní/obligatorní požadavek nahrazení), odst. 4 (lhůta k nahrazení; fikce zákazu zadání při nenahrazení).
+- *Související ustanovení téhož zákona:* § 48 odst. 1 (důvody dle § 48a jako „důvody stanovené zákonem/EU"); § 39 odst. 2 písm. d) (zákaz zadání jako kritérium výběru); § 36 odst. 9 (zákaz cen/plateb v rozporu se sankcemi); § 122 (uzavření smlouvy).
+- *Související předpisy:* zákon č. 69/2006 Sb., o provádění mezinárodních sankcí; čl. 5k nařízení (EU) 833/2014 (vložený nař. 2022/576); nařízení (EU) 269/2014, 765/2006.
+- *Judikatura:* k aplikaci sankčních předpisů ve veřejných zakázkách — přednost přímo použitelných sankčních nařízení EU.
+
+**4. Subsumpce.** Poddodavatel je usazen v Rusku a podléhá sankcím (čl. 5k nař. 833/2014). U vybraného dodavatele je požadavek nahrazení poddodavatele obligatorní (§ 48a odst. 3 písm. b). G byl řádně vyzván a v přiměřené lhůtě poddodavatele nenahradil — tím se dle § 48a odst. 4 uplatní zákonná fikce, že se na G vztahuje zákaz zadání veřejné zakázky. Znaky „obligatorní požadavek nahrazení" a „nenahrazení ve lhůtě → fikce zákazu zadání" jsou naplněny.
+
+**5. Řešení.** Zadavatel nesmí G zakázku zadat (§ 48a odst. 1 ve spojení s odst. 4). Vzhledem k zákazu zadání zadavatel postupuje k dalšímu dodavateli v pořadí, případně řízení zruší, nelze-li zakázku zadat. Sankční režim nelze obejít poddodavatelskou strukturou. Praktický krok: u nadlimitních zakázek prověřovat sankční zařazení dodavatelů i poddodavatelů (sankční seznamy EU) a včas vyzvat k nahrazení.
+
+**6. Varianty.** (a) Sankce by dopadaly přímo na účastníka G (nikoli jen na poddodavatele) — u vybraného dodavatele by šlo o obligatorní vyloučení dle § 48a odst. 2 písm. b). (b) Šlo by jen o účastníka (nikoli vybraného dodavatele) se sankcionovaným poddodavatelem — požadavek nahrazení by byl pouze fakultativní (§ 48a odst. 3 písm. a).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument dodavatele G:* „Lhůta k nahrazení poddodavatele byla příliš krátká." Neutralizace: lhůta musí být přiměřená; byla-li 20 dnů přiměřená povaze plnění, fikce zákazu zadání nastává. Spor se vede o přiměřenost lhůty, nikoli o existenci povinnosti.
+- *Protiargument:* „Poddodavatel dodává jen marginální součástku." Neutralizace: § 48a nerozlišuje podle významu poddodavatele; rozhodné je sankční zařazení.
+- *Slabé místo:* zadavatel musí spolehlivě doložit sankční zařazení (aktuální sankční seznam) a přiměřenost stanovené lhůty; vágní výzva by nahrazení neaktivovala.
+
+#### H. Praktický závěr
+
+§ 48a integruje mezinárodní sankční režim do zadávacího řízení. Zakázku nelze zadat v rozporu se sankcemi; u vybraného dodavatele je vyloučení (sankce vůči němu) i požadavek nahrazení poddodavatele (sankce vůči poddodavateli) obligatorní. Nenahrazení poddodavatele ve lhůtě zakládá fikci zákazu zadání.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo prověřeno sankční zařazení účastníka i jeho poddodavatelů dle sankčních seznamů EU a zákona č. 69/2006 Sb.?
+- [ ] U sankce vůči vybranému dodavateli — bylo provedeno obligatorní vyloučení (§ 48a odst. 2 písm. b)?
+- [ ] U sankce vůči poddodavateli vybraného dodavatele — byl vznesen obligatorní požadavek nahrazení (§ 48a odst. 3 písm. b)?
+- [ ] Byla k nahrazení stanovena přiměřená lhůta a její běh zdokumentován (§ 48a odst. 4)?
+- [ ] Při nenahrazení — byla aplikována fikce zákazu zadání a zakázka G nezadána?
+
+**Typicky rozhodné důkazy / podklady:** seznam poddodavatelů z nabídky, doklady o usazení/kontrole a sankčním zařazení subjektů, aktuální výpis ze sankčních seznamů EU, výzva k nahrazení poddodavatele, evidence stanovené lhůty.
+
 ---
 
 ### § 49 — Opatření k nápravě
@@ -1139,6 +1805,43 @@ Odst. 2 řeší specifický případ: zadavatel sám zrušil zadávací řízen�
 
 Po uplynutí této lhůty již autoremedura není možná — pokud bylo rozhodnutí o zrušení zatíženo vadou a uplynula lhůta, je třeba postup vést cestou námitek a případně návrhu u ÚOHS.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zruší zadávací řízení s odůvodněním, že „nemá dostatek finančních prostředků". Po odeslání oznámení o zrušení (avšak ještě ve lhůtě pro podání námitek proti zrušení) zjistí, že prostředky ve skutečnosti má a že zrušení bylo provedeno na základě chybného podkladu rozpočtového oddělení — tedy v rozporu se zákonem (svévolné/nepodložené zrušení). Námitky žádný účastník zatím nepodal. Zadavatel chce zrušení vzít zpět a v řízení pokračovat. Důkazy: rozhodnutí o zrušení, oznámení účastníkům, interní podklad rozpočtu, evidence lhůty pro námitky.
+
+**2. Právní otázka.** Může zadavatel opatřením k nápravě dle § 49 odst. 2 zrušit vlastní (nezákonné) rozhodnutí o zrušení zadávacího řízení, i když proti němu neobdržel námitky, a v jaké lhůtě?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 49 odst. 1 (autoremedura — nezbytné a přiměřené opatření k nápravě při zjištění rozporu se zákonem), odst. 2 (zrušení rozhodnutí o zrušení řízení i bez námitek, jen ve lhůtě pro podání námitek proti zrušení).
+- *Související ustanovení téhož zákona:* § 127 (zrušení zadávacího řízení); § 242 (lhůta pro námitky — 15 dnů); § 245 (opatření k nápravě v reakci na námitky); § 51 odst. 2 (okamžik ukončení řízení při zrušení); § 6 (zásady).
+- *Související předpisy:* správní řád (subsidiárně k řízení o námitkách/přezkumu).
+- *Judikatura:* k povaze opatření k nápravě jako prostředku autoremedury, jímž zadavatel předchází přezkumu a zrušení řízení ÚOHS.
+
+**4. Subsumpce.** Rozhodnutí o zrušení bylo učiněno v rozporu se zákonem (nepodložený důvod). § 49 odst. 2 umožňuje zadavateli takové rozhodnutí zrušit i bez obdržených námitek, avšak jen ve lhůtě, ve které by účastníci mohli proti zrušení podat námitky (15 dnů dle § 242). Tato lhůta dosud běží — znaky „rozhodnutí v rozporu se zákonem", „bez námitek" a „v rámci námitkové lhůty" jsou naplněny; autoremedura je přípustná.
+
+**5. Řešení.** Zadavatel přijme (obligatorně dle dikce odst. 2 „přijme") opatření k nápravě — zruší své rozhodnutí o zrušení řízení a pokračuje v zadávacím řízení. Učinit tak musí ještě v běhu námitkové lhůty; po jejím uplynutí by autoremedura nebyla možná a vada by se řešila jen cestou námitek a návrhu k ÚOHS. Praktický krok: bezodkladně po zjištění vady vydat opatření k nápravě a informovat účastníky.
+
+**6. Varianty.** (a) Lhůta pro námitky proti zrušení by již uplynula — autoremedura dle § 49 odst. 2 by nebyla možná; náprava by musela proběhnout přezkumem ÚOHS (§ 263). (b) Vada by se týkala chybného hodnocení (nikoli zrušení řízení) — zadavatel by postupoval dle § 49 odst. 1 (obecná autoremedura kdykoli v průběhu řízení), např. zrušením rozhodnutí o výběru a novým hodnocením.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument účastníka:* „Zadavatel nemůže měnit jednou učiněné zrušení." Neutralizace: § 49 odst. 2 výslovně umožňuje zrušit nezákonné rozhodnutí o zrušení i bez námitek, je-li to v námitkové lhůtě.
+- *Protiargument:* „Opatření k nápravě je jen formální." Neutralizace: musí být nezbytné a přiměřené (odst. 1) a skutečně odstranit vadu, nikoli jen formálně reagovat.
+- *Slabé místo:* časové okno autoremedury je úzké (vázané na námitkovou lhůtu); po jeho uplynutí je náprava možná jen přezkumem ÚOHS — zadavatel musí jednat rychle.
+
+#### H. Praktický závěr
+
+Opatření k nápravě je autoremedura zadavatele — umožňuje napravit vlastní pochybení bez čekání na námitky či ÚOHS. Musí být nezbytné a přiměřené. Zrušit vlastní (nezákonné) rozhodnutí o zrušení řízení lze i bez námitek, ale jen ve lhůtě pro jejich podání (§ 49 odst. 2).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Zjistil zadavatel rozpor svého postupu se zákonem, který odůvodňuje opatření k nápravě (§ 49 odst. 1)?
+- [ ] Je opatření nezbytné a přiměřené (neruší více úkonů, než je zatíženo vadou)?
+- [ ] Jde-li o zrušení rozhodnutí o zrušení řízení — je opatření přijato ve lhůtě pro námitky proti zrušení (§ 49 odst. 2, § 242)?
+- [ ] Byli účastníci o opatření k nápravě informováni?
+- [ ] Nepřesáhla-li se lhůta — je náprava řešena cestou námitek/návrhu k ÚOHS?
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o zrušení řízení a jeho oznámení účastníkům, interní podklady prokazující vadu (např. rozpočtové podklady), evidence běhu námitkové lhůty, opatření k nápravě a jeho odůvodnění.
+
 ---
 
 ### § 50 — Oznámení o výběru dodavatele
@@ -1165,6 +1868,43 @@ Vady odůvodnění (formální stručnost, neuvedení důvodů selekce, nemožno
 #### Výjimka — jediný účastník
 
 Pokud je v zadávacím řízení **jen jeden účastník**, oznámení o výběru se neodesílá. To je logické: jedinému účastníkovi je výsledek známý a neexistuje neúspěšný účastník, jenž by potřeboval být informován.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** V otevřeném řízení se třemi účastníky zadavatel odešle oznámení o výběru dodavatele H, v němž uvede pouze identifikaci H a větu „nabídka H byla nejvýhodnější". Neuvede žádné konkrétní hodnocení vůči kritériím ani relativní postavení ostatních nabídek. Neúspěšný účastník I namítá, že z oznámení nelze zjistit, proč zvítězil H a proč jeho vlastní nabídka neobstála. Důkazy: oznámení o výběru, protokol/zpráva o hodnocení nabídek, nabídky všech účastníků.
+
+**2. Právní otázka.** Splňuje oznámení o výběru náležitost „odůvodnění výběru" dle § 50, je-li odůvodnění natolik stručné, že neúspěšný účastník nemůže přezkoumat zákonnost hodnocení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 50 — oznámení o výběru všem účastníkům s identifikací vybraného dodavatele a odůvodněním výběru; výjimka, je-li jen jeden účastník.
+- *Související ustanovení téhož zákona:* § 6 odst. 1 (transparentnost); § 119 odst. 2 (písemná zpráva/protokol o hodnocení); § 123 (oznámení o výběru — náležitosti, zpřístupnění zprávy o hodnocení); § 242 odst. 2 (lhůta pro námitky); § 246 (zákaz uzavřít smlouvu).
+- *Související předpisy:* obecná zásada přezkoumatelnosti rozhodnutí.
+- *Judikatura:* k požadavku transparentního a kontrolovatelného odůvodnění výběru — odůvodnění musí umožnit neúspěšnému účastníkovi zjistit důvody selekce a bránit se.
+
+**4. Subsumpce.** Oznámení o výběru musí obsahovat odůvodnění výběru, které je transparentní a kontrolovatelné (§ 50 ve spojení s § 6 odst. 1). Pouhé konstatování „nabídka byla nejvýhodnější" bez konkrétního vyhodnocení vůči kritériím a bez relativního postavení nabídek tento standard nenaplňuje — účastník I nemůže rekonstruovat hodnocení. Znak „odůvodnění výběru" je naplněn jen formálně, materiálně nikoli; oznámení je vadné.
+
+**5. Řešení.** Zadavatel měl k oznámení připojit (resp. zpřístupnit) výsledek hodnocení vůči kritériím a relativní postavení nabídek (typicky odkazem na písemnou zprávu o hodnocení dle § 119 odst. 2). Náprava: doplnit odůvodnění / zpřístupnit zprávu o hodnocení a od doplnění odvinout běh námitkové lhůty; jinak hrozí úspěšné námitky a návrh k ÚOHS. Praktický krok: standardně přikládat protokol o hodnocení.
+
+**6. Varianty.** (a) Oznámení by obsahovalo konkrétní bodové/cenové vyhodnocení a pořadí nabídek — odůvodnění by bylo přezkoumatelné a obstálo by. (b) V řízení by byl jen jediný účastník — oznámení o výběru by se vůbec neodesílalo (výjimka v § 50).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Zákon výslovně nestanoví rozsah odůvodnění." Neutralizace: odůvodnění musí být transparentní a umožnit kontrolu (§ 6 odst. 1); čistě formální věta tomu nedostačuje.
+- *Protiargument:* „Podrobnosti účastník zjistí ve zprávě o hodnocení." Neutralizace: pak je třeba zprávu o hodnocení k oznámení připojit či zpřístupnit, jinak odůvodnění samo o sobě neobstojí.
+- *Slabé místo:* příliš stručné odůvodnění zakládá riziko zrušení výběru; naopak nadbytečné zveřejnění citlivých údajů může kolidovat s ochranou obchodního tajemství — je třeba vyvážit.
+
+#### H. Praktický závěr
+
+Oznámení o výběru je klíčový procesní akt, jímž počíná běh námitkové lhůty a moratorium na uzavření smlouvy. Musí obsahovat identifikaci vybraného dodavatele a přezkoumatelné odůvodnění výběru (zpravidla s protokolem o hodnocení). Při jediném účastníkovi se neodesílá.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo oznámení o výběru odesláno všem účastníkům (s výjimkou jediného účastníka)?
+- [ ] Obsahuje oznámení identifikační údaje vybraného dodavatele?
+- [ ] Je odůvodnění výběru transparentní a umožňuje rekonstruovat hodnocení (vč. relativního postavení nabídek)?
+- [ ] Je k oznámení připojena/zpřístupněna písemná zpráva o hodnocení nabídek (§ 119 odst. 2)?
+- [ ] Byl správně určen počátek běhu námitkové lhůty (§ 242) a dodrženo moratorium (§ 246)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o výběru, písemná zpráva/protokol o hodnocení nabídek, nabídky účastníků a hodnoticí tabulky, doklad o odeslání/doručení oznámení.
 
 ---
 
@@ -1232,6 +1972,43 @@ Tato úprava chrání před obcházením probíhajícího zadávacího řízení
 
 Bez splnění obou podmínek jde o nezákonné rozdělení/obcházení a může jít o vážné porušení ZZVZ.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zruší zadávací řízení podle § 127 (jediná podaná nabídka výrazně přesáhla rozpočet). Ještě před uplynutím lhůt pro obranu proti zrušení, avšak s naléhavou provozní potřebou (končí servisní smlouva na klíčové IT systémy), zahájí nové zadávací řízení na zakázku s obdobným předmětem — překlenovací servisní podporu na 6 měsíců v nezbytném rozsahu, než proběhne řádné nové řízení. Neúspěšný účastník namítá, že zadavatel nesměl před ukončením prvního řízení zahájit řízení na obdobný předmět. Důkazy: rozhodnutí o zrušení prvního řízení, doklady o provozní potřebě (konec servisní smlouvy), vymezení rozsahu a doby překlenovací zakázky.
+
+**2. Právní otázka.** Bylo zahájení nového řízení na zakázku s obdobným předmětem před ukončením prvního řízení přípustné dle § 51 odst. 4 (provozní potřeby + nezbytně nutný rozsah a doba), a kdy je vlastně první řízení „ukončeno" při jeho zrušení (§ 51 odst. 2)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 51 odst. 1 (způsoby ukončení řízení), odst. 2 (okamžik ukončení při zrušení — po vyčerpání obrany / právní moci rozhodnutí ÚOHS), odst. 3 (smlouva odpovídá zadávacím podmínkám a nabídce, písemná forma), odst. 4 (souběžné řízení na obdobný předmět jen při provozní potřebě a v nezbytném rozsahu a době).
+- *Související ustanovení téhož zákona:* § 127 (zrušení řízení); § 242 a § 251 (námitky, návrh); § 263 (zrušení řízení ÚOHS); § 222 (změny závazku); § 18 a § 35 (dělení/sčítání hodnot).
+- *Související předpisy:* zásady § 6 (transparentnost, přiměřenost).
+- *Judikatura:* k restriktivnímu výkladu výjimky pro souběžné řízení (překlenovací zakázka jen v nezbytně nutném rozsahu a době).
+
+**4. Subsumpce.** První řízení není při zrušení ukončeno okamžikem rozhodnutí, nýbrž až po vyčerpání obrany (§ 51 odst. 2) — formálně tedy stále „probíhá". Zahájení nového řízení na obdobný předmět je proto přípustné jen za kumulativních podmínek § 51 odst. 4: (a) provozní potřeby (konec servisní smlouvy — naplněno) a (b) nezbytně nutný rozsah a doba (6 měsíců, jen překlenovací podpora — naplněno). Oba znaky jsou splněny; postup je přípustný.
+
+**5. Řešení.** Překlenovací zakázka je přípustná, je-li omezena na nezbytně nutný rozsah a dobu a opřena o doložené provozní potřeby; nesmí nahradit či vyprázdnit řádné nové řízení. Praktický krok: doložit konec servisní smlouvy a striktně omezit rozsah/dobu překlenovací zakázky; zároveň bez prodlení připravit řádné nové řízení. Smlouva musí odpovídat zadávacím podmínkám a nabídce (odst. 3).
+
+**6. Varianty.** (a) Nová zakázka by byla sjednána na plný rozsah a 4 roky — podmínka „nezbytně nutný rozsah a doba" by nebyla splněna a šlo by o obcházení (§ 51 odst. 4, § 35). (b) Provozní potřeba by nebyla doložena (jen „pro jistotu") — souběžné řízení by bylo nepřípustné.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument účastníka:* „Před ukončením prvního řízení nelze zahájit řízení na týž předmět." Neutralizace: § 51 odst. 4 to za kumulativních podmínek (provozní potřeby + nezbytný rozsah/doba) výslovně připouští.
+- *Protiargument:* „Zrušením prvního řízení vše skončilo, druhé řízení je nezávislé." Neutralizace: dle § 51 odst. 2 řízení při zrušení končí až po vyčerpání obrany; do té doby platí omezení odst. 4.
+- *Slabé místo:* „obdobnost předmětu" a „nezbytně nutný rozsah/doba" jsou hodnotové pojmy; bez doložení provozní potřeby a striktního omezení hrozí kvalifikace jako obcházení zákona.
+
+#### H. Praktický závěr
+
+Zadávací řízení je ukončeno uzavřením smlouvy/rámcové dohody, zavedením DNS, uplynutím lhůty dle § 40 odst. 5, nebo (při zrušení) až po vyčerpání obrany (§ 51 odst. 1 a 2). Smlouva musí odpovídat zadávacím podmínkám a nabídce. Souběžné řízení na obdobný předmět je výjimkou jen pro nezbytnou překlenovací potřebu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je správně určen okamžik ukončení řízení (zejména při zrušení dle § 51 odst. 2)?
+- [ ] Odpovídá uzavíraná smlouva zadávacím podmínkám a nabídce vybraného dodavatele a je písemná (§ 51 odst. 3)?
+- [ ] Je-li před ukončením zahajováno řízení na obdobný předmět — jsou doloženy provozní potřeby (§ 51 odst. 4 písm. a)?
+- [ ] Je nová zakázka omezena na nezbytně nutný rozsah a dobu (§ 51 odst. 4 písm. b)?
+- [ ] Nejde fakticky o obcházení původního řízení nebo o nepřípustnou změnu závazku (§ 222)?
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o zrušení a doklady o běhu lhůt obrany, uzavřená smlouva a její porovnání se zadávacími podmínkami a nabídkou, doklady o provozní potřebě (konec stávající smlouvy), vymezení rozsahu a doby překlenovací zakázky.
+
 ---
 
 ## ČÁST TŘETÍ — Podlimitní režim (§§ 52–54)
@@ -1272,6 +2049,43 @@ V tomto „mezičínském" hodnotovém pásmu zákonodárce poskytl zadavatelům
 - **JŘsU bez splnění podmínek § 60** — jednací řízení s uveřejněním lze v podlimitním režimu použít bez splnění zákonem stanovených věcných důvodů (které jinak v nadlimitním režimu představují přísnou bariéru pro toto řízení); jde o procesní liberalizaci v podlimitním režimu;
 - **JŘbU s dodatečnou podmínkou** — u jednacího řízení bez uveřejnění (mimořádné řízení bez soutěže) **musí být** v podlimitním režimu navíc splněna podmínka **nemožnosti dodržet lhůty pro zjednodušené podlimitní řízení**, pokud by jinak připadalo v úvahu; to brání obcházení zjednodušeného podlimitního řízení skrytým útěkem do JŘbU;
 - **Lhůty dle § 54** — i při postupu podle Části čtvrté se použijí kratší lhůty stanovené § 54 pro podlimitní zakázky (nikoli delší nadlimitní lhůty z § 57 a násl.).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město plánuje rekonstrukci sportovní haly — podlimitní veřejná zakázka na stavební práce s předpokládanou hodnotou 55 mil. Kč. Vedoucí investičního odboru chce z důvodu jednoduchosti zvolit zjednodušené podlimitní řízení dle § 52 písm. a). Současně u jiné, urgentní podlimitní zakázky na opravu vodovodu (hodnota 8 mil. Kč) zvažuje jednací řízení bez uveřejnění (JŘbU) s odkazem na časovou tíseň, ačkoli by zakázku jinak bylo možné zadat ve zjednodušeném podlimitním řízení. Důkazy: kalkulace předpokládaných hodnot, harmonogram, doklady o naléhavosti, charakter stavebních prací.
+
+**2. Právní otázka.** Lze pro rekonstrukci haly (55 mil. Kč, stavební práce) použít zjednodušené podlimitní řízení dle § 52 písm. a), a je u opravy vodovodu přípustné JŘbU bez splnění dodatečné podmínky § 52 písm. b) bodu 2 (nemožnost dodržet lhůty pro zjednodušené podlimitní řízení)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 52 písm. a) (zjednodušené podlimitní řízení, vyjma stavebních prací nad 50 mil. Kč), písm. b) (postup dle Části čtvrté s modifikacemi: bod 1 — JŘsU bez podmínek § 60; bod 2 — JŘbU s dodatečnou podmínkou nemožnosti dodržet lhůty pro zjednodušené podlimitní řízení; bod 3 — lhůty dle § 54).
+- *Související ustanovení téhož zákona:* § 53 (zjednodušené podlimitní řízení); § 54 (lhůty); § 60 a § 63 (JŘsU/JŘbU); § 27 (limity malého rozsahu); nař. vlády č. 172/2016 Sb. (nadlimitní limity).
+- *Související předpisy:* zásady § 6; směrnice 2014/24/EU (podlimit je národní úpravou respektující SFEU).
+- *Judikatura:* k restriktivnímu výkladu podmínek JŘbU a k zákazu obcházení otevřenějších řízení.
+
+**4. Subsumpce.** Rekonstrukce haly je stavební prací s hodnotou 55 mil. Kč — tj. nad 50 mil. Kč; § 52 písm. a) zde zjednodušené podlimitní řízení vylučuje. Město musí použít postup dle Části čtvrté (§ 52 písm. b) s modifikacemi). U opravy vodovodu (8 mil. Kč), kterou by jinak bylo možné zadat ve zjednodušeném podlimitním řízení, lze JŘbU použít jen při splnění dodatečné podmínky § 52 písm. b) bodu 2 (nemožnost dodržet lhůty pro zjednodušené podlimitní řízení) — pouhá obecná naléhavost nestačí.
+
+**5. Řešení.** Halu město zadá v některém z řízení nadlimitního typu (např. otevřené řízení) s lhůtami dle § 54. U vodovodu musí nejprve prověřit, zda nelze stihnout zjednodušené podlimitní řízení (kratší lhůty dle § 54 odst. 1 — 11 prac. dnů); teprve nelze-li, je JŘbU přípustné při splnění věcných důvodů § 63 a dodatečné podmínky bodu 2. Praktický krok: doložit nemožnost dodržet lhůty, nikoli jen tvrdit naléhavost.
+
+**6. Varianty.** (a) Rekonstrukce haly by měla hodnotu 45 mil. Kč — zjednodušené podlimitní řízení by bylo přípustné (pod hranicí 50 mil. Kč pro stavební práce). (b) Oprava vodovodu by byla nutná v důsledku havárie, kterou nelze zvládnout ani ve lhůtách zjednodušeného podlimitního řízení — pak by JŘbU bylo přípustné při splnění § 63 i bodu 2.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Naléhavost opravy vodovodu odůvodňuje JŘbU." Neutralizace: v podlimitu navíc platí podmínka bodu 2 — nemožnost dodržet lhůty pro zjednodušené podlimitní řízení; obecná naléhavost bez tohoto doložení nestačí.
+- *Protiargument:* „Zjednodušené podlimitní řízení lze použít pro všechny podlimitní stavební práce." Neutralizace: § 52 písm. a) je vylučuje u stavebních prací nad 50 mil. Kč.
+- *Slabé místo:* hranice 50 mil. Kč u stavebních prací a kumulace podmínek u JŘbU se v praxi přehlížejí; chybná volba druhu řízení je závažným pochybením napadnutelným u ÚOHS.
+
+#### H. Praktický závěr
+
+V podlimitním režimu má zadavatel na výběr zjednodušené podlimitní řízení (vyjma stavebních prací nad 50 mil. Kč), nebo postup dle Části čtvrté s modifikacemi (§ 52). JŘsU lze v podlimitu použít bez podmínek § 60, JŘbU jen při dodatečné podmínce nemožnosti dodržet lhůty pro zjednodušené podlimitní řízení; vždy se užijí lhůty dle § 54.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Spadá zakázka do podlimitního režimu (nad malý rozsah, pod nadlimitní limity dle nař. 172/2016 Sb.)?
+- [ ] Nejde o stavební práce nad 50 mil. Kč (vyloučení zjednodušeného podlimitního řízení dle § 52 písm. a)?
+- [ ] Při postupu dle Části čtvrté — jsou aplikovány lhůty dle § 54 (bod 3) a u JŘsU vědomí, že netřeba podmínky § 60 (bod 1)?
+- [ ] U JŘbU — je vedle věcných důvodů splněna dodatečná podmínka nemožnosti dodržet lhůty pro zjednodušené podlimitní řízení (bod 2)?
+- [ ] Není volbou druhu řízení obcházena otevřenější soutěž?
+
+**Typicky rozhodné důkazy / podklady:** kalkulace předpokládané hodnoty a její zařazení do limitů, určení druhu plnění (stavební práce/dodávky/služby), doklady o naléhavosti a o (ne)možnosti dodržet lhůty, harmonogram zadávacího řízení.
 
 ---
 
@@ -1360,6 +2174,43 @@ Pro ukončení zadávacího řízení se použijí **§§ 124–127** obdobně (
 
 Oznámení o zrušení se uveřejní na profilu zadavatele **do 5 pracovních dnů** od rozhodnutí o zrušení.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec zahájí zjednodušené podlimitní řízení na dodávku IT vybavení uveřejněním výzvy k podání nabídek na svém profilu (§ 214). Výzvu navíc adresně odešle pouze třem vybraným dodavatelům. V zadávací dokumentaci si vyhradí možnost doručovat oznámení o výběru i o vyloučení uveřejněním na profilu. Po podání nabídek pozve nejlevnějšího účastníka k „doladění ceny" a parametrů. Neúspěšný účastník namítá nedostatečný okruh oslovených a nezákonné jednání o nabídce. Důkazy: výzva a doklad o jejím uveřejnění na profilu, doklad o odeslání třem dodavatelům, zadávací dokumentace s výhradou doručování, záznam o jednání s účastníkem.
+
+**2. Právní otázka.** Splnil zadavatel pravidlo o minimálním okruhu adresně oslovených dodavatelů (§ 53 odst. 1 — alespoň 5), je výhrada doručování na profilu účinná (§ 53 odst. 5) a smí v tomto řízení jednat o nabídkách (§ 53 odst. 2)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 53 odst. 1 (zahájení uveřejněním výzvy na profilu; při adresném odeslání alespoň 5 dodavatelům; náležitosti přílohy č. 6), odst. 2 (zákaz jednat o nabídkách), odst. 4 (kvalifikace — povinná základní způsobilost dle § 74, čestné prohlášení, kopie dokladů, zákaz snížení počtu účastníků), odst. 5 (doručování oznámení na profilu, je-li vyhrazeno), odst. 6 (hodnocení dle § 114–122 obdobně; zpřístupnění zprávy o hodnocení).
+- *Související ustanovení téhož zákona:* § 214 (profil zadavatele); § 54 (lhůty); § 74 (základní způsobilost); § 96–100 (zadávací dokumentace, obdobně); § 6 (zásady).
+- *Související předpisy:* příloha č. 6 ZZVZ (náležitosti výzvy).
+- *Judikatura:* k povaze zjednodušeného podlimitního řízení jako otevřeného řízení s pevnou nabídkou (bez jednání).
+
+**4. Subsumpce.** Řízení bylo řádně zahájeno uveřejněním výzvy na profilu (otevřený přístup je tím zachován); pravidlo „alespoň 5 dodavatelů" se vztahuje na adresné odeslání — odeslání jen třem je vadné, neboť zákon při adresném oslovení vyžaduje min. 5 (ochrana proti zúžení soutěže). Výhrada doručování na profilu byla v dokumentaci stanovena, je tedy účinná (§ 53 odst. 5). Jednání o nabídce („doladění ceny") je v rozporu se zákazem dle § 53 odst. 2 — znak „zadavatel nesmí o nabídkách jednat" je porušen.
+
+**5. Řešení.** Vada adresného oslovení (jen 3 místo 5) sama o sobě nemusí být fatální, neboť výzva byla zároveň otevřeně uveřejněna na profilu — rozhodující je, že přístup nebyl zúžen; přesto je bezpečnější doložit, že oslovení neovlivnilo soutěž. Jednání o nabídce je však nezákonné a zakládá důvod nápravy (§ 49) — „doladěné" parametry/cena nesmí být zohledněny. Praktický krok: hodnotit nabídky v podané podobě a nejednat o nich.
+
+**6. Varianty.** (a) Zadavatel by výzvu vůbec neuveřejnil na profilu a oslovil jen 3 dodavatele adresně — šlo by o zásadní porušení principu otevřeného přístupu. (b) Zadavatel by si doručování na profilu nevyhradil — pak by oznámení musel doručovat individuálně a uveřejnění na profilu by nemělo účinky doručení (§ 53 odst. 5).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Výzvu jsem uveřejnil na profilu, oslovení 3 dodavatelů je nad rámec." Neutralizace: rozhoduje otevřené uveřejnění; adresné oslovení však zákon při jeho využití váže na min. 5 dodavatelů (§ 53 odst. 1).
+- *Protiargument:* „Šlo jen o upřesnění, nikoli jednání o nabídce." Neutralizace: úprava ceny/parametrů po podání je jednáním o nabídce, které § 53 odst. 2 zakazuje; přípustné je jen objasnění/doplnění dle § 46 bez dopadu na hodnocené údaje.
+- *Slabé místo:* hranice mezi „objasněním" (dovoleno) a „jednáním o nabídce" (zakázáno) je tenká; jakákoli změna ceny je nepřípustná.
+
+#### H. Praktický závěr
+
+Zjednodušené podlimitní řízení je národní, liberalizovaný, ale stále otevřený typ řízení: zahajuje se výzvou na profilu, kvalifikace se zjednodušuje (čestné prohlášení, kopie, povinná jen základní způsobilost dle § 74), nesnižuje se počet účastníků a o nabídkách se nejedná. Doručování na profilu má účinky jen při výslovné výhradě.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla výzva uveřejněna na profilu zadavatele a obsahuje náležitosti přílohy č. 6 (§ 53 odst. 1)?
+- [ ] Při adresném odeslání — byla výzva odeslána alespoň 5 dodavatelům?
+- [ ] Požaduje veřejný zadavatel základní způsobilost dle § 74 a umožňuje prokázání čestným prohlášením / v kopiích (§ 53 odst. 4)?
+- [ ] Nedošlo k zakázanému jednání o nabídkách (§ 53 odst. 2) ani k nepřípustnému snížení počtu účastníků?
+- [ ] Je doručování oznámení na profilu výslovně vyhrazeno v dokumentaci (§ 53 odst. 5) a je zpřístupněna zpráva o hodnocení (odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** výzva k podání nabídek a doklad o jejím uveřejnění na profilu, doklady o adresném odeslání dodavatelům, zadávací dokumentace (vč. výhrady doručování), doklady o kvalifikaci (čestná prohlášení/kopie), záznamy o komunikaci s účastníky, zpráva o hodnocení nabídek.
+
 ---
 
 ### § 54 — Lhůty pro podlimitní veřejné zakázky
@@ -1425,6 +2276,43 @@ Pokud by zadavatel uveřejnil podstatné vysvětlení **později** než 4 pracov
 #### Prohlídka místa plnění (odst. 6) — nejpozději 5 pracovních dnů před koncem lhůty
 
 Pokud zadavatel umožňuje prohlídku místa plnění (§ 36 odst. 6), musí být **prohlídka uskutečnitelná nejpozději 5 pracovních dnů před skončením lhůty pro podání nabídek**. Tato minimální doba dává účastníkům prostor po prohlídce zapracovat zjištění do nabídky (např. korigovat odhady nákladů, doplnit specifické technické řešení).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zahájí zjednodušené podlimitní řízení na úklidové služby a stanoví lhůtu pro podání nabídek na 11 pracovních dnů (minimum dle § 54 odst. 1). Tři pracovní dny před koncem lhůty uveřejní na profilu rozsáhlé vysvětlení zadávací dokumentace, které mění výměry ploch a tím i kalkulační základ nabídky. Lhůtu pro podání nabídek neprodlouží. Současně umožní prohlídku místa plnění, již však naplánuje na 2 pracovní dny před koncem lhůty. Neúspěšný účastník namítá nedodržení § 54 odst. 5 a 6. Důkazy: výzva s lhůtou, doklad o uveřejnění vysvětlení s datem, pozvánka na prohlídku, výpočet lhůt v pracovních dnech.
+
+**2. Právní otázka.** Porušil zadavatel § 54 odst. 5 (vysvětlení nejméně 4 pracovní dny před koncem lhůty) a § 54 odst. 6 (prohlídka nejpozději 5 pracovních dnů před koncem lhůty), a měl při podstatné změně prodloužit lhůtu pro podání nabídek?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 54 odst. 1 (zjednodušené podlimitní řízení — nejméně 11 prac. dnů), odst. 2 (otevřené řízení — 15/20 prac. dnů), odst. 4 (zkrácení o 5 prac. dnů po předběžném oznámení), odst. 5 (vysvětlení nejméně 4 prac. dny před koncem lhůty), odst. 6 (prohlídka nejpozději 5 prac. dnů před koncem lhůty).
+- *Související ustanovení téhož zákona:* § 98 (vysvětlení zadávací dokumentace a povinnost prodloužit lhůtu), § 99 (změna dokumentace), § 36 odst. 5 (přiměřenost lhůt), § 53 (zjednodušené podlimitní řízení), § 34 (předběžné oznámení).
+- *Související předpisy:* zásady § 6 (transparentnost, přiměřenost).
+- *Judikatura:* k povinnosti prodloužit lhůtu při podstatné změně/vysvětlení dokumentace a k přiměřenosti lhůt.
+
+**4. Subsumpce.** Vysvětlení bylo uveřejněno 3 pracovní dny před koncem lhůty — méně než zákonné minimum 4 pracovní dny (§ 54 odst. 5); navíc měnilo kalkulační základ (podstatná změna), takže bylo namístě lhůtu přiměřeně prodloužit (analogie § 98 odst. 5 / § 99). Prohlídka byla umožněna 2 pracovní dny před koncem lhůty, ačkoli § 54 odst. 6 vyžaduje nejpozději 5 pracovních dnů před koncem. Znaky obou pravidel jsou porušeny.
+
+**5. Řešení.** Zadavatel musí provést opatření k nápravě (§ 49): prodloužit lhůtu pro podání nabídek tak, aby od vysvětlení zbývaly alespoň 4 pracovní dny (u podstatné změny více) a aby prohlídka mohla proběhnout nejpozději 5 pracovních dnů před (novým) koncem lhůty. Lhůty se počítají v pracovních dnech. Praktický krok: při každém podstatném vysvětlení/změně automaticky přepočítat a prodloužit lhůtu.
+
+**6. Varianty.** (a) Vysvětlení by bylo čistě formální (oprava překlepu) a uveřejněno 4 pracovní dny před koncem — postup by byl v pořádku bez prodloužení. (b) Zadavatel by před řízením uveřejnil předběžné oznámení v okně 16 prac. dnů–12 měsíců — u otevřeného řízení by mohl lhůtu zkrátit o 5 pracovních dnů (§ 54 odst. 4), avšak minima a pravidla odst. 5 a 6 by musel i tak dodržet.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument zadavatele:* „Lhůty jsou jen minimální, dodržel jsem 11 prac. dnů." Neutralizace: minimum základní lhůty nezbavuje povinnosti dodržet zvláštní pravidla odst. 5 a 6 a prodloužit lhůtu při podstatném vysvětlení/změně.
+- *Protiargument:* „Vysvětlení bylo drobné." Neutralizace: změna výměr mění kalkulační základ — jde o podstatné vysvětlení vyžadující dostatečný čas (a prodloužení).
+- *Slabé místo:* záměna pracovních a kalendářních dnů a opomenutí prodloužení lhůty jsou časté vady; nepřiměřeně krátká lhůta je napadnutelná i podle § 36 odst. 5.
+
+#### H. Praktický závěr
+
+§ 54 stanoví minimální lhůty v podlimitním režimu v pracovních dnech (11 / 15 / 20). Vysvětlení dokumentace musí být uveřejněno nejméně 4 pracovní dny a prohlídka umožněna nejpozději 5 pracovních dnů před koncem lhůty; podstatné vysvětlení/změna vyžaduje prodloužení lhůty. Po předběžném oznámení lze lhůtu zkrátit o 5 pracovních dnů.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Odpovídá lhůta pro podání nabídek zákonnému minimu pro daný typ řízení (§ 54 odst. 1–3) a je počítána v pracovních dnech?
+- [ ] Bylo vysvětlení zadávací dokumentace uveřejněno nejméně 4 pracovní dny před koncem lhůty (§ 54 odst. 5)?
+- [ ] Byla prohlídka místa plnění umožněna nejpozději 5 pracovních dnů před koncem lhůty (§ 54 odst. 6)?
+- [ ] Byla při podstatném vysvětlení/změně lhůta přiměřeně prodloužena (§ 98, § 99)?
+- [ ] Při zkrácení dle § 54 odst. 4 — bylo předběžné oznámení odesláno v okně 16 prac. dnů–12 měsíců a dodrženo minimum lhůty?
+
+**Typicky rozhodné důkazy / podklady:** výzva/oznámení o zahájení s lhůtou, doklady o uveřejnění vysvětlení (s datem), pozvánka a záznam o prohlídce místa plnění, výpočet lhůt v pracovních dnech, doklad o předběžném oznámení (při zkrácení).
 
 ---
 

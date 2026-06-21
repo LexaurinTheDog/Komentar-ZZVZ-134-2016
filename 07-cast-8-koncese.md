@@ -108,6 +108,43 @@ Přenos provozního rizika je výkladovým jádrem koncese odvozeným z judikatu
 | Dodavatel financuje stavbu i provoz, příjmy plně z užitků, zadavatel nepřispívá | Čistá koncese |
 | Dodavatel financuje stavbu, příjmy částečně z užitků a částečně z plateb zadavatele dle dostupnosti (availability fee) | Koncese **jen tehdy**, pokud platby zadavatele nezbavují dodavatele provozního rizika |
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Statutární město chce zajistit výstavbu a následný provoz nového krytého plaveckého areálu. Vybraný dodavatel (koncesionář) má areál na vlastní náklady postavit, dvacet let provozovat a inkasovat vstupné; po uplynutí doby trvání převede areál do majetku města. Město se zavázalo, že po dobu provozu bude koncesionáři každoročně hradit „příspěvek na dostupnost" ve výši odpovídající přibližně 70 % předpokládaných provozních nákladů; zbytek příjmů má koncesionář získat ze vstupného a doprovodných služeb (občerstvení, sauna, pronájem drah školám). Konkurent, který v řízení neuspěl, namítá, že nejde o koncesi, nýbrž o „přestrojenou" klasickou veřejnou zakázku na stavební práce, a že město mělo postupovat dle Části čtvrté (nadlimitní režim). Důkazy: koncesní smlouva a její finanční model, kalkulace příspěvku na dostupnost, citlivostní analýza návštěvnosti, znalecký posudek k rozdělení ekonomického rizika.
+
+**2. Právní otázka.** Došlo k přenosu provozního rizika ve smyslu § 174 odst. 4 v míře dostatečné k tomu, aby smlouva byla koncesí na stavební práce dle § 174 odst. 2, a nikoli klasickou veřejnou zakázkou?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 174 odst. 2 (znaky koncese na stavební práce) a odst. 4 (definice přenosu provozního rizika — absence záruky návratnosti za běžných tržních podmínek, riziko poptávky/nabídky, zákaz pouze zanedbatelné ztráty).
+- *Související ustanovení téhož zákona:* § 14 odst. 3 písm. a)–c) (vymezení stavebních prací, na něž odst. 2 odkazuje); § 175 (hodnota koncese se počítá jako obrat za celou dobu trvání, vč. příspěvku zadavatele dle odst. 3 písm. c)); § 176 a § 180 (režim a procedura, pokud jde o koncesi).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 5 odst. 1 a recitál 18–20 (přenos provozního rizika); čl. 49 a 56 SFEU.
+- *Judikatura:* rozsudek SDEU C-206/08 Eurawasser — rozhodující není, zda je riziko nepatrné či významné, nýbrž zda je z veřejného zadavatele přeneseno „v plném rozsahu nebo přinejmenším v podstatné míře"; rozsudek SDEU C-382/05 Komise v. Itálie — provozní riziko musí být reálné, koncesionář se musí skutečně vystavit výkyvům trhu; rozsudek SDEU C-451/08 Helmut Müller — zadavatel musí mít ze stavby přímý hospodářský prospěch.
+
+**4. Subsumpce.** Předmět smlouvy naplňuje § 14 odst. 3 (zhotovení stavby — bazén) i právo brát užitky (vstupné), tedy znak písm. a) odst. 2. Sporný je znak písm. b) — přenos provozního rizika. Příspěvek na dostupnost ve výši 70 % nákladů sám o sobě koncesi nevylučuje (zákon připouští částečný přenos), avšak rozhodující je, zda zbývajících cca 30 % příjmů vystavuje koncesionáře reálnému výkyvu trhu a zda případná ztráta není pouze zanedbatelná. Pokud je příspěvek konstruován tak, že garantuje návratnost veškerých investic i provozních nákladů bez ohledu na návštěvnost, znak přenosu rizika splněn není a jde o klasickou zakázku.
+
+**5. Řešení.** Klíčem je finanční model: je nutné prověřit, zda příspěvek na dostupnost reaguje na skutečnou návštěvnost (pak riziko poptávky zůstává u koncesionáře), nebo zda je fixní a kryje i propad tržeb (pak riziko nese město). Při fixním příspěvku krytí 100 % nákladů a zisku jde o přestrojenou zakázku — řízení by mělo být přezkoumáno ÚOHS a případně zrušeno. Pokud naopak může koncesionář při nízké návštěvnosti utrpět nikoli zanedbatelnou ztrátu (např. propad tržeb ze vstupného pod plánovanou úroveň není kompenzován), jde o platnou koncesi. Procesně: zadavatel by měl rozdělení rizika doložit přezkoumatelným finančním modelem již v zadávací dokumentaci.
+
+**6. Varianty.** (a) Pokud by město garantovalo minimální roční tržbu pokrývající 100 % nákladů a přiměřený zisk, jde o klasickou veřejnou zakázku na stavební práce (Část čtvrtá), nikoli koncesi. (b) Pokud by koncesionář veškeré příjmy bral pouze ze vstupného a město nepřispívalo ničím, šlo by o „čistou" koncesi a otázka by vůbec nevznikla.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „částečný přenos stačí".* Lze namítnout, že zákon výslovně připouští částečný přenos rizika, takže 30 % tržního příjmu koncesi zakládá. Neutralizace: částečný přenos je přípustný jen tehdy, je-li „skutečné vystavení výkyvům trhu" a odhadované ztráty nejsou zanedbatelné (odst. 4 in fine); 30 % příjmů plně krytých poptávkou riziko zakládá, ale je třeba prokázat, že propad není absorbován jinou složkou plnění.
+- *Protiargument „formální označení smlouvy".* Strana může tvrdit, že smlouva je nadepsána jako koncesní, a proto koncesí je. Neutralizace: dle ustálené judikatury SDEU (C-437/07) je rozhodující ekonomická podstata, nikoli formální označení; nadpis smlouvy nemůže nahradit reálný přenos rizika.
+- *Slabé místo.* Subsumpce zcela závisí na vstupních datech finančního modelu (odhad návštěvnosti, struktura příspěvku). Bez znaleckého posouzení citlivosti modelu nelze rozhodnutí spolehlivě obhájit; chybějícím podkladem je typicky nezávislá analýza poptávkového rizika.
+
+#### H. Praktický závěr
+
+V praxi se klasifikace smlouvy jako koncese rozhoduje na úrovni finančního modelu, nikoli podle nadpisu smlouvy. Zadavatel musí být schopen doložit, že koncesionáři není za běžných tržních podmínek zaručena návratnost a že je vystaven reálnému, nikoli zanedbatelnému riziku.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Naplňuje předmět činnost dle § 14 odst. 3 písm. a)–c) (pak koncese na stavební práce), nebo jinou činnost (pak koncese na služby dle odst. 3)?
+- [ ] Spočívá protiplnění v právu brát užitky (samostatně či s platbou)?
+- [ ] Je dodavateli za běžných tržních podmínek zaručena návratnost investic a nákladů? (Pokud ano → není koncese.)
+- [ ] Jde o riziko poptávky, nabídky, nebo obojí, a jsou odhadované ztráty více než zanedbatelné?
+- [ ] Je rozdělení rizika doloženo přezkoumatelným finančním modelem v zadávací dokumentaci?
+
+**Typicky rozhodné důkazy / podklady:** koncesní smlouva a její finanční model, kalkulace příspěvku/platby zadavatele, citlivostní (sensitivity) analýza poptávky, znalecký posudek k ekonomickému rozdělení rizika, doklady o struktuře příjmů koncesionáře.
+
 ---
 
 ### § 175 — Metody výpočtu předpokládané hodnoty koncese
@@ -186,6 +223,43 @@ Pro koncese se **nepoužijí** obecná pravidla stanovení předpokládané hodn
 
 Důvodem je odlišná ekonomická logika koncese — výnosy jsou rozprostřeny v čase a primárním zdrojem nejsou platby zadavatele.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec hodlá zadat koncesi na provoz parkovacích automatů a parkovišť ve městě na dobu 8 let. Koncesionář bude inkasovat parkovné (odhadem 18 mil. Kč ročně) a navíc získá od obce roční paušál 1 mil. Kč na údržbu značení. Zadavatel stanovil předpokládanou hodnotu koncese pouze jako součet paušálů od obce (8 × 1 mil. = 8 mil. Kč) a na tomto základě koncesi zadal jako koncesi malého rozsahu mimo zadávací řízení (§ 178). Neúspěšný zájemce namítá, že hodnota koncese byla podhodnocena, neboť do ní nebyly zahrnuty příjmy z parkovného (8 × 18 mil. = 144 mil. Kč), takže koncese je výrazně nadlimitní a měla být zadána v koncesním řízení s uveřejněním v TED. Důkazy: zadávací dokumentace, metoda výpočtu hodnoty, údaje o vybraném parkovném za minulá období, finanční model koncesionáře.
+
+**2. Právní otázka.** Měl zadavatel do předpokládané hodnoty koncese dle § 175 odst. 1 a 3 písm. b) zahrnout příjem z parkovného hrazeného uživateli, anebo postačí započíst pouze platby plynoucí od zadavatele?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 175 odst. 1 (hodnota = celkový obrat dodavatele bez DPH za dobu trvání koncese) a odst. 3 písm. b) a c) (do hodnoty se zahrnují příjem z plateb uživatelů i platby zadavatele).
+- *Související ustanovení téhož zákona:* § 178 (práh koncese malého rozsahu 20 mil. Kč — počítaný z hodnoty dle § 175); § 184 odst. 2 (povinné zrušení při překročení limitu a neuveřejnění v TED); § 175 odst. 4 (vyloučení § 16, § 18 odst. 3, § 19–23).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 8 (metoda výpočtu hodnoty koncese); nařízení vlády č. 172/2016 Sb. (finanční limity).
+- *Judikatura:* NSS 4 As 234/2023-90 — pojem „obrat" v § 175 odst. 1 je nutno vykládat dle smyslu a účelu ustanovení; konkrétní plnění nemusí být z účetního pohledu součástí obratu koncesionáře, přesto může být součástí obratu ve smyslu § 175 odst. 1; hodnota koncese zpravidla vychází z protiplnění plynoucích koncesionáři, neboť plnění od zadavatele zčásti či zcela chybí.
+
+**4. Subsumpce.** Parkovné hrazené uživateli je výslovně uvedeno v § 175 odst. 3 písm. b) jako komponenta hodnoty koncese (a tvoří „celkový obrat" dle odst. 1). Zadavatel tedy nesprávně omezil výpočet pouze na platby od obce (písm. c) a opomněl dominantní složku — příjem od uživatelů. Správná hodnota = (parkovné + paušál) za 8 let = (144 + 8) mil. = 152 mil. Kč, tedy mnohonásobně nad prahem 20 mil. Kč i nad nadlimitní hranicí.
+
+**5. Řešení.** Výpočet je vadný: koncese je vysoce nadlimitní a nesměla být zadána jako koncese malého rozsahu mimo řízení. Zadavatel měl vést koncesní řízení (§ 180) s uveřejněním v TED. Pochybení zakládá důvod pro přezkum ÚOHS; uzavřená smlouva je vystavena riziku uložení zákazu plnění (§ 254) pro absenci uveřejnění. Procesně: zadavatel měl hodnotu stanovit metodou založenou na objektivních skutečnostech (historická data o parkovném, finanční model) a vymezit ji v zadávací dokumentaci (odst. 3 návětí).
+
+**6. Varianty.** (a) Pokud by koncesionář parkovné neinkasoval do vlastního obratu, nýbrž je vybíral jménem a na účet obce a obratem mu plynula jen fixní odměna, hodnota by se odvíjela od této odměny a koncese by mohla být malého rozsahu (avšak pak by chyběl přenos rizika a nešlo by o koncesi). (b) Pokud by doba trvání byla jen 1 rok, hodnota by činila cca 19 mil. Kč a koncese by se vešla pod práh § 178.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „obrat dle účetnictví".* Zadavatel může tvrdit, že parkovné se v jeho účetnictví neobjevuje, a proto není „obratem". Neutralizace: NSS ve věci 4 As 234/2023-90 výslovně uvedl, že plnění nemusí být z účetního pohledu součástí obratu koncesionáře, přesto je obratem ve smyslu § 175 odst. 1; pojem je autonomní a teleologický.
+- *Protiargument „neurčitelnost budoucích příjmů".* Lze namítnout, že příjem z parkovného je do budoucna nejistý, takže jej nelze přesně vyčíslit. Neutralizace: § 175 odst. 3 vyžaduje metodu založenou na objektivních skutečnostech (např. historická data, kvalifikovaný odhad), nikoli absolutní jistotu; neurčitost odhad nevylučuje.
+- *Slabé místo.* Pokud zadavatel disponoval pouze odhady bez historických dat (nová lokalita), je výpočet zranitelný; chybějícím podkladem je doložitelná datová základna pro odhad výnosů.
+
+#### H. Praktický závěr
+
+Hodnota koncese se zásadně liší od „ceny" zaplacené zadavatelem — počítá se jako celkový obrat koncesionáře za celou dobu trvání, včetně plateb uživatelů. Opomenutí příjmů od uživatelů je nejčastější chybou vedoucí k nezákonnému obejití prahů a uveřejňovacích povinností.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Zahrnuje výpočet hodnoty všechny komponenty dle § 175 odst. 3 písm. a)–g), zejména příjem od uživatelů (písm. b) a platby zadavatele (písm. c)?
+- [ ] Je hodnota počítána za celou dobu trvání koncese (vč. opcí a prodloužení dle písm. a)?
+- [ ] Je metoda výpočtu založena na objektivních skutečnostech a vymezena v zadávací dokumentaci?
+- [ ] Byla hodnota stanovena ke správnému okamžiku (zahájení řízení, resp. zadání mimo řízení — odst. 2)?
+- [ ] Nepoužila se omylem obecná pravidla § 16, § 18 odst. 3, § 19–23 (jsou vyloučena odst. 4)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace s popisem metody výpočtu, finanční model koncesionáře, historická data o výnosech (parkovné, mýtné, jízdné), kalkulace plateb a příspěvků zadavatele, doklady o opcích a předpokládané době trvání.
+
 ---
 
 ## Hlava II — Pravidla pro zadávání koncesí
@@ -221,6 +295,43 @@ Pro koncese, jejichž předmětem jsou **sociální a jiné zvláštní služby*
 #### Koncese v oblasti obrany nebo bezpečnosti (odst. 4)
 
 Specialita: zatímco klasické veřejné zakázky v oblasti obrany nebo bezpečnosti se řídí Částí devátou ZZVZ (§§ 187–193), **koncese** v této oblasti se zadávají podle Části osmé. Důvodem je systematika koncesní směrnice (čl. 10), která odvolává od směrnice 2009/81/ES a směřuje do směrnice 2014/23/EU.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj připravuje zajištění veřejné autobusové dopravy formou koncese na služby na dobu 10 let; cestující budou hradit jízdné, kraj bude doplácet kompenzaci za závazek veřejné služby. Vedení kraje preferuje rychlé řešení a uvažuje zadat koncesi přímo jedinému osvědčenému dopravci v jednacím řízení bez uveřejnění (JŘBU) s odůvodněním, že jiný dopravce s dostatečným vozovým parkem v regionu není. Souběžně kraj zvažuje, zda se na tuto koncesi vůbec vztahuje Část osmá ZZVZ, nebo zda jde o veřejné služby v přepravě cestujících se zvláštním režimem. Důkazy: analýza trhu dopravců, doklady o jediném reálném dodavateli, předmět a parametry koncese, posouzení vztahu k nařízení (ES) č. 1370/2007.
+
+**2. Právní otázka.** Je kraj oprávněn zadat koncesi na veřejnou autobusovou dopravu v JŘBU dle § 176 odst. 1 ve spojení s § 63, anebo musí (a smí) postupovat jinak — zejména s ohledem na § 177 odst. 1 písm. c) a nařízení (ES) č. 1370/2007?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 176 odst. 1 (primárně koncesní řízení; JŘBU jen za podmínek § 63 odst. 1 až 4) a odst. 2 (zjednodušený režim pro sociální a jiné zvláštní služby dle přílohy č. 4).
+- *Související ustanovení téhož zákona:* § 177 odst. 1 písm. c) (vynětí koncesí na veřejné služby v přepravě cestujících); § 180 (koncesní řízení); § 63 odst. 1 až 4 (podmínky JŘBU); § 55 (jiné druhy zadávacího řízení).
+- *Související předpisy:* nařízení (ES) č. 1370/2007 o veřejných službách v přepravě cestujících (vlastní zadávací režim, přímé zadání); směrnice 2014/23/EU, čl. 10 (výjimky).
+- *Judikatura:* obecná judikatura SDEU k restriktivnímu výkladu JŘBU (vyjednávání bez uveřejnění je výjimkou, již nese důkazní břemeno zadavatel) — k absenci alternativního dodavatele z technických důvodů srov. logiku C-385/02 Komise v. Itálie (restriktivní výklad důvodů pro řízení bez uveřejnění).
+
+**4. Subsumpce.** Předmět — veřejná autobusová doprava — spadá pod § 177 odst. 1 písm. c) (veřejné služby v přepravě cestujících ve smyslu přímo použitelného předpisu EU). Tím se aktivuje vlastní režim nařízení (ES) č. 1370/2007 a kraj není povinen zadat koncesi v zadávacím řízení dle ZZVZ. Otázka JŘBU dle § 176 odst. 1 by se uplatnila jen tehdy, pokud by koncese pod výjimku § 177 odst. 1 písm. c) nespadala; i pak by „jediný dodavatel" musel být prokázán objektivními technickými/právními důvody dle § 63 odst. 1 až 4, nikoli pouhou preferencí zadavatele.
+
+**5. Řešení.** Pro veřejnou přepravu cestujících je primárním rámcem nařízení (ES) č. 1370/2007 (§ 177 odst. 1 písm. c), které obsahuje vlastní pravidla pro přímé zadání i nabídková řízení; kraj by měl postupovat podle něj, nikoli mechanicky dle § 176/§ 63 ZZVZ. Pokud by kraj přesto chtěl JŘBU dle ZZVZ u koncese mimo působnost nařízení, musel by unést důkazní břemeno splnění § 63 odst. 1 až 4 (technická/právní jedinečnost dodavatele); samotná „osvědčenost" či pohodlnost nestačí a vedla by k riziku přezkumu ÚOHS.
+
+**6. Varianty.** (a) Pokud by šlo o koncesi na sociální službu z přílohy č. 4 (např. provoz zařízení sociální péče), uplatnil by se zjednodušený režim dle § 129 (§ 176 odst. 2), nikoli plné koncesní řízení. (b) Pokud by koncesi zadával dopravní podnik při výkonu relevantní činnosti, šlo by o sektorovou koncesi dle § 176 odst. 3 se specifiky v § 186 a § 177.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „jediný dodavatel na trhu".* Kraj může tvrdit, že žádný jiný dopravce nemá kapacitu, takže JŘBU je namístě. Neutralizace: § 63 odst. 1 až 4 vyžaduje objektivní technickou/právní nemožnost plnění jiným dodavatelem, nikoli aktuální nedostatek kapacity, který lze řešit lhůtou a nábory; břemeno nese zadavatel a výjimka se vykládá restriktivně.
+- *Protiargument „ZZVZ se nepoužije vůbec".* Lze namítnout, že vynětí dle § 177 odst. 1 písm. c) zbavuje kraj veškerých procesních povinností. Neutralizace: vynětí ze ZZVZ neznamená absenci pravidel — nastupuje režim nařízení (ES) č. 1370/2007 a zásady SFEU (transparentnost, rovné zacházení).
+- *Slabé místo.* Hranice mezi „koncesí na veřejné služby v přepravě cestujících" (vynětí dle písm. c) a běžnou koncesí na dopravní služby může být sporná; chybějícím podkladem je přesné podřazení předmětu pod definice nařízení (ES) č. 1370/2007.
+
+#### H. Praktický závěr
+
+Koncesní řízení je primárním (default) druhem řízení; JŘBU je u koncesí krajně restriktivní a omezené na § 63 odst. 1 až 4. U dopravy a sociálních služeb je třeba nejprve ověřit, zda nenastupuje zvláštní režim (nařízení (ES) č. 1370/2007, resp. zjednodušený režim dle § 129).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Nespadá předmět koncese pod některou výjimku § 177 odst. 1 (zejm. písm. c) — veřejná přeprava cestujících)?
+- [ ] Jde o sociální či jinou zvláštní službu z přílohy č. 4 (pak zjednodušený režim dle § 129 — odst. 2)?
+- [ ] Je-li volen jiný druh řízení než koncesní (§ 180), je to v souladu s § 55?
+- [ ] Je-li voleno JŘBU, jsou splněny a doloženy podmínky § 63 odst. 1 až 4 (nikoli odst. 5 a další)?
+- [ ] Jde o sektorovou koncesi (odst. 3), resp. koncesi v oblasti obrany/bezpečnosti (odst. 4) s navazujícími specifiky?
+
+**Typicky rozhodné důkazy / podklady:** analýza předmětu koncese a jeho podřazení pod ZZVZ vs. zvláštní předpis, průzkum trhu dodavatelů, odůvodnění volby druhu řízení, doklady k podmínkám § 63 (je-li JŘBU), podklady k zařazení do přílohy č. 4 (je-li zjednodušený režim).
 
 ---
 
@@ -287,6 +398,43 @@ Odst. 2 omezuje použitelnost **obecných výjimek dle § 29** ZZVZ pro koncese.
 
 Důvodem je, že některé obecné výjimky byly do § 29 transponovány z obecné zadávací směrnice 2014/24/EU, ale koncesní směrnice 2014/23/EU má vlastní (užší) katalog výjimek (zejména čl. 10 KS).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo zamýšlí udělit koncesi na provoz loterních a sázkových služeb (CPV 92351100-7) jedinému provozovateli na základě výhradního práva odvozeného ze zákona č. 186/2016 Sb., o hazardních hrách. Současně jiný resortní zadavatel chce při přípravě koncese využít obecnou výjimku z § 29 odst. 1 písm. c) (právní služby), aby si bez zadávacího řízení najal advokátní kancelář ke strukturování koncesního projektu jako součást samotné koncese. Vyvstává otázka, které výjimky se u koncesí skutečně uplatní. Důkazy: právní titul výhradního práva (zákon, licence), předmět koncese, doklad o uveřejnění udělení výhradního práva, vymezení, zda jde o koncesi v oblasti obrany/bezpečnosti.
+
+**2. Právní otázka.** Lze loterní koncesi udělit mimo zadávací řízení dle § 177 odst. 1 písm. d) a může zadavatel u koncese uplatnit obecnou výjimku dle § 29 odst. 1 písm. c), nebo to § 177 odst. 2 vylučuje?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 177 odst. 1 písm. d) (vynětí loterní koncese udělené jako výhradní právo, s povinností uveřejnění v Úředním věstníku EU) a odst. 2 písm. a) (zákaz použít výjimku § 29 odst. 1 písm. b), c) nebo t) mimo obranu/bezpečnost).
+- *Související ustanovení téhož zákona:* § 29 (obecné výjimky z působnosti zákona); § 176 odst. 3 (sektorová koncese); § 191 odst. 2 (podmínky u koncese v oblasti obrany/bezpečnosti — odst. 1 písm. f); § 212 (uveřejnění).
+- *Související předpisy:* zákon č. 186/2016 Sb., o hazardních hrách; směrnice 2014/23/EU, čl. 10 (výjimky), příloha č. 5 (transpoziční předpisy EU pro výhradní práva dle písm. a).
+- *Judikatura:* obecné pravidlo SDEU o restriktivním výkladu výjimek z působnosti zadávacích směrnic (výjimky se vykládají úzce a jejich naplnění prokazuje ten, kdo se jich dovolává).
+
+**4. Subsumpce.** Loterní koncese udělená jako výhradní právo členským státem naplňuje § 177 odst. 1 písm. d); povinnou podmínkou je uveřejnění udělení výhradního práva v Úředním věstníku EU. Naproti tomu úmysl použít výjimku § 29 odst. 1 písm. c) (právní služby) pro koncesi mimo obranu/bezpečnost naráží přímo na zákaz dle § 177 odst. 2 písm. a) — tato výjimka se u koncese nepoužije. Zadavatel tedy nemůže právní služby jako součást koncese vyjmout z režimu cestou § 29 odst. 1 písm. c).
+
+**5. Řešení.** Loterní koncese může být udělena mimo zadávací řízení (§ 177 odst. 1 písm. d), avšak jen za splnění oznamovacích/uveřejňovacích povinností (Úřední věstník EU). Pokus o uplatnění výjimky pro právní služby (§ 29 odst. 1 písm. c) u koncese je vyloučen § 177 odst. 2 písm. a) — pokud by zadavatel přesto takto postupoval, jednal by mimo zákonný rámec a vystavil by se přezkumu ÚOHS. Procesně: u písm. d) je nutné připravit a doložit uveřejnění výhradního práva; právní poradenství je nutné pořídit standardní cestou (vlastní zakázka), nikoli jako vyňatou součást koncese.
+
+**6. Varianty.** (a) Jde-li o koncesi v oblasti obrany nebo bezpečnosti, mění se katalog zakázaných výjimek — dle § 177 odst. 2 písm. b) se nepoužijí výjimky § 29 odst. 1 písm. a), e) až g) nebo r), kdežto písm. c) by se naopak použít mohla. (b) Pokud by výhradní právo nebylo uděleno na základě předpisu transponujícího předpis EU dle přílohy č. 5, výjimka dle písm. a) by nenastala a koncesi by bylo nutné zadat v řízení.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „výjimka § 29 platí univerzálně".* Zadavatel může tvrdit, že obecné výjimky z § 29 dopadají na všechny zakázky včetně koncesí. Neutralizace: § 177 odst. 2 je speciální normou, která pro koncese některé výjimky výslovně vylučuje (mimo obranu/bezpečnost zejm. písm. b, c, t); lex specialis má přednost.
+- *Protiargument „bez uveřejnění to nikdo nezjistí".* U vynětí dle písm. a) a d) by mohl zadavatel pominout uveřejnění. Neutralizace: uveřejnění (Úřední věstník EU, resp. § 212) a informování Evropské komise jsou hmotněprávní podmínkou výjimky; jejich absence výjimku zpochybňuje.
+- *Slabé místo.* Posouzení, zda právní titul výhradního práva splňuje vazbu na přílohu č. 5 (písm. a), bývá sporné; chybějícím podkladem je analýza transpozičního původu předpisu zakládajícího výhradní právo.
+
+#### H. Praktický závěr
+
+§ 177 dvojkolejně reguluje výjimky: odst. 1 přidává speciální koncesní výjimky (často s podmínkou uveřejnění), odst. 2 naopak některé obecné výjimky z § 29 pro koncese zapovídá — a katalog se liší podle toho, jde-li o obranu/bezpečnost, či nikoli.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Spadá koncese pod některou speciální výjimku § 177 odst. 1 písm. a)–f)?
+- [ ] Jsou splněny navazující podmínky výjimky (uveřejnění v Úředním věstníku EU, informování Evropské komise, vazba na přílohu č. 5)?
+- [ ] Nejde o výjimku z § 29, kterou § 177 odst. 2 pro koncese vylučuje (mimo obranu/bezpečnost: písm. b, c, t)?
+- [ ] Jde-li o obranu/bezpečnost, je respektován odlišný katalog zákazu dle odst. 2 písm. b)?
+- [ ] Je rozhodnutí o využití výjimky řádně doloženo a odůvodněno pro případný přezkum?
+
+**Typicky rozhodné důkazy / podklady:** právní titul výhradního práva (zákon, licence) a jeho transpoziční původ, doklad o uveřejnění udělení výhradního práva / oznámení Evropské komisi, vymezení předmětu koncese, posouzení režimu obrany/bezpečnosti.
+
 ---
 
 ### § 178 — Koncese malého rozsahu
@@ -311,6 +459,43 @@ Pro koncese je stanovena **vlastní hranice malého rozsahu na úrovni 20 mil. K
 - Zadavatel však **stále musí respektovat základní zásady** plynoucí z § 6 ZZVZ (transparentnost, přiměřenost, rovné zacházení, zákaz diskriminace) — viz § 3 ZZVZ; jejich uplatnění je výslovným pravidlem § 31, jehož vyloučení v § 178 zákonodárce **explicitně vylučuje** pro koncese malého rozsahu. Doktrína se však shoduje, že zásady § 6 musí být respektovány vždy, neboť plynou přímo ze zásad zakotvených v Části první ZZVZ a unijního práva (čl. 49 a 56 SFEU — svoboda usazování a volný pohyb služeb), což platí zejména u koncesí s přeshraničním zájmem.
 
 **Vyloučení § 31** — zákonodárce zde formálně vyloučil obecné odkazové ustanovení o povinnosti dodržovat zásady u VZMR. Aplikace zásad z § 6 ZZVZ však plyne přímo z čl. 49 a 56 SFEU u koncesí s přeshraničním zájmem; u koncesí bez přeshraničního zájmu lze přístup zadavatele uvolnit.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Menší obec chce na 5 let zadat koncesi na provoz obecní automyčky a přilehlého bufetu; koncesionář bude inkasovat tržby od zákazníků a obci platit nájemné. Předpokládaná hodnota koncese (celkový obrat za 5 let) činí dle objektivního odhadu 18 mil. Kč bez DPH. Starosta hodlá koncesi udělit přímo místnímu podnikateli bez zadávacího řízení jako koncesi malého rozsahu, a to zcela neformálně. Místní konkurent namítá, že obec měla i u koncese malého rozsahu zachovat základní zásady (transparentnost, rovné zacházení), zejména proto, že o zakázku projevil zájem i přeshraniční subjekt z příhraničního regionu. Důkazy: odhad hodnoty koncese, doklad o struktuře příjmů, korespondence projevující přeshraniční zájem.
+
+**2. Právní otázka.** Je obec u koncese malého rozsahu (hodnota ≤ 20 mil. Kč) podle § 178 zproštěna povinnosti vést zadávací řízení i povinnosti dodržet základní zásady, anebo musí zásady dle § 6 respektovat i přesto, že § 178 vylučuje § 27 a § 31?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 178 (koncese malého rozsahu s prahem 20 mil. Kč; vyloučení § 27 a § 31).
+- *Související ustanovení téhož zákona:* § 6 (základní zásady — transparentnost, přiměřenost, rovné zacházení, zákaz diskriminace); § 3 (druhy zadávacích řízení / režimů); § 175 (výpočet hodnoty rozhodný pro práh); § 27 (VZMR u klasických zakázek — práh 2/6 mil. Kč).
+- *Související předpisy:* čl. 49 a 56 SFEU (svoboda usazování, volný pohyb služeb — u zakázek s přeshraničním zájmem); směrnice 2014/23/EU (prahy pro koncese).
+- *Judikatura:* ustálená judikatura SDEU k zakázkám pod prahy směrnic — i u nich platí povinnost transparentnosti a zákazu diskriminace, mají-li „nepochybný přeshraniční zájem" (linie Telaustria, C-324/98, a navazující rozhodnutí).
+
+**4. Subsumpce.** Hodnota 18 mil. Kč nepřesahuje práh 20 mil. Kč, takže koncese je malého rozsahu — obec není povinna vést zadávací řízení a nepoužijí se § 27 ani § 31. Avšak vyloučení § 31 (odkazové ustanovení o zásadách u VZMR) neznamená vyloučení samotných zásad § 6: ty plynou přímo z čl. 49 a 56 SFEU, a to zejména u koncesí s přeshraničním zájmem, který je zde indikován zájmem zahraničního subjektu.
+
+**5. Řešení.** Obec sice nemusí vést formální zadávací řízení, ale s ohledem na doložený přeshraniční zájem musí postupovat tak, aby byla zachována transparentnost a rovné zacházení (např. přiměřené uveřejnění záměru, lhůta k podání nabídek, nediskriminační kritéria). Zcela neformální přímé zadání místnímu podnikateli by za této situace bylo v rozporu se zásadami § 6 ve spojení se SFEU a vystavilo by obec riziku přezkumu. Procesně postačí „odlehčená", ale doložitelná soutěž; u koncesí bez přeshraničního zájmu lze přístup uvolnit.
+
+**6. Varianty.** (a) Pokud by hodnota koncese činila 22 mil. Kč, šlo by o nadlimitní/podlimitní koncesi nad prahem § 178 a obec by musela vést koncesní řízení (§ 180) s plnými uveřejňovacími povinnostmi. (b) Pokud by neexistoval žádný přeshraniční zájem a šlo o ryze lokální plnění, mohla by obec přímé zadání obhájit jako přiměřené, při zachování minimální transparentnosti dle § 6.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „zákon zásady výslovně vyloučil".* Lze namítnout, že § 178 vylučuje § 31, který zásady u VZMR ukládá, takže u koncese malého rozsahu zásady neplatí. Neutralizace: vyloučen je pouze odkazový § 31, nikoli zásady § 6 samy; ty platí přímo z Části první ZZVZ a z čl. 49 a 56 SFEU u zakázek s přeshraničním zájmem.
+- *Protiargument „malý rozsah = volná ruka".* Zadavatel může tvrdit, že malý rozsah znamená plnou diskreci. Neutralizace: i pod prahem směrnic je dle SDEU nutná transparentnost a zákaz diskriminace, je-li dán nepochybný přeshraniční zájem; diskrece není bezbřehá.
+- *Slabé místo.* Posouzení existence „přeshraničního zájmu" je skutkově náročné a sporné; chybějícím podkladem bývá doložení (ne)existence zájmu zahraničních dodavatelů o danou koncesi.
+
+#### H. Praktický závěr
+
+Práh koncese malého rozsahu je 20 mil. Kč (mnohem výše než u klasických VZMR), počítaný z hodnoty dle § 175. I když § 178 vylučuje § 27 a § 31, základní zásady § 6 je třeba u koncesí s přeshraničním zájmem respektovat vždy.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je hodnota koncese (dle § 175) rovna nebo nižší než 20 mil. Kč bez DPH?
+- [ ] Není hodnota uměle podhodnocena vynecháním příjmů od uživatelů (§ 175 odst. 3 písm. b)?
+- [ ] Je dán nepochybný přeshraniční zájem o koncesi? (Pokud ano → nutná transparentnost a rovné zacházení.)
+- [ ] Byly i u koncese malého rozsahu zachovány zásady § 6 v přiměřeném rozsahu?
+- [ ] Je postup zadavatele doložitelný a odůvodnitelný pro případný přezkum?
+
+**Typicky rozhodné důkazy / podklady:** objektivní odhad hodnoty koncese a jeho metoda, doklady o struktuře příjmů (užitky vs. platby zadavatele), evidence projeveného zájmu dodavatelů (vč. zahraničních), záznam o způsobu oslovení trhu a o kritériích výběru.
 
 ---
 
@@ -365,6 +550,43 @@ Absence nebo nedostatečnost odůvodnění je důvodem pro **námitky** podle §
 | Vodárenství (provoz infrastruktury bez výstavby) | 5–10 let | Návratnost provozních investic, IT systémů |
 | Vodárenství (PPP s výstavbou) | 20–30 let | Návratnost stavebních investic |
 | Dálnice (BOT — Build-Operate-Transfer) | 25–35 let | Návratnost stavebních investic + financování |
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město uzavřelo koncesní smlouvu na provoz vodárenské infrastruktury (bez nové výstavby — pouze provoz a běžné reinvestice) na dobu 30 let. V zadávací dokumentaci dobu odůvodnilo pouze obecným odkazem na „dlouhodobou povahu vodárenství" a „stabilitu vztahu". Koncesionář bude inkasovat vodné a stočné. Neúspěšný uchazeč napadl délku koncese s tím, že provozní (nikoli stavební) koncese nevyžaduje 30 let k návratnosti investic a že fakticky jde o dlouhodobé uzavření trhu konkurenci v rozporu s § 179 odst. 2. Důkazy: zadávací dokumentace s odůvodněním doby trvání, finanční model návratnosti investic koncesionáře, přehled počátečních a průběžných investic, znalecké posouzení doby návratnosti.
+
+**2. Právní otázka.** Bylo stanovení doby trvání koncese na 30 let u provozní vodárenské koncese v souladu s § 179 odst. 2 a 3, tj. nepřesahuje doba dobu předpokládané návratnosti investic a je řádně písemně odůvodněna?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 179 odst. 1 (pouze doba určitá), odst. 2 (přesah 5 let jen do výše doby návratnosti investic vč. počátečních i průběžných) a odst. 3 (povinné písemné odůvodnění v zadávací dokumentaci).
+- *Související ustanovení téhož zákona:* § 6 (zásady transparentnosti a přiměřenosti); § 36 (zadávací podmínky); § 241 a násl. a § 248 a násl. (námitky a přezkum ÚOHS); § 222 (změny závazku — vč. prodloužení).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 18 (doba trvání koncese; přesah 5 let limitován dobou návratnosti); čl. 49 a 56 SFEU (procompetitive funkce — periodické otevírání trhu).
+- *Judikatura:* judikatura SDEU a tuzemská rozhodovací praxe zdůrazňující, že nepřiměřeně dlouhé koncese fakticky uzavírají trh a jsou v rozporu se svobodami vnitřního trhu; požadavek doby určité byl dovozen již za účinnosti zákona č. 139/2006 Sb.
+
+**4. Subsumpce.** Doba určitá (30 let) formálně splňuje odst. 1. Sporné je naplnění odst. 2: u ryze provozní koncese bez stavebních investic je doba návratnosti zpravidla výrazně kratší (orientačně 5–10 let dle tabulky typických koncesí v komentáři). Odůvodnění opřené jen o „dlouhodobou povahu" a „stabilitu" nesplňuje požadavek odst. 3 na přezkoumatelné odůvodnění vázané na výši a strukturu investic a metodu výpočtu doby návratnosti.
+
+**5. Řešení.** Délka 30 let u provozní (nikoli PPP-stavební) vodárenské koncese je velmi pravděpodobně nepřiměřená a v rozporu s § 179 odst. 2, není-li doložena výjimečně vysokými průběžnými investicemi s odpovídající dobou návratnosti. Odůvodnění je navíc vadné (odst. 3) — chybí finanční model. Námitky dle § 241 jsou důvodné; ÚOHS může uložit nápravné opatření (zkrácení doby, zrušení zadání). Procesně měl zadavatel dobu opřít o finanční model (DCF/NPV/IRR), výši capex i reinvestic a citlivostní analýzu.
+
+**6. Varianty.** (a) Pokud by šlo o PPP koncesi zahrnující výstavbu vodárenské infrastruktury s vysokými počátečními investicemi, byla by doba 20–30 let zpravidla obhajitelná, byl-li by doložen odpovídající finanční model. (b) Pokud by zadavatel zvolil dobu do 5 let, povinnost zvláštního odůvodnění dle odst. 2 a 3 by vůbec nevznikla.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „delší doba = stabilnější služba".* Zadavatel může tvrdit, že dlouhá koncese zajišťuje kontinuitu a kvalitu služby. Neutralizace: § 179 odst. 2 váže přesah 5 let výlučně na dobu návratnosti investic, nikoli na obecnou žádoucnost stability; stabilitu nelze nadřadit procompetitive funkci a požadavku přiměřenosti.
+- *Protiargument „doba je odůvodněna".* Lze namítnout, že odůvodnění v dokumentaci formálně existuje. Neutralizace: odst. 3 vyžaduje odůvodnění přezkoumatelné a vázané na investice a metodu výpočtu návratnosti; obecné fráze bez finančního modelu požadavek nesplňují.
+- *Slabé místo.* Přesné určení doby návratnosti závisí na zvolené finanční metodě a vstupních předpokladech (diskontní sazba, reinvestice); chybějícím podkladem je nezávislý finanční model a citlivostní analýza.
+
+#### H. Praktický závěr
+
+Koncese je vždy na dobu určitou; přesah 5 let je možný pouze tehdy a jen v rozsahu, v jakém je nutný k návratnosti investic koncesionáře — a musí být písemně, přezkoumatelně odůvodněn finančním modelem.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je koncese sjednána na dobu určitou (nikdy na dobu neurčitou — odst. 1)?
+- [ ] Přesahuje doba trvání 5 let? (Pokud ano → nutná vazba na dobu návratnosti dle odst. 2.)
+- [ ] Je doba trvání proporcionální době návratnosti investic (počátečních i průběžných), nikoli delší?
+- [ ] Je v zadávací dokumentaci písemné, přezkoumatelné odůvodnění s finančním modelem (odst. 3)?
+- [ ] Nejde fakticky o nepřiměřené dlouhodobé uzavření trhu konkurenci (§ 6, čl. 49 a 56 SFEU)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odůvodněním doby trvání, finanční model návratnosti (DCF/NPV/IRR), přehled počátečních a průběžných investic, citlivostní analýza, znalecké posouzení doby návratnosti.
 
 ---
 
@@ -454,6 +676,43 @@ Při vyjednávání musí zadavatel:
 - **Nediskriminovat** — všichni účastníci mají rovný přístup k informacím relevantním pro jejich postavení v řízení.
 - **Chránit důvěrné informace** podle § 218 odst. 1 — informace označené účastníkem jako důvěrné lze sdílet s ostatními účastníky pouze s **písemným souhlasem účastníka**, který je poskytl, a to ve vztahu ke **konkrétní informaci**. Toto ustanovení je transpozicí čl. 28 koncesní směrnice a zajišťuje ochranu obchodního tajemství a know-how potenciálních koncesionářů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj vede koncesní řízení na 20letou koncesi na výstavbu a provoz krajské nemocnice formou PPP. Řízení je vícefázové (kvalifikace → předběžné nabídky → jednání → finální nabídky) a kraj si v zadávací dokumentaci vyhradil snížení počtu účastníků. V průběhu jednání s posledními třemi účastníky kraj k jednomu z nich přistupuje vstřícněji: poskytl mu nad rámec ostatních detailní informaci o očekávaném vývoji úhrad od pojišťoven, kterou jiní účastníci nedostali. Současně kraj v reakci na jednání rozšířil předmět koncese o provoz parkovacího domu, čímž by se otevřel okruh možných dodavatelů. Jeden z účastníků namítá porušení zásady rovného zacházení a nepřípustnou změnu předmětu. Důkazy: protokoly z jednání, evidence poskytnutých informací, znění původních a změněných zadávacích podmínek, doklad o vyhrazeném snížení počtu účastníků.
+
+**2. Právní otázka.** Porušil kraj při vyjednávání v koncesním řízení pravidla § 180 odst. 9 a 10 (zákaz diskriminačního poskytování informací a zákaz takové změny předmětu, která by umožnila účast jiných dodavatelů)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 180 odst. 4 (oprávnění jednat), odst. 9 (zákaz měnit kritéria hodnocení a minimální technické podmínky a zákaz měnit předmět tak, aby to umožnilo účast jiných dodavatelů) a odst. 10 (zákaz diskriminačního poskytování informací; ochrana důvěrných informací dle § 218 odst. 1).
+- *Související ustanovení téhož zákona:* § 180 odst. 3 (vícefázové řízení, snížení počtu účastníků, obdobně § 111 a 112); odst. 7 (minimální technické podmínky); § 218 odst. 1 (důvěrnost); § 6 (zásada rovného zacházení a zákazu diskriminace).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 28 (důvěrnost) a čl. 30 a násl. (procesní záruky a rovné zacházení během jednání).
+- *Judikatura:* ustálená judikatura SDEU k zásadě rovného zacházení v jednacích řízeních — všichni uchazeči musí mít stejné informace a stejné podmínky; nelze poskytovat selektivní výhody jednomu z nich.
+
+**4. Subsumpce.** Poskytnutí relevantní informace o vývoji úhrad pouze jednomu účastníkovi naplňuje zakázané „diskriminační" poskytování informací dle § 180 odst. 10 — informace významná pro přípravu nabídky musela být dostupná všem rovnocenně. Rozšíření předmětu o parkovací dům, jež by otevřelo okruh dodavatelů, naplňuje zákaz dle § 180 odst. 9 (změna předmětu umožňující účast jiných dodavatelů). Naopak vyhrazené snižování počtu účastníků (odst. 3) je samo o sobě v pořádku, je-li prováděno dle obdobně použitelných § 111 a 112.
+
+**5. Řešení.** Oba kroky kraje jsou vadné: selektivní informace porušuje odst. 10 a expanzivní změna předmětu porušuje odst. 9. Náprava: kraj musí buď poskytnout tutéž informaci všem účastníkům a umožnit jim reakci, nebo postup zhojit; rozšíření předmětu o parkovací dům nelze v rámci téhož řízení provést — vyžadovalo by nové řízení. Pochybení zakládá důvod pro námitky (§ 241) a přezkum ÚOHS. Důvěrné informace jednotlivých účastníků (§ 218 odst. 1) lze přitom sdílet jen s jejich písemným souhlasem ke konkrétní informaci.
+
+**6. Varianty.** (a) Pokud by změna spočívala jen ve zúžení či upřesnění předmětu bez otevření okruhu dodavatelů a netýkala se kritérií hodnocení ani minimálních technických podmínek, byla by v mezích odst. 9 přípustná. (b) Pokud by kraj informaci o úhradách poskytl od počátku všem účastníkům stejně, k porušení odst. 10 by nedošlo.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „jednání umožňuje flexibilitu".* Kraj může tvrdit, že koncesní řízení je vyjednávací a flexibilní, takže individuální komunikace s účastníkem je legitimní. Neutralizace: flexibilita jednání je výslovně limitována odst. 9 a 10 — nelze diskriminovat v přístupu k informacím ani měnit kritéria/minimální podmínky či expanzivně předmět.
+- *Protiargument „změna předmětu zlepšuje hodnotu".* Lze namítnout, že rozšíření o parkovací dům je pro veřejnost přínosné. Neutralizace: přínosnost nelegitimizuje změnu, která by umožnila účast jiných dodavatelů; to je per se zakázáno, neboť retroaktivně diskriminuje nepřihlášené zájemce.
+- *Slabé místo.* Posouzení, zda konkrétní informace byla „diskriminační" a zda změna „umožnila účast jiných dodavatelů", je skutkově náročné; chybějícím podkladem bývají úplné protokoly z jednání a evidence toku informací.
+
+#### H. Praktický závěr
+
+Koncesní řízení je hybridní vyjednávací procedura s širokou diskrecí zadavatele, avšak vyjednávání má pevné meze: neměnnost kritérií hodnocení a minimálních technických podmínek (odst. 7 a 9), zákaz expanzivní změny předmětu (odst. 9) a nediskriminační zacházení s informacemi při ochraně důvěrnosti (odst. 10).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jsou kritéria hodnocení a minimální technické podmínky fixní od zahájení a v jednání neměněny (odst. 7, 9)?
+- [ ] Nemění jednání předmět koncese tak, že by to umožnilo účast jiných dodavatelů (odst. 9)?
+- [ ] Jsou informace v jednání poskytovány všem účastníkům nediskriminačně (odst. 10)?
+- [ ] Jsou důvěrné informace (§ 218 odst. 1) sdíleny jen s písemným souhlasem dotčeného účastníka ke konkrétní informaci?
+- [ ] Je vyhrazené snížení počtu účastníků prováděno obdobně dle § 111 a 112 (odst. 3) a požadována základní způsobilost dle § 74 (odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** protokoly a zápisy z jednání, evidence poskytnutých informací a komunikace s jednotlivými účastníky, znění původních a změněných zadávacích podmínek, doklady o vyhrazeném snižování počtu účastníků, písemné souhlasy s nakládáním s důvěrnými informacemi.
+
 ---
 
 ### § 181 — Lhůty
@@ -485,6 +744,43 @@ Lhůty u koncesí jsou výrazně **kratší** než u nadlimitních klasických z
 #### Elektronický nástroj a bonus 5 dnů (odst. 3)
 
 Pokud zadavatel umožní podávání nabídek **elektronicky** podle § 213 (elektronický nástroj certifikovaný dle vyhlášky č. 260/2016 Sb.), platí základní minimální lhůta 25 dnů. Pokud elektronickou cestu **neumožní**, lhůta se prodlužuje o 5 dnů na 30 dnů — motivace k elektronizaci a kompenzace dodavateli za větší administrativní zátěž listinného podání.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město zahájilo koncesní řízení na 15letou koncesi na provoz sportovního areálu odesláním oznámení o zahájení k uveřejnění. V oznámení vyžádalo přímo nabídky a stanovilo lhůtu pro jejich podání na 20 dnů od zahájení. Současně neumožnilo podávat nabídky elektronicky podle § 213, nabídky se měly podávat v listinné podobě. Jeden z dodavatelů namítá, že lhůta je v rozporu s § 181: jednak je kratší než zákonné minimum, jednak nebyla prodloužena o 5 dnů z důvodu absence elektronického podání. Důkazy: oznámení o zahájení zadávacího řízení s datem odeslání, zadávací podmínky upravující způsob podání nabídek, doklad o (ne)dostupnosti elektronického nástroje.
+
+**2. Právní otázka.** Splňuje lhůta 20 dnů u nabídek vyžádaných v oznámení o zahájení při listinném podání požadavky § 181 odst. 1 a 3, anebo měla činit nejméně 30 dnů?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 181 odst. 1 (lhůta k podání nabídek/předběžných nabídek/žádostí o účast vyžádaných v oznámení nejméně 25 dnů od zahájení) a odst. 3 (prodloužení o 5 dnů, neumožní-li zadavatel elektronické podání dle § 213).
+- *Související ustanovení téhož zákona:* § 180 odst. 1 (zahájení odesláním oznámení); § 213 (elektronický nástroj); § 36 (zadávací podmínky); § 99 (změna zadávacích podmínek — obdobně dle § 180 odst. 5).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 39 (lhůty v koncesním řízení); vyhláška č. 260/2016 Sb. (certifikované elektronické nástroje).
+- *Judikatura:* obecná zásada, že lhůty stanovené zákonem jako minimální nelze zkracovat; nepřiměřeně krátká lhůta porušuje zásadu rovného zacházení a fakticky diskriminuje uchazeče (linie SDEU k přiměřenosti lhůt).
+
+**4. Subsumpce.** Nabídky byly vyžádány přímo v oznámení o zahájení, takže se uplatní minimální lhůta 25 dnů dle § 181 odst. 1. Protože město neumožnilo elektronické podání dle § 213, prodlužuje se lhůta o 5 dnů dle odst. 3, tj. na 30 dnů. Stanovená lhůta 20 dnů je proto v rozporu s § 181 odst. 1 i odst. 3 (chybí jak základní minimum, tak prodloužení).
+
+**5. Řešení.** Lhůta je nezákonně krátká. Město musí lhůtu prodloužit nejméně na 30 dnů (25 + 5 za listinné podání) a o změně informovat (obdobně § 99 ve spojení s § 180 odst. 5); jinak je řízení zatíženo vadou odůvodňující námitky dle § 241 a nápravné opatření ÚOHS. Alternativně může město umožnit elektronické podání dle § 213, čímž by se aplikovalo „pouze" minimum 25 dnů. Procesně je vhodné u komplexní 15leté koncese stanovit lhůtu spíše delší než zákonné minimum vzhledem k náročnosti přípravy nabídky.
+
+**6. Varianty.** (a) Pokud by město umožnilo elektronické podání dle § 213, postačila by lhůta 25 dnů a 20denní lhůta by stejně byla podlimitní. (b) Pokud by šlo o předběžné nabídky vyžádané samostatnou výzvou až po oznámení, uplatnilo by se minimum 22 dnů od odeslání výzvy dle odst. 2.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „flexibilita koncesního řízení".* Město může tvrdit, že koncesní řízení je flexibilní a lhůty lze nastavit volně. Neutralizace: § 181 stanoví minima, která jsou kogentní; flexibilita se týká delších lhůt a struktury řízení, nikoli zkracování pod zákonné minimum.
+- *Protiargument „bonus 5 dnů se nevztahuje na nabídky".* Lze namítnout, že prodloužení dle odst. 3 míří jen na určité podání. Neutralizace: odst. 3 výslovně prodlužuje „lhůtu podle odstavce 1", tedy i lhůtu pro nabídky vyžádané v oznámení, není-li umožněno elektronické podání.
+- *Slabé místo.* Sporné může být přesné určení okamžiku „zahájení koncesního řízení" (odeslání oznámení) pro počítání lhůty; chybějícím podkladem bývá doklad o datu odeslání oznámení k uveřejnění.
+
+#### H. Praktický závěr
+
+Lhůty v § 181 jsou minimální a kogentní: 25 dnů u podání vyžádaných v oznámení, 22 dnů u předběžných nabídek vyžádaných samostatnou výzvou, vždy +5 dnů, neumožní-li zadavatel elektronické podání. U komplexních koncesí je namístě lhůty přiměřeně prodloužit.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla podání vyžádána v oznámení o zahájení (min. 25 dnů — odst. 1), nebo samostatnou výzvou k předběžným nabídkám (min. 22 dnů — odst. 2)?
+- [ ] Umožnil zadavatel elektronické podání dle § 213? (Pokud ne → lhůta dle odst. 1 se prodlužuje o 5 dnů.)
+- [ ] Je lhůta počítána správně od zahájení koncesního řízení, resp. od odeslání výzvy?
+- [ ] Je lhůta s ohledem na komplexnost koncese přiměřená (delší než pouhé minimum)?
+- [ ] Byla případná změna lhůty řádně oznámena (obdobně § 99 ve spojení s § 180 odst. 5)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení zadávacího řízení s datem odeslání, výzva k podání předběžných nabídek (je-li), zadávací podmínky o způsobu podání nabídek, doklad o dostupnosti/nedostupnosti certifikovaného elektronického nástroje dle § 213.
 
 ---
 
@@ -561,6 +857,43 @@ Klíčové pravidlo: pokud zadavatel stanoví technické podmínky odkazem na no
 
 Dodavatel nese **důkazní břemeno** rovnocennosti — typicky prostřednictvím technické dokumentace, zkušebních protokolů, certifikátů nezávislých autorizovaných osob.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Město v koncesním řízení na provoz čistírny odpadních vod stanovilo technické podmínky výhradně odkazem na jednu konkrétní technickou normu a typové parametry odpovídající technologii jediného výrobce membránových modulů. Dodavatel nabízející alternativní, rovnocennou technologii (jiný typ membrán s prokazatelně srovnatelnými výstupními parametry kvality vyčištěné vody) byl vyloučen s odůvodněním, že jeho řešení „neodpovídá stanovené normě". Dodavatel namítá porušení principu rovnocennosti dle § 182 odst. 5 a skrytou diskriminaci. Důkazy: zadávací podmínky s odkazem na normu, technická dokumentace alternativního řešení, zkušební protokoly a certifikáty nezávislé autorizované osoby prokazující rovnocennost.
+
+**2. Právní otázka.** Směl zadavatel vyloučit nabídku jen pro nesoulad s odkazovanou normou, prokázal-li dodavatel rovnocennost svého řešení (§ 182 odst. 5), a byly technické podmínky stanoveny nediskriminačně?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 182 odst. 1 (způsoby stanovení technických podmínek — funkce/normy/štítky), odst. 4 (obdobné použití § 89 odst. 5 a 6 pro štítky) a odst. 5 (zákaz odmítnout nabídku pro nesoulad s normou, prokáže-li dodavatel rovnocennost; důkazní břemeno na dodavateli).
+- *Související ustanovení téhož zákona:* § 180 odst. 7 (minimální technické podmínky); § 89 odst. 5 a 6 (pravidla pro štítky); § 6 (zákaz diskriminace, přiměřenost); § 48 (vyloučení účastníka).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 36 (technické podmínky a princip rovnocennosti); harmonizované normy ČSN EN / ČSN ISO.
+- *Judikatura:* ustálená judikatura SDEU zakazující stanovit technické podmínky odkazem na konkrétní výrobu/normu bez doplňku „nebo rovnocenné", neboť to skrytě diskriminuje a uzavírá trh (linie ke specifikacím favorizujícím jednoho výrobce).
+
+**4. Subsumpce.** Stanovení podmínek odkazem na normu je dle odst. 1 písm. b) přípustné, avšak odst. 5 zakazuje odmítnout nabídku jen pro nesoulad s normou, pokud dodavatel prokáže rovnocennost. Dodavatel doložil rovnocennost zkušebními protokoly a certifikáty nezávislé autorizované osoby, čímž unesl důkazní břemeno. Vyloučení proto naplňuje porušení odst. 5 a současně zásady zákazu diskriminace (§ 6), neboť podmínky fakticky favorizovaly technologii jediného výrobce.
+
+**5. Řešení.** Vyloučení je nezákonné: zadavatel byl povinen rovnocenné řešení připustit (odst. 5) a nabídku posoudit věcně. Náprava spočívá ve zrušení rozhodnutí o vyloučení a opětovném posouzení nabídky; pochybení odůvodňuje námitky (§ 241) a přezkum ÚOHS. Do budoucna měl zadavatel technické podmínky formulovat přednostně funkčně (odst. 1 písm. a) — výkonové/funkční parametry kvality vyčištěné vody — a u odkazu na normy doplnit možnost rovnocenného řešení.
+
+**6. Varianty.** (a) Pokud by dodavatel rovnocennost neprokázal (neunesl důkazní břemeno dle odst. 5), bylo by vyloučení pro nesoulad s normou v pořádku. (b) Pokud by sporný požadavek byl výslovně označen jako minimální technická podmínka dle § 180 odst. 7 a šlo by skutečně o nezbytný funkční požadavek (nikoli o normu favorizující výrobce), mohlo by jeho nesplnění vést k vyloučení i bez ohledu na konkrétní výrobní technologii.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „norma je závazná".* Zadavatel může tvrdit, že odkaz na normu zakládá závazný požadavek, jehož nesplnění vede k vyloučení. Neutralizace: odst. 5 výslovně zakazuje odmítnout nabídku jen pro nesoulad s normou, prokáže-li dodavatel rovnocennost; norma sama nezakládá absolutní bariéru.
+- *Protiargument „kvalita služby vyžaduje konkrétní technologii".* Lze namítnout, že jen daná technologie zaručí kvalitu. Neutralizace: kvalitu lze a má se vyjádřit funkčními parametry (odst. 1 písm. a), nikoli odkazem na technologii jednoho výrobce; rovnocenné řešení dosahující týchž parametrů nelze odmítnout.
+- *Slabé místo.* Posouzení „rovnocennosti" je odborně náročné a může být sporné; chybějícím podkladem bývá nezávislé technické posouzení (zkušební protokoly, certifikáty autorizované osoby) — jeho kvalita rozhoduje o unesení důkazního břemene.
+
+#### H. Praktický závěr
+
+Technické podmínky koncese se mají přednostně formulovat funkčně; při odkazu na normy či štítky platí princip rovnocennosti — nabídku nelze odmítnout jen pro nesoulad s normou, prokáže-li dodavatel rovnocenné splnění. Důkazní břemeno rovnocennosti nese dodavatel.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jsou technické podmínky stanoveny přednostně funkčně (odst. 1 písm. a), případně normou/štítkem (písm. b, c)?
+- [ ] Umožňují podmínky při odkazu na normu prokázání rovnocennosti (odst. 5)?
+- [ ] Splňují požadavky na štítky podmínky § 89 odst. 5 a 6 (objektivita, nezávislá třetí strana, dostupnost — odst. 4)?
+- [ ] Jsou případné procesní/životně-cyklové požadavky (odst. 2) v souvislosti s předmětem a přiměřené hodnotě a cílům koncese?
+- [ ] Prokázal dodavatel rovnocennost (zkušební protokoly, certifikáty)? (Pokud ano → nabídku nelze odmítnout pro nesoulad s normou.)
+
+**Typicky rozhodné důkazy / podklady:** zadávací podmínky s technickými požadavky a odkazy na normy/štítky, technická dokumentace nabízeného řešení, zkušební protokoly a certifikáty nezávislých autorizovaných osob, posouzení rovnocennosti, znalecké vyjádření k funkčním parametrům.
+
 ---
 
 ### § 183 — Hodnocení nabídek v koncesním řízení
@@ -624,6 +957,43 @@ může v reakci **změnit pořadí kritérií hodnocení**. Cílem je vyhnout se
 
 **Praktický význam ustanovení** — je vzácně využíváno, slouží ale jako bezpečnostní ventil, aby zadavatel nemusel kvůli neměnnosti kritérií zrušit řízení a začít znovu. Zákonodárce zde upřednostnil flexibilitu před maximálně rigidní transparentností, ale obojí zajistil obnovenou lhůtou pro reakci ostatních účastníků.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Město v koncesním řízení na provoz městské hromadné dopravy stanovilo kritéria hodnocení v oznámení o zahájení: cena (váha 50 %), kvalita vozového parku (30 %) a doba realizace (20 %). Po podání nabídek jeden z účastníků předložil nabídku obsahující inovativní řešení — plně elektrifikovanou flotilu s vlastním systémem chytrého dispečinku snižujícím provozní náklady o desítky procent, které město při přípravě řízení s náležitou péčí nemohlo předpokládat. Město chce inovaci zohlednit a zvýšit váhu kvality nad cenu. Jiný účastník namítá, že kritéria nelze v průběhu řízení měnit. Důkazy: oznámení o zahájení s kritérii a jejich vahami, obsah inovativní nabídky, doklad o tom, že řešení nebylo na trhu běžně dostupné, záznam o postupu města při změně pořadí kritérií.
+
+**2. Právní otázka.** Smí zadavatel v reakci na výjimečné inovativní řešení změnit pořadí kritérií hodnocení dle § 183 odst. 2, a za jakých procesních podmínek dle odst. 3?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 183 odst. 1 (kritéria hodnocení v oznámení/výzvě; obdobně § 114 až 119; možnost vlastních kritérií kvality při objektivitě a vztahu k dodavateli/předmětu), odst. 2 (změna pořadí kritérií při výjimečném inovativním řešení) a odst. 3 (oznámení změny všem účastníkům, nové oznámení/výzva, dodržení lhůt § 181).
+- *Související ustanovení téhož zákona:* § 114 až 119 (hodnocení); § 116 (kritéria kvality); § 181 (lhůty); § 180 odst. 9 (jinak zákaz měnit kritéria hodnocení v jednání); § 6 (transparentnost).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 41 (kritéria pro zadání koncese a možnost úpravy při inovativním řešení).
+- *Judikatura:* judikatura SDEU k zásadě transparentnosti hodnocení — kritéria a jejich váhy musí být předem známa; jejich změna je výjimečná a vyžaduje obnovení rovných podmínek pro všechny uchazeče.
+
+**4. Subsumpce.** Výchozím pravidlem je neměnnost kritérií hodnocení (§ 180 odst. 9). § 183 odst. 2 však zakládá výjimku: obdrží-li zadavatel nabídku s výjimečným inovativním řešením, které při náležité péči nemohl předpokládat, smí změnit pořadí kritérií. Skutkově je třeba doložit „výjimečnost" a „nepředvídatelnost" řešení (elektrifikovaná flotila s vlastním dispečinkem mimo běžnou tržní nabídku). Změna je pak přípustná pouze za splnění procesních podmínek odst. 3 (oznámení všem, nové oznámení/výzva, lhůty § 181).
+
+**5. Řešení.** Město může pořadí kritérií změnit, jsou-li splněny hmotné podmínky (výjimečné, nepředvídatelné inovativní řešení) i procesní podmínky odst. 3: změnu pořadí oznámí všem účastníkům, odešle nové oznámení o zahájení (byla-li kritéria v oznámení) nebo novou výzvu k podání nabídek (byla-li ve výzvě) a dodrží lhůty dle § 181, aby ostatní mohli reagovat. Bez splnění odst. 3 by změna byla nezákonná. Toto ustanovení je bezpečnostním ventilem, aby město nemuselo řízení rušit a začínat znovu.
+
+**6. Varianty.** (a) Pokud by inovativní řešení bylo na trhu běžně dostupné a město jej s náležitou péčí předvídat mohlo, podmínky odst. 2 by nebyly splněny a změna kritérií by byla nepřípustná (§ 180 odst. 9). (b) Pokud by město chtělo zohlednit inovaci jen v rámci existujícího kritéria kvality (bez změny pořadí/vah), postupovalo by běžným hodnocením dle § 183 odst. 1 bez nutnosti aplikovat odst. 2 a 3.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „kritéria jsou neměnná".* Konkurent může tvrdit, že změna kritérií je v rozporu s § 180 odst. 9. Neutralizace: § 183 odst. 2 je výslovnou speciální výjimkou z neměnnosti pro případ výjimečného inovativního řešení, podmíněnou procesními zárukami odst. 3.
+- *Protiargument „účelová změna ve prospěch jednoho".* Lze namítnout, že změna pořadí favorizuje konkrétního uchazeče. Neutralizace: odst. 3 obnovuje rovné podmínky (nové oznámení/výzva + lhůty § 181), takže všichni uchazeči mohou na změněná pravidla reagovat; tím se účelovost neutralizuje.
+- *Slabé místo.* Posouzení „výjimečnosti" a „nepředvídatelnosti" inovace je hodnotící a sporné; chybějícím podkladem bývá doklad o stavu trhu v době přípravy řízení (že řešení nebylo běžně dostupné).
+
+#### H. Praktický závěr
+
+Kritéria hodnocení musí být předem stanovena a zásadně neměnná; výjimkou je reakce na výjimečné, nepředvídatelné inovativní řešení (odst. 2), kterou však lze provést jen při dodržení procesních záruk odst. 3 (oznámení všem, nové oznámení/výzva, lhůty § 181). Vlastní kritéria kvality nad rámec § 116 jsou přípustná, jsou-li objektivní a vztažená k dodavateli/předmětu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jsou kritéria hodnocení uvedena v oznámení o zahájení nebo ve výzvě k podání nabídek (odst. 1)?
+- [ ] Jsou případná „jiná" kritéria kvality objektivní a vztažená k osobě dodavatele nebo předmětu koncese?
+- [ ] Jde o výjimečné inovativní řešení, které zadavatel s náležitou péčí nemohl předpokládat (odst. 2)?
+- [ ] Byla změna pořadí kritérií oznámena všem účastníkům a vydáno nové oznámení/výzva (odst. 3)?
+- [ ] Byly při změně dodrženy lhůty dle § 181 (odst. 3)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení / výzva s kritérii a jejich vahami, obsah inovativní nabídky, doklad o (ne)dostupnosti řešení na trhu v době přípravy řízení, záznam o změně pořadí kritérií a o jejím oznámení účastníkům, doklady o dodržení lhůt.
+
 ---
 
 ### § 184 — Výběr dodavatele a ukončení koncesního řízení
@@ -667,6 +1037,43 @@ Specifické pravidlo pro koncese: zadavatel je **povinen zrušit koncesní říz
 
 **Pokud zadavatel oznámení v TED uveřejnil**, riziko podhodnocení nevzniká a řízení lze pokračovat i při překročení limitu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj vedl koncesní řízení na 20letou vodárenskou koncesi. Před zahájením stanovil předpokládanou hodnotu koncese na 180 mil. Kč a řízení uveřejnil pouze ve Věstníku veřejných zakázek, nikoli v Úředním věstníku EU (TED), neboť dle jeho výpočtu šlo o koncesi pod nadlimitní hranicí. Nabídka vybraného dodavatele však ukázala hodnotu koncese (obrat za 20 let) ve výši 260 mil. Kč, tj. nad finančním limitem stanoveným nařízením vlády a zároveň o více než 20 % nad původním odhadem. Neúspěšný zájemce z jiného členského státu namítá, že koncese měla být uveřejněna v TED a že nyní musí být řízení zrušeno. Důkazy: doklad o předpokládané hodnotě před zahájením, nabídka vybraného dodavatele s hodnotou koncese, doklad o (ne)uveřejnění v TED, srovnání s finančním limitem dle nařízení vlády.
+
+**2. Právní otázka.** Je kraj povinen zrušit koncesní řízení podle § 184 odst. 2, jsou-li kumulativně splněny obě podmínky (překročení finančního limitu a +20 % nad předpoklad; absence uveřejnění v TED)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 184 odst. 1 (obdobné použití § 122 až 128 pro výběr a ukončení) a odst. 2 (povinné zrušení při kumulativním splnění: a) hodnota dle nabídky překračuje finanční limit a zároveň o více než 20 % předpoklad, a b) neuveřejnění oznámení o zahájení v TED).
+- *Související ustanovení téhož zákona:* § 122 až 128 (výběr, oznámení o výběru, uzavření smlouvy, zrušení řízení); § 175 (předpokládaná hodnota); § 180 odst. 1 (uveřejnění zahájení); § 185 (oznámení o výsledku).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 8 odst. 4 (mechanismus zrušení při podhodnocení a neuveřejnění); nařízení vlády č. 172/2016 Sb. (finanční limity); čl. 49 a 56 SFEU (rovný přístup zahraničních dodavatelů).
+- *Judikatura:* judikatura SDEU k povinné transparentnosti nadlimitních zakázek a koncesí — neuveřejnění v TED u nadlimitní zakázky znevýhodňuje zahraniční dodavatele a porušuje vnitřní trh.
+
+**4. Subsumpce.** Obě podmínky § 184 odst. 2 jsou splněny kumulativně: hodnota dle nabídky (260 mil. Kč) překračuje finanční limit nařízení vlády a zároveň přesahuje původní předpoklad (180 mil. Kč) o více než 20 % (260/180 ≈ +44 %); a kraj zahájení neuveřejnil v TED. Tím se aktivuje povinnost zrušit koncesní řízení. Smyslem je ochrana zahraničních dodavatelů, kteří byli podhodnocením a národním uveřejněním připraveni o informaci o nadlimitní koncesi.
+
+**5. Řešení.** Kraj je povinen koncesní řízení zrušit (§ 184 odst. 2) a — má-li o koncesi nadále zájem — zadat ji znovu s řádným uveřejněním v TED. Pokud by řízení nezrušil a smlouvu uzavřel, hrozí přezkum ÚOHS a riziko uložení zákazu plnění smlouvy (§ 254) pro absenci uveřejnění nadlimitní koncese. Procesně: rozhodnutí o zrušení a jeho oznámení se řídí obdobně § 127 (ve spojení s odst. 1).
+
+**6. Varianty.** (a) Pokud by kraj zahájení uveřejnil v TED, povinnost zrušit by nevznikla ani při překročení limitu — řízení by mohlo pokračovat (písm. b) by nebyl splněn). (b) Pokud by hodnota dle nabídky překračovala předpoklad jen o 10 % (nikoli o více než 20 %), podmínka písm. a) by nebyla naplněna a řízení by se nerušilo.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „odhad byl proveden v dobré víře".* Kraj může tvrdit, že předpoklad stanovil poctivě a překročení nemohl předvídat. Neutralizace: § 184 odst. 2 je objektivní pravidlo nezávislé na zavinění; rozhodující je výsledný stav (překročení limitu + 20 % a absence TED), nikoli dobrá víra.
+- *Protiargument „uveřejnění ve Věstníku stačí".* Lze namítnout, že národní uveřejnění zajistilo transparentnost. Neutralizace: u nadlimitní koncese je nezbytné uveřejnění v TED kvůli rovnému přístupu zahraničních dodavatelů; národní věstník je nenahrazuje.
+- *Slabé místo.* Sporné může být přesné určení „finančního limitu" k rozhodnému okamžiku a výpočet překročení; chybějícím podkladem bývá doklad o aktuální výši limitu dle nařízení vlády a o předpokládané hodnotě před zahájením.
+
+#### H. Praktický závěr
+
+Výběr a ukončení koncesního řízení se řídí obdobně § 122 až 128. Specifické je povinné zrušení dle § 184 odst. 2 při kumulativním splnění obou podmínek — překročení finančního limitu a +20 % nad předpoklad současně s absencí uveřejnění v TED; uveřejnění v TED tomuto následku předchází.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Probíhá výběr a ukončení obdobně dle § 122 až 128 (odst. 1)?
+- [ ] Překračuje hodnota dle nabídky vybraného dodavatele finanční limit dle nařízení vlády (odst. 2 písm. a)?
+- [ ] Přesahuje tato hodnota současně o více než 20 % předpoklad stanovený před zahájením (odst. 2 písm. a)?
+- [ ] Bylo oznámení o zahájení uveřejněno v TED (odst. 2 písm. b)? (Pokud ne a předchozí body splněny → povinné zrušení.)
+- [ ] Je rozhodnutí o zrušení řádně vydáno a oznámeno (obdobně § 127)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o předpokládané hodnotě koncese před zahájením a metodě výpočtu, nabídka vybraného dodavatele s hodnotou koncese, doklad o (ne)uveřejnění v TED, aktuální finanční limit dle nařízení vlády, rozhodnutí o výběru / zrušení.
+
 ---
 
 ### § 185 — Oznámení o výsledku koncesního řízení
@@ -691,6 +1098,43 @@ Po uzavření koncesní smlouvy je zadavatel povinen **do 48 dnů** odeslat ozn�
 - další náležitosti dle prováděcího nařízení EK č. 2015/1986 (standardní formulář F25 pro koncese).
 
 **Důsledky nesplnění** — porušení uveřejňovací povinnosti je správním deliktem podle § 268 odst. 1 písm. e) ZZVZ a může vést k pokutě uložené ÚOHS.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město uzavřelo koncesní smlouvu na provoz parkovacího systému. Smlouva byla podepsána 10. března. Pověřený referent předpokládal, že lhůta pro uveřejnění výsledku je shodná s klasickými zakázkami (30 dnů dle § 126 obdobně), a oznámení o výsledku koncesního řízení proto plánoval odeslat až k 9. dubnu. Vedoucí odboru se domnívá, že pro koncese platí zvláštní, delší lhůta, a chce mít jistotu, do kdy musí být oznámení odesláno k uveřejnění a co hrozí při zmeškání. Důkazy: koncesní smlouva s datem uzavření, evidence odeslání oznámení o výsledku k uveřejnění, standardní formulář pro koncese.
+
+**2. Právní otázka.** V jaké lhůtě a jakým způsobem je zadavatel povinen po uzavření koncesní smlouvy odeslat oznámení o výsledku koncesního řízení podle § 185, a jaké jsou důsledky jejího nedodržení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 185 (do 48 dnů od uzavření smlouvy odeslat oznámení o výsledku koncesního řízení k uveřejnění postupem podle § 212).
+- *Související ustanovení téhož zákona:* § 212 (uveřejňování ve Věstníku veřejných zakázek, u nadlimitních koncesí v TED); § 268 odst. 1 písm. e) (přestupek za porušení uveřejňovací povinnosti); § 184 (výběr a ukončení řízení); § 124 (uzavření smlouvy — počátek běhu lhůty).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 32 (oznámení o výsledku); prováděcí nařízení Komise (EU) 2015/1986 (standardní formulář F25 pro koncese).
+- *Judikatura:* rozhodovací praxe ÚOHS k sankcionování porušení uveřejňovacích povinností (lhůty pro uveřejnění výsledku jsou kogentní a jejich zmeškání je přestupkem).
+
+**4. Subsumpce.** Lhůta dle § 185 činí 48 dnů od uzavření smlouvy (nikoli 30 dnů jako u klasické zakázky); je delší kvůli komplexnosti koncesních smluv a rozsahu dokumentace. Při uzavření smlouvy 10. března končí lhůta 48. dnem, tj. cca 27. dubna. Plánované odeslání k 9. dubnu je tedy v souladu se zákonem (s rezervou), avšak referentův výchozí předpoklad 30 dnů byl nesprávný — relevantní je speciální lhůta § 185.
+
+**5. Řešení.** Zadavatel musí oznámení o výsledku koncesního řízení odeslat k uveřejnění postupem dle § 212 do 48 dnů od uzavření smlouvy; u nadlimitní koncese současně do TED. Oznámení obsahuje identifikaci zadavatele, předmět a hodnotu koncese, vybraného dodavatele a datum uzavření smlouvy (formulář F25). Zmeškání lhůty je přestupkem dle § 268 odst. 1 písm. e) s rizikem pokuty ÚOHS; proto je vhodné odeslat oznámení s časovou rezervou (jak plánováno k 9. dubnu).
+
+**6. Varianty.** (a) U nadlimitní koncese je nutné oznámení odeslat nejen do Věstníku, ale i do TED; opomenutí TED je samostatným pochybením. (b) Pokud by smlouva nebyla uzavřena (řízení zrušeno dle § 184/§ 127), povinnost dle § 185 by nevznikla — uveřejňuje se výsledek ve smyslu uzavření smlouvy, nikoli zrušení.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „platí obecná lhůta 30 dnů".* Referent může vycházet z analogie s § 126. Neutralizace: § 185 je speciální normou pro koncese a stanoví vlastní lhůtu 48 dnů; lex specialis vylučuje obecnou úpravu.
+- *Protiargument „uveřejnění je formalita".* Lze podcenit význam uveřejnění. Neutralizace: jde o zákonnou povinnost zajišťující transparentnost ex post; její porušení je přestupkem dle § 268 odst. 1 písm. e) a může vést k pokutě.
+- *Slabé místo.* Sporné může být přesné určení okamžiku „uzavření smlouvy" jako počátku běhu lhůty (podpis poslední stranou); chybějícím podkladem bývá doklad o datu nabytí účinnosti/uzavření smlouvy a o datu odeslání oznámení.
+
+#### H. Praktický závěr
+
+Po uzavření koncesní smlouvy musí zadavatel do 48 dnů odeslat oznámení o výsledku koncesního řízení k uveřejnění dle § 212 (u nadlimitních koncesí i do TED). Lhůta je delší než u klasických zakázek; její zmeškání je přestupkem dle § 268 odst. 1 písm. e).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je určen přesný okamžik uzavření smlouvy jako počátek běhu 48denní lhůty?
+- [ ] Bude oznámení o výsledku odesláno k uveřejnění do 48 dnů od uzavření smlouvy?
+- [ ] Je oznámení uveřejněno postupem dle § 212 (Věstník), a u nadlimitní koncese i v TED?
+- [ ] Obsahuje oznámení všechny náležitosti (zadavatel, předmět a hodnota, dodavatel, datum smlouvy — formulář F25)?
+- [ ] Je odeslání oznámení evidováno pro doložení splnění lhůty (prevence přestupku dle § 268 odst. 1 písm. e)?
+
+**Typicky rozhodné důkazy / podklady:** koncesní smlouva s datem uzavření, doklad o odeslání oznámení o výsledku k uveřejnění, potvrzení uveřejnění ve Věstníku (a TED u nadlimitní koncese), vyplněný standardní formulář pro koncese.
 
 ---
 
@@ -722,6 +1166,43 @@ Po uzavření koncesní smlouvy je zadavatel povinen **do 48 dnů** odeslat ozn�
 #### Praktický význam
 
 Sektoroví zadavatelé (energetické společnosti, vodohospodářské podniky, dopravní podniky) potřebují větší smluvní flexibilitu — koncese v těchto odvětvích jsou dlouhodobé (často 20–30 let) a podléhají častým technologickým, ekonomickým a regulatorním změnám. Možnost provádět dodatečné nepodstatné změny bez omezení druhé věty § 222 odst. 9 jim umožňuje pružnější správu koncesních vztahů.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Vodohospodářská společnost ovládaná městem (zadavatel splňující znaky § 4 odst. 2) provozuje na základě sektorové koncese vodovodní a kanalizační síť. Po několika letech provozu chce s koncesionářem sjednat dodatek navyšující rozsah plnění (dodatečné drobné rekonstrukce a osazení měřidel) o hodnotu odpovídající cca 12 % původní hodnoty koncese. Právník zadavatele zvažuje, zda se na tuto nepodstatnou změnu vztahuje druhá věta § 222 odst. 9, která pro koncese obecně doplňkově limituje „malé" změny, anebo zda je u sektorové koncese vyloučena dle § 186. Důkazy: koncesní smlouva a předmět koncese, doklad o ovládacím vztahu (§ 4 odst. 2), výpočet hodnoty změny vůči původní hodnotě, doložení charakteru relevantní činnosti.
+
+**2. Právní otázka.** Použije se na nepodstatnou změnu sektorové koncese (resp. koncese zadavatele dle § 4 odst. 2) druhá věta § 222 odst. 9, anebo je její aplikace § 186 vyloučena, takže pro modifikaci platí benevolentnější režim?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 186 (druhá věta § 222 odst. 9 se nepoužije na sektorové koncese a koncese zadávané zadavatelem podle § 4 odst. 2).
+- *Související ustanovení téhož zákona:* § 222 (změna závazku ze smlouvy, vč. odst. 9 o nepodstatných změnách); § 176 odst. 3 (definice sektorové koncese — výkon relevantní činnosti); § 4 odst. 2 (vymezení dotčeného okruhu zadavatelů); § 153 (relevantní činnosti).
+- *Související předpisy:* směrnice 2014/23/EU, čl. 43 (změny koncesí), zejm. odst. 1 písm. e) (zvláštní, benevolentnější pravidla pro sektorové koncese a provozovatele relevantních činností).
+- *Judikatura:* judikatura SDEU k podstatným změnám smluv (linie pressetext) — podstatná změna vyžaduje nové zadávací řízení; nepodstatné změny jsou přípustné, přičemž koncesní směrnice u sektorových koncesí připouští vyšší míru flexibility.
+
+**4. Subsumpce.** Zadavatel je společností ovládanou městem, tedy spadá pod § 4 odst. 2; koncese je sektorová (výkon relevantní činnosti — vodárenství dle § 153). Na takovou koncesi se dle § 186 druhá věta § 222 odst. 9 nepoužije. Doplňkový limit obsažený v druhé větě tedy modifikaci neomezuje; změna se posoudí podle zbývajícího režimu § 222 (zejm. zda nejde o podstatnou změnu dle § 222 odst. 1 a násl.). Hodnota změny (cca 12 %) je relevantní z hlediska obecných pravidel, avšak konkrétní doplňkový strop druhé věty odst. 9 se neaplikuje.
+
+**5. Řešení.** U sektorové koncese zadavatele dle § 4 odst. 2 lze nepodstatnou změnu provést s vyšší flexibilitou, neboť doplňkové omezení druhé věty § 222 odst. 9 odpadá (§ 186). Zadavatel přesto musí ověřit, že změna není podstatná ve smyslu § 222 odst. 1 a násl. (nemění ekonomickou rovnováhu ve prospěch dodavatele, nerozšiřuje významně rozsah, neumožnila by účast jiných dodavatelů). Je-li změna nepodstatná, lze ji sjednat dodatkem bez nového řízení; doporučuje se doložit posouzení charakteru změny pro případný přezkum ÚOHS.
+
+**6. Varianty.** (a) Pokud by koncese nebyla sektorová a zadavatel by nesplňoval § 4 odst. 2 (např. „klasická" koncese běžného veřejného zadavatele), druhá věta § 222 odst. 9 by se použila a modifikace by podléhala přísnějšímu doplňkovému limitu. (b) Pokud by změna byla podstatná (např. zásadní rozšíření předmětu), nepomohlo by ani vyloučení dle § 186 — vyžadovala by nové zadávací řízení.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „§ 186 umožňuje libovolné změny".* Lze se mylně domnívat, že vyloučení druhé věty § 222 odst. 9 otevírá neomezenou modifikaci. Neutralizace: § 186 vylučuje pouze doplňkový limit jedné věty; ostatní pravidla § 222 (zejm. zákaz podstatných změn) zůstávají plně použitelná.
+- *Protiargument „nejde o sektorovou koncesi".* Protistrana může zpochybnit sektorovou povahu koncese či naplnění § 4 odst. 2. Neutralizace: je třeba doložit výkon relevantní činnosti (§ 153, § 176 odst. 3) a ovládací/dotační/dohledový vztah dle § 4 odst. 2; bez toho se výjimka § 186 neuplatní.
+- *Slabé místo.* Hranice mezi podstatnou a nepodstatnou změnou je skutkově a hodnotově sporná; chybějícím podkladem bývá analýza dopadu změny na ekonomickou rovnováhu a okruh potenciálních dodavatelů.
+
+#### H. Praktický závěr
+
+§ 186 přiznává sektorovým koncesím a koncesím zadavatelů dle § 4 odst. 2 vyšší flexibilitu tím, že vylučuje druhou větu § 222 odst. 9. Nejde však o vynětí z pravidel o změnách jako celku — zákaz podstatných změn dle § 222 platí dál; vyloučen je pouze doplňkový limit jedné věty.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o sektorovou koncesi (výkon relevantní činnosti dle § 176 odst. 3 a § 153), nebo o koncesi zadavatele dle § 4 odst. 2?
+- [ ] Je naplnění § 4 odst. 2 (ovládací/dotační/dohledový vztah) doloženo?
+- [ ] Je zamýšlená změna nepodstatná ve smyslu § 222 odst. 1 a násl. (nemění rovnováhu, neumožnila by účast jiných dodavatelů)?
+- [ ] Bere posouzení v úvahu, že se neaplikuje pouze druhá věta § 222 odst. 9, nikoli celý § 222?
+- [ ] Je posouzení charakteru změny doloženo pro případný přezkum?
+
+**Typicky rozhodné důkazy / podklady:** koncesní smlouva a vymezení relevantní činnosti, doklad o ovládacím/dotačním/dohledovém vztahu dle § 4 odst. 2, výpočet hodnoty změny vůči původní hodnotě koncese, analýza podstatnosti změny (dopad na ekonomickou rovnováhu a okruh dodavatelů), návrh dodatku ke smlouvě.
 
 ---
 

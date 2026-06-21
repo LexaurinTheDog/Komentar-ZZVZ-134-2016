@@ -78,6 +78,43 @@ Zákonodárce výslovně připouští, že zadavatel může pro služby z příl
 
 > **Praktický dopad:** V praxi je toto „upgradování" obvyklé tam, kde zadavatel chce pro vysoce hodnotnou sociální zakázku dosáhnout maximální transparentnosti, nebo kde má interní pravidla (smlouva s poskytovatelem dotace) vyžadující standardní zadávací řízení.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Statutární město chce zajistit provozování domova pro seniory (pobytová sociální služba podle zákona č. 108/2006 Sb.) na období 4 let. Předpokládaná hodnota plnění činí v přepočtu cca 95 mil. Kč, tedy překračuje nadlimitní práh 750 000 EUR pro sociální služby. Součástí předmětu je vedle vlastní sociální péče (CPV oddíl 85 — služby z přílohy č. 4) i stravovací provoz (CPV 55 — částečně mimo přílohu č. 4) v hodnotě cca 12 mil. Kč. Účastníci: město (zadavatel — veřejný zadavatel dle § 4 odst. 1), poskytovatelé sociálních služeb (dodavatelé). Důkazy/podklady: rozpis předpokládané hodnoty po složkách předmětu, registrace poskytovatele sociální služby, zřizovací doklady.
+
+**2. Právní otázka.** Lze celou zakázku (sociální péče + stravování) zadat ve zjednodušeném režimu podle § 129, ačkoli její součástí je i plnění neuvedené v příloze č. 4?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 129 odst. 1 — zjednodušený režim pro služby z přílohy č. 4; věta druhá řeší smíšené zakázky pravidlem převahy předpokládané hodnoty.
+- *Související ustanovení téhož zákona:* § 32 (smíšené zakázky — obecné pravidlo), § 129a (procesní průběh), § 174 (koncese), § 212 (uveřejnění), § 6 (zásady), příloha č. 4.
+- *Související předpisy:* směrnice 2014/24/EU (čl. 74–77, příloha XIV); nařízení vlády č. 172/2016 Sb. (finanční prahy); zákon č. 108/2006 Sb., o sociálních službách.
+- *Judikatura:* NSS 3 As 109/2022 (cit. v komentáři) — ve zjednodušeném režimu zadavatel dodržuje základní zásady a vybraná pravidla, nikoli všechna; průběh řízení může nastavit volněji.
+
+**4. Subsumpce.** Hlavní složka předmětu (sociální péče, 83 mil. Kč) je službou z přílohy č. 4. Vedlejší složka (stravování, 12 mil. Kč) v příloze č. 4 uvedena není. Podle § 129 odst. 1 věty druhé je rozhodující prostá kvantitativní převaha: hodnota služeb z přílohy č. 4 (83 mil.) je vyšší než hodnota služeb mimo ni (12 mil.). Podmínka aplikace zjednodušeného režimu je splněna.
+
+**5. Řešení.** Celou zakázku lze zadat ve zjednodušeném režimu, a to řízením pro zadání veřejné zakázky ve zjednodušeném režimu (§ 129 odst. 2 písm. a), neboť nejde o koncesi (provozní riziko nese město formou úhrady). Praktické kroky: doložit kalkulaci převahy hodnoty služeb z přílohy č. 4 do zadávací dokumentace; nastavit hodnocení podle kritérií kvality (§ 129a odst. 5); uveřejnit výsledek do 30 dnů (§ 129a odst. 6). Riziko: nesprávné rozdělení hodnot může vést k závěru ÚOHS, že měl být použit nadlimitní režim.
+
+**6. Varianty.** (a) Kdyby hodnota stravování činila 90 mil. Kč a sociální péče 83 mil. Kč, převažovalo by plnění mimo přílohu č. 4 a zjednodušený režim by nebylo možné použít — zakázka by se zadávala v nadlimitním režimu. (b) Kdyby město přeneslo na poskytovatele provozní riziko (úhrady přímo od klientů, garance využití kapacity), šlo by o koncesi a postupovalo by se podle § 129 odst. 2 písm. b) ve spojení s § 129a a § 174.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „účelové štěpení":* Lze namítnout, že zadavatel uměle podhodnotil složku mimo přílohu č. 4, aby dosáhl převahy. Neutralizace: transparentně doložit tržní kalkulaci obou složek a jejich věcnou provázanost; rozdělení musí odpovídat skutečné struktuře plnění, nikoli být účelové (§ 35, § 18 — zákaz dělení zakázky za účelem snížení režimu).
+- *Protiargument „nadlimitní práh":* Pokud je zpochybněna výše předpokládané hodnoty, může ÚOHS dovodit, že zakázka vůbec nedosahuje nadlimitního prahu a měla být zadána jako podlimitní/mimo zjednodušený režim. Neutralizace: pečlivý výpočet předpokládané hodnoty za celé 4leté období (§ 21).
+- *Slabé místo:* Pravidlo převahy v § 129 odst. 1 je formulováno na předpokládané hodnoty, nikoli na „hlavní účel" — u věcně neoddělitelných plnění může být kvantifikace sporná a chybí k tomu detailní judikatura.
+
+#### H. Praktický závěr
+
+Zjednodušený režim se aktivuje předmětem (služby z přílohy č. 4), nikoli hodnotou; u smíšených zakázek rozhoduje prostá převaha předpokládané hodnoty služeb z přílohy č. 4 nad ostatními. Volba mezi řízením pro veřejnou zakázku a koncesním řízením je dána právní povahou předmětu, nikoli úvahou zadavatele. Zadavatel může vždy „upgradovat" na přísnější řízení, splní-li jeho podmínky.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Spadá předmět (nebo jeho převažující hodnota) do přílohy č. 4 podle kódů CPV?
+- [ ] Je doložen výpočet předpokládané hodnoty za celou dobu plnění a převaha služeb z přílohy č. 4?
+- [ ] Jde o veřejnou zakázku (§ 129 odst. 2 písm. a), nebo o koncesi podle § 174 (písm. b)?
+- [ ] Jsou aplikovány pouze stanovené části zákona (první, druhá, desátá až třináctá) a respektovány zásady § 6?
+- [ ] Není postup účelovým dělením k obejití přísnějšího režimu?
+
+**Typicky rozhodné důkazy / podklady:** rozpis předpokládané hodnoty po složkách předmětu (CPV), kalkulace převahy hodnoty služeb z přílohy č. 4, doklad o povaze plnění (koncese vs. veřejná zakázka), zadávací podmínky s odůvodněním zvoleného režimu.
+
 ---
 
 ### § 129a — Řízení pro zadání veřejné zakázky ve zjednodušeném režimu a koncesní řízení ve zjednodušeném režimu
@@ -160,6 +197,43 @@ Lhůty pro uveřejnění výsledku:
 
 Uveřejnění probíhá podle § 212 — ve Věstníku veřejných zakázek a u nadlimitních i v Úředním věstníku EU (TED).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj zadává ve zjednodušeném režimu zakázku na komplexní terénní zdravotně-sociální službu pro pacienty v paliativní péči (4leté plnění, cca 60 mil. Kč). V zadávací dokumentaci zvolil zahájení oznámením o zahájení zadávacího řízení a vyhradil si možnost jednat s účastníky a snížit jejich počet na 3 nejlepší podle objektivních kritérií. Po posouzení nabídek chce kraj v rámci jednání upravit zadávací podmínku tak, že rozšíří požadované územní pokrytí o další okres. Jeden z neúspěšných uchazečů namítá, že změna podmínek po zúžení okruhu účastníků a jednání jen s vybranými je netransparentní. Účastníci: kraj (zadavatel), 5 poskytovatelů (uchazeči). Důkazy: zadávací podmínky, protokoly z jednání, dokumentace o kritériích snížení počtu.
+
+**2. Právní otázka.** Smí zadavatel v řízení ve zjednodušeném režimu po zúžení okruhu účastníků a zahájení jednání změnit zadávací podmínky (rozšířit územní pokrytí), aniž tím poruší zásady § 6?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 129a odst. 4 — průběh řízení určuje zadavatel; smí jednat, snižovat počet účastníků i měnit/doplňovat zadávací podmínky, nesmí však narušit zásady § 6 a změněné podmínky musí nadále splňovat podmínky zjednodušeného režimu.
+- *Související ustanovení téhož zákona:* § 6 (zásady), § 129 (působnost), § 129a odst. 1–3 (zahájení, písemný zájem), odst. 5 (kritéria kvality), odst. 6 (uveřejnění), § 211–212 (komunikace, uveřejnění).
+- *Související předpisy:* čl. 76 směrnice 2014/24/EU (zásady zadávání sociálních služeb a kritéria kvality).
+- *Judikatura:* NSS 3 As 109/2022 (cit. v komentáři) — volnost ve zjednodušeném režimu není svévolná; zadavatel může průběh nastavit volněji, ale je vázán zásadami a tím, k čemu se v podmínkách zavázal.
+
+**4. Subsumpce.** Změna zadávacích podmínek je odst. 4 výslovně připuštěna („může v průběhu zadávacího řízení měnit nebo doplnit zadávací podmínky"). Limit: (i) nesmí být narušeny zásady § 6 — zejména rovné zacházení a transparentnost; (ii) změněné podmínky musí nadále vyhovovat zjednodušenému režimu (rozšíření územního pokrytí zde nemění povahu předmětu, stále jde o sociální službu z přílohy č. 4). Sporné je, zda změna po zúžení okruhu nezvýhodňuje zbylé účastníky — to je porušením rovného zacházení, pokud změna fakticky „šije" podmínky na míru jednomu z nich.
+
+**5. Řešení.** Změna je přípustná, pokud: kraj poskytne všem zbylým účastníkům stejnou informaci o změně a přiměřenou lhůtu k reakci (zákaz překvapivosti), změna se neprojeví jako zvýhodnění konkrétního účastníka, a o jednáních vede transparentní záznam. Procesní kroky: písemně oznámit změnu všem účastníkům, prodloužit lhůtu pro úpravu nabídek, doložit objektivitu kritérií pro snížení počtu. Riziko: pokud kraj o změně informoval jen jednoho účastníka nebo ji provedl až po faktickém výběru, jde o porušení § 6 a důvod pro nápravné opatření ÚOHS.
+
+**6. Varianty.** (a) Kdyby změna podmínek vedla k tomu, že předmět přestane být službou z přílohy č. 4 (např. převážil by nově dodávkový prvek), změna by byla nepřípustná — porušila by větu poslední odst. 4. (b) Kdyby kraj snížil počet účastníků bez předchozího vyhrazení a bez objektivních kritérií v zadávacích podmínkách, šlo by o porušení zásady transparentnosti a zákazu diskriminace bez ohledu na následnou změnu podmínek.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „flexibilita = libovůle":* Účastník namítne, že odst. 4 umožňuje zadavateli měnit pravidla hry během řízení libovolně. Neutralizace: judikatura (NSS 3 As 109/2022) i text odst. 4 jednoznačně podřizují flexibilitu zásadám § 6; volnost je procesní, nikoli věcně neomezená.
+- *Protiargument „jednání jen s vybranými":* Jednání pouze se zúženým okruhem může vzbudit dojem nerovného zacházení. Neutralizace: snížení počtu musí být předem vyhrazeno a založeno na objektivních, nediskriminačních kritériích; jednání pak probíhá rovně se všemi zbývajícími.
+- *Slabé místo:* Pojem „přiměřená lhůta k reakci" na změnu podmínek není v § 129a kvantifikován; chybí ustálená judikatura k minimální délce, takže posouzení je kazuistické a nese riziko sporu.
+
+#### H. Praktický závěr
+
+§ 129a dává zadavateli u sociálních služeb mimořádnou procesní volnost (jednání, snižování počtu účastníků, změny podmínek), ohraničenou výhradně zásadami § 6 a nutností zachovat povahu zjednodušeného režimu. Každý procesní krok musí být dopředu vyhrazen, objektivní a doložitelný. Hodnocení se u sociálních služeb těžiště přesouvá na kvalitu (odst. 5), nikoli na cenu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo snížení počtu účastníků/nabídek předem vyhrazeno a založeno na objektivních a nediskriminačních kritériích?
+- [ ] Byla každá změna zadávacích podmínek oznámena všem účastníkům se stejnou informací a přiměřenou lhůtou?
+- [ ] Zůstal po změně předmět službou z přílohy č. 4 (zachování zjednodušeného režimu)?
+- [ ] Jsou kritéria kvality (odst. 5) transparentní a nediskriminační?
+- [ ] Byl výsledek uveřejněn do 30 dnů (u koncesí 48), případně souhrnně čtvrtletně (odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací podmínky s vyhrazením jednání a snížení počtu, protokoly/zápisy z jednání, doklady o oznámení změn všem účastníkům, dokumentace kritérií kvality a jejich hodnocení, doklad o odeslání oznámení o výsledku (§ 212).
+
 ---
 
 ## Část šestá — Zvláštní postupy
@@ -199,6 +273,43 @@ Tím se zajišťuje minimální procesní rámec pro všechny zvláštní postup
 #### Poznámka pod čarou 56)
 
 Odkaz se týká zejména prováděcího nařízení Komise (EU) 2015/1986 (standardní formuláře) a souvisejících aktů EU.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zavádí dynamický nákupní systém na dodávky kancelářských potřeb. ZZVZ ani prováděcí předpisy EU některý dílčí procesní aspekt (např. způsob řešení shodných nabídek při losování) výslovně neupravují a zadavatel jej neupravil ani v zadávací dokumentaci. V jedné dílčí zakázce dva dodavatelé podají cenově zcela shodné nabídky a zadavatel improvizovaně určí vítěze podle data doručení nabídky. Neúspěšný dodavatel namítá netransparentnost. Účastníci: zadavatel a dva dodavatelé zařazení v DNS. Důkazy: zadávací dokumentace DNS, výzva k podání nabídek, protokol o hodnocení.
+
+**2. Právní otázka.** Podle jakého pravidla a v jakém pořadí pramenů se řeší procesní otázka, kterou ZZVZ, předpis EU ani zadávací podmínky výslovně neupravují?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 130 — hierarchie pramenů (ZZVZ → přímo použitelný předpis EU → zadávací podmínky → zásady § 6); vázanost zadavatele zadávacími podmínkami; obdobné použití § 39 odst. 2 písm. e), § 39 odst. 5, § 42–45, § 46 odst. 1, § 48a odst. 1.
+- *Související ustanovení téhož zákona:* § 6 (zásady), § 138–142 (DNS), § 99 (vysvětlení/změna zadávací dokumentace), § 211–212.
+- *Související předpisy:* prováděcí nařízení Komise (EU) 2015/1986 (standardní formuláře); nařízení (EU) 2016/7 (JEO/ESPD) — pozn. pod čarou 56).
+- *Judikatura:* ustálený výklad ÚOHS a správních soudů, že zásada transparentnosti vyžaduje předvídatelnost a doložitelnost každého procesního kroku; pravidla, která nejsou stanovena, určí zadavatel předem a transparentně.
+
+**4. Subsumpce.** Otázka není upravena ZZVZ ani předpisem EU ani zadávacími podmínkami. Nastupuje tedy poslední (subsidiární) pramen — zásady § 6. Improvizované určení vítěze „za pochodu" podle data doručení nesplňuje zásadu transparentnosti, neboť pravidlo nebylo předem stanoveno a oznámeno; účastníci je nemohli předvídat.
+
+**5. Řešení.** Zadavatel měl pravidlo pro řešení shodných nabídek určit v souladu se zásadami § 6 **předem** (v zadávacích podmínkách nebo ve výzvě), např. transparentním losováním za účasti dodavatelů. Dodatečné, předem neoznámené pravidlo je v rozporu se zásadou transparentnosti. Procesní kroky: pokud nebylo pravidlo stanoveno, je nejbezpečnější dílčí zakázku zrušit a zopakovat s jednoznačně předem vymezeným postupem. Riziko: nápravné opatření ÚOHS pro netransparentní postup.
+
+**6. Varianty.** (a) Kdyby zadavatel pravidlo losování předem uvedl v zadávacích podmínkách DNS, byl by postup v souladu s § 130 (pramen „zadávací podmínky") a obstál by. (b) Kdyby otázku výslovně řešil ZZVZ nebo přímo použitelný předpis EU, zadavatel by se musel řídit jím a neměl by prostor pro vlastní úpravu.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „mlčení zákona = volnost":* Zadavatel může tvrdit, že co není zakázáno, je dovoleno. Neutralizace: § 130 výslovně podřizuje neupravené otázky zásadám § 6; „volnost" je vázána transparentností a rovným zacházením a vyžaduje předem stanovené, doložitelné pravidlo.
+- *Protiargument „obdobné použití jen vyjmenovaných ustanovení":* Lze namítnout, že § 130 aktivuje jen taxativně uvedená ustanovení obecné části, takže ostatní se neuplatní. Neutralizace: i tam, kde konkrétní pravidlo chybí, působí zásady § 6 jako přímo aplikovatelný korektiv; výčet obdobně použitých ustanovení nevylučuje působení zásad.
+- *Slabé místo:* Hranice mezi „přípustnou konkretizací" zadávacích podmínek a jejich „nepřípustnou změnou" v průběhu zvláštního postupu je neostrá; chybí detailní judikatura ke vztahu § 130 věty první a § 99/§ 222.
+
+#### H. Praktický závěr
+
+§ 130 je obecným ustanovením celé části šesté: stanoví, že procesní pravidla zvláštních postupů plynou postupně ze ZZVZ, předpisů EU, zadávacích podmínek a — pro mezery — ze zásad § 6. Zadavatel je vázán vlastními zadávacími podmínkami a nesmí je svévolně měnit. Vše, co zákon ani podmínky neupravují, musí být doplněno transparentně a předem.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je sporná otázka upravena ZZVZ nebo přímo použitelným předpisem EU?
+- [ ] Pokud ne, je upravena zadávacími podmínkami — a to předem a transparentně?
+- [ ] Pokud ne, postupuje zadavatel v souladu se zásadami § 6 (předvídatelně, rovně, doložitelně)?
+- [ ] Nemění zadavatel svévolně dříve uveřejněné zadávací podmínky (vázanost dle věty první)?
+- [ ] Jsou obdobně použita ustanovení § 39 odst. 2 písm. e), § 39 odst. 5, § 42–45, § 46 odst. 1 a § 48a odst. 1?
+
+**Typicky rozhodné důkazy / podklady:** zadávací podmínky zvláštního postupu, výzvy a vysvětlení, protokoly komisí (§ 42–45), záznamy o hodnocení a kvalifikaci (§ 39 odst. 5), dokumentace prokazující předvídatelnost a transparentnost postupu.
 
 ---
 
@@ -263,6 +374,43 @@ Odstavec 5 obsahuje **dvojí zákaz**:
 2. **Zákaz podstatné změny podmínek v rámcové dohodě při zadávání dílčích zakázek** — dílčí zakázka musí být v rámci podmínek nastavených v rámcové dohodě; nelze ji použít jako záminku pro zadání plnění, které v rámcové dohodě nebylo předvídáno.
 
 > **Praktický dopad:** Rámcové dohody musí být v okamžiku uzavření vymezeny dostatečně konkrétně, aby budoucí dílčí zakázky byly „v jejím rámci". Nadměrně obecná rámcová dohoda („zajištění IT služeb dle aktuální potřeby") je riziková a může vést k označení dílčí zakázky za zakázku zadanou mimo zadávací řízení.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo uzavřelo na základě otevřeného nadlimitního řízení rámcovou dohodu na „zajištění IT služeb dle aktuální potřeby" s jedním dodavatelem na 4 roky; předpokládaná hodnota byla v dokumentaci uvedena ve výši 40 mil. Kč. Po dvou letech ministerstvo na základě této dohody zadalo bez nového zadávacího řízení rozsáhlou dodávku a customizaci nového personálního informačního systému za 55 mil. Kč, kterou rámcová dohoda výslovně nepředvídala. Konkurenční dodavatel podá podnět k ÚOHS. Účastníci: ministerstvo (zadavatel), dodavatel z rámcové dohody, stěžovatel. Důkazy: text rámcové dohody, zadávací dokumentace, objednávka/smlouva na PIS, kalkulace předpokládané hodnoty.
+
+**2. Právní otázka.** Lze na základě obecně formulované rámcové dohody zadat dílčí zakázku, jejíž předmět a hodnota nebyly v rámcové dohodě předvídány, bez nového zadávacího řízení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 131 odst. 1 (pojem rámcové dohody jako ujednání rámcových podmínek), odst. 2 (vázanost na zadávací řízení odpovídající předmětu a hodnotě), odst. 3 (max. 4 roky), odst. 4 (jen vyzvaný účastník), odst. 5 (zákaz podstatné změny; § 222 přiměřeně).
+- *Související ustanovení téhož zákona:* § 21 (výpočet předpokládané hodnoty), § 222 (změna závazku), § 18/§ 35 (zákaz dělení), § 132–137 (zadávání dílčích zakázek), § 268 (přestupky).
+- *Související předpisy:* čl. 33 směrnice 2014/24/EU (rámcové dohody, 4letý limit, zákaz podstatných změn).
+- *Judikatura:* ustálený závěr SDEU a ÚOHS, že dílčí zakázky musí zůstat „v rámci" rámcové dohody; plnění nepředvídané v rámcové dohodě je zakázkou zadanou mimo zadávací řízení.
+
+**4. Subsumpce.** Dílčí zakázka na nový PIS (55 mil. Kč) nebyla rámcovou dohodou předvídána ani co do předmětu (customizovaný PIS vs. obecné „IT služby"), ani co do hodnoty (přesahuje i celkovou předpokládanou hodnotu dohody). Tím je porušen jak odst. 1 (podmínky nebyly v dohodě ujednány), tak odst. 5 (jde o podstatnou změnu nad rámec dohody) a fakticky i odst. 2 (řízení neodpovídalo skutečné hodnotě plnění). Plnění tak bylo zadáno mimo zadávací řízení.
+
+**5. Řešení.** Ministerstvo mělo na dodávku PIS provést samostatné zadávací řízení odpovídající předmětu a hodnotě, nikoli ji „schovat" pod obecnou rámcovou dohodu. Procesní/praktické kroky: rámcové dohody formulovat dostatečně konkrétně (vymezení druhů plnění, jednotkové ceny, předpokládané objemy); plnění mimo vymezení zadat řádně. Pravděpodobný výsledek: ÚOHS shledá zadání zakázky mimo zadávací řízení (správní delikt podle § 268) a může uložit pokutu, popř. zákaz plnění smlouvy (§ 254).
+
+**6. Varianty.** (a) Kdyby rámcová dohoda PIS výslovně předvídala (jako jeden z definovaných okruhů plnění s cenovým mechanismem) a hodnota se vešla do předpokládané hodnoty dohody, šlo by o legitimní dílčí zakázku. (b) Kdyby dohoda trvala déle než 4 roky bez výjimečného a řádně odůvodněného důvodu vztahujícího se k předmětu, byla by v rozporu s odst. 3 bez ohledu na obsah dílčí zakázky.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „flexibilita rámcové dohody":* Zadavatel namítne, že smyslem rámcové dohody je pružně pokrývat budoucí potřeby. Neutralizace: pružnost je možná jen v mezích předem vymezeného předmětu a hodnoty (odst. 1, 2); nepředvídané plnění pružností krýt nelze.
+- *Protiargument „§ 222 umožňuje změny":* Lze tvrdit, že změna spadá pod přípustné úpravy závazku. Neutralizace: § 222 se podle odst. 5 použije jen přiměřeně a nelze jím legalizovat podstatnou změnu měnící povahu plnění nebo překračující hodnotové limity.
+- *Slabé místo:* Posouzení, zda je dílčí zakázka „v rámci" dohody, závisí na míře konkrétnosti původního vymezení; u hraničně formulovaných dohod chybí jednoznačné kvantitativní vodítko a hrozí spor.
+
+#### H. Praktický závěr
+
+Rámcová dohoda je smlouvou o budoucích smlouvách s uzavřeným okruhem dodavatelů; musí být uzavřena v řízení odpovídajícím předmětu a hodnotě budoucích zakázek, trvat zásadně max. 4 roky a být vymezena tak konkrétně, aby dílčí zakázky zůstaly „v jejím rámci". Nadměrně obecná rámcová dohoda je riziková a hrozí překvalifikováním dílčí zakázky na zakázku mimo zadávací řízení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Odpovídá druh zadávacího řízení na uzavření dohody předmětu a předpokládané hodnotě všech budoucích plnění (§ 21)?
+- [ ] Je doba trvání ≤ 4 roky, nebo je delší doba výjimečně a řádně odůvodněna vztahem k předmětu?
+- [ ] Je předmět a cenový/objemový rámec vymezen tak konkrétně, aby dílčí zakázky byly „v rámci" dohody?
+- [ ] Podává nabídku jen vyzvaný účastník rámcové dohody (odst. 4)?
+- [ ] Nedochází k podstatné změně podmínek dohody ani dílčí zakázky (odst. 5; § 222 přiměřeně)?
+
+**Typicky rozhodné důkazy / podklady:** text rámcové dohody a zadávací dokumentace, kalkulace předpokládané hodnoty za dobu trvání, evidence dílčích zakázek (call-offs), doklady o souladu předmětu dílčích zakázek s vymezením dohody.
 
 ---
 
@@ -339,6 +487,43 @@ Při zadávacím řízení na uzavření rámcové dohody **nelze požadovat jis
 
 30 dnů od uzavření rámcové dohody nebo od zrušení zadávacího řízení. Souhrnné uveřejnění zde **nelze** použít (na rozdíl od dílčích zakázek dle § 137).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Centrální nákupní subjekt rezortu (ministerstvo) zadává nadlimitní rámcovou dohodu na dodávky výpočetní techniky pro „všechny organizační složky státu v rezortu". V zadávací dokumentaci uvedl, že dohoda bude uzavřena s více dodavateli a že dílčí zakázky budou zadávány **kombinací** postupů s obnovením i bez obnovení soutěže. Po roce trvání chce do dohody „přizvat" další státní příspěvkovou organizaci, která původně mezi zadavateli uvedena nebyla, a chce požadovat po dodavatelích jistotu k zajištění nabídek. Účastníci: ministerstvo (centrální zadavatel), rezortní organizace, dodavatelé. Důkazy: zadávací dokumentace, seznam zadavatelů/dodavatelů, znění rámcové dohody.
+
+**2. Právní otázka.** Lze po uzavření rámcové dohody rozšířit okruh zadavatelů o dříve neuvedenou organizaci a lze v řízení na uzavření rámcové dohody požadovat jistotu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 132 odst. 2 (jednoznačné vymezení okruhu zadavatelů/dodavatelů; zákaz rozšiřování okruhu po dobu účinnosti; uvedení, zda s jedním či více účastníky), odst. 3–5 (režimy zadávání dílčích zakázek), odst. 6 (zákaz jistoty), odst. 7 (uveřejnění do 30 dnů).
+- *Související ustanovení téhož zákona:* § 131 (obecná ustanovení), § 41 (jistota), § 134–135 (postupy s/bez obnovení soutěže), § 137 (uveřejnění), § 212.
+- *Související předpisy:* čl. 33 směrnice 2014/24/EU (uzavřenost okruhu účastníků rámcové dohody).
+- *Judikatura:* výklad ÚOHS, že přístup nových zadavatelů k centrální rámcové dohodě je možný jen u dopředu objektivně vymezeného (a identifikovatelného) okruhu zadavatelů.
+
+**4. Subsumpce.** (i) Rozšíření okruhu zadavatelů: odst. 2 výslovně zakazuje rozšířit okruh zadavatelů i dodavatelů po dobu účinnosti dohody. Organizace, která nebyla dopředu vymezena (jmenovitě ani objektivně identifikovatelně), nemůže do dohody „přistoupit". Podmínka je porušena. (ii) Jistota: odst. 6 výslovně zakazuje požadovat jistotu v řízení na uzavření rámcové dohody. Požadavek na jistotu by byl protiprávní.
+
+**5. Řešení.** Novou organizaci nelze do dohody zahrnout; pro její potřeby musí proběhnout nové zadávací řízení (nebo musí být zahrnuta již v původním vymezení). Jistotu v řízení na uzavření dohody požadovat nelze — lze ji požadovat až u dílčích zakázek, pokud to dohoda předvídá. Procesní kroky: při přípravě centrální dohody dopředu objektivně vymezit (jmenovitě/přílohou) všechny zadavatele, kteří budou moci odebírat; v dokumentaci jednoznačně uvést počet dodavatelů a režim dílčích zakázek (odst. 3). Výsledek u kombinace (odst. 5): zadavatel může vyzvat k soutěži i u zakázek původně určených bez soutěže, pokud způsob určení dopředu popsal.
+
+**6. Varianty.** (a) Kdyby organizace byla v původní dokumentaci uvedena objektivním vymezením „všechny organizační složky státu v rezortu vnitra" a fakticky pod ně spadala, mohla by odebírat — okruh by nebyl rozšiřován, jen naplněn. (b) Kdyby zadavatel chtěl zadávat výhradně bez obnovení soutěže, musel by splnit odst. 4 (všechny podmínky v dohodě + předem zřejmá alokace konkrétnímu účastníkovi).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „efektivita centrálního nákupu":* Zadavatel namítne, že přizvání další organizace šetří náklady. Neutralizace: zákaz rozšiřování okruhu (odst. 2) je kategorický; úspora neospravedlní obejití zásady uzavřenosti a rovného přístupu nevybraných dodavatelů.
+- *Protiargument „jistota chrání zadavatele":* Lze tvrdit, že jistota je legitimním zajištěním. Neutralizace: odst. 6 ji v této fázi výslovně zakazuje, neboť dodavatel ještě neví, zda a v jakém objemu bude plnit; zajištění je možné až u dílčích zakázek.
+- *Slabé místo:* Hranice „objektivního vymezení" okruhu zadavatelů (jmenovitě vs. obecným odkazem) je výkladově citlivá; příliš obecný odkaz na „rezortní organizace" nestačí a může vést k závěru o rozšíření okruhu.
+
+#### H. Praktický závěr
+
+§ 132 vyžaduje, aby rámcová dohoda měla od počátku jednoznačně a uzavřeně vymezený okruh zadavatelů i dodavatelů (rozšiřovat nelze), aby v dokumentaci byl uveden počet dodavatelů a zvolený režim dílčích zakázek (s/bez/kombinace obnovení soutěže) a aby nebyla požadována jistota. Vše rozhodné musí být stanoveno předem v zadávací dokumentaci.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jsou zadavatelé i dodavatelé jednoznačně (jmenovitě nebo objektivně identifikovatelně) vymezeni a okruh se po dobu účinnosti nerozšiřuje?
+- [ ] Je uvedeno, zda bude dohoda s jedním nebo více účastníky?
+- [ ] Je předem zvolen režim dílčích zakázek (odst. 3) a u kombinace popsán způsob určení (odst. 5)?
+- [ ] U postupu bez obnovení soutěže: jsou všechny podmínky v dohodě a je předem zřejmá alokace konkrétnímu účastníku (odst. 4)?
+- [ ] Není požadována jistota (odst. 6) a bylo uveřejněno do 30 dnů (odst. 7)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace s vymezením okruhu zadavatelů/dodavatelů a režimu dílčích zakázek, znění rámcové dohody, doklad o odeslání oznámení o výsledku (§ 212), případná dokumentace alokačního klíče u postupu bez obnovení soutěže.
+
 ---
 
 ### § 133 — Výběr účastníků rámcové dohody
@@ -375,6 +560,42 @@ Pokud zadavatel deklaroval rámcovou dohodu **s obnovením soutěže**, **nesmí
 
 Pokud dojde k vyloučení vybraného dodavatele (např. zjištění důvodu nezpůsobilosti, neuzavření smlouvy ve lhůtě), použije se § 125 ZZVZ obdobně — zadavatel může pokračovat ve výběru u dalšího účastníka v pořadí. Pravidlo „obdobně ve vztahu ke všem vybraným dodavatelům" znamená, že **všichni vybraní jsou posuzováni paralelně** — odpadnutí jednoho neovlivňuje postavení ostatních.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj zadává nadlimitní rámcovou dohodu na stavební údržbové práce a v zadávací dokumentaci uvedl, že hodlá uzavřít dohodu **s obnovením soutěže** (mini-tender) a stanovil minimální počet 4 dodavatelů. V řízení podají nabídky pouze 3 dodavatelé, z nichž jeden je vyloučen pro nesplnění technické kvalifikace; zbývají 2 vyhovující. Kraj zvažuje uzavřít dohodu se 2 dodavateli, případně jen s 1 (nejlepším). Účastníci: kraj (zadavatel), 3 uchazeči. Důkazy: zadávací dokumentace s minimálním počtem a deklarací režimu, protokoly o posouzení nabídek a kvalifikace.
+
+**2. Právní otázka.** Může kraj při deklarovaném režimu s obnovením soutěže uzavřít rámcovou dohodu jen s jedním dodavatelem, případně se dvěma, ačkoli si stanovil minimální počet 4?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 133 odst. 1 (uzavření alespoň s minimálním počtem), odst. 2 (při nedostatku — uzavřít s méně vyhovujícími, nebo zrušit), odst. 3 (zákaz rámcové dohody s obnovením soutěže s jediným dodavatelem), odst. 4 (§ 125 obdobně při vyloučení).
+- *Související ustanovení téhož zákona:* § 132 (vymezení režimu), § 125 (postup při nemožnosti uzavřít smlouvu s vybraným), § 48 (vyloučení), § 135 (mini-tender).
+- *Související předpisy:* čl. 33 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že u rámcové dohody s obnovením soutěže musí existovat reálná soutěžní množina (více než jeden účastník).
+
+**4. Subsumpce.** Kraj nedosáhl minimálního počtu 4 (po vyloučení zbývají 2 vyhovující). Podle odst. 2 má dvě možnosti: uzavřít dohodu se 2 vyhovujícími, nebo řízení zrušit. Uzavření s **jediným** dodavatelem je u deklarovaného režimu s obnovením soutěže vyloučeno odst. 3 (soutěž jednoho účastníka je protimluv). Uzavření se 2 dodavateli je přípustné, neboť soutěžní mechanismus (byť mezi dvěma) zůstává zachován.
+
+**5. Řešení.** Kraj může uzavřít rámcovou dohodu se 2 vyhovujícími dodavateli (odst. 2 var. 1) — minimální počet je dolní mez, od níž se lze při nedostatku odchýlit dolů. Uzavření jen s 1 dodavatelem není možné (odst. 3) — v takovém případě by musel řízení zrušit (odst. 2 var. 2). Procesní kroky: zdokumentovat důvod nedosažení minimálního počtu (nedostatek nabídek/nesplnění požadavků), zvolit a odůvodnit jednu z variant. Pokud by později odpadl jeden ze dvou dodavatelů, použije se § 125 obdobně ke všem vybraným (odst. 4).
+
+**6. Varianty.** (a) Kdyby kraj deklaroval režim **bez** obnovení soutěže (nebo s jediným dodavatelem), mohl by za splnění § 132 odst. 4 uzavřít dohodu i s jediným dodavatelem — odst. 3 by se neuplatnil. (b) Kdyby nesplnil podmínky žádný uchazeč, nezbylo by než řízení zrušit.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „minimální počet je závazný":* Lze namítnout, že stanovený minimální počet 4 zadavatele zavazuje a při jeho nedosažení nutně následuje zrušení. Neutralizace: odst. 2 výslovně dává zadavateli alternativu uzavřít dohodu s nižším počtem vyhovujících; zrušení není jediným řešením.
+- *Protiargument „dva = málo pro soutěž":* Konkurent může tvrdit, že dohoda se 2 dodavateli postrádá soutěžní potenciál. Neutralizace: zákon vyžaduje jen, aby u režimu s obnovením soutěže nebyl jediný dodavatel (odst. 3); dva účastníci soutěžní mechanismus naplňují.
+- *Slabé místo:* Volba mezi „uzavřít s méně" a „zrušit" je diskreční; nedostatečně odůvodněná volba (zejména zrušení) může být napadena jako netransparentní nebo diskriminační vůči vyhovujícím uchazečům.
+
+#### H. Praktický závěr
+
+§ 133 chrání soutěžní logiku vícestranné rámcové dohody: zadavatel stanoví minimální počet dodavatelů, ale při jeho nedosažení může uzavřít dohodu s nižším počtem vyhovujících, nebo řízení zrušit. U dohody s obnovením soutěže nesmí být jediný dodavatel. Při odpadnutí vybraného dodavatele se § 125 použije obdobně ke všem vybraným.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je v dokumentaci stanoven minimální počet dodavatelů a deklarován režim dílčích zakázek?
+- [ ] Při nedosažení minimálního počtu: je doložen důvod (nedostatek nabídek/nesplnění požadavků) a zvolena/odůvodněna varianta dle odst. 2?
+- [ ] U režimu s obnovením soutěže: není dohoda uzavírána s jediným dodavatelem (odst. 3)?
+- [ ] Při vyloučení vybraného dodavatele: je § 125 aplikován obdobně ke všem vybraným (odst. 4)?
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace (minimální počet, deklarovaný režim), protokoly o posouzení nabídek a kvalifikace, odůvodnění volby mezi uzavřením s nižším počtem a zrušením, dokumentace postupu podle § 125 při odpadnutí dodavatele.
+
 ---
 
 ### § 134 — Postup bez obnovení soutěže mezi účastníky rámcové dohody
@@ -403,6 +624,42 @@ Zákonodárce povoluje **drobné doplnění nabídky** v rozsahu nezbytném pro 
 - harmonogramu plnění v rámci celkové doby.
 
 Doplnění **nesmí měnit cenu nebo podstatné podmínky** stanovené v rámcové dohodě.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Organizační složka státu má uzavřenou vícestrannou rámcovou dohodu na dodávky kancelářských potřeb se 3 dodavateli, zadávanou **bez obnovení soutěže**. Dohoda obsahuje fixní jednotkový ceník a alokační klíč (rotace dodavatelů podle pořadí). Při konkrétní objednávce potřebuje zadavatel dodat zboží na novou adresu pobočky a zvolit barvu pořadačů z katalogu; vyzve dodavatele „na řadě" o doplnění těchto údajů. Dodavatel však u doplnění navrhne i jinou (vyšší) jednotkovou cenu s odůvodněním zdražení vstupů. Účastníci: zadavatel, dodavatel z rámcové dohody. Důkazy: rámcová dohoda (ceník, alokační klíč), objednávka, komunikace o doplnění.
+
+**2. Právní otázka.** Smí zadavatel u postupu bez obnovení soutěže požádat dodavatele o doplnění nabídky a může toto doplnění zahrnovat změnu jednotkové ceny?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 134 odst. 1 (postup podle podmínek stanovených v rámcové dohodě — žádný procesní prostor pro úvahu), odst. 2 (možnost požádat o doplnění nabídky, je-li to pro plnění nezbytné; doplnění nesmí měnit cenu ani podstatné podmínky).
+- *Související ustanovení téhož zákona:* § 132 odst. 4 (podmínky postupu bez obnovení soutěže), § 131 odst. 5 (zákaz podstatné změny), § 222 (změna závazku — přiměřeně).
+- *Související předpisy:* čl. 33 odst. 4 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že u call-off bez soutěže je dodavatel i cena předurčen dohodou; jakákoli cenová změna mimo mechanismus dohody je podstatnou změnou.
+
+**4. Subsumpce.** Doplnění dodací adresy a volby barvy z katalogu je přípustné podle odst. 2 — jde o údaje nezbytné pro plnění konkrétní dílčí zakázky v rámci předem definovaného sortimentu. Naproti tomu změna jednotkové ceny je nepřípustná: odst. 2 výslovně vylučuje, aby doplnění měnilo cenu nebo podstatné podmínky stanovené v rámcové dohodě. Cena je dána fixním ceníkem (§ 134 odst. 1).
+
+**5. Řešení.** Zadavatel přijme doplnění dodací adresy a barvy, ale odmítne cenovou změnu — plnění se realizuje za cenu z ceníku rámcové dohody. Pokud dodavatel trvá na zvýšení ceny mimo mechanismus dohody, jde o pokus o podstatnou změnu, kterou nelze akceptovat (§ 131 odst. 5). Procesní kroky: doložit, že doplnění se týkalo jen nezbytných údajů; cenu ponechat dle ceníku; případné zdražení vstupů lze řešit pouze, předvídá-li dohoda valorizační/indexační mechanismus. Riziko: akceptace ceny mimo dohodu = zadání plnění mimo zadávací řízení a podstatná změna.
+
+**6. Varianty.** (a) Kdyby rámcová dohoda obsahovala objektivní cenový indexační mechanismus (např. vázaný na index spotřebitelských cen), úprava ceny v jeho mezích by byla v souladu s dohodou a přípustná. (b) Kdyby zadavatel potřeboval položku mimo sjednaný sortiment, nešlo by ji „dodoplnit" — musel by ji zadat samostatně, neboť přesahuje rámec dohody.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „doplnění = vyjednávání":* Dodavatel může tvrdit, že odst. 2 otevírá prostor k úpravě nabídky včetně ceny. Neutralizace: odst. 2 povoluje jen doplnění nezbytné pro plnění a výslovně zakazuje měnit cenu a podstatné podmínky; nejde o materiální vyjednávání.
+- *Protiargument „inflační doložka z obecného práva":* Lze namítnout, že zdražení vstupů opravňuje úpravu ceny podle občanského práva. Neutralizace: v zadávacím právu lze cenu měnit jen mechanismem předvídaným dohodou nebo v mezích § 222; mimo to jde o podstatnou změnu.
+- *Slabé místo:* Hranice mezi „nezbytným doplněním" a „nepřípustnou změnou podstatné podmínky" může být u některých parametrů (např. termín plnění) neostrá a vyžaduje pečlivé odůvodnění.
+
+#### H. Praktický závěr
+
+Postup bez obnovení soutěže je plně předurčen rámcovou dohodou: dodavatel je dán alokačním klíčem a cena ceníkem. Zadavatel může požádat jen o doplnění nezbytné pro realizaci konkrétní dílčí zakázky (množství v rozpětí, adresa, varianta ze sortimentu, harmonogram), nikdy však o změnu ceny či jiných podstatných podmínek.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Postupuje zadavatel přesně podle podmínek (ceník, alokační klíč) stanovených v rámcové dohodě (odst. 1)?
+- [ ] Týká se případné doplnění jen údajů nezbytných pro plnění konkrétní dílčí zakázky (odst. 2)?
+- [ ] Nemění doplnění cenu ani jiné podstatné podmínky dohody?
+- [ ] Je případná cenová úprava prováděna pouze mechanismem předvídaným dohodou (indexace) v mezích § 222?
+
+**Typicky rozhodné důkazy / podklady:** rámcová dohoda (jednotkový ceník, alokační klíč, sortiment, případný indexační mechanismus), objednávka/dílčí výzva, komunikace o doplnění nabídky, doklad o realizaci za cenu dle ceníku.
 
 ---
 
@@ -465,6 +722,43 @@ Dvě situace, kdy se na nabídku **hledí, jako by nebyla podána**:
 
 Odkaz na § 246 odst. 1 písm. a)–c) znamená, že **blokační lhůta** pro uzavření smlouvy běží i u mini-tendru — typicky 15 dnů od oznámení výběru pro nadlimitní režim. To umožňuje účastníkům podat námitky proti výběru ještě před uzavřením smlouvy.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel provádí mini-tender (obnovení soutěže) z vícestranné rámcové dohody na IT služby se 4 účastníky. V rámcové dohodě byl účastník „A" vybrán s hodinovou sazbou 1 200 Kč. V mini-tendru účastníci A a B podají **společnou nabídku** (sdružení), přičemž nabízená sazba činí 1 350 Kč, tedy více než A nabídl při uzavření dohody. Zadavatel řeší, jak s touto nabídkou naložit. Účastníci: zadavatel, 4 účastníci rámcové dohody. Důkazy: rámcová dohoda (kritéria, sazby), výzva k mini-tendru, podané nabídky.
+
+**2. Právní otázka.** Jak naloží zadavatel s nabídkou, která je (i) společná dvou účastníků rámcové dohody a současně (ii) obsahuje méně výhodné podmínky, než s jakými byl účastník do dohody vybrán?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 135 odst. 1 (struktura mini-tendru — výzva, lhůta, § 107–110 obdobně, oznámení, doklady dle § 122 odst. 4, zadání dle kritérií dohody), odst. 2 (aktualizace kvalifikace), odst. 3 písm. a) a b) (fikce nepodané nabídky — méně výhodné podmínky / společná nabídka), odst. 4 (lhůta dle § 246 odst. 1 písm. a–c).
+- *Související ustanovení téhož zákona:* § 107–110 (podání/otevírání nabídek), § 122 (výběr, doklady), § 246 (blokační lhůta), § 131 odst. 4.
+- *Související předpisy:* čl. 33 odst. 5 směrnice 2014/24/EU; soutěžní právo (zákaz koordinace mezi soutěžiteli).
+- *Judikatura:* obecný výklad, že rámcová dohoda funguje jako strop podmínek a že koordinace uvnitř uzavřeného okruhu narušuje soutěžní mechanismus.
+
+**4. Subsumpce.** Naplněny jsou **obě** skutkové podstaty fikce nepodané nabídky: písm. b) — jde o společnou nabídku účastníků téže rámcové dohody (A + B); písm. a) — nabídnutá sazba 1 350 Kč je méně výhodná než sazba 1 200 Kč, s níž byl A do dohody vybrán. Na nabídku se proto hledí, jako by nebyla podána; neposuzuje se a nelze ji zpětně „opravit".
+
+**5. Řešení.** Zadavatel nabídku A+B vyřadí na základě fikce nepodané nabídky (§ 135 odst. 3) a pokračuje v hodnocení nabídek ostatních účastníků. Procesní kroky: zaznamenat důvod (obě podmínky), oznámit výběr s odůvodněním všem účastníkům, kteří podali nabídku (odst. 1 písm. d), vyžádat doklady/čestné prohlášení dle § 122 odst. 4, dodržet blokační lhůtu (odst. 4). Riziko: pokud by zadavatel nabídku přesto hodnotil, šlo by o porušení § 135 odst. 3 a o popření soutěžního stropu i zákazu koordinace.
+
+**6. Varianty.** (a) Kdyby A a B podali samostatné nabídky se sazbami nepřesahujícími jejich „dohodové" podmínky, nabídky by se posuzovaly standardně. (b) Kdyby A využil poddodavatele zvenčí (nikoli společnou nabídku s jiným účastníkem dohody), pravidlo písm. b) by se neuplatnilo — zákaz míří jen na společné nabídky mezi účastníky téže rámcové dohody.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „společná nabídka zvyšuje kvalitu":* Účastníci namítnou, že sdružení přináší lepší kapacity. Neutralizace: odst. 3 písm. b) je kategorický zákaz bez ohledu na kvalitu; smyslem je ochrana soutěže uvnitř uzavřeného okruhu (riziko kartelu).
+- *Protiargument „cena lze v mini-tendru navýšit":* Lze tvrdit, že mini-tender je nová soutěž, kde lze nabídnout aktuální (vyšší) ceny. Neutralizace: rámcová dohoda je stropem (odst. 3 písm. a); nabídka horší než „dohodová" se považuje za nepodanou.
+- *Slabé místo:* Posouzení „méně výhodných podmínek" u vícekriteriálních zakázek (nejen cena, ale i kvalita, termín) může být složité; je třeba předem jasně definovat srovnávací základ z dohody.
+
+#### H. Praktický závěr
+
+Mini-tender má pevné šestifázové schéma (§ 135 odst. 1). Rámcová dohoda působí jako strop: účastník nesmí nabídnout horší podmínky než ty, s nimiž byl vybrán (jinak fikce nepodané nabídky), a účastníci téže dohody nesmí podat společnou nabídku. Při zadání se dodržuje blokační lhůta a aktualizuje se kvalifikace.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla výzva zaslána všem účastníkům (resp. všem v dotčené kategorii) s podmínkami nepřekračujícími rámec dohody?
+- [ ] Nepodal některý účastník nabídku s méně výhodnými podmínkami než v dohodě (fikce nepodané nabídky — odst. 3 písm. a)?
+- [ ] Nejde o společnou nabídku účastníků téže rámcové dohody (odst. 3 písm. b)?
+- [ ] Byla aktualizována kvalifikace (odst. 2) a oznámen výběr s odůvodněním všem, kdo podali nabídku?
+- [ ] Byla dodržena blokační lhůta dle § 246 odst. 1 písm. a)–c) (odst. 4)?
+
+**Typicky rozhodné důkazy / podklady:** rámcová dohoda (kritéria a „dohodové" podmínky/ceny jednotlivých účastníků), výzva k mini-tendru, podané nabídky, protokol o otevírání a hodnocení (§ 107–110), oznámení výběru, doklady dle § 122 odst. 4.
+
 ---
 
 ### § 136 — Ověřování kvalifikace účastníků rámcové dohody
@@ -508,6 +802,43 @@ Pravidla § 81–85 (prokazování kvalifikace, JEO/ESPD, výpis ze seznamu kval
 
 Rozdíl v intenzitě: u neprokázání kvalifikace je „nevýzva" povinná, u nezpůsobilosti pouze fakultativní. Vede to k diferencovanému přístupu — formální nedostatek dokumentace má větší procesní váhu než materiální nezpůsobilost (kde má zadavatel diskreci posoudit závažnost).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel má 4letou rámcovou dohodu na úklidové služby se 3 dodavateli. Po 18 měsících trvání zadavatel využije práva dle § 136 odst. 1 a vyzve všechny tři účastníky k předložení aktualizovaných dokladů o kvalifikaci ve lhůtě 15 dnů (shodné s původním řízením). Dodavatel „C" doklady ve lhůtě nepředloží; doloží je až po 30 dnech. V mezidobí zadavatel zahájí mini-tender, do nějž C nevyzve. C namítá, že byl protiprávně vyloučen ze soutěže. Účastníci: zadavatel, 3 dodavatelé. Důkazy: výzva dle § 136, doklady o kvalifikaci a datum jejich předložení, evidence výzev k mini-tendrům.
+
+**2. Právní otázka.** Smí zadavatel přestat vyzývat dodavatele, který v stanovené lhůtě nepředložil aktualizované doklady o kvalifikaci, a od kdy jej musí opět vyzývat, doloží-li je opožděně?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 136 odst. 1 (roční přezkum kvalifikace; lhůta alespoň jako v původním řízení), odst. 2 (rozhodný okamžik = odeslání výzvy), odst. 3 (trvalá aplikace § 81–85, 87, 88; posouzení nezpůsobilosti § 48 odst. 5/6), odst. 4 písm. a) (nevýzva při neprokázání kvalifikace; opětovná výzva po pozdějším doložení).
+- *Související ustanovení téhož zákona:* § 122 odst. 3 a 4 (doklady), § 78–79 (kvalifikace), § 48 odst. 5/6 (nezpůsobilost), § 76 (self-cleaning), § 135 odst. 1 písm. e).
+- *Související předpisy:* nařízení (EU) 2016/7 (JEO/ESPD).
+- *Judikatura:* obecný výklad, že vyloučení/„nevýzva" musí být odůvodněné a přezkoumatelné a že obnovení účasti je vázáno na doložení požadovaných dokladů.
+
+**4. Subsumpce.** Dodavatel C nepředložil doklady ve stanovené (a zákonu odpovídající) lhůtě — zadavatel jej proto podle odst. 4 písm. a) **nevyzývá** k podání nabídky (jde o povinnou „nevýzvu" při neprokázání kvalifikace). Jakmile však C doklady doloží, byť opožděně (po 30 dnech), zadavatel jej **od tohoto okamžiku opět vyzývá**. Postup zadavatele (nevyzvat C v mini-tendru zahájeném před doložením) byl tedy správný; do budoucna musí C opět zařadit mezi vyzývané.
+
+**5. Řešení.** Zadavatel jednal v souladu s § 136: po marném uplynutí lhůty C dočasně nevyzýval; po opožděném doložení dokladů jej musí do dalších mini-tendrů opět vyzývat. Procesní kroky: zaznamenat datum doručení dokladů, od něj C znovu zařadit; namítané „protiprávní vyloučení" se míjí — C nebyl z dohody vyloučen, jen dočasně nevyzýván do doby doložení. Riziko pro zadavatele: kdyby C nevyzýval i po doložení dokladů, porušil by odst. 4 písm. a) větu za středníkem.
+
+**6. Varianty.** (a) Kdyby C byl mezitím shledán nezpůsobilým podle § 48 odst. 5/6, šlo by jen o **fakultativní** „nevýzvu" (odst. 4 písm. b) a obnova by vyžadovala prokázání self-cleaningu dle § 76. (b) Kdyby zadavatel stanovil lhůtu kratší než v původním řízení, byla by výzva vadná (odst. 1 věta druhá) a „nevýzva" C by neobstála.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „opožděné doložení je bezvýznamné":* Zadavatel by mohl tvrdit, že po marném uplynutí lhůty je C vyřazen natrvalo. Neutralizace: odst. 4 písm. a) výslovně zakládá obnovení výzev od okamžiku pozdějšího doložení dokladů — vyřazení není trvalé.
+- *Protiargument „roční přezkum je povinný":* Konkurent může namítat, že zadavatel měl kvalifikaci přezkoumat. Neutralizace: odst. 1 formuluje přezkum jako právo („může"), nikoli povinnost; jeho neprovedení samo o sobě není vadou.
+- *Slabé místo:* Rozlišení mezi „neprokázáním kvalifikace" (povinná nevýzva) a „nezpůsobilostí" (fakultativní nevýzva) je v praxi zdrojem chyb; nesprávná kvalifikace situace vede k vadnému procesnímu postupu.
+
+#### H. Praktický závěr
+
+§ 136 umožňuje u dohod delších než 1 rok roční přezkum kvalifikace (právo, ne povinnost) s lhůtou alespoň jako v původním řízení a s rozhodným okamžikem ke dni výzvy. Neprokázání kvalifikace vede k povinné dočasné „nevýzvě", která zaniká okamžikem (i opožděného) doložení dokladů; nezpůsobilost dle § 48 odst. 5/6 vede jen k fakultativní nevýzvě s obnovou přes self-cleaning (§ 76).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je doba trvání dohody delší než 1 rok (podmínka pro přezkum dle odst. 1)?
+- [ ] Byla stanovena lhůta alespoň v rozsahu původního zadávacího řízení?
+- [ ] Je rozhodným okamžikem pro posouzení podmínek odeslání výzvy (odst. 2)?
+- [ ] Při neprokázání kvalifikace: byla uplatněna povinná „nevýzva" a obnovena výzva po (i opožděném) doložení dokladů (odst. 4 písm. a)?
+- [ ] Při nezpůsobilosti (§ 48 odst. 5/6): byla „nevýzva" jen fakultativní a obnova vázána na self-cleaning (§ 76)?
+
+**Typicky rozhodné důkazy / podklady:** výzva podle § 136 odst. 1 a doklad o jejím odeslání, předložené doklady o kvalifikaci s datem doručení, evidence výzev k jednotlivým mini-tendrům, dokumentace posouzení nezpůsobilosti a případného self-cleaningu.
+
 ---
 
 ### § 137 — Oznámení o uzavření smlouvy
@@ -525,6 +856,42 @@ Rozdíl v intenzitě: u neprokázání kvalifikace je „nevýzva" povinná, u n
 Uveřejnění dílčích zakázek z rámcové dohody — paralelní úprava ke zjednodušenému režimu (§ 129a odst. 6) a DNS (§ 142). 30denní lhůta od uzavření smlouvy nebo **souhrnné čtvrtletní uveřejnění**. Souhrnné uveřejnění je v praxi typické pro rámcové dohody s velkým objemem drobných dílčích zakázek (kancelářské potřeby, drobný spotřební materiál).
 
 > **Vztah k registru smluv:** Souhrnné uveřejnění výsledku zadávacího řízení v rámci § 137 je odlišné od povinnosti uveřejnit jednotlivé smlouvy v registru smluv podle zákona č. 340/2015 Sb. — registr smluv vyžaduje uveřejnění každé jednotlivé smlouvy nad 50 000 Kč bez DPH, zde nelze souhrnně.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Obec má rámcovou dohodu na dodávky kancelářských potřeb a v jejím rámci za čtvrtletí zadala 80 dílčích zakázek (objednávek), z nichž 25 přesáhlo 50 000 Kč bez DPH. Pověřená referentka uveřejnila ve Věstníku jediné **souhrnné** čtvrtletní oznámení o uzavření smluv podle § 137 písm. b) a domnívá se, že tím splnila i povinnosti vůči registru smluv. Účastníci: obec (zadavatel), dodavatel. Důkazy: evidence dílčích zakázek, doklad o odeslání souhrnného oznámení do Věstníku, záznamy v registru smluv.
+
+**2. Právní otázka.** Lze povinnost uveřejnit výsledek zadávacího řízení podle § 137 (souhrnně) ztotožnit s povinností uveřejnit jednotlivé smlouvy v registru smluv, a v jaké lhůtě se oznámení podle § 137 odesílá?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 137 — odeslání oznámení o uzavření smlouvy na základě rámcové dohody do 30 dnů od uzavření smlouvy (písm. a), nebo od konce čtvrtletí při souhrnném uveřejnění (písm. b).
+- *Související ustanovení téhož zákona:* § 212 (způsob uveřejnění — Věstník, TED), § 129a odst. 6 a § 142 (paralelní úprava u zjednodušeného režimu a DNS), § 126.
+- *Související předpisy:* zákon č. 340/2015 Sb., o registru smluv (uveřejnění každé smlouvy nad 50 000 Kč bez DPH; odlišný právní režim a důsledky — neúčinnost/zrušení smlouvy).
+- *Judikatura:* obecný výklad, že uveřejňovací povinnosti dle ZZVZ a dle zákona o registru smluv jsou samostatné a nezaměnitelné.
+
+**4. Subsumpce.** Souhrnné čtvrtletní uveřejnění podle § 137 písm. b) je přípustné a vztahuje se k uveřejnění **výsledku zadávacího řízení** (oznámení o uzavření smlouvy z rámcové dohody) ve Věstníku. Naproti tomu povinnost podle zákona o registru smluv se týká **každé jednotlivé smlouvy** nad 50 000 Kč bez DPH a souhrnně ji splnit nelze. Ztotožnění obou povinností je tedy nesprávné — 25 dílčích smluv nad limit muselo být individuálně uveřejněno v registru smluv.
+
+**5. Řešení.** Obec splnila povinnost dle § 137 (souhrnné oznámení do Věstníku do konce čtvrtletí), ale **nesplnila** povinnost dle zákona o registru smluv u 25 smluv. Praktické kroky: každou smlouvu nad 50 000 Kč bez DPH uveřejnit v registru smluv jednotlivě a včas (do 30 dnů od uzavření). Riziko: dílčí smlouvy neuveřejněné v registru smluv mohou být dle zákona o registru smluv neúčinné, popř. zrušené od počátku — to je závažnější důsledek než porušení uveřejnění ve Věstníku.
+
+**6. Varianty.** (a) Kdyby všechny dílčí smlouvy byly pod 50 000 Kč bez DPH, povinnost registru smluv by nevznikla a souhrnné oznámení dle § 137 by postačovalo. (b) Kdyby zadavatel zvolil uveřejnění po každé jednotlivé smlouvě (písm. a), běžela by 30denní lhůta od každého uzavření zvlášť — vhodné při malém počtu velkých smluv.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „jedno uveřejnění stačí":* Zadavatel namítne, že dvojí uveřejňování je duplicitní. Neutralizace: jde o dva odlišné právní režimy s odlišným účelem (transparentnost trhu vs. veřejná kontrola obsahu smluv) a odlišnými sankcemi; nelze je zaměnit.
+- *Protiargument „souhrnné uveřejnění je vždy výhodnější":* Lze tvrdit, že souhrnné uveřejnění je administrativně lehčí. Neutralizace: u registru smluv souhrnný režim neexistuje; navíc opožděné/chybějící uveřejnění v registru ohrožuje účinnost smlouvy.
+- *Slabé místo:* Sledování limitu 50 000 Kč u velkého počtu drobných dílčích zakázek je administrativně náročné; chyba v evidenci snadno vede k opomenutí uveřejnění konkrétní smlouvy v registru.
+
+#### H. Praktický závěr
+
+§ 137 umožňuje uveřejnit výsledek (oznámení o uzavření smlouvy z rámcové dohody) buď jednotlivě do 30 dnů, nebo souhrnně do konce čtvrtletí. Tato úprava je nezávislá na povinnosti uveřejnit jednotlivé smlouvy v registru smluv, kde souhrnný režim není možný a kde hrozí neúčinnost/zrušení smlouvy.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo oznámení o uzavření smlouvy odesláno do Věstníku do 30 dnů (písm. a), nebo souhrnně do konce čtvrtletí (písm. b)?
+- [ ] Byly jednotlivé smlouvy nad 50 000 Kč bez DPH uveřejněny samostatně v registru smluv (zák. č. 340/2015 Sb.)?
+- [ ] Není souhrnné uveřejnění dle § 137 mylně považováno za splnění povinnosti vůči registru smluv?
+- [ ] Je vedena evidence dílčích zakázek umožňující kontrolu obou lhůt a limitu 50 000 Kč?
+
+**Typicky rozhodné důkazy / podklady:** doklad o odeslání oznámení do Věstníku (§ 212), evidence dílčích zakázek z rámcové dohody, potvrzení o uveřejnění jednotlivých smluv v registru smluv, přehled hodnot jednotlivých dílčích smluv (limit 50 000 Kč).
 
 ---
 
@@ -569,6 +936,43 @@ Kategorizace umožňuje **diferencovanou kvalifikaci**: každá kategorie může
 - Poplatky za úhradu provozu elektronického nástroje (ty nese zadavatel nebo provozovatel platformy).
 
 Zákaz se nedotýká poplatků za certifikace nebo licence vyžadované externími subjekty (např. státní certifikace), které jsou objektivní podmínkou kvalifikace.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Velký zadavatel (nemocnice) chce zavést dynamický nákupní systém na pravidelné nákupy. Zvažuje do něj zahrnout dvě skupiny plnění: (i) běžný zdravotnický spotřební materiál standardizovaných parametrů (rukavice, injekční stříkačky) a (ii) dodávku a customizaci unikátního nemocničního informačního systému vyvíjeného na míru. Zadavatel by rád vše soustředil do jednoho DNS a u dodavatelů softwaru chce vybírat poplatek za „administraci systému". Účastníci: nemocnice (zadavatel), dodavatelé spotřebního materiálu a IT dodavatelé. Důkazy: vymezení předmětu DNS, technické specifikace plnění, návrh zadávacích podmínek.
+
+**2. Právní otázka.** Lze do DNS zařadit i plnění vyvíjené na míru (unikátní IS) a lze v souvislosti s DNS požadovat od dodavatelů úplatu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 138 odst. 1 (DNS jen pro pořízení **běžného, obecně dostupného** zboží, služeb nebo stavebních prací; plně elektronický, otevřený systém; zavedení přiměřeně dle pravidel pro užší řízení; možnost kategorizace), odst. 2 (zákaz úplaty od dodavatelů).
+- *Související ustanovení téhož zákona:* § 58 a násl. (užší řízení), § 139–142 (zavedení, zařazení, zadávání), § 131 (rámcová dohoda — pro srovnání uzavřenosti).
+- *Související předpisy:* čl. 34 směrnice 2014/24/EU (DPS — „commonly used purchases generally available on the market").
+- *Judikatura:* obecný výklad, že DNS je vyhrazen komoditním, standardizovaným plněním; plnění na míru do něj nepatří.
+
+**4. Subsumpce.** (i) Zdravotnický spotřební materiál standardizovaných parametrů je „běžným, obecně dostupným" zbožím — do DNS patří. Unikátní IS vyvíjený na míru naopak nesplňuje znak „běžného, obecně dostupného" plnění (jde o specifické, zakázkové dílo) — do DNS jej zařadit nelze. (ii) Požadavek na úplatu za administraci systému je v rozporu s odst. 2, který zakazuje jakoukoli úplatu od dodavatelů v souvislosti s používáním DNS.
+
+**5. Řešení.** Nemocnice zavede DNS pouze pro běžný spotřební materiál (vhodně kategorizovaný např. dle druhu materiálu), zatímco dodávku a customizaci unikátního IS musí zadat samostatným zadávacím řízením odpovídajícím jeho povaze (např. otevřené/užší řízení, soutěžní dialog, inovační partnerství). Žádnou úplatu od dodavatelů v souvislosti s DNS požadovat nesmí (náklady na provoz elektronického nástroje nese zadavatel/provozovatel). Procesní kroky: DNS zavést přiměřeně dle pravidel pro užší řízení, využít kategorizaci pro diferencovanou kvalifikaci. Riziko: zařazení unikátního IS do DNS by mohlo vést k závěru ÚOHS o nesprávně zvoleném postupu.
+
+**6. Varianty.** (a) Kdyby IS byl standardním, na trhu běžně dostupným softwarem (krabicový produkt bez customizace), mohl by být do DNS zařazen jako běžná služba/dodávka. (b) Kdyby „úplata" byla poplatkem za externí certifikaci vyžadovanou jako objektivní podmínka kvalifikace (nikoli za provoz DNS), nešlo by o zakázanou úplatu dle odst. 2.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „DNS je univerzální nástroj":* Zadavatel může tvrdit, že DNS lze použít na jakékoli opakované nákupy. Neutralizace: odst. 1 omezuje DNS na běžné, obecně dostupné plnění; pro specifická/zakázková plnění je vyhrazen jiný postup.
+- *Protiargument „poplatek pokrývá náklady platformy":* Lze namítnout, že úplata jen kompenzuje provoz nástroje. Neutralizace: odst. 2 zakazuje úplatu od dodavatelů bezvýhradně; náklady nese zadavatel nebo provozovatel.
+- *Slabé místo:* Pojem „běžné, obecně dostupné" je neostrý; u plnění s dílčí mírou customizace (např. konfigurovatelný, ale standardní SW) může být zařaditelnost do DNS sporná.
+
+#### H. Praktický závěr
+
+DNS je plně elektronický, otevřený systém vyhrazený běžnému, obecně dostupnému (komoditnímu) zboží, službám nebo stavebním pracím; zavádí se přiměřeně dle pravidel pro užší řízení a lze jej kategorizovat (předmětově/územně) s diferencovanou kvalifikací. Od dodavatelů nelze v souvislosti s DNS požadovat žádnou úplatu. Plnění na míru do DNS nepatří.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o pořízení běžného, obecně dostupného zboží/služeb/stavebních prací (komoditní, standardizované)?
+- [ ] Je systém plně elektronický a otevřený (průběžné přidávání dodavatelů)?
+- [ ] Zavádí se DNS přiměřeně podle pravidel pro užší řízení?
+- [ ] Je případná kategorizace objektivně vymezena (předmět/území) s odpovídající kvalifikací?
+- [ ] Není od dodavatelů požadována žádná úplata v souvislosti s DNS (odst. 2)?
+
+**Typicky rozhodné důkazy / podklady:** vymezení předmětu DNS a kategorií, technické specifikace plnění (doklad o „běžnosti"/standardizaci), zadávací podmínky, doklad o bezúplatnosti účasti, popis použitého elektronického nástroje.
 
 ---
 
@@ -652,6 +1056,43 @@ Toto pravidlo chrání vyloučené účastníky — DNS nelze „spustit" a zad�
 
 30 dnů od zavedení DNS. Souhrnné uveřejnění zde **není** povoleno (na rozdíl od dílčích zakázek dle § 142).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zavádí DNS na úklidové služby. V oznámení o zahájení uvede dobu trvání 5 let a označí, že jde o zavedení DNS. Lhůtu pro podání žádostí o účast stanoví na 25 dnů. Ve fázi zavedení chce hodnotit žádosti podle ekonomické výhodnosti (§ 115) a vybrat jen 10 „nejlepších" dodavatelů, ostatní vyloučit. Jeden z neúspěšných zájemců, který splnil všechny podmínky, ale „neumístil se v první desítce", podá námitky. Účastníci: zadavatel, zájemci o zařazení. Důkazy: oznámení o zahájení, zadávací dokumentace, žádosti o účast, protokol o posouzení.
+
+**2. Právní otázka.** Smí zadavatel ve fázi zavedení DNS stanovit lhůtu pro žádost o účast kratší než 30 dnů a omezit počet zařazených dodavatelů jen na „nejlepší" podle hodnocení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 139 odst. 1 (uvedení doby trvání a označení zavedení DNS), odst. 2 (lhůta pro žádost o účast nejméně 30 dnů), odst. 3 (neomezený dálkový přístup k dokumentaci), odst. 4 (náležitosti; § 115 se ve fázi zavedení nepoužije), odst. 5 (zákaz jistoty), odst. 6 (posouzení žádostí — zařadit všechny vyhovující, vyloučit nevyhovující), odst. 7–8 (okamžik zavedení).
+- *Související ustanovení téhož zákona:* § 58 (užší řízení), § 115 (hodnocení), § 140 (zařazování po zavedení), § 251 (návrh k ÚOHS), § 212.
+- *Související předpisy:* čl. 34 odst. 2 směrnice 2014/24/EU (min. 30 dnů pro žádosti o účast u DPS).
+- *Judikatura:* obecný výklad, že DNS je otevřený a kvalifikační, nikoli selektivní — vyhovující dodavatelé musí být zařazeni.
+
+**4. Subsumpce.** (i) Lhůta 25 dnů je kratší než zákonné minimum 30 dnů (odst. 2) — je tedy nezákonná. (ii) Omezení počtu zařazených na 10 „nejlepších" je v rozporu s odst. 6 a s povahou DNS: zadavatel musí zařadit **všechny** zájemce, kteří splní podmínky, a hodnocení podle § 115 se ve fázi zavedení **nepoužije** (odst. 4 písm. d) — kritéria se aplikují až u dílčích zakázek. Vyloučení vyhovujícího zájemce jen proto, že se „neumístil", je protiprávní.
+
+**5. Řešení.** Zadavatel musí stanovit lhůtu alespoň 30 dnů a do DNS zařadit všechny zájemce splňující podmínky (bez selekce podle hodnocení). Námitky vyhovujícího zájemce jsou důvodné. Procesní kroky: opravit lhůtu a zadávací podmínky; ve fázi zavedení posuzovat pouze soulad žádostí s podmínkami (kvalifikace), nikoli ekonomickou výhodnost; zajistit neomezený dálkový přístup k dokumentaci po celou dobu trvání DNS. Riziko: ÚOHS uloží nápravné opatření (zrušení úkonu/řízení o zavedení) pro porušení odst. 2, 4 a 6.
+
+**6. Varianty.** (a) Kdyby šlo o **užší řízení** (nikoli DNS), omezení počtu zájemců dle § 58 by bylo přípustné — to však neplatí pro DNS, kde selekce „nejlepších" možná není. (b) Kdyby zadavatel selekci přesunul až do fáze dílčí zakázky (výzva k podání nabídek s hodnocením podle § 141), bylo by to v souladu se zákonem.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „efektivita = méně dodavatelů":* Zadavatel namítne, že menší počet dodavatelů usnadní administraci. Neutralizace: otevřenost je definičním znakem DNS (odst. 6); selekci nelze provádět ve fázi zavedení, ale až u dílčích zakázek.
+- *Protiargument „kratší lhůta urychlí zavedení":* Lze tvrdit, že 25 dnů je dostatečných. Neutralizace: odst. 2 stanoví kogentní minimum 30 dnů; kratší lhůta je bez dalšího nezákonná.
+- *Slabé místo:* Zadavatelé občas zaměňují DNS s užším řízením a přenášejí do fáze zavedení selekci/hodnocení; chybné nastavení je častým důvodem nápravných opatření.
+
+#### H. Praktický závěr
+
+Ve fázi zavedení DNS musí být v oznámení uvedena doba trvání a označeno, že jde o zavedení DNS; lhůta pro žádost o účast je minimálně 30 dnů; dokumentace je trvale dálkově přístupná; jistotu nelze požadovat; § 115 se nepoužije a všichni vyhovující zájemci se zařadí (bez selekce „nejlepších"). Hodnocení patří až do fáze dílčí zakázky.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je v oznámení uvedena doba trvání a označeno zavedení DNS (odst. 1)?
+- [ ] Je lhůta pro žádost o účast alespoň 30 dnů (odst. 2)?
+- [ ] Je zajištěn neomezený dálkový přístup k dokumentaci po celou dobu trvání (odst. 3)?
+- [ ] Jsou zařazeni všichni vyhovující zájemci a § 115 ve fázi zavedení nepoužit (odst. 4, 6)?
+- [ ] Není požadována jistota (odst. 5) a je správně určen okamžik zavedení DNS (odst. 7–8)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení (doba trvání, označení DNS), zadávací dokumentace s náležitostmi dle odst. 4, žádosti o účast, protokol o posouzení souladu žádostí, doklad o dálkovém přístupu k dokumentaci.
+
 ---
 
 ### § 139a — Změna nebo doplnění zadávací dokumentace
@@ -710,6 +1151,43 @@ Tři situace vyžadující odeslání oznámení o změně do Věstníku:
 
 Účelem je informovat trh o klíčových modifikacích DNS, aby potenciální dodavatelé mohli reagovat.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel provozuje zavedený DNS na IT komodity. Po dvou letech zjistí, že původní kvalifikační podmínka (reference v určité hodnotě) je příliš přísná a omezuje konkurenci. Rozhodne se ji **uvolnit** (snížit požadovanou hodnotu referencí), čímž se okruh možných dodavatelů rozšíří. Současně chce hned druhý den po uveřejnění změny zahájit novou výzvu k podání nabídek u připravované dílčí zakázky. Účastníci: zadavatel, stávající i potenciální noví dodavatelé. Důkazy: původní a změněná zadávací dokumentace, doklad o uveřejnění změny, harmonogram výzvy.
+
+**2. Právní otázka.** Smí zadavatel po změně zadávací dokumentace, která rozšiřuje okruh možných dodavatelů, ihned vyhlásit výzvu k podání nabídek, nebo musí vyčkat určitou dobu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 139a odst. 1 (oprávnění měnit/doplnit zadávací podmínky; uveřejnění stejným způsobem), odst. 2 (změna podmínek zařazení → postup dle § 140a odst. 1), odst. 3 (rozšíření okruhu dodavatelů → první výzvu lze zaslat až po době přiměřené k zařazení nových dodavatelů, ne kratší než lhůta pro žádost o účast při zavedení, tj. ≥ 30 dnů), odst. 4 (restart po nápravném opatření ÚOHS), odst. 5 (uveřejnění oznámení o změně).
+- *Související ustanovení téhož zákona:* § 139 odst. 2 (30denní lhůta), § 140 (zařazování), § 140a (kvalifikace), § 141 (výzva k podání nabídek), § 263 (nápravná opatření), § 212.
+- *Související předpisy:* čl. 34 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že rovné zacházení vyžaduje dát nově kvalifikovatelným dodavatelům reálnou možnost se zařadit dříve, než je vyhlášena dílčí zakázka.
+
+**4. Subsumpce.** Změna kvalifikační podmínky **rozšiřuje** okruh možných dodavatelů (uvolnění referencí). Nastupuje odst. 3: zadavatel nesmí ihned vyhlásit výzvu, ale musí vyčkat dobu přiměřenou k zařazení nových dodavatelů, **alespoň** tak dlouhou jako lhůta pro žádost o účast při zavedení (≥ 30 dnů). Okamžité vyhlášení výzvy „druhý den" by porušilo rovné zacházení vůči novým dodavatelům. Současně, jde-li o podmínku zařazení, uplatní se i odst. 2 (postup dle § 140a odst. 1 vůči stávajícím dodavatelům).
+
+**5. Řešení.** Zadavatel uveřejní změnu stejným způsobem jako původní podmínku (odst. 1), umožní novým dodavatelům podat žádosti o zařazení a teprve po uplynutí přiměřené doby (≥ 30 dnů) zašle první výzvu k podání nabídek vázanou na změněnou podmínku (odst. 3). Procesní kroky: uveřejnit oznámení o změně (odst. 5), posoudit nově došlé žádosti (§ 140), případně přezkoumat kvalifikaci stávajících (§ 140a). Riziko: předčasná výzva = porušení odst. 3 a zásady rovného zacházení s rizikem nápravného opatření.
+
+**6. Varianty.** (a) Kdyby změna okruh dodavatelů **nerozšiřovala** (např. čistě technické upřesnění formátu souborů), odst. 3 by se neuplatnil a výzvu by bylo možné zaslat bez čekací doby. (b) Kdyby ÚOHS zakázal v DNS zadávat pro protiprávní kvalifikační podmínku, zadavatel by mohl pokračovat až po odstranění rozporu změnou dokumentace (odst. 4).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „změna je v zájmu soutěže":* Zadavatel namítne, že uvolnění podmínek konkurenci podporuje, takže čekání je zbytečné. Neutralizace: právě proto, že se okruh rozšiřuje, vyžaduje odst. 3 čekací dobu — aby noví dodavatelé měli reálnou šanci se zařadit před dílčí zakázkou.
+- *Protiargument „stávající dodavatelé stačí":* Lze tvrdit, že pro dílčí zakázku postačí již zařazení dodavatelé. Neutralizace: smyslem DNS je otevřenost; vyhlášení výzvy podle změněné (rozšiřující) podmínky bez čekací doby by nové dodavatele diskriminovalo.
+- *Slabé místo:* Posouzení, zda konkrétní změna „může rozšířit okruh možných dodavatelů", je odhadové; u hraničních změn (mírné upřesnění kvalifikace) je nejistota, zda čekací doba dle odst. 3 platí.
+
+#### H. Praktický závěr
+
+DNS je dynamický i obsahově: zadavatel může v jeho průběhu měnit/doplnit zadávací podmínky, vždy je však musí uveřejnit stejným způsobem jako původní podmínku. Týká-li se změna podmínek zařazení, postupuje dle § 140a odst. 1; rozšiřuje-li změna okruh dodavatelů, smí první výzvu k podání nabídek zaslat až po přiměřené době (≥ 30 dnů). Vyjmenované změny (doba trvání, ukončení, změna dokumentace) se oznamují do Věstníku.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla změna/doplnění uveřejněna stejným způsobem jako měněná podmínka (odst. 1)?
+- [ ] Týká-li se změna podmínek zařazení: byl uplatněn postup dle § 140a odst. 1 (odst. 2)?
+- [ ] Rozšiřuje-li změna okruh dodavatelů: byla první výzva zaslána až po přiměřené době ≥ 30 dnů (odst. 3)?
+- [ ] Při nápravném opatření ÚOHS: byl rozpor odstraněn změnou dokumentace před obnovením zadávání (odst. 4)?
+- [ ] Bylo odesláno oznámení o změně do Věstníku u doby trvání/ukončení/změny dokumentace (odst. 5)?
+
+**Typicky rozhodné důkazy / podklady:** původní a změněná zadávací dokumentace, doklad o uveřejnění změny stejným způsobem, evidence nově došlých žádostí o zařazení, harmonogram první výzvy po změně, případné rozhodnutí ÚOHS a doklad o odstranění rozporu.
+
 ---
 
 ### § 140 — Zařazení do zavedeného dynamického nákupního systému
@@ -731,6 +1209,42 @@ Rozhodný okamžik pro posouzení vybraných kvalifikačních podmínek (ekonomi
 #### Povinné odůvodnění odmítnutí (odst. 2)
 
 Odmítnutí zařazení **musí být odůvodněno** — to je předpoklad jeho přezkoumatelnosti (námitky, návrh k ÚOHS). Stručné „nesplňujete kvalifikaci" je nedostatečné; zadavatel musí uvést **konkrétní podmínky**, které nebyly splněny, a způsob, jakým k tomuto závěru dospěl.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Do zavedeného DNS na úklidové služby podá nový dodavatel žádost o účast. Zadavatel ji obdrží, ale rozhodne o ní až po 18 pracovních dnech (bez doloženého důvodu pro prodloužení), přičemž mezitím u jedné dílčí zakázky proběhne výzva k podání nabídek, do níž tento dodavatel zařazen nebyl. Dodavatel namítá, že o jeho žádosti mělo být rozhodnuto dříve a měl být do soutěže zařazen. Účastníci: zadavatel, nový dodavatel. Důkazy: žádost o účast s datem doručení, rozhodnutí o žádosti s datem, harmonogram dílčí zakázky.
+
+**2. Právní otázka.** V jaké lhůtě musí zadavatel rozhodnout o žádosti o zařazení do zavedeného DNS a jaký je rozhodný okamžik pro posouzení kvalifikace?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 140 odst. 1 (právo kdykoli podat žádost; rozhodnutí do 10 pracovních dnů, v odůvodněných případech prodloužení na 15 pracovních dnů; rozhodný okamžik pro § 78 odst. 1, § 79 odst. 2 písm. a/b/i a § 86 odst. 3 = podání žádosti), odst. 2 (oznámení o zařazení/odmítnutí bez zbytečného odkladu; odmítnutí musí být odůvodněno).
+- *Související ustanovení téhož zákona:* § 139 (zavedení), § 140a (kvalifikace), § 141 (zadávání dílčí zakázky), § 78–79, § 86, § 245 (námitky).
+- *Související předpisy:* čl. 34 odst. 5 a 6 směrnice 2014/24/EU (lhůty pro vyhodnocení žádostí o účast v DPS).
+- *Judikatura:* obecný výklad, že otevřenost DNS vyžaduje včasné a odůvodněné rozhodování o žádostech a přezkoumatelnost odmítnutí.
+
+**4. Subsumpce.** Zadavatel měl o žádosti rozhodnout do **10 pracovních dnů**, výjimečně (s odůvodněním) do **15 pracovních dnů**. Rozhodnutí po 18 pracovních dnech bez doloženého odůvodnění překračuje i prodlouženou lhůtu a je v rozporu s odst. 1. Rozhodný okamžik pro posouzení vybraných kvalifikačních podmínek je **podání žádosti**, nikoli pozdější rozhodování. Pokud dodavatel splňoval podmínky k okamžiku podání žádosti a lhůta byla porušena, byl protiprávně opomenut.
+
+**5. Řešení.** Zadavatel pochybil překročením lhůty; měl dodavatele zařadit včas (do 10, max. 15 pracovních dnů) a poté jej zahrnout do výzvy k dílčí zakázce. Procesní kroky: rozhodnout o žádosti bezodkladně, zařazení/odmítnutí oznámit bez zbytečného odkladu, případné odmítnutí řádně odůvodnit. Pravděpodobný výsledek: námitky dodavatele jsou důvodné v rozsahu porušení lhůty; náprava spočívá v zařazení dodavatele a u dotčené dílčí zakázky případně v opatření dle § 263. Riziko: opakované překračování lhůt zakládá systémové porušení otevřenosti DNS.
+
+**6. Varianty.** (a) Kdyby zadavatel prodloužení na 15 pracovních dnů řádně odůvodnil (vysoký počet souběžných žádostí, ověřování zahraničních dokladů) a rozhodl v jejich rámci, postup by obstál. (b) Kdyby dodavatel ke dni podání žádosti nesplňoval kvalifikaci, zadavatel by žádost odmítl s konkrétním odůvodněním (odst. 2) a opomenutí by nebylo vadou.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „složitost posouzení":* Zadavatel namítne, že posouzení trvalo déle kvůli složitosti. Neutralizace: složitost odůvodňuje nanejvýš prodloužení na 15 pracovních dnů, a to doložené předem; 18 dnů zákonný rámec překračuje.
+- *Protiargument „dílčí zakázka už běžela":* Lze tvrdit, že dodavatele nešlo zařadit do již zahájené výzvy. Neutralizace: kdyby zadavatel rozhodl ve lhůtě, dodavatel by byl zařazen včas; opožděné rozhodnutí jde k tíži zadavatele.
+- *Slabé místo:* „Odůvodněné případy" pro prodloužení nejsou taxativně vymezeny; chybějící nebo formální odůvodnění prodloužení činí postup napadnutelným.
+
+#### H. Praktický závěr
+
+DNS je otevřený: kdokoli může kdykoli požádat o zařazení a zadavatel musí rozhodnout do 10 (výjimečně a odůvodněně 15) pracovních dnů. Rozhodným okamžikem pro posouzení vybraných kvalifikačních podmínek je podání žádosti. Odmítnutí zařazení musí být konkrétně odůvodněno, aby bylo přezkoumatelné.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo o žádosti rozhodnuto do 10 pracovních dnů (případně do 15 s řádným odůvodněním)?
+- [ ] Byl rozhodným okamžikem pro posouzení § 78 odst. 1, § 79 odst. 2 písm. a/b/i a § 86 odst. 3 okamžik podání žádosti?
+- [ ] Bylo zařazení/odmítnutí oznámeno bez zbytečného odkladu?
+- [ ] Je případné odmítnutí konkrétně a přezkoumatelně odůvodněno (odst. 2)?
+
+**Typicky rozhodné důkazy / podklady:** žádost o účast s datem doručení, rozhodnutí o žádosti s datem a odůvodněním, doklad o odeslání oznámení o zařazení/odmítnutí, případné odůvodnění prodloužení lhůty, harmonogram dotčené dílčí zakázky.
 
 ---
 
@@ -771,6 +1285,42 @@ Stejné principy jako u rámcové dohody (§ 136 odst. 3). Pravidla pro prokazov
 Identická struktura jako u rámcové dohody (§ 136 odst. 4):
 - Neprokázání kvalifikace → povinná „nevýzva"; obnova předložením dokladů.
 - Nezpůsobilost → fakultativní „nevýzva"; obnova *self-cleaningem* podle § 76.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel má zavedený DNS na IT komodity rozdělený do kategorií (HW, SW, služby). Po roce trvání vyzve zařazené dodavatele k předložení aktualizovaného JEO/ESPD s lhůtou 5 pracovních dnů. Dodavatel „X" osvědčení ve lhůtě nepředloží; předloží jej až po 12 dnech. Mezitím zadavatel zahájí dílčí zakázku v kategorii HW a X do ní nevyzve. X navíc tvrdí, že lhůta 5 dnů je nepřiměřeně krátká. Účastníci: zadavatel, dodavatelé zařazení v DNS. Důkazy: výzva k předložení ESPD, předložené ESPD s datem, evidence výzev k dílčím zakázkám.
+
+**2. Právní otázka.** Je lhůta 5 pracovních dnů pro předložení aktualizovaného ESPD v DNS přípustná a smí zadavatel přestat vyzývat dodavatele, který ji zmešká?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 140a odst. 1 (kdykoli lze vyzvat k předložení aktualizovaného JEO/ESPD; dodavatel jej předloží do 5 pracovních dnů), odst. 2 (rozhodný okamžik = odeslání výzvy), odst. 3 (trvalá aplikace § 81–85, 87, 88; posouzení nezpůsobilosti § 48 odst. 5/6), odst. 4 písm. a) a b) (sankce a obnova).
+- *Související ustanovení téhož zákona:* § 140 (zařazování), § 141 (zadávání dílčí zakázky; odst. 4 — předložení dokladů u výzvy), § 48 odst. 5/6, § 76 (self-cleaning), § 122 odst. 4.
+- *Související předpisy:* nařízení (EU) 2016/7 (JEO/ESPD jako samodeklarační dokument).
+- *Judikatura:* obecný výklad, že ESPD je samodeklarační a vyplnitelný elektronicky, pročež jsou krátké lhůty pro jeho předložení přiměřené.
+
+**4. Subsumpce.** Lhůta 5 pracovních dnů je přímo stanovena zákonem (odst. 1) — není proto nepřiměřená; odpovídá povaze ESPD jako samodeklaračního dokumentu. Dodavatel X osvědčení ve lhůtě nepředložil → podle odst. 4 písm. a) jej zadavatel **nevyzývá** k podání nabídky (povinná „nevýzva" při neprokázání kvalifikace). Jakmile X osvědčení doloží (byť po 12 dnech), zadavatel jej **od tohoto okamžiku opět vyzývá**.
+
+**5. Řešení.** Postup zadavatele (nevyzvat X do dílčí zakázky zahájené před doložením ESPD) byl správný; po opožděném doložení musí X opět zařadit mezi vyzývané. Procesní kroky: zaznamenat datum doručení ESPD, od něj X znovu vyzývat; námitka nepřiměřenosti lhůty je nedůvodná (lhůta je zákonná). Riziko pro zadavatele: kdyby X nevyzýval ani po doložení, porušil by odst. 4 písm. a) větu za středníkem.
+
+**6. Varianty.** (a) Kdyby u X byl shledán důvod nezpůsobilosti dle § 48 odst. 5/6, „nevýzva" by byla jen **fakultativní** (odst. 4 písm. b) a obnova by vyžadovala self-cleaning dle § 76. (b) Kdyby zadavatel stanovil lhůtu kratší než 5 pracovních dnů, byla by výzva vadná a navazující „nevýzva" by neobstála.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „5 dnů je příliš krátkých":* Dodavatel namítne nepřiměřenost lhůty. Neutralizace: lhůta je kogentně stanovena zákonem (odst. 1) a odpovídá samodeklarační povaze ESPD; originály dokladů se předkládají až u vybraného dodavatele před uzavřením smlouvy.
+- *Protiargument „opožděné doložení nepomůže":* Zadavatel by mohl tvrdit, že zmeškání lhůty vede k trvalému vyřazení. Neutralizace: odst. 4 písm. a) zakládá obnovení výzev od okamžiku pozdějšího doložení ESPD.
+- *Slabé místo:* Stejně jako u § 136 je třeba pečlivě odlišit „neprokázání kvalifikace" (povinná nevýzva, obnova doložením) od „nezpůsobilosti" (fakultativní nevýzva, obnova self-cleaningem); záměna vede k vadnému postupu.
+
+#### H. Praktický závěr
+
+V zavedeném DNS může zadavatel kdykoli vyzvat zařazené dodavatele k předložení aktualizovaného JEO/ESPD ve lhůtě 5 pracovních dnů (rozhodný okamžik = odeslání výzvy). Neprokázání kvalifikace vede k povinné „nevýzvě" zanikající doložením ESPD; nezpůsobilost dle § 48 odst. 5/6 vede jen k fakultativní nevýzvě s obnovou přes self-cleaning (§ 76). Pravidla kopírují úpravu u rámcové dohody (§ 136).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla k aktualizaci kvalifikace použita výzva k předložení JEO/ESPD se lhůtou 5 pracovních dnů (odst. 1)?
+- [ ] Je rozhodným okamžikem pro posouzení podmínek odeslání výzvy (odst. 2)?
+- [ ] Při neprokázání kvalifikace: byla uplatněna povinná „nevýzva" a obnovena výzva po (i opožděném) doložení ESPD (odst. 4 písm. a)?
+- [ ] Při nezpůsobilosti (§ 48 odst. 5/6): byla „nevýzva" jen fakultativní a obnova vázána na self-cleaning (odst. 4 písm. b)?
+
+**Typicky rozhodné důkazy / podklady:** výzva k předložení aktualizovaného JEO/ESPD a doklad o jejím odeslání, předložené ESPD s datem doručení, evidence výzev k dílčím zakázkám, dokumentace posouzení nezpůsobilosti a self-cleaningu.
 
 ---
 
@@ -822,6 +1372,43 @@ Pokud zadavatel nemá doklady o kvalifikaci vybraného dodavatele (např. dodava
 
 Zadavatel může uzavřít smlouvu v době dle § 246 odst. 1 písm. a)–c) — typicky po uplynutí 15denní blokační lhůty.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel zadává v kategorizovaném DNS (kategorie: HW, SW, služby) dílčí zakázku na dodávku notebooků (kategorie HW). Výzvu k podání nabídek zašle jen třem „osvědčeným" dodavatelům z kategorie HW (z celkových osmi zařazených), s odůvodněním, že ostatní „stejně nemají kapacitu". Lhůtu pro podání nabídek stanoví na 7 dnů. Jeden z neoslovených dodavatelů z kategorie HW namítá porušení rovného zacházení. Účastníci: zadavatel, dodavatelé zařazení v kategorii HW. Důkazy: výzva k podání nabídek a seznam adresátů, zadávací dokumentace DNS, evidence zařazených dodavatelů.
+
+**2. Právní otázka.** Smí zadavatel v DNS vyzvat k podání nabídek jen vybrané dodavatele z příslušné kategorie a stanovit lhůtu pro podání nabídek 7 dnů?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 141 odst. 1 (výzva **všem** zařazeným, resp. všem v odpovídající kategorii; náležitosti dle přílohy č. 6; kritéria z výčtu dle § 139 odst. 4 písm. d); zákaz výzvy před zavedením DNS), odst. 2 (aktualizace kvalifikace), odst. 3 (lhůta nejméně 10 dnů; zkrácení jen se souhlasem všech u zadavatelů dle § 4 odst. 1 písm. c–e), odst. 4 (výběr — § 122 odst. 1 a 2 obdobně; oznámení všem, kdo podali nabídku; doklady), odst. 5 (blokační lhůta dle § 246).
+- *Související ustanovení téhož zákona:* § 6 (zásady), § 139 odst. 4 (kritéria), § 140a (kvalifikace), § 122 (výběr, doklady), § 246 (blokační lhůta), příloha č. 6.
+- *Související předpisy:* čl. 34 odst. 6 směrnice 2014/24/EU (lhůta min. 10 dnů pro nabídky v DPS).
+- *Judikatura:* obecný výklad, že selektivní oslovování v rámci DNS porušuje zásadu rovného zacházení.
+
+**4. Subsumpce.** (i) Výzva musí směřovat **všem** dodavatelům zařazeným v kategorii odpovídající zakázce (odst. 1) — oslovení jen tří z osmi je porušením rovného zacházení a zákona; subjektivní domněnka o „kapacitě" ostatních nemá oporu. (ii) Lhůta 7 dnů je kratší než zákonné minimum 10 dnů (odst. 3); zkrátit ji lze jen u zadavatelů dle § 4 odst. 1 písm. c)–e) a jen s **písemným souhlasem všech** dotčených dodavatelů, což zde nenastalo.
+
+**5. Řešení.** Zadavatel musí vyzvat všechny dodavatele zařazené v kategorii HW a stanovit lhůtu alespoň 10 dnů. Námitka neoslovené ho dodavatele je důvodná. Procesní kroky: zaslat výzvu všem v kategorii s náležitostmi přílohy č. 6 a kritérii z výčtu dle § 139 odst. 4 písm. d); dodržet lhůtu ≥ 10 dnů; oznámit výběr všem, kdo podali nabídku (odst. 4); dodržet blokační lhůtu (odst. 5). Riziko: ÚOHS uloží nápravné opatření pro porušení odst. 1 a 3.
+
+**6. Varianty.** (a) Kdyby zadavatel patřil mezi subjekty dle § 4 odst. 1 písm. c)–e) a získal písemný souhlas **všech** dodavatelů v kategorii, mohl by lhůtu zkrátit pod 10 dnů. (b) Kdyby DNS nebyl kategorizován, výzva by musela směřovat všem zařazeným dodavatelům bez výjimky.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „efektivita oslovení":* Zadavatel namítne, že oslovit jen schopné dodavatele je hospodárné. Neutralizace: odst. 1 vyžaduje oslovit všechny v kategorii; posouzení schopnosti se promítá až do hodnocení nabídek, nikoli do výběru adresátů výzvy.
+- *Protiargument „7 dnů stačí na komoditu":* Lze tvrdit, že u běžného zboží je kratší lhůta dostatečná. Neutralizace: minimum 10 dnů je kogentní; zkrácení je možné jen pro vyjmenované zadavatele a jen se souhlasem všech dodavatelů.
+- *Slabé místo:* U kategorizovaného DNS je třeba přesně vymezit, kteří dodavatelé „odpovídají" zahajované zakázce; chybné zařazení zakázky do kategorie může vést k opomenutí relevantních dodavatelů.
+
+#### H. Praktický závěr
+
+Dílčí zakázka v DNS se zadává výzvou **všem** zařazeným dodavatelům (resp. všem v odpovídající kategorii) s náležitostmi přílohy č. 6 a s kritérii z předem stanoveného výčtu; lhůta pro nabídky je nejméně 10 dnů (zkrácení jen u zadavatelů dle § 4 odst. 1 písm. c–e se souhlasem všech). Výběr se řídí § 122 odst. 1 a 2, oznamuje se všem, kdo podali nabídku, a dodržuje se blokační lhůta.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla výzva zaslána všem zařazeným dodavatelům (resp. všem v odpovídající kategorii) — bez selekce (odst. 1)?
+- [ ] Obsahuje výzva náležitosti přílohy č. 6 a kritéria z výčtu dle § 139 odst. 4 písm. d)?
+- [ ] Je lhůta pro podání nabídek alespoň 10 dnů (případně zkrácena jen u zadavatelů dle § 4 odst. 1 písm. c–e se souhlasem všech)?
+- [ ] Byl výběr proveden dle § 122 odst. 1 a 2 a oznámen všem, kdo podali nabídku (odst. 4)?
+- [ ] Byla dodržena blokační lhůta dle § 246 odst. 1 písm. a)–c) (odst. 5)?
+
+**Typicky rozhodné důkazy / podklady:** výzva k podání nabídek a seznam jejích adresátů, evidence dodavatelů zařazených v dotčené kategorii, podané nabídky, protokol o hodnocení a oznámení výběru, doklady o kvalifikaci vybraného dodavatele (§ 122 odst. 4).
+
 ---
 
 ### § 142 — Oznámení o uzavření smlouvy
@@ -837,6 +1424,42 @@ Zadavatel může uzavřít smlouvu v době dle § 246 odst. 1 písm. a)–c) —
 **Výklad:**
 
 Identická úprava jako u rámcové dohody (§ 137) a u zjednodušeného režimu (§ 129a odst. 6 — 30 dnů, u koncesí 48). 30denní lhůta + možnost souhrnného čtvrtletního uveřejnění. Souhrnné uveřejnění je v DNS **velmi praktické**, protože DNS bývají využívány k velkému počtu opakovaných dílčích zakázek (např. drobné IT komodity, kancelářské potřeby, drobné opravy).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zadavatel provozuje kategorizovaný DNS na drobné IT komodity a za první čtvrtletí zadal 120 dílčích zakázek, z nichž drtivá většina je pod 50 000 Kč bez DPH. Aby snížil administrativu, rozhodne se neuveřejňovat oznámení o uzavření smluv po jednotlivých zakázkách, ale jednou za čtvrtletí **souhrnně**. Interní auditor zpochybňuje, zda je souhrnné uveřejnění v DNS přípustné a v jaké lhůtě má být odesláno. Účastníci: zadavatel, dodavatelé. Důkazy: evidence dílčích zakázek, doklad o odeslání souhrnného oznámení do Věstníku.
+
+**2. Právní otázka.** Lze v DNS uveřejnit výsledky (oznámení o uzavření smluv) souhrnně čtvrtletně a v jaké lhůtě se oznámení odesílá?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 142 — odeslání oznámení o uzavření smlouvy v DNS do 30 dnů od uzavření smlouvy (písm. a), nebo od konce čtvrtletí při souhrnném uveřejnění (písm. b).
+- *Související ustanovení téhož zákona:* § 212 (způsob uveřejnění), § 137 (paralelní úprava u rámcové dohody), § 129a odst. 6 (zjednodušený režim), § 126.
+- *Související předpisy:* zákon č. 340/2015 Sb., o registru smluv (samostatná povinnost u smluv nad 50 000 Kč bez DPH); čl. 50 směrnice 2014/24/EU (oznámení o výsledku).
+- *Judikatura:* obecný výklad, že uveřejňovací povinnosti dle ZZVZ a dle zákona o registru smluv jsou samostatné.
+
+**4. Subsumpce.** Souhrnné čtvrtletní uveřejnění je v DNS výslovně připuštěno (§ 142 písm. b) — na rozdíl od fáze zavedení DNS (§ 139 odst. 9), kde souhrnné uveřejnění možné není. Lhůta činí 30 dnů od uzavření smlouvy (písm. a), nebo od konce čtvrtletí (písm. b). Souhrnné uveřejnění dle § 142 však nenahrazuje povinnost uveřejnit jednotlivé smlouvy nad 50 000 Kč bez DPH v registru smluv.
+
+**5. Řešení.** Zadavatel může v DNS uveřejňovat výsledky souhrnně čtvrtletně (odeslání do 30 dnů od konce čtvrtletí). Současně však musí každou dílčí smlouvu nad 50 000 Kč bez DPH samostatně uveřejnit v registru smluv. Procesní kroky: nastavit čtvrtletní souhrnné oznámení do Věstníku dle § 212; paralelně vést uveřejňování v registru smluv. Riziko: záměna obou režimů a opomenutí registru smluv (s důsledkem neúčinnosti/zrušení smlouvy).
+
+**6. Varianty.** (a) Kdyby šlo o uveřejnění **výsledku zavedení** DNS (§ 139 odst. 9), souhrnné uveřejnění by nebylo přípustné — platí jen 30denní lhůta od zavedení. (b) Kdyby všechny dílčí smlouvy byly pod 50 000 Kč bez DPH, povinnost vůči registru smluv by nevznikla a postačovalo by souhrnné oznámení dle § 142.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „souhrnně = i registr smluv":* Zadavatel může mít za to, že souhrnné oznámení pokrývá i registr smluv. Neutralizace: registr smluv vyžaduje individuální uveřejnění každé smlouvy nad 50 000 Kč; souhrnný režim tam neexistuje a jeho důsledky jsou přísnější (neúčinnost smlouvy).
+- *Protiargument „souhrnné uveřejnění i ve fázi zavedení":* Lze se mylně domnívat, že souhrnný režim platí pro všechna oznámení v DNS. Neutralizace: § 142 (dílčí zakázky) souhrnný režim připouští, § 139 odst. 9 (zavedení) nikoli.
+- *Slabé místo:* U vysokého počtu drobných zakázek je administrativně náročné správně sledovat limit 50 000 Kč a obě paralelní lhůty; chyba vede k opomenutí konkrétní smlouvy.
+
+#### H. Praktický závěr
+
+§ 142 umožňuje v DNS uveřejnit oznámení o uzavření smlouvy jednotlivě do 30 dnů, nebo souhrnně do konce čtvrtletí — což je u DNS s velkým počtem drobných dílčích zakázek velmi praktické. Souhrnné uveřejnění dle ZZVZ je nezávislé na povinnosti individuálně uveřejnit jednotlivé smlouvy v registru smluv. Souhrnný režim neplatí pro uveřejnění výsledku zavedení DNS (§ 139 odst. 9).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo oznámení o uzavření smlouvy odesláno do Věstníku do 30 dnů (písm. a), nebo souhrnně do konce čtvrtletí (písm. b)?
+- [ ] Nejde o uveřejnění výsledku **zavedení** DNS, kde souhrnný režim není přípustný (§ 139 odst. 9)?
+- [ ] Byly jednotlivé smlouvy nad 50 000 Kč bez DPH samostatně uveřejněny v registru smluv?
+- [ ] Je vedena evidence dílčích zakázek umožňující kontrolu obou lhůt a limitu 50 000 Kč?
+
+**Typicky rozhodné důkazy / podklady:** doklad o odeslání oznámení do Věstníku (§ 212), evidence dílčích zakázek v DNS, potvrzení o uveřejnění jednotlivých smluv v registru smluv, přehled hodnot dílčích smluv.
 
 ---
 
@@ -891,6 +1514,43 @@ Mimo přípravy JŘBU **musí** zadavatel použít soutěž o návrh, pokud:
 - § 158 (výjimky pro sektorové zakázky),
 - §§ 177–178 (výjimky pro koncese),
 - § 191 (výjimky v oblasti obrany a bezpečnosti).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město chce postavit novou radnici a získat architektonický návrh. Zamýšlí jej získat „neformální architektonickou soutěží" mezi třemi oslovenými ateliéry a následně zadat zpracování projektové dokumentace vítězi v jednacím řízení bez uveřejnění (§ 65). Předpokládaná souhrnná hodnota cen a odměn pro účastníky činí 2,5 mil. Kč. Vedení města se domnívá, že soutěž o návrh podle ZZVZ není povinná, protože „jde jen o studii". Účastníci: město (zadavatel), oslovené ateliéry. Důkazy: záměr na zadání projektových prací, kalkulace cen/odměn, oznámení o zahájení (pokud existuje).
+
+**2. Právní otázka.** Je město povinno použít soutěž o návrh podle § 143, jestliže (i) chce navázat JŘBU dle § 65 a současně (ii) souhrnná hodnota cen a odměn přesahuje 2 000 000 Kč?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 143 odst. 1 (pojem soutěže o návrh — postup k získání návrhu, zejm. plánu/projektu v územním plánování či architektonických službách; § 107 obdobně), odst. 2 (povinné použití, má-li navazovat JŘBU dle § 65; úmysl se uvede v oznámení o zahájení), odst. 3 písm. a) a b) (povinnost, je-li součástí zadávacího řízení na služby, nebo přesahuje-li souhrnná hodnota cen/odměn 2 000 000 Kč; výjimky dle § 29, 30, 158, 177–178, 191).
+- *Související ustanovení téhož zákona:* § 65 (JŘBU navazující na soutěž o návrh), § 144–150 (průběh soutěže), § 148 (porota), § 212.
+- *Související předpisy:* čl. 78–82 a čl. 32 odst. 4 směrnice 2014/24/EU (design contest a navazující JŘBU).
+- *Judikatura:* obecný výklad, že navazující JŘBU lze použít jen po řádně provedené a ukončené soutěži o návrh; neformální „soutěž" tuto podmínku nesplňuje.
+
+**4. Subsumpce.** Naplněny jsou **dvě nezávislé** podmínky povinného použití: (i) město zamýšlí navázat JŘBU dle § 65 (odst. 2), a (ii) souhrnná hodnota cen/odměn (2,5 mil. Kč) přesahuje práh 2 000 000 Kč (odst. 3 písm. b). Žádná z výjimek (§ 29, 30, 158, 177–178, 191) se neuplatní. Soutěž o návrh je tedy povinná a „neformální soutěž" mezi třemi ateliéry ji nenahrazuje; úmysl navázat JŘBU musí být navíc uveden v oznámení o zahájení.
+
+**5. Řešení.** Město musí provést řádnou soutěž o návrh podle §§ 143 a násl. (formou otevřené nebo užší soutěže dle § 144), s nezávislou porotou (§ 148) a anonymitou návrhů, a úmysl navázat JŘBU uvést v oznámení o zahájení. Teprve po ukončení soutěže (§ 149) lze zadat projektové práce vítězi v JŘBU dle § 65. Procesní kroky: zpracovat soutěžní podmínky, ustanovit porotu, uveřejnit oznámení o zahájení. Riziko: navázání JŘBU bez řádné soutěže = zadání zakázky mimo zákonný postup (přestupek, případně zákaz plnění/neplatnost).
+
+**6. Varianty.** (a) Kdyby souhrnná hodnota cen/odměn byla pod 2 000 000 Kč a město by **nezamýšlelo** navázat JŘBU dle § 65 ani by soutěž nebyla součástí zadávacího řízení na služby, soutěž o návrh by povinná nebyla. (b) Kdyby předmět spadal pod některou z výjimek (např. § 29), povinnost by odpadla i při překročení prahu.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „jde jen o studii":* Město namítne, že nezískává projekt, ale jen ideovou studii. Neutralizace: § 143 odst. 1 zahrnuje i plány a studie v územním plánování/architektuře; rozhodující je účel (získání návrhu) a naplnění podmínek odst. 2/3, nikoli název výstupu.
+- *Protiargument „oslovili jsme více ateliérů":* Lze tvrdit, že oslovení tří ateliérů soutěž nahrazuje. Neutralizace: neformální oslovení nesplňuje pravidla §§ 143–150 (porota, anonymita, uveřejnění); jen řádná soutěž o návrh umožní navazující JŘBU dle § 65.
+- *Slabé místo:* Hranice prahu 2 000 000 Kč se vztahuje na souhrnnou hodnotu cen, odměn a jiných plateb spojených s účastí — nesprávné vymezení této hodnoty (opomenutí některých plateb) může vést k chybnému závěru o nepovinnosti soutěže.
+
+#### H. Praktický závěr
+
+Soutěž o návrh je postup k získání návrhu (typicky plánu/projektu v územním plánování a architektuře). Je **povinná**, má-li navazovat JŘBU dle § 65 (úmysl se uvede v oznámení o zahájení), je-li součástí zadávacího řízení na služby, nebo přesahuje-li souhrnná hodnota cen/odměn 2 000 000 Kč (s výjimkami dle § 29, 30, 158, 177–178, 191). Neformální soutěž řádnou soutěž o návrh nenahrazuje.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Směřuje postup k získání návrhu (plánu/projektu) ve smyslu odst. 1?
+- [ ] Má navazovat JŘBU dle § 65? Pokud ano, je úmysl uveden v oznámení o zahájení (odst. 2)?
+- [ ] Je soutěž součástí zadávacího řízení na služby, nebo přesahuje souhrnná hodnota cen/odměn 2 000 000 Kč (odst. 3)?
+- [ ] Neuplatní se některá z výjimek dle § 29, 30, 158, 177–178, 191?
+- [ ] Bude soutěž provedena řádně (porota dle § 148, anonymita, uveřejnění), nikoli „neformálně"?
+
+**Typicky rozhodné důkazy / podklady:** záměr zadavatele (navazující JŘBU dle § 65), kalkulace souhrnné hodnoty cen/odměn/plateb, oznámení o zahájení soutěže s uvedením úmyslu, soutěžní podmínky, doklady o ustanovení poroty.
 
 ---
 
@@ -961,6 +1621,43 @@ Pokud se na účastníka vztahují mezinárodní sankce (zákon č. 69/2006 Sb. 
 
 Pro komunikaci mezi zadavatelem a dodavateli se obdobně použije § 211 — elektronická komunikace prostřednictvím profilu nebo elektronického nástroje. Listinná komunikace je omezena.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Město vyhlašuje architektonickou soutěž o návrh nové knihovny (služby v oddílu 71 CPV). V soutěžních podmínkách uveřejněných na profilu zadavatele neuvede jména členů poroty (s odůvodněním ochrany porotců před lobbingem), zato podrobně popíše výši cen a způsob zajištění anonymity. Vysvětlení soutěžních podmínek (reagující na dotazy účastníků) uveřejní 8 dní před koncem lhůty pro podání návrhů. Jeden z ateliérů namítá, že chybí jména porotců a že vysvětlení přišlo příliš pozdě. Účastníci: město (zadavatel), soutěžící ateliéry. Důkazy: soutěžní podmínky, doklad o jejich uveřejnění na profilu, vysvětlení a datum jeho uveřejnění.
+
+**2. Právní otázka.** Musí soutěžní podmínky architektonické soutěže (CPV oddíl 71) obsahovat jména členů poroty a v jaké lhůtě před koncem lhůty pro podání návrhů musí být uveřejněno vysvětlení soutěžních podmínek?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 144 odst. 1 (volba otevřené/užší soutěže), odst. 2 (uveřejnění na profilu po celou lhůtu; § 96 odst. 2–4 a § 99 obdobně; vysvětlení uveřejnit alespoň 14 dní před koncem lhůty), odst. 3 písm. a)–f) (povinné náležitosti pro služby v oddílu 71 CPV — mj. jména členů poroty, způsob zajištění anonymity, výše cen/odměn, práva k duševnímu vlastnictví, investiční náklady, způsob uveřejnění návrhů), odst. 4 (mezinárodní sankce), odst. 5 (komunikace dle § 211).
+- *Související ustanovení téhož zákona:* § 96, § 99 (zadávací dokumentace, vysvětlení), § 148 (porota), § 211–212.
+- *Související předpisy:* čl. 78–82 směrnice 2014/24/EU; Soutěžní řád České komory architektů (praxe).
+- *Judikatura:* obecný výklad zásady transparentnosti — účastník musí předem znát složení poroty, aby mohl posoudit její nezávislost.
+
+**4. Subsumpce.** Pro služby v oddílu 71 CPV stanoví odst. 3 písm. a) jako **povinnou** náležitost jména (resp. jména a příjmení) členů poroty. Jejich neuvedení je porušením zákona bez ohledu na motiv (ochrana před lobbingem). Vysvětlení soutěžních podmínek bylo uveřejněno 8 dní před koncem lhůty, ač odst. 2 vyžaduje uveřejnění **alespoň 14 dní** předem — i tato podmínka je porušena.
+
+**5. Řešení.** Město musí v soutěžních podmínkách uvést jména členů poroty a vysvětlení uveřejnit alespoň 14 dní před koncem lhůty pro podání návrhů. Obě námitky jsou důvodné. Procesní kroky: doplnit jména porotců do podmínek; je-li vysvětlení uveřejněno později než 14 dní předem, přiměřeně prodloužit lhůtu pro podání návrhů (analogicky § 99). Riziko: ÚOHS shledá netransparentnost (porušení odst. 2 a 3 písm. a) a uloží nápravné opatření; nedostatek může zpochybnit celou soutěž.
+
+**6. Varianty.** (a) Kdyby šlo o soutěž o návrh **mimo** oddíl 71 CPV, povinné náležitosti odst. 3 by se neuplatnily a jména porotců by zákon výslovně nevyžadoval (uplatnily by se však zásady § 6). (b) Kdyby město uveřejnilo vysvětlení včas (≥ 14 dní předem), námitka opožděnosti by odpadla.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „ochrana porotců":* Město namítne, že utajení jmen chrání porotce před nátlakem. Neutralizace: odst. 3 písm. a) je kogentní; transparentnost složení poroty (možnost posoudit nezávislost a podjatost) převažuje nad obavou z lobbingu, kterou řeší jiné nástroje (čestná prohlášení dle § 148).
+- *Protiargument „8 dní postačuje":* Lze tvrdit, že kratší lhůta na vysvětlení dostačuje. Neutralizace: odst. 2 stanoví minimum 14 dní; jeho nedodržení je vadou bez ohledu na obsah vysvětlení.
+- *Slabé místo:* U vícefázových či mezinárodních soutěží může být zajištění všech náležitostí odst. 3 (zejm. práva k duševnímu vlastnictví a investiční náklady) náročné; jejich neúplné vymezení zakládá riziko sporu.
+
+#### H. Praktický závěr
+
+Soutěžní podmínky se uveřejňují na profilu zadavatele po celou lhůtu pro podání návrhů; obdobně se použijí § 96 odst. 2–4 a § 99 a vysvětlení musí být uveřejněno alespoň 14 dní před koncem lhůty. U služeb v oddílu 71 CPV musí podmínky obsahovat šest povinných náležitostí (jména porotců, zajištění anonymity, výši cen/odměn, práva k duševnímu vlastnictví, investiční náklady, způsob uveřejnění návrhů). Sankcionovaným účastníkům nelze udělit ceny/odměny.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je v podmínkách stanovena forma soutěže (otevřená/užší) podle odst. 1?
+- [ ] Jsou podmínky uveřejněny na profilu po celou lhůtu a je vysvětlení uveřejněno alespoň 14 dní předem (odst. 2)?
+- [ ] U služeb v oddílu 71 CPV: obsahují podmínky všech šest náležitostí dle odst. 3 písm. a)–f) (zejm. jména porotců, zajištění anonymity, práva k duševnímu vlastnictví)?
+- [ ] Je ošetřeno, že sankcionovaným účastníkům nebudou uděleny ceny/odměny (odst. 4)?
+- [ ] Probíhá komunikace elektronicky dle § 211 (odst. 5)?
+
+**Typicky rozhodné důkazy / podklady:** soutěžní podmínky a doklad o jejich uveřejnění na profilu, seznam členů poroty, popis zajištění anonymity, ujednání o právech k duševnímu vlastnictví, vysvětlení soutěžních podmínek s datem uveřejnění.
+
 ---
 
 ### § 145 — Otevřená soutěž o návrh
@@ -983,6 +1680,42 @@ Otevřená soutěž o návrh je **jednofázová** — zadavatel oznámí vyhlá�
 - **Speciální lhůta pro architektonické soutěže** (CPV oddíl 71): **45 dnů**. Delší lhůta reflektuje vyšší pracnost přípravy architektonického návrhu.
 
 Tyto lhůty jsou **minimální** — zadavatel může (a v praxi často musí) stanovit lhůty delší, zejména u rozsáhlých projektů (urbanistické soutěže na celé městské části vyžadují měsíce přípravy).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Kraj vyhlašuje **otevřenou** architektonickou soutěž o návrh nového kulturního centra (služby v oddílu 71 CPV). V oznámení o zahájení stanoví lhůtu pro podání návrhů na 30 dnů od odeslání oznámení. Několik ateliérů upozorní, že lhůta je pro architektonický návrh nepřiměřeně krátká a odporuje zákonu. Kraj argumentuje, že 30 dnů odpovídá obecné lhůtě a že rychlost je v zájmu projektu. Účastníci: kraj (zadavatel), soutěžící ateliéry. Důkazy: oznámení o zahájení s uvedením lhůty, doklad o odeslání oznámení (§ 212).
+
+**2. Právní otázka.** Je v otevřené soutěži o návrh na architektonické služby (CPV oddíl 71) lhůta 30 dnů pro podání návrhů přípustná?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 145 odst. 1 (zahájení otevřené soutěže odesláním oznámení dle § 212; výzva neomezenému počtu dodavatelů), odst. 2 (lhůta pro podání návrhů nejméně 35 dnů, u služeb v oddílu 71 CPV nejméně 45 dnů od odeslání oznámení).
+- *Související ustanovení téhož zákona:* § 144 (soutěžní podmínky), § 146 (užší soutěž — srovnání lhůt), § 148 (porota), § 212.
+- *Související předpisy:* čl. 80–82 směrnice 2014/24/EU (lhůty v soutěžích o návrh).
+- *Judikatura:* obecný výklad, že minimální lhůty jsou kogentní a slouží reálné možnosti zpracovat kvalitní návrh.
+
+**4. Subsumpce.** Jde o **otevřenou** soutěž o návrh na služby v oddílu 71 CPV. Podle § 145 odst. 2 činí minimální lhůta pro podání návrhů **45 dnů** (nikoli obecných 35 dnů, které platí mimo oddíl 71). Lhůta 30 dnů je kratší než zákonné minimum a je tedy nezákonná; obecná lhůta 35 dnů se zde neuplatní, protože jde o architektonické služby.
+
+**5. Řešení.** Kraj musí stanovit lhůtu pro podání návrhů alespoň 45 dnů od odeslání oznámení; námitky ateliérů jsou důvodné. Procesní kroky: prodloužit lhůtu na minimálně 45 dnů (a u rozsáhlých projektů zvážit lhůtu delší — minima jsou jen dolní mez). Riziko: zachování 30denní lhůty = porušení § 145 odst. 2 a důvod pro nápravné opatření ÚOHS; krátká lhůta navíc fakticky diskriminuje menší ateliéry.
+
+**6. Varianty.** (a) Kdyby soutěž **nesměřovala** ke službám v oddílu 71 CPV (např. soutěž o návrh grafického/komunikačního konceptu mimo oddíl 71), platilo by obecné minimum 35 dnů. (b) Kdyby šlo o **užší** soutěž (§ 146), platila by jiná struktura lhůt (žádost o účast ≥ 20 dnů, návrhy ≥ 30 dnů, u oddílu 71 CPV ≥ 45 dnů od výzvy).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „rychlost projektu":* Kraj namítne, že kratší lhůta urychlí realizaci. Neutralizace: minimální lhůty jsou kogentní; zájem na rychlosti je nemůže zkrátit a krátká lhůta ohrožuje kvalitu i konkurenci.
+- *Protiargument „35 dnů jako obecná lhůta":* Lze tvrdit, že postačí obecných 35 dnů. Neutralizace: pro služby v oddílu 71 CPV platí speciální delší lhůta 45 dnů, která má přednost.
+- *Slabé místo:* Zařazení předmětu pod oddíl 71 CPV (architektonické/inženýrské/projektové služby) je určující pro délku lhůty; chybná klasifikace CPV vede k nesprávně stanovené lhůtě.
+
+#### H. Praktický závěr
+
+Otevřená soutěž o návrh je jednofázová: zadavatel oznámí vyhlášení a každý dodavatel může přímo podat návrh. Minimální lhůta pro podání návrhů činí 35 dnů, u architektonických služeb (CPV oddíl 71) 45 dnů od odeslání oznámení; jde o kogentní minima, která je u rozsáhlých projektů namístě prodloužit.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla otevřená soutěž zahájena odesláním oznámení dle § 212 s výzvou neomezenému počtu dodavatelů (odst. 1)?
+- [ ] Je lhůta pro podání návrhů alespoň 35 dnů (a u služeb v oddílu 71 CPV alespoň 45 dnů) od odeslání oznámení (odst. 2)?
+- [ ] Je u rozsáhlých/náročných projektů zvážena lhůta delší než zákonné minimum?
+- [ ] Je správně určeno, zda předmět spadá do oddílu 71 CPV (rozhodné pro délku lhůty)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení soutěže s uvedením lhůty, doklad o odeslání oznámení (§ 212), klasifikace předmětu dle CPV (zařazení do oddílu 71), soutěžní podmínky.
 
 ---
 
@@ -1026,6 +1759,43 @@ Vyloučeni jsou:
 
 Vyloučení musí být odůvodněno a oznámeno; lze proti němu podat námitky.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Město vyhlašuje **užší** architektonickou soutěž o návrh nového náměstí (služby v oddílu 71 CPV). V oznámení o zahájení uvede, že přímo vyzve k podání návrhů 3 renomované ateliéry (dle odst. 3), a současně si vyhradí snížení počtu účastníků v první fázi na základě stanoviska poroty podle referencí. V soutěžních podmínkách stanoví, že k podání návrhů bude vyzváno celkem **5** účastníků. Jeden ze zájemců namítá, že kombinace přímého vyzvání 3 ateliérů a celkového počtu 5 vyzvaných odporuje zákonu. Účastníci: město (zadavatel), zájemci o účast. Důkazy: oznámení o zahájení, soutěžní podmínky, žádosti o účast, stanovisko poroty ke snížení počtu.
+
+**2. Právní otázka.** Smí město při přímém vyzvání 3 ateliérů podle § 146 odst. 3 stanovit celkový počet účastníků vyzvaných k podání návrhů na 5?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 146 odst. 1 (zahájení odesláním oznámení s výzvou k podání žádostí o účast; § 58 obdobně), odst. 2 (lhůty: žádost o účast ≥ 20 dnů; návrhy ≥ 30 dnů, u oddílu 71 CPV ≥ 45 dnů od výzvy), odst. 3 (možnost přímo uvést dodavatele, vyzve-li alespoň 3), odst. 4 (posouzení žádostí; snížení počtu na základě stanoviska poroty dle jasných a nediskriminačních kritérií; při souběhu s odst. 3 nesmí být počet vyzvaných nižší než dvojnásobek počtu dodavatelů dle odst. 3; vyloučení nevyhovujících a nevybraných).
+- *Související ustanovení téhož zákona:* § 58 (užší řízení), § 148 (porota), § 144 (soutěžní podmínky), § 147 (vícefázové snižování).
+- *Související předpisy:* čl. 80 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že omezení počtu účastníků musí být předem vyhrazené, objektivní a nediskriminační.
+
+**4. Subsumpce.** Město přímo vyzývá 3 dodavatele (odst. 3) — to je přípustné (minimum 3). Současně provádí snížení počtu (odst. 4). Při souběhu obou postupů však odst. 4 vyžaduje, aby celkový počet vyzvaných k podání návrhů nebyl nižší než **dvojnásobek** počtu přímo uvedených dodavatelů, tj. nejméně **6** (2 × 3). Stanovený počet **5** je nižší než toto minimum — je tedy v rozporu s § 146 odst. 4.
+
+**5. Řešení.** Město musí celkový počet účastníků vyzvaných k podání návrhů zvýšit alespoň na 6 (dvojnásobek 3 přímo uvedených), nebo snížit počet přímo uvedených dodavatelů. Námitka zájemce je důvodná. Procesní kroky: upravit soutěžní podmínky (počet ≥ 6); snížení počtu provést na základě stanoviska poroty a podle jasných a nediskriminačních kritérií; nevybrané a nevyhovující vyloučit s odůvodněním. Riziko: zachování počtu 5 = porušení odst. 4 a důvod pro nápravné opatření.
+
+**6. Varianty.** (a) Kdyby město přímo neuvádělo žádné dodavatele (nepoužilo odst. 3), pravidlo o dvojnásobku by se neuplatnilo a počet vyzvaných by se řídil jen vyhrazeným omezením a stanoviskem poroty. (b) Kdyby přímo uvedlo 2 dodavatele (nesplnilo minimum 3), nešlo by postup dle odst. 3 vůbec použít.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „5 je dost":* Město namítne, že 5 účastníků zajišťuje dostatečnou konkurenci. Neutralizace: odst. 4 stanoví při souběhu s odst. 3 kogentní minimum dvojnásobku (zde 6); subjektivní úvaha o „dostatečnosti" je irelevantní.
+- *Protiargument „přímé vyzvání renomé":* Lze hájit přímé oslovení renomovaných ateliérů. Neutralizace: to je přípustné (odst. 3, min. 3), ale jen za současného zachování prostoru pro otevřenou konkurenci (dvojnásobek dle odst. 4).
+- *Slabé místo:* Kritéria pro snížení počtu (reference, portfolia) musí být jasná a nediskriminační; vágní nebo subjektivní kritéria jsou napadnutelná jako diskriminační.
+
+#### H. Praktický závěr
+
+Užší soutěž o návrh je dvoufázová (žádost o účast ≥ 20 dnů; návrhy ≥ 30 dnů, u oddílu 71 CPV ≥ 45 dnů od výzvy). Zadavatel může přímo uvést dodavatele, vyzve-li alespoň 3; provádí-li současně snížení počtu, musí být počet vyzvaných k podání návrhů alespoň dvojnásobkem počtu přímo uvedených. Snížení se děje na základě stanoviska poroty podle jasných a nediskriminačních kritérií.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Byla užší soutěž zahájena oznámením s výzvou k podání žádostí o účast a aplikací § 58 obdobně (odst. 1)?
+- [ ] Jsou dodrženy lhůty (žádost o účast ≥ 20 dnů; návrhy ≥ 30 dnů, u oddílu 71 CPV ≥ 45 dnů od výzvy)?
+- [ ] Pokud zadavatel přímo uvádí dodavatele: je jich alespoň 3 (odst. 3)?
+- [ ] Při souběhu s odst. 3: je počet vyzvaných k podání návrhů alespoň dvojnásobkem počtu přímo uvedených (odst. 4)?
+- [ ] Bylo snížení počtu provedeno na základě stanoviska poroty a podle jasných a nediskriminačních kritérií?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení (počet přímo uvedených dodavatelů), soutěžní podmínky (vyhrazení a kritéria snížení, celkový počet vyzvaných), žádosti o účast, stanovisko poroty ke snížení počtu, odůvodnění vyloučení nevybraných.
+
 ---
 
 ### § 147 — Snížení počtu návrhů
@@ -1048,6 +1818,43 @@ Soutěž o návrh může proběhnout ve **více fázích** s postupným snižov�
 > Účastníkům druhé a třetí fáze se zpravidla vyplácí odměna za účast (rozdílná podle fáze).
 
 **Pozor:** Pravidlo § 147 se odlišuje od pravidla **§ 146 odst. 4** — § 146 odst. 4 upravuje **jednorázové snížení** počtu žádostí o účast před první fází podání návrhů; § 147 umožňuje **postupné snižování** během průběhu soutěže (více kol).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Město vede architektonickou soutěž o návrh školy a v soutěžních podmínkách si vyhradilo, že soutěž proběhne **ve dvou fázích** s možností snížení počtu návrhů: v 1. fázi se podají ideové skici (sníží se na 5 nejlepších), ve 2. fázi se podají detailní projekty. Po vyhodnocení 1. fáze chce porota postoupit do 2. fáze jen 2 návrhy, ačkoli v soutěžních podmínkách bylo uvedeno postoupení 5 návrhů; navíc kritérium pro snížení nebylo v podmínkách jasně popsáno. Jeden z vyřazených ateliérů namítá netransparentnost snížení. Účastníci: město (zadavatel), porota, soutěžící ateliéry. Důkazy: soutěžní podmínky (vyhrazení vícefázovosti a kritéria), zpráva poroty o snížení počtu návrhů.
+
+**2. Právní otázka.** Lze v soutěži o návrh snižovat počet návrhů ve více fázích a za jakých podmínek (vyhrazení, kritéria)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 147 — vyhrazení vícefázového průběhu soutěže s možností snížení počtu návrhů v jejím průběhu; § 112 se použije obdobně.
+- *Související ustanovení téhož zákona:* § 112 (snižování počtu předběžných nabídek v JŘSU — kritéria, transparentnost), § 146 odst. 4 (jednorázové snížení počtu žádostí o účast — odlišný institut), § 148 (porota, anonymita), § 144 (soutěžní podmínky).
+- *Související předpisy:* čl. 80 odst. 2 směrnice 2014/24/EU (snižování počtu v soutěžích o návrh).
+- *Judikatura:* obecný výklad, že snižování počtu musí probíhat podle předem stanovených, jasných a nediskriminačních kritérií a být doloženo ve zprávě.
+
+**4. Subsumpce.** Vícefázové snižování počtu návrhů je přípustné, pokud bylo **vyhrazeno** v soutěžních podmínkách (zde ano) a probíhá podle předem stanovených kritérií (§ 112 obdobně). Dvě pochybení: (i) porota chce postoupit jen 2 návrhy, ač podmínky stanovily 5 — odchylka od vlastních soutěžních podmínek je nepřípustná (vázanost zadávacími podmínkami); (ii) kritérium pro snížení nebylo v podmínkách jasně popsáno — to porušuje požadavek na jasná a nediskriminační kritéria plynoucí z § 112 obdobně a ze zásad § 6.
+
+**5. Řešení.** Snížení musí proběhnout přesně podle soutěžních podmínek (postoupení 5 návrhů) a podle předem jasně stanovených, nediskriminačních kritérií; nejasné kritérium nelze dotvářet zpětně. Námitka vyřazeného ateliéru je důvodná. Procesní kroky: snížení provést v souladu s podmínkami a § 112, doložit je ve zprávě poroty; nelze-li kritérium objektivně aplikovat, je vada neodstranitelná bez nápravy soutěžních podmínek. Riziko: ÚOHS shledá netransparentní snížení a uloží nápravné opatření; vadné kolo zpochybní celou soutěž.
+
+**6. Varianty.** (a) Kdyby šlo o **jednorázové** snížení počtu žádostí o účast před první fází návrhů, aplikoval by se § 146 odst. 4 (na základě stanoviska poroty), nikoli § 147. (b) Kdyby vícefázovost nebyla vyhrazena v soutěžních podmínkách, snižovat počet návrhů v průběhu by nebylo možné vůbec.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „porota je suverénní":* Lze tvrdit, že porota může počet postupujících upravit dle kvality. Neutralizace: porota i zadavatel jsou vázáni soutěžními podmínkami; odchylka (2 místo 5) je porušením vázanosti a transparentnosti.
+- *Protiargument „kritéria byla implicitní":* Město může namítnout, že kritéria plynou z povahy soutěže. Neutralizace: § 112 obdobně i zásady § 6 vyžadují předem **jasná** a nediskriminační kritéria; implicitní kritéria nestačí.
+- *Slabé místo:* Záměna § 147 (vícefázové snižování) a § 146 odst. 4 (jednorázové snížení žádostí) vede k aplikaci nesprávných pravidel; je třeba rozlišit fázi a institut.
+
+#### H. Praktický závěr
+
+Soutěž o návrh může proběhnout ve více fázích s postupným snižováním počtu návrhů, pokud je to vyhrazeno v soutěžních podmínkách a děje se podle předem jasných a nediskriminačních kritérií (§ 112 obdobně). Tento institut je odlišný od jednorázového snížení počtu žádostí o účast dle § 146 odst. 4. Zadavatel i porota jsou vázáni soutěžními podmínkami.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo vícefázové snižování počtu návrhů vyhrazeno v soutěžních podmínkách (§ 147)?
+- [ ] Probíhá snižování podle předem stanovených jasných a nediskriminačních kritérií (§ 112 obdobně)?
+- [ ] Odpovídá počet postupujících návrhů soutěžním podmínkám (vázanost)?
+- [ ] Je snížení doloženo ve zprávě poroty a respektuje anonymitu (§ 148)?
+- [ ] Nejde ve skutečnosti o jednorázové snížení žádostí o účast dle § 146 odst. 4 (jiný institut)?
+
+**Typicky rozhodné důkazy / podklady:** soutěžní podmínky (vyhrazení vícefázovosti a kritéria snížení), zprávy poroty z jednotlivých fází, dokumentace o aplikaci kritérií a počtech postupujících návrhů, doklady o zachování anonymity.
 
 ---
 
@@ -1148,6 +1955,43 @@ Pokud se na účastníka vztahují mezinárodní sankce:
 
 Diferencovaný přístup respektuje zájem na realizaci díla — sankce na účastníka, který nebyl vybrán, nevede k povinnému vyloučení (jeho účast nemá hmotný dopad na výběr).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Město pořádá otevřenou architektonickou soutěž o návrh nové radnice (CPV oddíl 71). Sedmičlenná porota (4 nezávislí architekti, 3 zástupci města) sestaví pořadí návrhů a vyhotoví zprávu, v níž však u jednotlivých návrhů jen stručně konstatuje, že „nejlépe naplňuje zadání", aniž rozvádí posouzení podle všech předem stanovených hodnotících kritérií (urbanistické řešení, provozní efektivita, náklady, udržitelnost). Vyřazený ateliér namítá, že zpráva je nepřezkoumatelná, neboť neobsahuje posouzení všech kritérií, a že tím je porušena zásada transparentnosti. Účastníci: město (zadavatel), porota, soutěžící ateliéry. Důkazy: soutěžní podmínky s hodnotícími kritérii, zpráva o hodnocení návrhů, čestná prohlášení členů poroty.
+
+**2. Právní otázka.** Splňuje zpráva poroty, která neobsahuje posouzení všech předem stanovených hodnotících kritérií, požadavky § 148 odst. 5, a je-li zadavatel vázán takovým stanoviskem poroty?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 148 odst. 1 (složení poroty — fyzické osoby, zákaz střetu zájmů dle § 44, většina nezávislých, čestná prohlášení; u oddílu 71 CPV souhlas se soutěžními podmínkami), odst. 2 (odborné složení — alespoň polovina s požadovanou kvalifikací), odst. 4 (anonymita do dosažení stanoviska), odst. 5 (zpráva s pořadím dle kritérií z oznámení), odst. 7 (vázanost zadavatele stanoviskem; nové hodnocení při porušení postupu).
+- *Související ustanovení téhož zákona:* § 6 (zásady, zejm. transparentnost), § 44 (střet zájmů), § 77 odst. 2 (profesní způsobilost), § 149 (oznámení o výběru).
+- *Související předpisy:* čl. 78–82 směrnice 2014/24/EU.
+- *Judikatura:* NSS 22 As 233/2025 (cit. v komentáři) — zpráva o hodnocení návrhu podle § 148 odst. 5 musí být dostatečně podrobná, tj. obsahovat posouzení všech předem stanovených hodnotících kritérií, aby byl postup zadavatele přezkoumatelný a transparentní; jelikož je zadavatel stanoviskem poroty vázán (odst. 7), musí být ve zprávě postup poroty zachycen.
+
+**4. Subsumpce.** Zpráva poroty neobsahuje posouzení všech předem stanovených hodnotících kritérií, omezuje se na obecné konstatování. Podle § 148 odst. 5 ve spojení se zásadou transparentnosti (§ 6) a závěry NSS 22 As 233/2025 je taková zpráva **nedostatečná** — není přezkoumatelná. Vázanost zadavatele stanoviskem poroty (odst. 7) přitom zesiluje požadavek na podrobnost zprávy: stanovisko, jímž je zadavatel vázán, musí být odůvodněné a doložitelné.
+
+**5. Řešení.** Zpráva nesplňuje § 148 odst. 5; zadavatel by neměl na jejím základě o výběru rozhodnout. Namístě je nové hodnocení podle odst. 7 — zadavatel rozhodne o novém hodnocení (provede je původní nebo nová porota) při zachování anonymity a doplní zprávu o posouzení všech kritérií; důvody připojí k původní zprávě. Procesní kroky: vrátit věc porotě k doplnění/přepracování zprávy tak, aby obsahovala posouzení všech kritérií. Riziko: rozhodnutí o výběru na podkladě nepřezkoumatelné zprávy = porušení transparentnosti (§ 6) a § 148 odst. 5, důvod pro nápravné opatření ÚOHS i pro zrušení rozhodnutí soudem.
+
+**6. Varianty.** (a) Kdyby zpráva obsahovala odůvodněné posouzení všech předem stanovených kritérií, byla by přezkoumatelná a zadavatel by jí byl vázán (odst. 7) bez možnosti libovolně preferovat jiný návrh. (b) Kdyby porota při hodnocení porušila anonymitu (odst. 4) nebo postup dle soutěžních podmínek, zadavatel by musel rozhodnout o novém hodnocení rovněž podle odst. 7.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „porota hodnotí kreativně":* Lze tvrdit, že architektonické hodnocení je odborně-estetické a nelze je rozepsat po kritériích. Neutralizace: NSS 22 As 233/2025 výslovně žádá posouzení všech předem stanovených kritérií; odbornost hodnocení nezbavuje porotu povinnosti zachytit postup přezkoumatelně.
+- *Protiargument „vázanost = nelze přezkoumávat":* Zadavatel může namítnout, že je-li vázán stanoviskem poroty, nemůže do něj zasahovat. Neutralizace: odst. 7 mu naopak ukládá rozhodnout o novém hodnocení, zjistí-li porušení postupu (včetně nepřezkoumatelné zprávy).
+- *Slabé místo:* Míra podrobnosti zprávy („dostatečně podrobná") je relativní; hrozí spor o to, zda je posouzení jednotlivých kritérií dostatečné — judikatura (NSS 22 As 233/2025) však jasně určuje minimum (všechna kritéria).
+
+#### H. Praktický závěr
+
+Porota soutěže o návrh musí být složena z fyzických osob bez střetu zájmů (§ 44), s většinou nezávislých členů a (u kvalifikačních požadavků dle § 77 odst. 2) alespoň poloviční odbornou způsobilostí; hodnotí anonymní návrhy a vyhotoví zprávu s pořadím. Zpráva musí být dostatečně podrobná a obsahovat posouzení všech předem stanovených kritérií (NSS 22 As 233/2025), jinak je nepřezkoumatelná. Zadavatel je stanoviskem poroty vázán, ale při porušení postupu (včetně nedostatečné zprávy) musí rozhodnout o novém hodnocení (odst. 7).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Je porota složena z fyzických osob, bez střetu zájmů (§ 44), s většinou nezávislých členů a čestnými prohlášeními (odst. 1)?
+- [ ] Má při profesních požadavcích (§ 77 odst. 2) alespoň polovina porotců požadovanou/rovnocennou kvalifikaci (odst. 2)?
+- [ ] Byla zachována anonymita návrhů až do dosažení stanoviska (odst. 4)?
+- [ ] Obsahuje zpráva posouzení všech předem stanovených hodnotících kritérií a pořadí návrhů (odst. 5; NSS 22 As 233/2025)?
+- [ ] Při porušení postupu/nedostatečné zprávě: rozhodl zadavatel o novém hodnocení při zachování anonymity (odst. 7)?
+
+**Typicky rozhodné důkazy / podklady:** soutěžní podmínky s hodnotícími kritérii, zpráva o hodnocení návrhů podepsaná členy poroty, čestná prohlášení a (u oddílu 71 CPV) souhlasy členů poroty se soutěžními podmínkami, doklady o zajištění anonymity, případné rozhodnutí o novém hodnocení s odůvodněním.
+
 ---
 
 ### § 149 — Oznámení o výběru návrhu
@@ -1194,6 +2038,42 @@ Dokud soutěž **není ukončena**, nelze zadat navazující veřejnou zakázku 
 
 Zadavatel **si může vyhradit** možnost zrušit soutěž **před rozhodnutím poroty** — typicky při změně potřeb, financování nebo politické situace. Podmínkou je, že soutěžní podmínky musí současně stanovit **podmínky odškodnění účastníků** (proporcionální náhrada nákladů na přípravu návrhu). Bez vyhrazení a bez podmínek odškodnění **nelze** soutěž v této fázi zrušit (mimo důvody dle § 127 odst. 2).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Po vyhodnocení architektonické soutěže o návrh radnice oznámí město výběr vítězného návrhu a zamýšlí ihned (následující den) zadat zpracování projektové dokumentace vítězi v jednacím řízení bez uveřejnění (§ 65). Proti výběru však jeden z účastníků podá ve lhůtě námitky. Město přesto JŘBU zahájí s tím, že „výběr je pravomocný". Vítěz je navíc v mezidobí zařazen na sankční seznam podle zákona o provádění mezinárodních sankcí. Účastníci: město (zadavatel), vybraný účastník (vítěz), namítající účastník. Důkazy: oznámení o výběru, podané námitky, doklad o sankčním zařazení vítěze, zpráva poroty s pořadím.
+
+**2. Právní otázka.** Kdy je soutěž o návrh ukončena (a tedy kdy lze navázat JŘBU dle § 65) a jak se postupuje, je-li vybraný účastník po výběru vyloučen?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 149 odst. 1 (oznámení výběru všem účastníkům), odst. 2 (při vyloučení vybraného účastníka lze vybrat další návrh v pořadí dle zprávy), odst. 3 písm. a)–d) (okamžik ukončení — marné uplynutí lhůty pro námitky / pro návrh k ÚOHS / právní moc rozhodnutí ÚOHS / právní moc rozhodnutí o zrušení dle § 263), odst. 4 (vyhrazené zrušení před rozhodnutím poroty jen s podmínkami odškodnění).
+- *Související ustanovení téhož zákona:* § 65 (navazující JŘBU), § 148 (porota, sankce — odst. 8), § 245–251 (námitky, návrh k ÚOHS), § 263 (zrušení), § 127.
+- *Související předpisy:* zákon č. 69/2006 Sb., o provádění mezinárodních sankcí; čl. 32 odst. 4 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že JŘBU musí navazovat na **ukončenou** soutěž; dokud běží přezkum, soutěž ukončena není.
+
+**4. Subsumpce.** Proti výběru byly ve lhůtě podány námitky — soutěž proto podle § 149 odst. 3 písm. a) **není ukončena** (lhůta pro námitky neuplynula marně). Navázání JŘBU dle § 65 je tedy předčasné a nepřípustné. Současně byl vítěz zařazen na sankční seznam: podle § 149 odst. 2 (ve spojení s § 148 odst. 8) jej lze vyloučit a za vybraný se považuje další návrh v pořadí dle zprávy poroty.
+
+**5. Řešení.** Město nesmí zahájit JŘBU, dokud soutěž není ukončena (musí být vyřízeny námitky, popř. návrh k ÚOHS — odst. 3). Sankcionovaného vítěze vyloučí a podle odst. 2 může vybrat další návrh v pořadí. Procesní kroky: rozhodnout o námitkách; po ukončení soutěže (odst. 3) případně navázat JŘBU s (novým) vítězem. Riziko: JŘBU zahájené před ukončením soutěže = zadání mimo zákonný postup (přestupek, neplatnost/zákaz plnění smlouvy).
+
+**6. Varianty.** (a) Kdyby žádné námitky podány nebyly a lhůta marně uplynula, soutěž by byla ukončena (odst. 3 písm. a) a JŘBU by bylo možné zahájit. (b) Kdyby si město v soutěžních podmínkách vyhradilo zrušení před rozhodnutím poroty a stanovilo podmínky odškodnění (odst. 4), mohlo by soutěž v této fázi zrušit; bez vyhrazení a odškodnění nikoli (mimo důvody dle § 127 odst. 2).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „výběr je pravomocný":* Město namítne, že oznámením výběru je věc skončena. Neutralizace: § 149 odst. 3 váže ukončení na marné uplynutí lhůt pro opravné prostředky, resp. na právní moc rozhodnutí; podané námitky ukončení odkládají.
+- *Protiargument „vyloučení vítěze ruší soutěž":* Lze tvrdit, že po vyloučení vítěze je nutné soutěž opakovat. Neutralizace: odst. 2 umožňuje vybrat další návrh v pořadí dle zprávy poroty — opakování soutěže není nutné.
+- *Slabé místo:* Souběh institutů (námitky dle odst. 3, vyloučení vítěze dle odst. 2, sankce dle § 148 odst. 8) je procesně náročný; nesprávné pořadí kroků (zejm. předčasné JŘBU) je častou a závažnou chybou.
+
+#### H. Praktický závěr
+
+Výběr návrhu se oznamuje všem účastníkům; je-li vybraný účastník vyloučen, lze vybrat další návrh v pořadí dle zprávy poroty (odst. 2). Soutěž je ukončena teprve marným uplynutím lhůt pro námitky/návrh k ÚOHS nebo právní mocí rozhodnutí ÚOHS či o zrušení (odst. 3) — teprve poté lze navázat JŘBU dle § 65. Zrušit soutěž před rozhodnutím poroty lze jen při vyhrazení a stanovení podmínek odškodnění (odst. 4).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo oznámení o výběru odesláno všem účastníkům soutěže (odst. 1)?
+- [ ] Při vyloučení vybraného účastníka: byl vybrán další návrh v pořadí dle zprávy poroty (odst. 2)?
+- [ ] Je soutěž skutečně ukončena podle odst. 3 (marné uplynutí lhůt / právní moc rozhodnutí) před zahájením navazujícího JŘBU dle § 65?
+- [ ] Při zrušení před rozhodnutím poroty: bylo zrušení vyhrazeno a jsou stanoveny podmínky odškodnění účastníků (odst. 4)?
+
+**Typicky rozhodné důkazy / podklady:** oznámení o výběru a doklad o jeho odeslání všem účastníkům, zpráva poroty s pořadím návrhů, evidence podaných námitek/návrhů k ÚOHS a běhu lhůt, doklad o případném vyloučení vítěze (např. sankční zařazení), soutěžní podmínky s vyhrazením zrušení a odškodnění.
+
 ---
 
 ### § 150 — Oznámení o ukončení soutěže o návrh
@@ -1220,6 +2100,42 @@ Pro architektonické soutěže (CPV oddíl 71) zákon stanoví **specifickou arc
 - pro budoucí soutěžící (inspirace, srovnání).
 
 Poznámka pod čarou 34) odkazuje na zákon č. 360/1992 Sb., o výkonu povolání autorizovaných architektů a o výkonu povolání autorizovaných inženýrů a techniků činných ve výstavbě, kterým je ČKA zřízena.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Po ukončení architektonické soutěže o návrh nového divadla (CPV oddíl 71) město do 20 dnů odešle do Věstníku oznámení o výsledku soutěže. Domnívá se však, že tím jsou všechny jeho povinnosti splněny, a kompletní dokumentaci o soutěži (stanovisko poroty a všechny návrhy) České komoře architektů (ČKA) nezašle s tím, že „postačí archivace u zadavatele". ČKA i odborná veřejnost upozorní, že u architektonických soutěží je zákonná povinnost dokumentaci ČKA odeslat. Účastníci: město (zadavatel), ČKA, soutěžící. Důkazy: oznámení o výsledku soutěže (§ 212), kompletní soutěžní dokumentace, stanovisko poroty, návrhy v elektronické podobě.
+
+**2. Právní otázka.** Jaké uveřejňovací a archivační povinnosti má zadavatel po ukončení (zrušení) soutěže o návrh, a platí u architektonických soutěží (CPV oddíl 71) zvláštní povinnost vůči ČKA?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 150 odst. 1 (odeslání oznámení o výsledku soutěže do Věstníku do 30 dnů od zrušení/ukončení; souhrnné uveřejnění zde výslovně nepřipuštěno), odst. 2 (u služeb v oddílu 71 CPV odeslání dokumentace o soutěži včetně stanoviska poroty a všech návrhů v elektronické podobě ČKA — pozn. pod čarou 34).
+- *Související ustanovení téhož zákona:* § 212 (způsob uveřejnění), § 149 (ukončení soutěže), § 148 (zpráva poroty), § 126.
+- *Související předpisy:* zákon č. 360/1992 Sb., o výkonu povolání autorizovaných architektů a inženýrů (zřízení ČKA — pozn. pod čarou 34); čl. 50 směrnice 2014/24/EU.
+- *Judikatura:* obecný výklad, že zvláštní zákonné povinnosti (zde archivace u ČKA) nelze nahradit interní archivací zadavatele.
+
+**4. Subsumpce.** Odeslání oznámení o výsledku do Věstníku do 20 dnů splňuje 30denní lhůtu dle odst. 1. Tím však povinnosti nekončí: u služeb v oddílu 71 CPV stanoví odst. 2 **samostatnou** povinnost odeslat ČKA kompletní dokumentaci o soutěži včetně stanoviska poroty a **všech** návrhů (nejen vítězného) v elektronické podobě. Interní archivace u zadavatele tuto povinnost nenahrazuje — podmínka odst. 2 není splněna.
+
+**5. Řešení.** Město musí kromě oznámení do Věstníku (odst. 1) odeslat ČKA kompletní dokumentaci o soutěži (stanovisko poroty + všechny návrhy) v elektronické podobě (odst. 2). Procesní kroky: zkompletovat dokumentaci, zajistit elektronické předání ČKA; ověřit, že byly odeslány všechny návrhy, nikoli jen vítězný. Riziko: nesplnění odst. 2 je porušením zákona (a maří účel veřejně dostupné databáze architektonických soutěží); může být vytýkáno v rámci kontroly i dozoru ÚOHS.
+
+**6. Varianty.** (a) Kdyby soutěž **nesměřovala** ke službám v oddílu 71 CPV, povinnost vůči ČKA dle odst. 2 by nevznikla a postačovalo by oznámení o výsledku do Věstníku (odst. 1). (b) Kdyby město chtělo uveřejnit výsledek souhrnně, narazilo by na to, že § 150 souhrnné uveřejnění (na rozdíl od § 137/§ 142 u dílčích zakázek) výslovně nepřipouští.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument „archivace u zadavatele stačí":* Město namítne, že dokumentaci uchovává samo. Neutralizace: odst. 2 ukládá odeslání ČKA jako samostatnou povinnost se specifickým účelem (veřejně dostupná databáze, odborná i veřejná kontrola); interní archivace ji nenahrazuje.
+- *Protiargument „postačí vítězný návrh":* Lze tvrdit, že ČKA stačí vítězný návrh. Neutralizace: odst. 2 výslovně požaduje **všechny** návrhy a stanovisko poroty, nikoli jen vítězný návrh.
+- *Slabé místo:* U soutěží na pomezí oddílu 71 CPV (kombinace architektonických a jiných služeb) může být sporné, zda povinnost dle odst. 2 vzniká; rozhodné je správné zařazení předmětu dle CPV.
+
+#### H. Praktický závěr
+
+Po zrušení nebo ukončení soutěže o návrh zadavatel odešle oznámení o výsledku do Věstníku do 30 dnů (souhrnné uveřejnění zde není připuštěno). U architektonických soutěží (CPV oddíl 71) navíc platí zvláštní povinnost odeslat ČKA v elektronické podobě kompletní dokumentaci o soutěži včetně stanoviska poroty a všech návrhů; tato povinnost slouží vytvoření veřejně dostupné databáze a interní archivací ji nelze nahradit.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Bylo oznámení o výsledku soutěže odesláno do Věstníku do 30 dnů od zrušení/ukončení (odst. 1)?
+- [ ] Je zohledněno, že u § 150 souhrnné uveřejnění není připuštěno?
+- [ ] Jde o služby v oddílu 71 CPV (vznik povinnosti dle odst. 2)?
+- [ ] Byla ČKA odeslána kompletní dokumentace o soutěži včetně stanoviska poroty a **všech** návrhů v elektronické podobě (odst. 2)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o odeslání oznámení o výsledku do Věstníku (§ 212), kompletní soutěžní dokumentace, stanovisko poroty, všechny soutěžní návrhy v elektronické podobě, doklad o odeslání dokumentace ČKA, klasifikace předmětu dle CPV (oddíl 71).
 
 ---
 

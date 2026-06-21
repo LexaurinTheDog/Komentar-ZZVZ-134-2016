@@ -72,6 +72,42 @@ Odst. 4 obsahuje **negativní výčet** — v oblasti obrany/bezpečnosti nelze 
 
 **Zadavatel je tedy fakticky odkázán na užší řízení** (§ 58), **jednací řízení s uveřejněním** (§ 60–61), **jednací řízení bez uveřejnění** (§ 63–66) a **řízení se soutěžním dialogem** (§ 68), případně v podlimitním režimu na **zjednodušené podlimitní řízení** (§ 53).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR (veřejný zadavatel podle § 4 odst. 1) chce pořídit dodávku 5 000 ks nočního vidění (přístroje noktovizní techniky) spolu se servisní podporou a školením obsluhy na 10 let. Část elektroniky přístroje pracuje s utajovaným softwarem klasifikace „Důvěrné". Účastníky jsou tuzemský integrátor a německý výrobce. Pro posouzení režimu je třeba obstarat: technický popis přístroje, zařazení do Přílohy č. 5 ZZVZ (Společný seznam vojenského materiálu EU), analýzu, zda software obsahuje/vyžaduje utajované informace ve smyslu zák. č. 412/2005 Sb., a doložení životního cyklu (servis, modernizace).
+
+**2. Právní otázka.** Spadá zakázka pod režim části deváté podle § 187 odst. 1, a pokud ano, který okruh řízení smí zadavatel zvolit s ohledem na zákaz podle § 187 odst. 4?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 187 — pětičlenné vymezení předmětu (odst. 1), definice citlivosti (odst. 2), architektura aplikovatelných částí (odst. 3), negativní výčet vyloučených řízení (odst. 4).
+- *Související ustanovení téhož zákona:* Příloha č. 5 (vojenský materiál); § 29 písm. m) (esenciální bezpečnostní zájem — úplná výjimka); § 191 (zvláštní výjimky); § 198–200 (přípustná řízení); § 53, § 58, § 60, § 63, § 68.
+- *Související předpisy:* zákon č. 412/2005 Sb. (utajované informace); směrnice 2009/81/ES (DPD); čl. 346 SFEU; zákon č. 38/1994 Sb. (obchod s vojenským materiálem).
+- *Judikatura:* SDEU C-615/10 InsTiimi — výjimka pro bezpečnostní zájmy se vykládá restriktivně, vztahuje se na vojenský materiál a důkazní břemeno nese zadavatel; C-414/97 Komise v. Španělsko — nelze paušálně vyjmout celé kategorie nákupů.
+
+**4. Subsumpce.** Noční vidění je vojenským materiálem dle Přílohy č. 5 → naplněno písm. a). Servis a školení „přímo souvisejí" s dodávkou pro fáze životního cyklu → písm. c). Utajený software navíc zakládá citlivost (odst. 2 — utajované informace „obsahuje"/„vyžaduje"). Předmět tedy jednoznačně spadá pod § 187 odst. 1. Podle odst. 4 je vyloučeno otevřené řízení i DNS — zadavatel musí volit užší řízení, JŘsU, JŘBU nebo soutěžní dialog.
+
+**5. Řešení.** Zadavatel postupuje podle části deváté jako *lex specialis* (odst. 3) a zvolí zpravidla **užší řízení** (§ 58 ve spojení s § 200) nebo **JŘsU** (§ 199, který odpadá od podmínek § 60). Otevřené řízení by bylo důvodem pro nápravné opatření ÚOHS. Pokud by MO chtělo nákup zcela vyjmout ze ZZVZ, muselo by aktivně odůvodnit § 29 písm. m) — což pro standardní noktovizní techniku zpravidla neobstojí (nejde o nejvyšší citlivost a existuje soutěž).
+
+**6. Varianty.** (a) Kdyby šlo o čistě komerční termovizi bez vojenského určení a bez utajení (dual-use civilní prodej), režim části deváté by se neuplatnil a postupovalo by se podle obecné úpravy včetně otevřeného řízení. (b) Kdyby přístroj obsahoval kryptografický modul nejvyšší citlivosti pro strategické zpravodajství, otevřela by se cesta k § 29 písm. m) a vynětí ze ZZVZ.
+
+#### G. Protiargumenty a rizika
+
+- *„Vojenský materiál = automaticky mimo ZZVZ."* Nesprávné. Spadnutí pod Přílohu č. 5 zakládá režim části deváté, nikoli vynětí; vynětí vyžaduje samostatný titul (§ 29 písm. m, § 191) a aktivní odůvodnění. Neutralizace: vždy nejprve subsumovat předmět a teprve pak hledat výjimku.
+- *Záměna „pro výhradně vojenské účely" s povahou věci.* Pojem je funkční (účel užití), ne materiálový — riziko chybné kvalifikace u dvojího užití. Neutralizace: doložit deklarovaný a skutečný účel.
+- Slabé místo: hranice mezi „dotýká se" a „vyžaduje/obsahuje" utajované informace (odst. 2) je v praxi neostrá; chybí kasuistika ÚOHS přesně k této hranici — nutno opřít o stanovisko NBÚ ke konkrétnímu plnění.
+
+#### H. Praktický závěr
+
+Před zahájením řízení vždy proveďte dvoukrokový test: (1) spadá předmět pod některou z pěti kategorií odst. 1? (2) je-li ano, je dán titul pro vynětí (§ 29 písm. m, § 191), nebo se postupuje v některém z přípustných řízení (odst. 4)?
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Zařazení předmětu do Přílohy č. 5, resp. test citlivosti dle odst. 2 (vazba na zák. č. 412/2005 Sb.).
+- [ ] Vyloučení nepřípustných řízení (otevřené, inovační partnerství, soutěž o návrh dle části šesté hl. IV, DNS).
+- [ ] Doložení architektury aplikovatelných částí (odst. 3) a případného titulu výjimky s restriktivním odůvodněním.
+- [ ] U koncese: ověřit, že se část devátá nepoužije (postup dle části osmé).
+
+**Typicky rozhodné důkazy / podklady:** technický popis a zařazení předmětu, stanovisko NBÚ k utajení, analýza životního cyklu, odůvodnění volby druhu řízení, případně podklady k § 29 písm. m).
+
 ---
 
 ### § 188 — Zvláštní ustanovení o centrálním zadavateli
@@ -85,6 +121,42 @@ Odst. 4 obsahuje **negativní výčet** — v oblasti obrany/bezpečnosti nelze 
 Ustanovení rozšiřuje okruh přípustných centrálních zadavatelů (§ 9) o **evropský veřejný subjekt**. V praxi je tímto subjektem především **Evropská obranná agentura** (European Defence Agency, EDA), zřízená rozhodnutím Rady 2004/551/SZBP a fungující v rámci Společné zahraniční a bezpečnostní politiky EU. EDA může organizovat **společné nákupy členských států** (kategorie B+ programy spolupráce, EU CARD, PESCO projekty), jejichž výsledkem jsou rámcové dohody nebo specifické zakázky uzavírané pro více členských států.
 
 Smysl § 188: pokud Ministerstvo obrany ČR (nebo jiný český zadavatel) realizuje nákup **prostřednictvím EDA nebo obdobného evropského subjektu**, není povinen samostatně vést zadávací řízení podle ZZVZ; postupy EDA jsou akceptovány jako rovnocenné. Praktickými příklady jsou společné nákupy munice (programy EDIRPA, ASAP), letectví (MMF — Multinational Multirole Tanker Transport Fleet) nebo dronové schopnosti.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR se rozhodne pořídit munici ráže 155 mm prostřednictvím společného nákupu organizovaného **Evropskou obrannou agenturou (EDA)** v rámci programu typu EDIRPA/ASAP. EDA vede vlastní procedurální pravidla a uzavírá rámcovou dohodu pro více zúčastněných států. Pro posouzení je třeba obstarat: zakladatelský/zřizovací akt EDA (rozhodnutí Rady 2004/551/SZBP), pravidla nákupu EDA, dohodu o účasti ČR a doklad, že ČR čerpá dodávky právě skrze EDA.
+
+**2. Právní otázka.** Může MO ČR realizovat nákup prostřednictvím EDA, aniž samo vede zadávací řízení podle ZZVZ, opírajíc se o § 188 ve spojení s instituty centrálního zadavatele (§ 9)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 188 — rozšíření okruhu centrálních zadavatelů o evropský veřejný subjekt v oblasti obrany/bezpečnosti.
+- *Související ustanovení téhož zákona:* § 9 (centrální zadavatel), § 187 (režim části deváté), § 191 odst. 2 písm. g) (pravidla mezinárodní organizace), § 191 odst. 2 písm. a) (programy spolupráce ve VaV).
+- *Související předpisy:* rozhodnutí Rady 2004/551/SZBP (zřízení EDA); směrnice 2009/81/ES; rámec SZBP EU.
+- *Judikatura:* obecné zásady SDEU k centrálnímu zadávání (nákup přes pověřený subjekt nezakládá nové zadání u pověřitele), promítnuté do logiky § 9.
+
+**4. Subsumpce.** EDA je „evropský veřejný subjekt" ve smyslu § 188 → může být centrálním zadavatelem. ČR nakupuje skrze něj → nevede samostatné řízení; pravidla EDA jsou akceptována jako rovnocenná. Pozor na vztah k § 191 odst. 2 písm. g): nákup podle pravidel mezinárodní organizace je samostatným titulem nezadávat — § 188 a § 191 se mohou překrývat.
+
+**5. Řešení.** MO doloží účast v programu EDA a čerpání dodávek skrze něj; samostatné zadávací řízení podle části třetí/čtvrté nevede. Pokud nákup probíhá podle vlastních pravidel EDA jako mezinárodní organizace, lze paralelně argumentovat i § 191 odst. 2 písm. g). Riziko: ÚOHS může zkoumat, zda jde skutečně o nákup skrze EDA, nebo o pouhé formální „zaštítění" zakázky realizované fakticky national.
+
+**6. Varianty.** (a) Kdyby ČR pouze konzultovala specifikaci s EDA, ale smlouvu uzavírala sama s výrobcem, § 188 by se neuplatnil a bylo by nutné řádné řízení. (b) Kdyby nákup probíhal přes NSPA (NATO Support and Procurement Agency), titulem by byl spíše § 191 odst. 2 písm. g) než § 188.
+
+#### G. Protiargumenty a rizika
+
+- *„Účast v programu EDA znamená vždy vynětí ze ZZVZ."* Ne nutně — § 188 řeší přípustnost EDA jako centrálního zadavatele, samotné vynětí z řízení plyne z konstrukce centrálního zadávání (§ 9) a případně z § 191 odst. 2 písm. g). Neutralizace: doložit reálné čerpání skrze EDA.
+- Riziko zneužití: formální „přimknutí" k programu EDA jen na oko, aby se obešlo řízení. Neutralizace: prokázat věcnou účast a sdílení nákladů.
+- Slabé místo: pojem „evropský veřejný subjekt" není v zákoně blíže definován; vedle EDA mohou přicházet i jiné struktury (OCCAR má vlastní povahu) — nutno posoudit case-by-case.
+
+#### H. Praktický závěr
+
+§ 188 je úzké, ale prakticky cenné ustanovení pro mnohonárodní akvizice. Před spoléháním na něj ověřte právní povahu pověřeného subjektu a reálné čerpání dodávek skrze něj.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření, že pověřený subjekt je „evropský veřejný subjekt" (zejm. EDA).
+- [ ] Doklad o účasti ČR v programu a o čerpání dodávek skrze tento subjekt.
+- [ ] Posouzení souběhu s § 191 odst. 2 písm. g) (pravidla mezinárodní organizace).
+- [ ] Vyloučení fiktivního „zaštítění" fakticky národní zakázky.
+
+**Typicky rozhodné důkazy / podklady:** dohoda o účasti v programu EDA, procedurální pravidla EDA, doklad o sdílení nákladů, rámcová dohoda/objednávka realizovaná skrze EDA.
 
 ---
 
@@ -134,6 +206,42 @@ Odst. 3 transponuje koncept *joint in-house* (věc C-573/07 Sea, C-182/11 Econor
 
 Aplikuje se pouze § 189 jako *lex specialis*. Praktický rozdíl oproti obecnému § 11: úprava obrany/bezpečnosti nezná explicitní pravidlo o tom, že lze in-house režim použít i v opačném směru (osoba ovládaná → ovládajícímu zadavateli) a v sourozeneckých vztazích — to však neznamená, že je vyloučen; § 189 odst. 1 písm. c) hovoří o úkolech svěřených „jinými právnickými osobami, jež ovládající veřejný zadavatel rovněž ovládá", což sourozenecké zakázky předpokládá.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR je zřizovatelem státního podniku VOP CZ, s. p., zajišťujícího opravy a modernizaci pozemní techniky. MO chce zadat VOP CZ generální opravu tanků bez zadávacího řízení s odkazem na vertikální spolupráci. VOP CZ v posledních 3 letech realizoval 92 % obratu pro MO a resortní organizace; zbytek tvořily drobné komerční zakázky. Pro posouzení je třeba obstarat: zřizovací listinu VOP CZ, doklad o 100% státním vlastnictví (žádný soukromý podíl), strukturu obratu za 3 roky a doklad o reálném řízení podniku resortem.
+
+**2. Právní otázka.** Jsou splněny všechny tři kumulativní podmínky in-house režimu podle § 189 odst. 1 [písm. a) kontrola, písm. b) absence soukromého podílu, písm. c) podstatná část činnosti pro zřizovatele], aby uzavření smlouvy s VOP CZ nebylo zadáním veřejné zakázky?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 189 — tři kumulativní podmínky in-house, definice rozhodujícího vlivu (odst. 2), společná kontrola (odst. 3), vyloučení obecného § 11 (odst. 4).
+- *Související ustanovení téhož zákona:* § 11 (obecná vertikální spolupráce) — vyloučen, ale výkladově vodítkem (80% práh dle § 11 odst. 1); § 4 odst. 1 písm. a) (stát jako zadavatel); § 190 (horizontální spolupráce).
+- *Související předpisy:* zákon č. 77/1997 Sb. (o státním podniku); zákon č. 90/2012 Sb. (ZOK) k pojmu ovládání.
+- *Judikatura:* SDEU C-107/98 Teckal (in-house jako celek); C-26/03 Stadt Halle (vyloučení soukromého podílu); C-371/05 Komise v. Itálie; C-573/07 Sea a C-182/11 Econord (joint in-house).
+
+**4. Subsumpce.** Kontrola: MO jako zřizovatel má rozhodující vliv na strategické cíle i významná rozhodnutí VOP CZ → písm. a) i odst. 2 splněny. Majetek: 100 % stát, žádný soukromý podíl → písm. b) splněno. Aktivita: 92 % obratu pro zřizovatele za 3 roky převyšuje 80% práh → písm. c) splněno. Všechny tři podmínky kumulativně splněny.
+
+**5. Řešení.** Uzavření smlouvy s VOP CZ se **nepovažuje za zadání veřejné zakázky** (§ 189 odst. 1); MO nemusí vést řízení. Aplikuje se výlučně § 189, nikoli § 11 (odst. 4). Doporučení: před uzavřením doložit aktuální strukturu obratu (klíčový je 80% práh) a vyloučení soukromého podílu. Riziko: pokud by komerční podíl VOP CZ překročil 20 %, in-house režim by odpadl a zakázka by musela být soutěžena.
+
+**6. Varianty.** (a) Kdyby do VOP CZ vstoupil byť menšinový soukromý investor, písm. b) by nebylo splněno (Stadt Halle) a in-house by zanikl. (b) Kdyby MO chtělo zadat zakázku „sesterskému" podniku ovládanému týmž zřizovatelem, lze argumentovat § 189 odst. 1 písm. c) in fine (úkoly svěřené jinými ovládanými osobami).
+
+#### G. Protiargumenty a rizika
+
+- *„Stoprocentní vlastnictví státem stačí."* Nestačí samo o sobě — musí být naplněna i aktivitní podmínka (80 %) a reálný rozhodující vliv (odst. 2), nejen formální vlastnictví. Neutralizace: doložit strukturu obratu a faktické řízení.
+- *Soukromý podíl jako fatální vada.* I menšinová soukromá účast vylučuje in-house (Stadt Halle) — riziko u privatizovaných nebo smíšených podniků. Neutralizace: prověřit vlastnickou strukturu k datu uzavření smlouvy.
+- Slabé místo: „podstatná část" není v § 189 číselně vyjádřena; opírá se o výkladovou analogii s § 11 (80 %) — argumentačně lze napadnout. Doložte konzervativní rezervu nad prahem.
+
+#### H. Praktický závěr
+
+In-house v obraně (§ 189) je mocný nástroj pro spolupráci se státními podniky resortu (VOP CZ, VTÚ), ale stojí a padá s trvalým plněním všech tří podmínek po celou dobu vztahu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Kontrolní kritérium: rozhodující vliv na strategické cíle i významná rozhodnutí (odst. 2).
+- [ ] Majetková podmínka: nulová soukromá účast.
+- [ ] Aktivitní podmínka: ≥ 80 % činnosti pro zřizovatele za poslední 3 roky (doložit výpočtem).
+- [ ] Při společné kontrole: zastoupení všech zadavatelů v orgánech a absence vlastních zájmů (odst. 3).
+
+**Typicky rozhodné důkazy / podklady:** zřizovací/zakladatelská listina, doklad o vlastnické struktuře, rozbor obratu za 3 roky podle odběratelů, stanovy a doklady o řízení (jmenování orgánů, schvalování strategie).
+
 ---
 
 ### § 190 — Zvláštní ustanovení o horizontální spolupráci
@@ -159,6 +267,42 @@ Aplikuje se pouze § 189 jako *lex specialis*. Praktický rozdíl oproti obecné
 3. **Vyloučení tržní aktivity** (písm. c) — alespoň 80 % předmětu spolupráce nesmí směřovat na trh. Pokud by zadavatelé společně vyráběli vojenský materiál pro export, ustanovení by se neuplatnilo.
 
 § 190 odst. 2 vylučuje obecný § 12 ZZVZ a stanoví tak samostatný režim horizontální spolupráce pro obranně-bezpečnostní oblast. Materiální obsah je v zásadě totožný.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR a Hasičský záchranný sbor ČR (oba veřejní zadavatelé) uzavřou dohodu o vzájemném sdílení leteckých kapacit (vrtulníky) pro úkoly krizového řízení a pátrání/záchrany. MO poskytuje vrtulníkovou podporu HZS při rozsáhlých přírodních katastrofách, HZS naopak poskytuje MO součinnost při výcviku. Vzájemné plnění je hrazeno jen v rozsahu nákladů, bez zisku. Pro posouzení je třeba obstarat: text dohody, vymezení společného veřejného cíle, doklad o nákladové (neziskové) cenotvorbě a podíl plnění směřujícího na trh.
+
+**2. Právní otázka.** Jsou splněny tři kumulativní podmínky horizontální spolupráce podle § 190 odst. 1 [společný cíl, výlučně veřejný zájem, ≤ 20 % na trhu], aby dohoda nebyla zadáním veřejné zakázky?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 190 — horizontální (mezizadavatelská) spolupráce, vyloučení obecného § 12 (odst. 2).
+- *Související ustanovení téhož zákona:* § 12 (obecná horizontální spolupráce) — vyloučen, ale obsahově totožný; § 189 (vertikální spolupráce); § 4 (zadavatelé).
+- *Související předpisy:* zákon o IZS (č. 239/2000 Sb.) k rolím složek; zákon č. 219/2000 Sb. (majetek státu) k bezúplatnému/nákladovému plnění.
+- *Judikatura:* SDEU C-480/06 Komise v. Německo (Hamburg cooperation) — spolupráce zadavatelů při plnění veřejného úkolu bez soutěže za podmínky neziskovosti a omezení tržní aktivity.
+
+**4. Subsumpce.** Společný cíl: ochrana životů a majetku při krizích je veřejnou potřebou, kterou mají oba zajišťovat → písm. a) splněno. Veřejný zájem: úhrada jen nákladů, bez zisku → písm. b) splněno. Tržní aktivita: plnění směřuje dovnitř (mezi složkami), nikoli na trh → písm. c) splněno (≤ 20 % na trhu). Všechny podmínky kumulativně splněny.
+
+**5. Řešení.** Dohoda **není zadáním veřejné zakázky** (§ 190 odst. 1); aplikuje se výlučně § 190, nikoli § 12 (odst. 2). Doporučení: ve smlouvě výslovně zakotvit neziskovou cenotvorbu a společný veřejný cíl, vyhnout se prvkům komerční dodávky. Riziko: pokud by jeden ze zadavatelů poskytoval kapacity i komerčně třetím osobám ve významném rozsahu, podmínka písm. c) by mohla padnout.
+
+**6. Varianty.** (a) Kdyby zadavatelé společně vyráběli vojenský materiál pro export (na trh), překročila by se 20% mez a § 190 by se neuplatnil. (b) Kdyby plnění zahrnovalo ziskovou marži, padla by podmínka „výlučně veřejného zájmu" (písm. b).
+
+#### G. Protiargumenty a rizika
+
+- *„Spolupráce mezi státními subjekty je vždy mimo zákon."* Ne — musí jít o naplňování společné veřejné potřeby, nikoli o skrytý nákup jedním od druhého. Neutralizace: doložit reálnou vzájemnost a společný cíl.
+- *Nákladová úhrada = zisk.* Riziko překvalifikace neziskového plnění na komerční. Neutralizace: transparentní kalkulace nákladů bez marže.
+- Slabé místo: hranice „podstatné části na trhu" (20 %) se posuzuje materiálně; chybí jednoznačná česká kasuistika ÚOHS k obranným dohodám — opřete se o Hamburg cooperation a § 12.
+
+#### H. Praktický závěr
+
+§ 190 umožňuje sdílení veřejných kapacit mezi bezpečnostními a obrannými složkami bez soutěže, je-li spolupráce skutečná, nezisková a převážně mimotržní.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Společný veřejný cíl plynoucí z úkolů obou zadavatelů (písm. a).
+- [ ] Výlučně veřejný zájem — bez ziskového prvku (písm. b).
+- [ ] ≤ 20 % předmětu spolupráce směřuje na trh (písm. c).
+- [ ] Smlouva jen mezi veřejnými zadavateli (žádná soukromá strana).
+
+**Typicky rozhodné důkazy / podklady:** text dohody o spolupráci, vymezení společného úkolu, nákladová kalkulace, doklad o rozsahu mimotržního plnění.
 
 ---
 
@@ -216,6 +360,42 @@ Odst. 2 obsahuje **sedm specifických výjimek**, které opravňují zadavatele 
 
 > **Vztah k § 29 písm. m) — esenciální bezpečnostní zájem ČR:** Toto ustanovení (zachované mimo část devátou) představuje **nejširší a nejméně formalizovanou výjimku**, navazující přímo na čl. 346 SFEU. Podle judikatury SDEU (věci C-414/97 Komise v. Španělsko, C-615/10 InsTiimi) platí, že (i) výjimka musí být restriktivně vykládána, (ii) zadavatel nese důkazní břemeno, (iii) výjimka se vztahuje výhradně na vojenský materiál (nikoliv dual-use), (iv) musí být prokázána existence skutečného a vážného ohrožení esenciálních bezpečnostních zájmů. Z hlediska systematiky ČR může § 29 písm. m) využít zejména **Ministerstvo obrany ČR** pro nákupy s extrémně vysokou citlivostí (strategický odstrašovací materiál, kyberobrana, kryptografie).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR pořizuje stíhací letouny páté generace přímo od **vlády USA** v režimu FMS (Foreign Military Sales) — Letter of Offer and Acceptance vystavený DSCA. Zakázka zahrnuje letouny, výcvik, logistiku a utajovaný software. MO se rozhodne nepostupovat v zadávacím řízení a opírá se o výjimku G2G podle § 191 odst. 2 písm. c). Pro posouzení je třeba obstarat: LOA, doklad, že protistranou je vláda (nikoli soukromý výrobce), zařazení předmětu pod vojenský materiál, a analýzu, zda byla zakázka opravdu zadána „vládě jiného státu".
+
+**2. Právní otázka.** Lze nákup F-35 v režimu FMS podřadit pod výjimku § 191 odst. 2 písm. c) (G2G — nákup od vlády jiného státu), takže MO není povinno postupovat v zadávacím řízení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 191 — negativní vymezení obecných výjimek (odst. 1) a sedm speciálních obranně-bezpečnostních výjimek (odst. 2), zejm. písm. c) G2G a písm. g) pravidla mezinárodní organizace.
+- *Související ustanovení téhož zákona:* § 29 (obecné výjimky — část vyloučena odst. 1); § 29 písm. m) (esenciální bezpečnostní zájem — zůstává použitelná); § 187 (režim); § 198 odst. 2 (JŘBU jako alternativa).
+- *Související předpisy:* čl. 346 SFEU; směrnice 2009/81/ES; zákon č. 38/1994 Sb.; americký Arms Export Control Act (rámec FMS).
+- *Judikatura:* SDEU C-615/10 InsTiimi a C-414/97 Komise v. Španělsko — výjimky se vykládají restriktivně, důkazní břemeno nese zadavatel, vztah jen k vojenskému materiálu.
+
+**4. Subsumpce.** Protistranou LOA je vláda USA (DSCA jedná za vládu), nikoli soukromý výrobce → naplněn znak „zadávány vládě jiného státu" dle písm. c). Předmětem jsou dodávky vojenského materiálu (bod 1) a související služby/výcvik (bod 2) → naplněny věcné znaky. MO tedy není povinno postupovat v zadávacím řízení; výjimka odst. 2 písm. c) je dána.
+
+**5. Řešení.** MO doloží, že kontraktní protistranou je vláda USA (LOA/FMS), a využije výjimku § 191 odst. 2 písm. c) — řízení nevede. Současně musí respektovat odst. 1 (nesmí použít vyjmenované obecné výjimky § 29). Pokud by část plnění byla pořizována přímo od soukromého výrobce mimo FMS (Direct Commercial Sales), na tu část by se G2G výjimka nevztahovala a bylo by nutné samostatné posouzení (řízení, jiná výjimka, případně § 29 písm. m).
+
+**6. Varianty.** (a) Kdyby ČR nakupovala stejné letouny přímo od výrobce (DCS), nešlo by o G2G a výjimka písm. c) by odpadla. (b) Kdyby nákup probíhal v rámci pravidel NSPA, titulem by bylo písm. g) (pravidla mezinárodní organizace), nikoli písm. c).
+
+#### G. Protiargumenty a rizika
+
+- *„Jakýkoli nákup zahraniční vojenské techniky je G2G."* Ne — rozhodující je, že prodávajícím je vláda jiného státu; nákup od soukromého výrobce (byť se souhlasem státu) G2G není. Neutralizace: doložit kontraktní protistranu (vláda vs. firma).
+- *Paušální vynětí celé akvizice.* Riziko, že vedlejší komerční plnění (DCS prvky) bude neoprávněně schováno pod G2G. Neutralizace: oddělit FMS a DCS části a posoudit zvlášť.
+- Slabé místo: notifikační a důkazní požadavky (zejm. u písm. a — programy spolupráce) bývají podceňovány; chybějící notifikace EK nezakládá neplatnost, ale je porušením povinnosti. Doložte splnění formálních kroků.
+
+#### H. Praktický závěr
+
+§ 191 odst. 2 je katalog sedmi obranných výjimek, mezi nimiž je v praxi ČR dominantní G2G (písm. c — FMS) a programy VaV (písm. a — PESCO/EDF). Vždy je nutné prokázat naplnění konkrétního písmene a respektovat zákaz obecných výjimek dle odst. 1.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikace konkrétního titulu výjimky odst. 2 (písm. a–g) a doložení jeho znaků.
+- [ ] U G2G (písm. c): doklad, že protistranou je vláda jiného státu (LOA/FMS).
+- [ ] Respektování zákazu obecných výjimek § 29 dle odst. 1.
+- [ ] Případná notifikace EK u programů spolupráce ve VaV (písm. a).
+
+**Typicky rozhodné důkazy / podklady:** mezivládní dohoda / LOA, doklad o kontraktní protistraně, vymezení předmětu jako vojenského/citlivého materiálu, notifikační podání vůči EK (u písm. a), interní odůvodnění výjimky.
+
 ---
 
 ### § 192 — Bezpečnost utajovaných informací
@@ -244,6 +424,42 @@ Mezi typická opatření patří:
 - vázanost utajované informace zákazem dalšího předání bez souhlasu zadavatele.
 
 **Klíčový princip:** opatření se přenášejí i na poddodavatele. Pokud má poddodavatel pracovat s utajovanou informací, musí mít vlastní osvědčení podnikatele NBÚ. Vybraný dodavatel je odpovědný za výběr způsobilých poddodavatelů (viz § 207).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zadává integraci nového velitelského informačního systému, který bude propojen s utajovanou komunikační infrastrukturou klasifikace „Tajné". Dodavatel i jeho poddodavatel (vývojář dílčího modulu) budou pracovat s utajovanými informacemi a budou potřebovat vstup do zabezpečené oblasti. Zadavatel stanoví v zadávací dokumentaci požadavky na ochranu utajovaných informací. Pro posouzení je třeba obstarat: klasifikaci informací, popis prací s utajovaným kontaktem, seznam osob a prostor, a doklady NBÚ (osvědčení podnikatele, osvědčení fyzických osob, certifikace prostor a IS).
+
+**2. Právní otázka.** V jakém rozsahu může zadavatel podle § 192 stanovit opatření k ochraně utajovaných informací a vztáhnout je na poddodavatele?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 192 — zmocnění stanovit opatření k ochraně utajovaných informací při přístupu k nim nebo vstupu do zabezpečené/jednací oblasti; přenos opatření na poddodavatele.
+- *Související ustanovení téhož zákona:* § 194 (profesní způsobilost — osvědčení NBÚ, nepřenositelné); § 207 (výběr poddodavatelů); § 187 odst. 2 (definice citlivosti).
+- *Související předpisy:* zákon č. 412/2005 Sb. (ochrana utajovaných informací a bezpečnostní způsobilost); vyhláška NBÚ č. 528/2005 Sb. (fyzická bezpečnost a certifikace technických prostředků); vyhlášky NBÚ k certifikaci IS.
+- *Judikatura:* obecné zásady k přiměřenosti kvalifikačních požadavků (§ 6); rozhodovací praxe ÚOHS k zákazu nepřiměřeného omezení soutěže — opatření musí být „nezbytná".
+
+**4. Subsumpce.** Plnění zahrnuje přístup k utajovaným informacím (písm. a) a vstup do zabezpečené oblasti (písm. b) → § 192 je aplikovatelný. Zadavatel proto smí požadovat osvědčení podnikatele NBÚ pro odpovídající stupeň, osvědčení fyzických osob, certifikaci prostor a IS. Protože poddodavatel rovněž pracuje s utajovanými informacemi, opatření se na něj přenášejí (poslední věta § 192) — musí mít vlastní osvědčení podnikatele.
+
+**5. Řešení.** Zadavatel v ZD přesně vymezí stupeň utajení a odpovídající opatření; požadavky musí být **nezbytné** (přiměřené stupni). Vybraný dodavatel odpovídá za výběr způsobilých poddodavatelů (§ 207) a za to, že i oni splní bezpečnostní opatření. Riziko: nadměrné požadavky (vyšší stupeň, než plnění reálně vyžaduje) by mohly být napadeny jako diskriminační omezení soutěže.
+
+**6. Varianty.** (a) Kdyby plnění s utajovanou informací vůbec nepřišlo do styku (jen běžná dodávka HW bez přístupu), § 192 by se neuplatnil a požadavek osvědčení NBÚ by byl nepřiměřený. (b) Kdyby poddodavatel s utajením do styku nepřišel (čistě montážní práce mimo zabezpečenou oblast), opatření by se na něj nepřenášela.
+
+#### G. Protiargumenty a rizika
+
+- *„Bezpečnost ospravedlní jakýkoli požadavek."* Ne — opatření musí být „nezbytná" a přiměřená stupni utajení; nadbytečné požadavky porušují § 6. Neutralizace: navázat každý požadavek na konkrétní stupeň a druh ochrany.
+- *Přenos na poddodavatele plošně.* Opatření se přenášejí jen „pokud je to nezbytné k ochraně"; ne každý poddodavatel musí mít osvědčení. Neutralizace: rozlišit poddodavatele podle reálného kontaktu s utajením.
+- Slabé místo: napětí mezi utajením a transparentností soutěže; doložení nezbytnosti je na zadavateli. Riziko prodlení kvůli dlouhým lhůtám NBÚ pro vydání osvědčení.
+
+#### H. Praktický závěr
+
+§ 192 dává zadavateli široké, ale ne neomezené zmocnění: každé bezpečnostní opatření musí odpovídat stupni utajení a být nezbytné. Poddodavatelé s přístupem k utajení musí mít vlastní oprávnění NBÚ.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určení stupně utajení a druhu zajištění ochrany dle zák. č. 412/2005 Sb.
+- [ ] Stanovení opatření (osvědčení podnikatele/osob, certifikace prostor a IS) přiměřeně stupni.
+- [ ] Vymezení, kteří poddodavatelé musí opatření splnit (reálný kontakt s utajením).
+- [ ] Posouzení přiměřenosti požadavků z hlediska § 6 (zákaz diskriminace).
+
+**Typicky rozhodné důkazy / podklady:** klasifikace utajení, osvědčení podnikatele a fyzických osob NBÚ, certifikáty prostor (zabezpečená/jednací oblast) a informačních systémů, doklad o nezbytnosti opatření.
 
 ---
 
@@ -291,6 +507,42 @@ Odst. 2 dává zadavateli mocný nástroj pro **dlouhodobou ochranu investice**:
 
 Tato ustanovení jsou v praxi promítnuta do **doložek o kontinuitě dodávek** a **doložek o předání technologií** ve smlouvách s velkými výrobci (Lockheed Martin, Rheinmetall, Saab, Nexter, atd.).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR pořizuje obrněná vozidla s plánovanou životností 30 let. Dodavatelem je zahraniční výrobce, část komponent pochází ze třetích zemí a podléhá kontrole vývozu. Zadavatel chce zajistit, aby dodavatel byl schopen získat vývozní/dovozní licence a aby po celou dobu životnosti zajišťoval náhradní díly a modernizaci; pro případ zániku dodavatele požaduje předání technické dokumentace. Pro posouzení je třeba obstarat: doklady o licenční způsobilosti, end-user certifikáty, informace o omezeních re-exportu a návrh smluvních doložek o kontinuitě dodávek a předání technologií.
+
+**2. Právní otázka.** Jaké požadavky na zabezpečení dodávek může zadavatel podle § 193 zakotvit v zadávací dokumentaci a smlouvě, aby ochránil dlouhodobou provozuschopnost techniky?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 193 — důkazní stránka zabezpečení (odst. 1: licence, omezení vývozu/dovozu) a smluvní záruky životního cyklu (odst. 2: organizační stabilita, údržba/modernizace, informační povinnost, escrow práva).
+- *Související ustanovení téhož zákona:* § 198 odst. 3 a 4 (dodatečné dodávky a změny smlouvy navázané na životnost); § 204 (delší rámcová dohoda); § 187 odst. 1 písm. c) (životní cyklus); § 206 (poddodavatelé).
+- *Související předpisy:* zákon č. 38/1994 Sb. (zahraniční obchod s vojenským materiálem; pozn. 45); licenční režim MPO (Licenční správa); US ITAR/EAR a FMS rámec u zboží amerického původu.
+- *Judikatura:* obecné zásady přiměřenosti smluvních podmínek; rozhodovací praxe ÚOHS k tomu, že podmínky zabezpečení dodávek nesmí být skrytou diskriminací.
+
+**4. Subsumpce.** Zboží podléhá kontrole vývozu/dovozu/transferu → odst. 1 umožňuje požadovat doklady o licenční způsobilosti a sdělení omezení. Dlouhá životnost (30 let) odůvodňuje smluvní záruky odst. 2 — zejm. písm. b) (údržba/modernizace) a písm. d) (escrow práva pro případ zániku dodavatele). Požadavky se vztahují i na umístění poddodavatelů (písm. a).
+
+**5. Řešení.** Zadavatel do ZD zařadí požadavek na doložení licenční způsobilosti (odst. 1 písm. a) a sdělení omezení (písm. b); do smlouvy doložky o kontinuitě dodávek, informační povinnosti při změně vlastnické struktury a eskrowní práva k dokumentaci/licencím (odst. 2 písm. d). Riziko: požadavky musí být přiměřené předmětu — přehnané záruky mohou odradit dodavatele nebo být napadeny jako diskriminační.
+
+**6. Varianty.** (a) U jednorázové dodávky bez dlouhodobého servisu by záruky životního cyklu (odst. 2 písm. b, d) byly nepřiměřené. (b) Kdyby dodavatel byl ovládán subjektem mimo EU/NATO, nabývá na významu informační povinnost o změně kontroly (odst. 2 písm. c) a vazba na § 195 (spolehlivost).
+
+#### G. Protiargumenty a rizika
+
+- *„Zabezpečení dodávek umožňuje libovolné podmínky."* Ne — podmínky musí odpovídat povaze a předmětu zakázky a nesmí být skrytou diskriminací (§ 6). Neutralizace: navázat každou doložku na konkrétní riziko životního cyklu.
+- *Escrow práva jako samozřejmost.* Předání know-how/licencí naráží na práva duševního vlastnictví dodavatele a exportní restrikce; nemusí být právně vynutitelné u zboží pod ITAR. Neutralizace: sjednat realistický rozsah escrow a ošetřit exportní souhlasy.
+- Slabé místo: licenční způsobilost závisí na třetích orgánech (MPO, State Department) — dodavatel ji nemůže vždy garantovat předem; vyžadujte „schopnost získat", ne „již vydanou" licenci.
+
+#### H. Praktický závěr
+
+§ 193 je nástrojem dlouhodobé ochrany investice do zbraňových systémů: kombinuje důkaz licenční způsobilosti (odst. 1) s tvrdými smluvními zárukami životního cyklu (odst. 2). Vše musí být přiměřené.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Požadavek na doklady o licenční způsobilosti (dovoz/vývoz/transfer/průvoz) a sdělení omezení (odst. 1).
+- [ ] Smluvní doložky o údržbě, modernizaci a kontinuitě dodávek (odst. 2 písm. a, b).
+- [ ] Informační povinnost při změně organizace/vlastnické struktury (odst. 2 písm. c).
+- [ ] Escrow práva (technická dokumentace, licence) pro případ zániku dodavatele (odst. 2 písm. d), s ošetřením exportních souhlasů.
+
+**Typicky rozhodné důkazy / podklady:** licence MPO / end-user certifikáty, sdělení o restrikcích re-exportu, smluvní doložky o kontinuitě dodávek a escrow, doklady o vlastnické struktuře a jejích změnách.
+
 ---
 
 ### § 193a — Zvláštní ustanovení o vyhrazených veřejných zakázkách
@@ -312,6 +564,42 @@ Tato ustanovení jsou v praxi promítnuta do **doložek o kontinuitě dodávek**
 5. **§ 81 (společná účast) a § 88 (změny v kvalifikaci)** se aplikují přiměřeně.
 
 V praxi má § 193a marginální použití — v obranně-bezpečnostním sektoru je počet sociálních podniků schopných plnit relevantní zakázky velmi omezený (typicky lehké výrobky, balení, servisní práce). Ustanovení bylo do ZZVZ doplněno novelou.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR chce zadat zakázku na výrobu jednoduchých textilních a balicích komponent pro polní vybavení (nikoli citlivý materiál) a zvažuje vyhrazení účasti pro integrační sociální podnik podle § 38 ve spojení s § 193a. Uchazečem je sociální podnik, který tvrdí, že zaměstnává 55 % osob se specifickými potřebami; část kapacity by chtěl pokrýt prostřednictvím jiné osoby. Pro posouzení je třeba obstarat: doklad o struktuře zaměstnanců (podíl osob se specifickými potřebami), status integračního sociálního podniku a doklad, zda podmínku splňuje uchazeč sám.
+
+**2. Právní otázka.** Lze v obranně-bezpečnostní oblasti vyhradit zakázku podle § 193a pouze pro dodavatele zaměstnávajícího více než 50 % osob se specifickými potřebami, a lze splnění této podmínky prokázat prostřednictvím jiné osoby?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 193a — vyšší (50%) práh osob se specifickými potřebami, vyloučení § 38 odst. 2 a 3, zákaz prokazování jinou osobou (odst. 2), samostatné prokazování při společné účasti.
+- *Související ustanovení téhož zákona:* § 38 (obecné vyhrazené zakázky); § 81 (společná účast) a § 88 (změny kvalifikace) — přiměřeně; § 6 (zásady).
+- *Související předpisy:* zákon č. 285/2023 Sb., o integračním sociálním podniku (§ 3 písm. b — osoby se specifickými potřebami).
+- *Judikatura:* obecné zásady k vyhrazeným zakázkám a zákazu obcházení podmínek; rozhodovací praxe ÚOHS k prokazování kvalifikace.
+
+**4. Subsumpce.** Vyhrazení je v obranně-bezpečnostní oblasti přípustné jen při >50 % osob se specifickými potřebami → uchazeč s 55 % podmínku splňuje. Avšak podle odst. 2 nelze podmínku prokázat prostřednictvím jiné osoby → záměr pokrýt část kapacity jinou osobou pro splnění prahu je vyloučen; uchazeč musí splňovat sám.
+
+**5. Řešení.** Zadavatel může zakázku vyhradit (§ 193a odst. 1), ale ověří, že uchazeč splňuje 50% práh sám, bez opírání o jiné osoby (odst. 2). Při společné účasti musí každý člen splňovat samostatně; § 81 a § 88 se použijí přiměřeně. Riziko: u obranně-bezpečnostních zakázek je okruh způsobilých sociálních podniků velmi úzký — vyhrazení může vést k nedostatku soutěže nebo zrušení řízení.
+
+**6. Varianty.** (a) Kdyby uchazeč zaměstnával jen 45 % osob se specifickými potřebami, nesplnil by vyšší obranný práh, ačkoli by mohl vyhovět obecnému § 38. (b) Kdyby šlo o citlivý materiál s utajením, naráží sociální podnik navíc na požadavky § 192/§ 194 (osvědčení NBÚ), což jeho účast prakticky vylučuje.
+
+#### G. Protiargumenty a rizika
+
+- *„Stačí splnit obecný práh § 38."* Ne — v obraně platí přísnější 50% práh a vyloučení § 38 odst. 2 a 3. Neutralizace: aplikovat speciální § 193a, nikoli obecné pravidlo.
+- *Prokázání prahu jinou osobou.* Výslovně zakázáno (odst. 2) — riziko neplatného vyhrazení při pokusu o obcházení. Neutralizace: ověřit splnění výlučně u samotného uchazeče.
+- Slabé místo: marginální praktické využití — málo způsobilých dodavatelů; riziko nedostatku soutěže. Zvažte, zda je vyhrazení vůbec účelné u konkrétního předmětu.
+
+#### H. Praktický závěr
+
+§ 193a je úzká speciální úprava vyhrazených zakázek pro obranu: vyšší práh (>50 %), žádné prokazování jinou osobou, samostatné prokazování při společné účasti. V praxi má omezené uplatnění.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření >50 % zaměstnanců — osob se specifickými potřebami (§ 3 písm. b zák. č. 285/2023 Sb.).
+- [ ] Vyloučení prokazování podmínky prostřednictvím jiné osoby (odst. 2).
+- [ ] Při společné účasti: samostatné splnění každým účastníkem.
+- [ ] Zvážení reálné soutěže (úzký okruh dodavatelů) a vhodnosti předmětu pro vyhrazení.
+
+**Typicky rozhodné důkazy / podklady:** doklad o struktuře zaměstnanců a podílu osob se specifickými potřebami, status integračního sociálního podniku, doklady k samostatnému splnění podmínky.
 
 ---
 
@@ -336,6 +624,42 @@ V praxi má § 193a marginální použití — v obranně-bezpečnostním sektor
 To znamená, že dodavatel **nemůže využít poddodavatele ani jinou osobu** k prokázání kvalifikace v podobě osvědčení NBÚ. Důvod je logický: bezpečnostní prověření je vázáno na konkrétní subjekt, není přenositelné. Pokud dodavatel nemá vlastní osvědčení NBÚ, je z účasti v zadávacím řízení vyloučen.
 
 Tato úprava má významný dopad na **přeshraniční účast**. Zahraniční dodavatel může předložit osvědčení vydané vlastním státem (princip vzájemného uznávání podle čl. 7 směrnice 2009/81/ES), avšak musí jít o **rovnocenný stupeň** ochrany. NBÚ vede seznam ekvivalentů a vzájemných uznání.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zadává zakázku, při jejímž plnění bude dodavatel přistupovat k utajovaným informacím stupně „Tajné" a vstupovat do zabezpečené oblasti. Český uchazeč nemá vlastní osvědčení podnikatele NBÚ pro odpovídající stupeň, ale navrhuje prokázat tuto způsobilost prostřednictvím poddodavatele, který osvědčení má. Slovenský uchazeč předkládá osvědčení vydané příslušným orgánem SR. Pro posouzení je třeba obstarat: doklady NBÚ obou uchazečů, seznam ekvivalentů NBÚ a popis, kdo bude reálně s utajením pracovat.
+
+**2. Právní otázka.** Lze podle § 194 prokázat schopnost zabezpečit ochranu utajovaných informací prostřednictvím jiné osoby (poddodavatele) a uznat zahraniční bezpečnostní osvědčení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 194 — rozšíření profesní způsobilosti (§ 77) o doklad o schopnosti zabezpečit ochranu utajovaných informací; zákaz prokázání prostřednictvím jiné osoby.
+- *Související ustanovení téhož zákona:* § 77 (obecná profesní způsobilost); § 192 (opatření k ochraně utajení); § 83 (kvalifikace prostřednictvím jiných osob) — zde vyloučeno; § 195 (spolehlivost).
+- *Související předpisy:* zákon č. 412/2005 Sb. (osvědčení podnikatele a fyzických osob); čl. 7 směrnice 2009/81/ES (vzájemné uznávání bezpečnostních osvědčení); NATO Industrial Security (FSC).
+- *Judikatura:* zásada vzájemného uznávání rovnocenných osvědčení v EU; rozhodovací praxe k tomu, že bezpečnostní prověření je vázáno na konkrétní subjekt.
+
+**4. Subsumpce.** Plnění zahrnuje přístup k utajení (písm. a) a vstup do zabezpečené oblasti (písm. b) → § 194 je aplikovatelný. Podle poslední věty § 194 nelze tuto podmínku prokázat prostřednictvím jiné osoby → český uchazeč bez vlastního osvědčení NBÚ je z účasti vyloučen, byť by poddodavatel osvědčení měl. Slovenský uchazeč může předložit osvědčení SR, jde-li o **rovnocenný stupeň** uznaný NBÚ.
+
+**5. Řešení.** Zadavatel vyloučí uchazeče, který nemá vlastní osvědčení NBÚ a snaží se způsobilost prokázat poddodavatelem (zákaz dle § 194). U zahraničního uchazeče ověří rovnocennost osvědčení podle seznamu NBÚ (vzájemné uznávání dle čl. 7 DPD). Riziko: nesprávné připuštění prokázání jinou osobou by bylo vadou řízení; naopak odmítnutí rovnocenného zahraničního osvědčení by mohlo být diskriminací přeshraniční účasti.
+
+**6. Varianty.** (a) Kdyby uchazeč vlastní osvědčení NBÚ získal, mohl by se účastnit i bez poddodavatele. (b) Kdyby plnění s utajením vůbec nepřišlo do styku, § 194 by se neuplatnil a požadavek osvědčení by byl nepřiměřený.
+
+#### G. Protiargumenty a rizika
+
+- *„Kvalifikaci lze vždy doplnit poddodavatelem (§ 83)."* V případě bezpečnostního osvědčení NE — § 194 to výslovně vylučuje, prověření je nepřenositelné. Neutralizace: odlišit běžnou kvalifikaci od bezpečnostní způsobilosti.
+- *Odmítnutí zahraničního osvědčení.* Riziko diskriminace — rovnocenná zahraniční osvědčení se uznávají (čl. 7 DPD). Neutralizace: ověřit ekvivalent v seznamu NBÚ, ne paušálně odmítat.
+- Slabé místo: dlouhé lhůty NBÚ pro vydání osvědčení mohou fakticky zúžit okruh uchazečů; chybí mechanismus „podmíněné" účasti do získání osvědčení.
+
+#### H. Praktický závěr
+
+§ 194 zavádí tvrdé pravidlo: bezpečnostní způsobilost (osvědčení NBÚ) musí mít dodavatel sám, nelze ji „půjčit" od poddodavatele. Zahraniční rovnocenná osvědčení se uznávají.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření, zda plnění zahrnuje přístup k utajení nebo vstup do zabezpečené/jednací oblasti (aktivace § 194).
+- [ ] Doklad o vlastním osvědčení podnikatele NBÚ uchazeče pro odpovídající stupeň.
+- [ ] Vyloučení prokázání této způsobilosti prostřednictvím jiné osoby.
+- [ ] U zahraničních uchazečů: ověření rovnocennosti osvědčení (seznam NBÚ, čl. 7 DPD).
+
+**Typicky rozhodné důkazy / podklady:** osvědčení podnikatele NBÚ (resp. ekvivalentní zahraniční osvědčení / FSC), výpis z obchodního rejstříku a oprávnění k podnikání (§ 77), popis kontaktu s utajením.
 
 ---
 
@@ -381,6 +705,42 @@ Odst. 2 **vylučuje aplikaci § 48 odst. 5 písm. d) a f)** (důvody nezpůsobil
 
 Tato úprava je přísnější než obecná a zohledňuje, že **bezpečnostní důvěra je dlouhodobá a obtížně obnovitelná**.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR vede zadávací řízení na dodávku radiokomunikačních systémů. Jedním z uchazečů je společnost s neprůhlednou vlastnickou strukturou a fakticky ovládaná subjektem z třetího státu (mimo EU/NATO), proti němuž má NBÚ informace zpravodajské provenience naznačující riziko pro bezpečnost ČR. Tyto informace jsou utajované. Pro posouzení je třeba obstarat: stanovisko NBÚ, podklady o vlastnické struktuře uchazeče, případné odsouzení nebo profesní pochybení u dřívějších zakázek.
+
+**2. Právní otázka.** Může zadavatel vyloučit uchazeče pro nezpůsobilost podle § 195 odst. 1 písm. c) na základě utajovaných důkazů o bezpečnostní nespolehlivosti, a uplatní se institut sebenápravy (self-cleaning)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 195 — tři důvody vyloučení (odst. 1: odsouzení, profesní pochybení, bezpečnostní nespolehlivost); vyloučení § 48 odst. 5 písm. d) a f) a § 76 (odst. 2 — bez self-cleaningu).
+- *Související ustanovení téhož zákona:* § 48 (obecné vyloučení); § 76 (obnova způsobilosti) — vyloučen; § 194 (osvědčení NBÚ); § 6 (zásady), § 245–246 (přezkum).
+- *Související předpisy:* zákon č. 412/2005 Sb.; zákon č. 38/1994 Sb.; § 316 a násl. trestního zákoníku (vyzvědačství, ohrožení utajované informace); sankční předpisy EU.
+- *Judikatura:* zásady k utajovaným podkladům v přezkumu (právo na obhajobu vs. ochrana utajení); rozhodovací praxe k restriktivnímu výkladu vylučovacích důvodů a důkaznímu břemeni zadavatele.
+
+**4. Subsumpce.** Uchazeč nebyl shledán natolik spolehlivým, aby bylo možné vyloučit rizika pro bezpečnost ČR (konstrukce „negativní spolehlivosti") → naplněn důvod podle písm. c). Důkazem mohou být i utajované informace (stanovisko NBÚ). Důkazní břemeno nese zadavatel, který však nemusí utajovaný materiál v plném rozsahu zpřístupnit uchazeči. Self-cleaning (§ 76) je vyloučen (odst. 2).
+
+**5. Řešení.** Zadavatel může uchazeče vyloučit pro nespolehlivost dle písm. c), opře-li se o doložené (byť utajované) podklady NBÚ. Rozhodnutí o vyloučení odůvodní v mezích, které utajení dovoluje. V přezkumu před ÚOHS/soudem se uplatní zvláštní režim nakládání s utajovaným spisem. Riziko: napětí s právem na obhajobu a transparentností — vyloučení musí být podloženo reálnými podklady, ne pouhým podezřením.
+
+**6. Varianty.** (a) Kdyby šlo jen o formální pochybení bez bezpečnostní dimenze, byl by namístě spíše obecný § 48 než § 195 písm. c). (b) Kdyby dodavatel přijal nápravná opatření, v obraně mu to nepomůže — § 76 (self-cleaning) je vyloučen, na rozdíl od civilních zakázek.
+
+#### G. Protiargumenty a rizika
+
+- *„Vyloučení na základě utajených informací porušuje právo na obhajobu."* Napětí existuje, ale zákon je výslovně připouští (písm. c); řeší se zvláštním režimem utajovaného spisu v přezkumu. Neutralizace: doložit existenci podkladů a procesně korektní postup.
+- *„Self-cleaning musí být vždy umožněn."* V obraně NE — § 76 je vyloučen (odst. 2); bezpečnostní důvěra je obtížně obnovitelná. Neutralizace: aplikovat speciální § 195, ne obecný režim.
+- Slabé místo: vágnost „negativní spolehlivosti" zvyšuje riziko libovůle; bez doložených podkladů NBÚ je vyloučení napadnutelné. Vyžadujte konkrétní, ne paušální odůvodnění.
+
+#### H. Praktický závěr
+
+§ 195 je hlavní nástroj bezpečnostní kontroly dodavatelů: umožňuje vyloučení i na základě utajovaných informací (písm. c) a v obraně vylučuje sebenápravu. Vyloučení musí být podloženo reálnými podklady.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikace důvodu vyloučení (odsouzení / profesní pochybení / bezpečnostní nespolehlivost).
+- [ ] Doložení podkladů (vč. utajovaných — stanovisko NBÚ, zpravodajských služeb).
+- [ ] Zohlednění vyloučení § 76 — sebenáprava se neuplatní.
+- [ ] Procesně korektní odůvodnění v mezích utajení; příprava na zvláštní režim spisu v přezkumu.
+
+**Typicky rozhodné důkazy / podklady:** stanovisko NBÚ / zpravodajských služeb, doklady o vlastnické struktuře a ovládání, výpis z evidence Rejstříku trestů, podklady o profesním pochybení u dřívějších zakázek.
+
 ---
 
 ### § 196 — Zvláštní ustanovení o kritériích technické kvalifikace
@@ -405,6 +765,42 @@ Tato úprava je přísnější než obecná a zohledňuje, že **bezpečnostní 
 Smysl prodlouženého horizontu: **vojenské zakázky mají dlouhé výrobní a životní cykly**. Tankové programy, letecké platformy, námořní platformy se nezadávají každý rok; reference za 3 roky by často byly neexistující nebo by vylučovaly relevantní výrobce. Tato úprava odráží specifika obranné průmyslové základny.
 
 Odst. 2 dovoluje **nahradit osvědčení objednatele čestným prohlášením** dodavatele, pokud objednatel osvědčení odmítne nebo nemůže vydat (typicky pro starší zakázky nebo zakázky pro armády jiných států, kde administrativa není ochotna spolupracovat).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zadává dodávku obrněných transportérů. Relevantní výrobci realizovali srovnatelné dodávky pro jiné armády, ale poslední velký kontrakt mají 4 roky starý; v posledních 3 letech proběhly jen drobné dodávky. Zadavatel chce stanovit referenční kritéria technické kvalifikace tak, aby zahrnula i tyto starší zakázky. Jeden uchazeč nemá osvědčení objednatele (zahraniční armáda jej odmítla vydat). Pro posouzení je třeba obstarat: seznam významných dodávek za 5 (případně více) let, osvědčení objednatelů, případně čestná prohlášení.
+
+**2. Právní otázka.** Může zadavatel podle § 196 požadovat reference za delší než 3leté období (5 let, případně déle) a lze osvědčení objednatele nahradit čestným prohlášením?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 196 — užší okruh kritérií (§ 79 odst. 2 písm. c–l), prodloužené referenční období na 5 let (i déle), náhrada osvědčení čestným prohlášením (odst. 2).
+- *Související ustanovení téhož zákona:* § 79 (obecná technická kvalifikace); § 6 (přiměřenost, zákaz diskriminace); § 73 a násl. (kvalifikace obecně).
+- *Související předpisy:* směrnice 2009/81/ES (čl. 42 — technická a profesní způsobilost v obraně).
+- *Judikatura:* zásady přiměřenosti kvalifikačních kritérií; rozhodovací praxe ÚOHS k tomu, že reference musí být přiměřené předmětu a nesmí bezdůvodně omezovat soutěž.
+
+**4. Subsumpce.** Vojenské zakázky mají dlouhé výrobní/životní cykly → 3leté referenční období by vylučovalo relevantní výrobce. § 196 umožňuje sledovat 5leté období u dodávek i služeb a explicitně i delší, je-li to nezbytné pro přiměřenou soutěž → starší reference lze zohlednit. Tam, kde objednatel osvědčení odmítl, lze podle odst. 2 nahradit čestným prohlášením dodavatele.
+
+**5. Řešení.** Zadavatel stanoví referenční období 5 let, případně delší s odůvodněním nezbytnosti pro přiměřenou soutěž; připustí náhradu chybějícího osvědčení čestným prohlášením (odst. 2). Riziko: prodloužení období nad 5 let musí být objektivně odůvodněno (jinak hrozí výtka nepřiměřenosti nebo naopak nedostatečné soutěže); kritéria musí zůstat přiměřená předmětu.
+
+**6. Varianty.** (a) U běžné podpůrné služby s krátkým cyklem by prodloužení období nad standard nebylo odůvodněné. (b) Kdyby všichni relevantní výrobci měli čerstvé reference, není důvod referenční horizont prodlužovat — prodloužení by mohlo působit jako účelové.
+
+#### G. Protiargumenty a rizika
+
+- *„Delší referenční období vždy rozšiřuje soutěž."* Ne nutně — nepřiměřené prodloužení může i zvýhodnit zavedené hráče. Neutralizace: odůvodnit horizont konkrétní povahou trhu (dlouhé cykly).
+- *Čestné prohlášení jako plnohodnotná náhrada.* Je přípustné jen tehdy, není-li osvědčení možné nebo bylo odmítnuto; nelze jím paušálně nahrazovat doklady. Neutralizace: doložit důvod nedostupnosti osvědčení.
+- Slabé místo: hranice „nezbytnosti pro přiměřenou soutěž" je posuzována materiálně; chybí přesná kasuistika — opřete se o povahu obranné průmyslové základny a § 6.
+
+#### H. Praktický závěr
+
+§ 196 přizpůsobuje technickou kvalifikaci dlouhým cyklům obranného trhu: referenční období 5 let (i déle při odůvodnění) a možnost nahradit nedostupné osvědčení čestným prohlášením.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Volba kritérií z okruhu § 79 odst. 2 písm. c) až l) plus referenční dodávky/služby dle § 196 odst. 1 písm. b).
+- [ ] Referenční období 5 let; delší jen s odůvodněním nezbytnosti pro přiměřenou soutěž.
+- [ ] Posouzení přiměřenosti kritérií předmětu (§ 6).
+- [ ] Připuštění náhrady osvědčení čestným prohlášením při jeho nedostupnosti/odmítnutí (odst. 2).
+
+**Typicky rozhodné důkazy / podklady:** seznam významných dodávek/služeb s cenou, dobou a identifikací objednatele, osvědčení objednatelů, čestná prohlášení dodavatele, odůvodnění referenčního horizontu.
 
 ---
 
@@ -455,6 +851,42 @@ Tyto normy jsou v civilním zadávání nepoužitelné, ale v obranně-bezpečno
 Odst. 2 zachovává **princip rovnocennosti** (*or equivalent* — povinné v EU právu, viz věc C-359/93 *Komise v. Nizozemsko*) — zadavatel musí vždy připustit nabídku rovnocenného řešení.
 
 Odst. 3 dovoluje **kombinaci** výkonových (funkčních) požadavků a odkazů na normy. To je užitečné zejména v případech, kdy zadavatel chce stanovit obecný cíl (např. „odolnost vůči balistické hrozbě úrovně STANAG 4569 Level 4") a současně připustit alternativní technická řešení.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR stanoví technické podmínky pro pancéřování obrněného vozidla. Chce požadovat balistickou odolnost odpovídající úrovni STANAG 4569 (NATO standard publikovaný NSO). Jeden uchazeč nabízí konstrukci certifikovanou podle americké MIL-STD, kterou považuje za rovnocennou. Pro posouzení je třeba obstarat: text technických podmínek, odkaz na konkrétní normu/STANAG, balistické protokoly a doklad o rovnocennosti alternativního řešení.
+
+**2. Právní otázka.** Smí zadavatel podle § 197 odkázat přímo na STANAG/MIL-STD místo postupu podle § 90, a musí připustit rovnocenné řešení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 197 — desetistupňová kaskáda norem (odst. 1, zejm. písm. j — obranně-specifické technické specifikace), povinnost připustit rovnocenné řešení (odst. 2), kombinace s funkčními požadavky (odst. 3).
+- *Související ustanovení téhož zákona:* § 90 (obecné technické podmínky) — zde nahrazen; § 89 odst. 1 písm. a) (funkční/výkonové požadavky); § 6 (zásady).
+- *Související předpisy:* STANAGy NATO (NSO), AEP/AAP publikace, MIL-STD (DoD USA), VOPI (vojenské obranné standardy ČR); zákon č. 22/1997 Sb. (technické požadavky) k českým normám.
+- *Judikatura:* SDEU C-359/93 Komise v. Nizozemsko — povinnost připustit „nebo rovnocenné" u odkazu na normy/specifikace.
+
+**4. Subsumpce.** Zadavatel stanoví technické podmínky odkazem na normy → nepostupuje podle § 90, ale podle kaskády § 197; STANAG/MIL-STD spadají pod písm. j) (technické specifikace pro obranu). U každého odkazu musí podle odst. 2 vyjádřit možnost nabídnout rovnocenné řešení → konstrukce dle MIL-STD nesmí být a priori odmítnuta, prokáže-li uchazeč rovnocennost. Lze i kombinovat s funkčním požadavkem (odst. 3).
+
+**5. Řešení.** Zadavatel odkáže na STANAG 4569 (přípustné dle § 197), výslovně doplní „nebo rovnocenné řešení" a stanoví způsob prokázání rovnocennosti (balistické protokoly). Alternativu dle MIL-STD posoudí věcně. Riziko: opomenutí doložky o rovnocennosti by bylo vadou řízení (C-359/93) a důvodem pro nápravné opatření; naopak nejasná kritéria rovnocennosti vedou ke sporům o posouzení nabídek.
+
+**6. Varianty.** (a) Kdyby existovala přejatá evropská harmonizovaná norma (písm. a), měla by v kaskádě přednost před národními/obrannými specifikacemi. (b) Kdyby zadavatel stanovil jen funkční požadavek (odst. 3) bez odkazu na normu, posuzovalo by se splnění podle § 89 odst. 1 písm. a).
+
+#### G. Protiargumenty a rizika
+
+- *„Odkaz na STANAG vylučuje jiná řešení."* Ne — § 197 odst. 2 (a C-359/93) vyžaduje připustit rovnocenné řešení. Neutralizace: vždy doplnit doložku „nebo rovnocenné" a definovat způsob prokázání.
+- *Libovolné pořadí norem.* Kaskáda je závazná v daném pořadí (evropské harmonizované normy mají přednost). Neutralizace: respektovat hierarchii písm. a) až j).
+- Slabé místo: posouzení rovnocennosti je odborně náročné a sporné; chybí jednotná metrika. Riziko prodlení a sporů — připravte transparentní kritéria a odborné podklady.
+
+#### H. Praktický závěr
+
+§ 197 umožňuje obranně-specifické normy (STANAG, MIL-STD), ale vždy s povinnou doložkou rovnocennosti a v rámci závazné kaskády. Funkční požadavky lze kombinovat s odkazem na normy.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Volba normy podle závazné kaskády § 197 odst. 1 (přednost evropských harmonizovaných norem).
+- [ ] U každého odkazu doložka „nebo rovnocenné řešení" (odst. 2) a způsob prokázání rovnocennosti.
+- [ ] Případná kombinace s funkčními/výkonovými požadavky dle § 89 odst. 1 písm. a) (odst. 3).
+- [ ] Posouzení alternativ věcně, bez automatického odmítnutí.
+
+**Typicky rozhodné důkazy / podklady:** text technických podmínek s odkazem na konkrétní normu/STANAG, kritéria a metoda prokázání rovnocennosti, zkušební/balistické protokoly, odborné posudky k alternativním řešením.
 
 ---
 
@@ -522,6 +954,42 @@ Odst. 5 obsahuje **vlastní úpravu** dodatečných stavebních prací a služeb
 
 Odst. 6 ukládá **zvláštní transparentnostní povinnost** — v oznámení o výsledku (§ 126) musí být **vždy odůvodněno** použití JŘBU. Účelem je ex post kontrola ze strany ÚOHS, EK a veřejnosti, i přes ztížený přístup k utajované části spisu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Po vypuknutí rozsáhlého ozbrojeného konfliktu v sousedním regionu je vyčerpána zásoba dělostřelecké munice ráže 155 mm. Ministerstvo obrany ČR potřebuje urychleně doplnit zásoby; časové důvody způsobené krizí neumožňují vést standardní řízení. MO chce zadat zakázku jedinému schopnému výrobci v JŘBU podle § 198 odst. 2 písm. a). Pro posouzení je třeba obstarat: doložení krize (mimořádná situace, hrozba), doložení časové tísně, doklad o nemožnosti jiného řízení a odůvodnění do oznámení o výsledku (§ 126).
+
+**2. Právní otázka.** Jsou splněny podmínky pro JŘBU podle § 198 odst. 2 písm. a) (krize + nemožnost z časových důvodů zadat jinak), a jaké jsou navazující odůvodňovací a evidenční povinnosti?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 198 — JŘBU po neúspěšném soutěžním dialogu (odst. 1); krize, VaV, doprava do misí (odst. 2); dodatečné dodávky 5 let (odst. 3); změny smlouvy bez podmínek § 66 písm. d, e) (odst. 4); dodatečné stavební práce/služby do 50 % (odst. 5); odůvodnění v oznámení o výsledku (odst. 6).
+- *Související ustanovení téhož zákona:* § 63–66 (obecné JŘBU); § 64 písm. b) a § 66 (dodatečné dodávky/změny); § 126 (oznámení o výsledku); § 205 (písemná zpráva — navazující odůvodnění); § 217.
+- *Související předpisy:* směrnice 2009/81/ES (čl. 28 — JŘBU v obraně); čl. 346 SFEU.
+- *Judikatura:* SDEU ke krajně restriktivnímu výkladu JŘBU (důkazní břemeno zadavatele; krajní naléhavost nesmí být způsobena samotným zadavatelem); rozhodovací praxe ÚOHS k odůvodnění JŘBU.
+
+**4. Subsumpce.** „Krize" je definována široce (ozbrojený konflikt v jiném státě, mimořádná situace ohrožující životy/majetek či vyžadující základní dodávky) → naplněna. Časové důvody způsobené krizí znemožňují jiné řízení → naplněn znak nemožnosti. Tím je dán titul JŘBU dle odst. 2 písm. a). Navazuje povinnost odůvodnit zadání v oznámení o výsledku (odst. 6) a v písemné zprávě (§ 205).
+
+**5. Řešení.** MO zadá zakázku v JŘBU dle § 198 odst. 2 písm. a), pečlivě zdokumentuje krizi a časovou tíseň a uvede odůvodnění do oznámení o výsledku (§ 126, odst. 6) i do písemné zprávy (§ 205). Riziko: ÚOHS zkoumá ex post, zda krize a časová tíseň skutečně existovaly a nebyly způsobeny nečinností zadavatele; nedostatečné odůvodnění je nejčastější vadou. JŘBU se vykládá restriktivně.
+
+**6. Varianty.** (a) Kdyby šlo o dodatečné díly k již dodanému systému, titulem by byl odst. 3 (5leté období) nebo odst. 4 (§ 66 bez písm. d, e), nikoli krize. (b) Kdyby předmětem byly VaV služby nespadající pod § 191 odst. 2 písm. a), uplatnil by se odst. 2 písm. b); u letecké/námořní dopravy do misí odst. 2 písm. c).
+
+#### G. Protiargumenty a rizika
+
+- *„Krize ospravedlní jakýkoli přímý nákup."* Ne — musí být doložena příčinná souvislost mezi krizí a nemožností jiného řízení; JŘBU se vykládá restriktivně a důkazní břemeno nese zadavatel. Neutralizace: doložit krizi, časovou tíseň a nemožnost alternativy.
+- *Naléhavost způsobená vlastní nečinností.* SDEU i ÚOHS odmítají JŘBU, kde tíseň zavinil sám zadavatel. Neutralizace: prokázat, že tíseň je objektivní a nezaviněná.
+- Slabé místo: hranice 50 % (odst. 5) a 5 let (odst. 3, 4) bývají překračovány bez dostatečného odůvodnění; navíc se aktivují odůvodňovací povinnosti § 205. Doložte výpočet a objektivní příčiny.
+
+#### H. Praktický závěr
+
+§ 198 je v praxi nejvyužívanější titul přímého zadání v obraně. Každý z odstavců má vlastní podmínky (krize, dodatečné dodávky, změny, dodatečné práce) a všechny vyžadují důkladné odůvodnění v oznámení o výsledku (odst. 6) a v písemné zprávě (§ 205).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikace přesného titulu JŘBU (odst. 1–5) a doložení jeho podmínek.
+- [ ] U krize (odst. 2 písm. a): doložení krize, časové tísně a nemožnosti jiného řízení; tíseň nesmí být zaviněná.
+- [ ] Dodržení limitů (5 let — odst. 3, 4; 50 % — odst. 5) nebo jejich odůvodněné překročení.
+- [ ] Odůvodnění zadání v oznámení o výsledku (§ 126, odst. 6) a navazující odůvodnění v písemné zprávě (§ 205).
+
+**Typicky rozhodné důkazy / podklady:** doklady o krizi (rozhodnutí, situační zprávy), analýza časové tísně, doklad o jediném schopném dodavateli, výpočet rozsahu dodatečného plnění, odůvodnění do oznámení o výsledku a písemné zprávy.
+
 ---
 
 ### § 199 — Zvláštní ustanovení pro jednací řízení s uveřejněním
@@ -546,6 +1014,42 @@ Odst. 6 ukládá **zvláštní transparentnostní povinnost** — v oznámení o
 
 Odst. 2 a 3 jsou technickými ustanoveními k § 61 (postup v JŘsU). Odst. 4 dovoluje **odložené poskytnutí zadávací dokumentace** v částech, které se netýkají kvalifikace — jde o reakci na utajenost obsahu (technické specifikace často obsahují citlivé údaje). Účastníci dostanou tyto části teprve při výzvě k předběžným nabídkám, kdy už je omezen okruh kvalifikovaných subjektů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR chce soutěžit dodávku komplexního simulátoru pro výcvik pilotů. Předmět je technicky náročný, vyžaduje jednání o parametrech, ale nesplňuje úzké podmínky § 60 (inovace, nemožnost řešit stávajícími produkty). Zadávací dokumentace navíc obsahuje citlivé technické specifikace, které zadavatel nechce zpřístupnit všem zájemcům předem. Pro posouzení je třeba obstarat: popis předmětu, odůvodnění volby JŘsU, vymezení částí ZD týkajících se a netýkajících se kvalifikace.
+
+**2. Právní otázka.** Smí veřejný zadavatel použít jednací řízení s uveřejněním i bez naplnění podmínek § 60, a může odložit poskytnutí částí zadávací dokumentace netýkajících se kvalifikace?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 199 — JŘsU bez podmínek § 60 (odst. 1), technická ustanovení k § 61 (odst. 2, 3), odložené poskytnutí ZD u částí netýkajících se kvalifikace (odst. 4).
+- *Související ustanovení téhož zákona:* § 60–62 (obecné JŘsU); § 61 (postup v JŘsU); § 96 (poskytování ZD) — modifikováno; § 187 odst. 4 (vyloučení otevřeného řízení).
+- *Související předpisy:* směrnice 2009/81/ES (čl. 25–26 — jednací řízení v obraně).
+- *Judikatura:* obecné zásady transparentnosti a rovného zacházení v jednacím řízení (§ 6); rozhodovací praxe k poskytování zadávací dokumentace.
+
+**4. Subsumpce.** § 199 odst. 1 zprošťuje veřejného zadavatele povinnosti prokazovat podmínky § 60 → JŘsU je v obraně přípustné jako defaultní soutěžní nástroj bez ohledu na splnění § 60. Citlivost technických specifikací odůvodňuje postup dle odst. 4 — části ZD netýkající se kvalifikace lze poskytnout až s výzvou k předběžným nabídkám (zaslat účastníkům nebo uveřejnit na profilu do konce lhůty pro nabídky).
+
+**5. Řešení.** MO zvolí JŘsU bez dokládání podmínek § 60 (odst. 1). Kvalifikační části ZD poskytne standardně; citlivé technické části odloží podle odst. 4 (varianta a — zaslání účastníkům, nebo b — profil zadavatele). Riziko: odložení se týká pouze částí netýkajících se kvalifikace; odložení kvalifikačních podmínek by bylo vadou. Postup nesmí narušit rovné zacházení — všichni kvalifikovaní účastníci musí dostat tytéž informace ve stejný čas.
+
+**6. Varianty.** (a) Sektorový (nikoli veřejný) zadavatel — odst. 1 hovoří o veřejném zadavateli; u jiných zadavatelů je třeba zkoumat režim zvlášť. (b) Kdyby ZD neobsahovala citlivé části, odložené poskytnutí dle odst. 4 by postrádalo smysl a postupovalo by se podle § 96.
+
+#### G. Protiargumenty a rizika
+
+- *„JŘsU vyžaduje vždy splnění § 60."* V obraně NE — § 199 odst. 1 podmínky § 60 ruší. Neutralizace: opřít volbu řízení o § 199, ne o obecný § 60.
+- *Odložení celé ZD.* Lze odložit jen části netýkající se kvalifikace; kvalifikační podmínky musí být dostupné od počátku. Neutralizace: pečlivě rozdělit ZD na kvalifikační a ostatní části.
+- Slabé místo: napětí mezi utajením a rovným zacházením — odložené poskytnutí nesmí některé účastníky zvýhodnit. Zajistěte simultánnost a stejný rozsah informací.
+
+#### H. Praktický závěr
+
+§ 199 činí z JŘsU pružný defaultní nástroj soutěže v obraně (bez podmínek § 60) a umožňuje chránit citlivé technické specifikace odložením jejich poskytnutí — ovšem jen u částí netýkajících se kvalifikace.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Volba JŘsU bez dokládání podmínek § 60 (odst. 1) — u veřejného zadavatele.
+- [ ] Rozdělení ZD na části týkající se a netýkající se kvalifikace.
+- [ ] U odložených částí: zaslání účastníkům nebo uveřejnění na profilu do konce lhůty pro nabídky (odst. 4).
+- [ ] Zajištění rovného zacházení (simultánní a stejný rozsah informací).
+
+**Typicky rozhodné důkazy / podklady:** odůvodnění volby JŘsU, struktura zadávací dokumentace, doklad o termínu a způsobu poskytnutí odložených částí, evidence komunikace s účastníky.
+
 ---
 
 ### § 200 — Zvláštní ustanovení o užším řízení
@@ -569,6 +1073,42 @@ Odst. 2 a 3 jsou technickými ustanoveními k § 61 (postup v JŘsU). Odst. 4 do
 Klíčové je odst. 1 — **redukce počtu účastníků** (*shortlisting*). V obecné úpravě je tato možnost omezenější; § 200 odst. 1 umožňuje zadavateli vyhradit si v oznámení o zahájení redukci a tu provést podle pravidel § 61 odst. 5 (kritéria redukce — typicky předchozí zkušenosti, technická úroveň, finanční stabilita).
 
 Odst. 3 obsahuje stejný princip **odloženého poskytnutí zadávací dokumentace** jako § 199 odst. 4 — odraz nutnosti chránit citlivé technické specifikace.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zahájí užší řízení na dodávku munice. Očekává zájem mnoha kvalifikovaných výrobců, ale chce do druhé fáze (podání nabídek) pozvat jen omezený počet nejschopnějších. V oznámení o zahájení si proto vyhradí snížení počtu účastníků. Citlivé technické části ZD chce poskytnout až s výzvou k podání nabídek. Pro posouzení je třeba obstarat: oznámení o zahájení s výhradou redukce, kritéria redukce (§ 61 odst. 5), seznam kvalifikovaných zájemců a vymezení částí ZD.
+
+**2. Právní otázka.** Může zadavatel v užším řízení vyhradit snížení počtu účastníků podle § 200 odst. 1 a odložit poskytnutí částí ZD netýkajících se kvalifikace?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 200 — vyhrazení redukce počtu účastníků dle § 111 a postup dle § 61 odst. 5 (odst. 1), vyloučení § 58 odst. 2 (odst. 2), odložené poskytnutí ZD (odst. 3).
+- *Související ustanovení téhož zákona:* § 58 (obecné užší řízení); § 111 (snížení počtu účastníků); § 61 odst. 5 (kritéria redukce); § 96 (poskytování ZD) — modifikováno; § 187 odst. 4.
+- *Související předpisy:* směrnice 2009/81/ES (čl. 38 — snížení počtu zájemců).
+- *Judikatura:* zásady objektivity a nediskriminace při redukci počtu účastníků (§ 6); rozhodovací praxe k shortlistingu.
+
+**4. Subsumpce.** Užší řízení je v obraně základním typem otevřené soutěže (otevřené řízení vyloučeno § 187 odst. 4). § 200 odst. 1 umožňuje vyhradit si redukci počtu účastníků v oznámení o zahájení a provést ji podle kritérií § 61 odst. 5 (předchozí zkušenosti, technická úroveň, finanční stabilita) → záměr pozvat jen nejschopnější je přípustný. Citlivé části ZD lze odložit dle odst. 3.
+
+**5. Řešení.** MO si v oznámení o zahájení vyhradí snížení počtu účastníků a předem stanoví objektivní a nediskriminační kritéria redukce (§ 61 odst. 5). Citlivé technické části ZD poskytne až s výzvou k nabídkám (odst. 3). Riziko: redukce bez předem zveřejněné výhrady a kritérií je vadou; kritéria musí být měřitelná a transparentní, jinak hrozí námitky a nápravné opatření.
+
+**6. Varianty.** (a) Bez vyhrazení redukce v oznámení musí být do druhé fáze pozváni všichni kvalifikovaní zájemci. (b) Kdyby ZD neobsahovala citlivé části, odložené poskytnutí dle odst. 3 by nebylo namístě.
+
+#### G. Protiargumenty a rizika
+
+- *„Redukci lze provést kdykoli."* Ne — musí být vyhrazena v oznámení o zahájení a provedena podle předem stanovených kritérií (§ 61 odst. 5). Neutralizace: zveřejnit výhradu i kritéria předem.
+- *Netransparentní kritéria redukce.* Riziko diskriminace a námitek. Neutralizace: kritéria objektivní, měřitelná, vázaná na předmět.
+- Slabé místo: vyloučení § 58 odst. 2 (odst. 2) mění obecný režim — opomenutí může vést k procesní vadě. Zkontrolujte soulad postupu se speciální úpravou.
+
+#### H. Praktický závěr
+
+§ 200 umožňuje v užším řízení efektivní shortlisting (vyhrazená redukce dle § 61 odst. 5) a ochranu citlivých technických částí ZD jejich odloženým poskytnutím.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Vyhrazení redukce počtu účastníků v oznámení o zahájení (odst. 1, § 111).
+- [ ] Předem stanovená objektivní a nediskriminační kritéria redukce (§ 61 odst. 5).
+- [ ] Zohlednění vyloučení § 58 odst. 2 (odst. 2).
+- [ ] Případné odložené poskytnutí částí ZD netýkajících se kvalifikace (odst. 3).
+
+**Typicky rozhodné důkazy / podklady:** oznámení o zahájení s výhradou a kritérii redukce, dokumentace posouzení kvalifikace a provedené redukce, doklad o poskytnutí odložených částí ZD.
 
 ---
 
@@ -609,6 +1149,42 @@ Lhůty jsou **kratší** než v obecné úpravě (§ 57 a násl.), což odráž�
 
 **Naléhavost** (odst. 6) je nutno odůvodnit. Typickými případy jsou krizové situace, doplnění munice po neočekávaném vyčerpání, urychlený nákup obranných systémů v reakci na novou hrozbu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zahajuje nadlimitní užší řízení na dodávku obranné techniky. Vzhledem k naléhavé operační potřebě (rychlé doplnění schopností po novém ohrožení) chce maximálně zkrátit lhůty. Zvažuje uveřejnění ZD na profilu od počátku a elektronické odeslání formulářů, aby lhůty kumulativně zkrátil; v krajním případě se opírá o naléhavost. Pro posouzení je třeba obstarat: časový harmonogram, doklad o uveřejnění ZD na profilu, doklad o elektronickém odeslání formulářů a odůvodnění naléhavosti.
+
+**2. Právní otázka.** Jaké minimální lhůty platí pro nadlimitní obranně-bezpečnostní zakázku v užším řízení a za jakých podmínek je lze zkrátit, případně dále zkrátit pro naléhavost?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 201 — žádost o účast min. 37 dnů (odst. 1); nabídky v užším řízení min. 40 dnů, -5 dnů při ZD na profilu (odst. 2); -7 dnů při elektronickém odeslání (odst. 4), kumulace zkrácení (odst. 5); 22 dnů po předběžném oznámení (odst. 3); naléhavost — 15/10 dnů na žádost a 10 dnů na nabídky (odst. 6).
+- *Související ustanovení téhož zákona:* § 57 a násl. (obecné lhůty); § 212 (uveřejňování formulářů); § 58, § 60, § 68 (druhy řízení).
+- *Související předpisy:* směrnice 2009/81/ES (čl. 33 — lhůty v obraně).
+- *Judikatura:* zásady přiměřenosti lhůt umožňujících reálné zpracování nabídek (§ 6); rozhodovací praxe ÚOHS ke zkracování lhůt.
+
+**4. Subsumpce.** Pro nadlimitní zakázku v užším řízení činí lhůta pro žádost o účast min. 37 dnů (odst. 1) a pro nabídky min. 40 dnů (odst. 2). Uveřejnění ZD na profilu od počátku zkracuje o 5 dnů (odst. 2), elektronické odeslání o dalších 7 dnů (odst. 4); zkrácení lze kumulovat (odst. 5) — tedy až na 28 dnů. Naléhavost (odst. 6) umožňuje 15 (resp. 10) dnů na žádost a 10 dnů na nabídky, s odůvodněním.
+
+**5. Řešení.** MO stanoví lhůty s využitím obou zkrácení (ZD na profilu + elektronické odeslání → 28 dnů na nabídky) a teprve při skutečné naléhavosti sáhne k odst. 6 (s odůvodněním v ZD/výzvě). Riziko: naléhavost musí být reálná a odůvodněná; nadměrné zkrácení znemožňující zpracování nabídek je vadou. Zkrácení dle odst. 2 a 4 lze sčítat jen při splnění obou podmínek.
+
+**6. Varianty.** (a) Při předběžném oznámení (52 dnů–12 měsíců předem) lze lhůtu pro nabídky zkrátit na 22 dnů (odst. 3) — samostatný režim. (b) U podlimitní zakázky se uplatní kratší lhůty podle § 202 (pracovní dny).
+
+#### G. Protiargumenty a rizika
+
+- *„Lhůty lze libovolně zkracovat."* Ne — zkrácení je vázáno na konkrétní podmínky (ZD na profilu, elektronické odeslání, předběžné oznámení) a naléhavost musí být odůvodněna. Neutralizace: doložit splnění podmínek každého zkrácení.
+- *Naléhavost jako rutina.* Opakované „naléhavé" zkracování bez reálné tísně je napadnutelné. Neutralizace: doložit objektivní naléhavost v ZD/výzvě.
+- Slabé místo: příliš krátké lhůty mohou znemožnit účast a omezit soutěž (§ 6). Zvažte reálnou dobu potřebnou ke zpracování nabídky.
+
+#### H. Praktický závěr
+
+§ 201 stanoví kratší lhůty než obecná úprava (37/40 dnů) s možností kumulativního zkrácení a krajním režimem naléhavosti. Každé zkrácení je podmíněné a musí být doloženo.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Žádost o účast min. 37 dnů (odst. 1); nabídky min. 40 dnů (odst. 2).
+- [ ] Zkrácení o 5 dnů (ZD na profilu) a o 7 dnů (elektronické odeslání); kumulace dle odst. 5.
+- [ ] Při předběžném oznámení: režim 22 dnů (odst. 3).
+- [ ] Při naléhavosti: odůvodnění a dodržení minim (15/10 dnů na žádost, 10 dnů na nabídky — odst. 6).
+
+**Typicky rozhodné důkazy / podklady:** časový harmonogram řízení, doklad o uveřejnění ZD na profilu od počátku, doklad o elektronickém odeslání formulářů (§ 212), odůvodnění naléhavosti.
+
 ---
 
 ### § 202 — Zvláštní ustanovení o lhůtách pro podlimitní veřejné zakázky
@@ -628,6 +1204,42 @@ Lhůty jsou **kratší** než v obecné úpravě (§ 57 a násl.), což odráž�
 
 Pojem **„pracovní dny"** (na rozdíl od kalendářních dnů u nadlimitních zakázek) je zde výjimečný a důsledně jej zachoval i text zákona. Praktický důvod: u podlimitních zakázek (jejichž hodnota nedosahuje finančních prahů stanovených směrnicí 2009/81/ES a prováděcím nařízením vlády) postačí kratší lhůty, neboť okruh potenciálních dodavatelů je užší a zakázky jsou často součástí stálé nákupní praxe.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zahajuje podlimitní užší řízení na dodávku náhradních dílů a běžného materiálu pro pozemní techniku. Jde o opakující se nákup ze stálé nákupní praxe; okruh dodavatelů je úzký a předem znám. MO chce stanovit co nejkratší možné lhůty. Pro posouzení je třeba obstarat: doklad o podlimitní hodnotě (pod finančními prahy DPD), harmonogram a způsob počítání lhůt (pracovní vs. kalendářní dny).
+
+**2. Právní otázka.** Jaké minimální lhůty platí pro podlimitní obranně-bezpečnostní zakázku v užším řízení a jak se počítají (pracovní, nebo kalendářní dny)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 202 — žádost o účast min. 15 pracovních dnů (odst. 1); nabídky v užším řízení min. 15 pracovních dnů (odst. 2).
+- *Související ustanovení téhož zákona:* § 201 (lhůty pro nadlimitní zakázky — kalendářní dny); § 52–53 (podlimitní režim, zjednodušené podlimitní řízení); § 187 odst. 4; § 25 (finanční limity).
+- *Související předpisy:* nařízení vlády k finančním limitům; směrnice 2009/81/ES a prováděcí nařízení k prahům.
+- *Judikatura:* zásady přiměřenosti lhůt (§ 6); rozhodovací praxe ÚOHS k podlimitním řízením.
+
+**4. Subsumpce.** Hodnota zakázky nedosahuje nadlimitních prahů → jde o podlimitní zakázku. Pro užší řízení činí lhůta pro žádost o účast i pro nabídky min. 15 **pracovních** dnů (cca 21 kalendářních dnů). Pojem „pracovní dny" je zde výjimečný oproti kalendářním dnům u nadlimitních zakázek (§ 201) → je třeba počítat správně.
+
+**5. Řešení.** MO stanoví lhůty na 15 pracovních dnů (žádost i nabídky) a důsledně je počítá jako pracovní, nikoli kalendářní dny. Krátké lhůty jsou odůvodněné úzkým okruhem dodavatelů a opakující se nákupní praxí. Riziko: záměna pracovních a kalendářních dnů vede k vadě (předčasné ukončení lhůty); příliš krátké lhůty u složitějšího předmětu mohou omezit soutěž.
+
+**6. Varianty.** (a) U nadlimitní zakázky se uplatní delší lhůty v kalendářních dnech podle § 201. (b) U zjednodušeného podlimitního řízení (§ 53) se uplatní jeho vlastní pravidla; § 202 dopadá na užší řízení, JŘsU a soutěžní dialog.
+
+#### G. Protiargumenty a rizika
+
+- *„15 dnů = 15 kalendářních dnů."* Ne — § 202 výslovně používá pracovní dny; záměna zkracuje lhůtu nezákonně. Neutralizace: počítat pracovní dny dle kalendáře svátků.
+- *Krátké lhůty u složitého předmětu.* Mohou omezit soutěž (§ 6). Neutralizace: u náročnějšího plnění zvážit prodloužení nad minimum.
+- Slabé místo: hranice podlimitní/nadlimitní zakázky závisí na správném určení předpokládané hodnoty (§ 16–23); chybné zařazení vede k aplikaci nesprávných lhůt.
+
+#### H. Praktický závěr
+
+§ 202 zavádí pro podlimitní obranné zakázky krátké lhůty počítané v pracovních dnech (15 + 15). Klíčové je správné určení podlimitnosti a počítání pracovních dnů.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření podlimitní hodnoty zakázky (správné určení předpokládané hodnoty, § 16–23, § 25).
+- [ ] Lhůta pro žádost o účast min. 15 pracovních dnů (odst. 1).
+- [ ] Lhůta pro nabídky v užším řízení min. 15 pracovních dnů (odst. 2).
+- [ ] Důsledné počítání pracovních (nikoli kalendářních) dnů.
+
+**Typicky rozhodné důkazy / podklady:** kalkulace předpokládané hodnoty, doklad o podlimitnosti, harmonogram řízení s vyznačením pracovních dnů, oznámení/výzva s uvedením lhůt.
+
 ---
 
 ### § 203 — Zvláštní ustanovení o zákazu uzavření smlouvy
@@ -643,6 +1255,42 @@ Pojem **„pracovní dny"** (na rozdíl od kalendářních dnů u nadlimitních 
 Logika: u rámcové dohody se hlavní soutěž odehrála už při uzavírání rámcové dohody samé. Dílčí zakázky v rámci dohody by neměly podléhat opětovnému *standstill* — to by ohrozilo operační schopnost obrany (např. nákup munice v krizi).
 
 Pro úplnost — blokační lhůta podle § 246 odst. 1 písm. b) až d) (řízení o návrhu na ÚOHS, atd.) zůstává.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR má uzavřenu rámcovou dohodu na dodávky munice s několika dodavateli. Při zhoršení bezpečnostní situace potřebuje urychleně zadat dílčí zakázku (minirevize/přímé plnění) na základě této rámcové dohody. Standardní blokační lhůta po oznámení o výběru by zdržela dodávku. Pro posouzení je třeba obstarat: rámcovou dohodu, pravidla zadávání dílčích zakázek a doklad, že dílčí zakázka je zadávána na základě rámcové dohody.
+
+**2. Právní otázka.** Uplatní se na dílčí zakázku zadávanou na základě rámcové dohody v obraně zákaz uzavření smlouvy (standstill) podle § 246 odst. 1 písm. a)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 203 — vyloučení § 246 odst. 1 písm. a) (standstill) u zakázek zadávaných na základě rámcové dohody.
+- *Související ustanovení téhož zákona:* § 246 odst. 1 (zákaz uzavření smlouvy — blokační lhůty); § 131 a násl. (rámcové dohody); § 204 (delší trvání rámcové dohody v obraně); § 245 (námitky).
+- *Související předpisy:* směrnice 2009/81/ES a směrnice o přezkumu 2007/66/ES (standstill).
+- *Judikatura:* zásady efektivity přezkumu vs. operační potřeba; rozhodovací praxe k blokačním lhůtám.
+
+**4. Subsumpce.** Dílčí zakázka je zadávána **na základě rámcové dohody** → podle § 203 se § 246 odst. 1 písm. a) (standstill po oznámení o výběru) **nepoužije**. Hlavní soutěž proběhla již při uzavírání rámcové dohody, proto opětovný standstill u dílčí zakázky odpadá. Blokační lhůty podle § 246 odst. 1 písm. b) až d) (např. po podání návrhu k ÚOHS) však zůstávají.
+
+**5. Řešení.** MO může uzavřít dílčí smlouvu na základě rámcové dohody bez čekání na uplynutí standstill dle § 246 odst. 1 písm. a). Riziko: vyloučen je pouze standstill podle písm. a); je-li podán návrh k ÚOHS (písm. b–d), blokační účinky platí. § 203 nezbavuje zadavatele povinnosti dodržet pravidla zadávání dílčích zakázek z rámcové dohody.
+
+**6. Varianty.** (a) Při zadávání samostatné zakázky mimo rámcovou dohodu se standstill dle písm. a) uplatní normálně. (b) Je-li proti postupu podán návrh k ÚOHS, blokační lhůta dle písm. b)–d) běží i u dílčí zakázky.
+
+#### G. Protiargumenty a rizika
+
+- *„§ 203 ruší všechny blokační lhůty."* Ne — vylučuje jen § 246 odst. 1 písm. a); písm. b)–d) zůstávají. Neutralizace: rozlišit jednotlivé blokační tituly.
+- *Obcházení soutěže přes rámcovou dohodu.* Riziko, že dílčí zakázky půjdou nad rámec předmětu rámcové dohody. Neutralizace: dílčí plnění musí odpovídat předmětu a pravidlům rámcové dohody.
+- Slabé místo: zúžená ochrana neúspěšných uchazečů u dílčích zakázek; jejich ochrana se přesouvá do fáze uzavírání rámcové dohody. Doložte řádný průběh té fáze.
+
+#### H. Praktický závěr
+
+§ 203 odstraňuje standstill (§ 246 odst. 1 písm. a) u dílčích zakázek z rámcové dohody, aby nebrzdil operační dodávky. Ostatní blokační lhůty a pravidla rámcové dohody platí dál.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření, že zakázka je zadávána na základě rámcové dohody.
+- [ ] Vyloučení standstill dle § 246 odst. 1 písm. a); zachování blokačních lhůt dle písm. b)–d).
+- [ ] Soulad dílčí zakázky s předmětem a pravidly rámcové dohody.
+- [ ] Doložení řádného průběhu soutěže ve fázi uzavírání rámcové dohody.
+
+**Typicky rozhodné důkazy / podklady:** rámcová dohoda a pravidla zadávání dílčích zakázek, oznámení o výběru, doklad o absenci návrhu k ÚOHS (pro vyloučení dalších blokačních lhůt).
 
 ---
 
@@ -661,6 +1309,42 @@ Pro úplnost — blokační lhůta podle § 246 odst. 1 písm. b) až d) (říze
 2. **technickými obtížemi** spojenými se změnou dodavatele (interoperabilita, certifikace, znalost personálu).
 
 Zadavatel musí takové prolomení **řádně odůvodnit** v oznámení o zadání (zveřejněném podle § 212). Odůvodnění je předmětem ex post kontroly.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR uzavírá rámcovou dohodu na komplexní logistickou a servisní podporu nového zbraňového systému s plánovanou provozní životností 30 let. Standardní maximum 7 let by neumožnilo pokrýt smysluplný servisní cyklus a změna dodavatele by uprostřed životnosti způsobila vážné technické obtíže. MO chce uzavřít rámcovou dohodu na 12 let. Pro posouzení je třeba obstarat: doložení provozní životnosti systému, analýzu technických obtíží při změně dodavatele a odůvodnění do oznámení o zadání (§ 212).
+
+**2. Právní otázka.** Lze v obraně uzavřít rámcovou dohodu na dobu delší než 7 let, a za jakých podmínek?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 204 — maximální doba rámcové dohody 7 let, výjimka při zohlednění provozní životnosti a technických obtíží, povinnost řádně odůvodnit a uvést v oznámení o zadání (§ 212).
+- *Související ustanovení téhož zákona:* § 131 (obecná rámcová dohoda — 4 roky); § 198 odst. 3 a 4 (delší dodatečná plnění); § 205 (písemná zpráva — odůvodnění dohody nad 7 let); § 212.
+- *Související předpisy:* směrnice 2009/81/ES (čl. 29 odst. 2 — doba rámcové dohody v obraně).
+- *Judikatura:* zásady přiměřenosti a zákazu nadměrného omezení soutěže dlouhou rámcovou dohodou; rozhodovací praxe k odůvodňování výjimek.
+
+**4. Subsumpce.** Obecné maximum je 7 let (oproti 4 letům dle § 131). Výjimku lze prolomit, je-li to odůvodněno provozní životností (30 let) a technickými obtížemi při změně dodavatele → znaky výjimky naplněny. Podmínkou je řádné odůvodnění uvedené v oznámení o zadání (§ 212); navíc se aktivuje odůvodňovací povinnost v písemné zprávě (§ 205 písm. c).
+
+**5. Řešení.** MO uzavře rámcovou dohodu nad 7 let, prokáže-li provozní životnost a technické obtíže, a odůvodnění uvede v oznámení o zadání (§ 212) i v písemné zprávě (§ 205 písm. c). Riziko: odůvodnění musí být konkrétní a doložené (ne paušální odkaz na „dlouhý cyklus"); příliš dlouhá dohoda bez objektivních příčin je napadnutelná jako omezení soutěže.
+
+**6. Varianty.** (a) U běžné podpory bez dlouhé životnosti by prolomení 7 let nebylo odůvodněné. (b) Místo dlouhé rámcové dohody lze zvolit kratší dohodu s navazujícími dodatečnými dodávkami dle § 198 odst. 3 (5 let, případně déle) — jiný režim a jiné odůvodnění.
+
+#### G. Protiargumenty a rizika
+
+- *„Dlouhá životnost sama postačí."* Nestačí paušální tvrzení — nutné doložit provozní životnost i konkrétní technické obtíže při změně dodavatele. Neutralizace: technická a ekonomická analýza.
+- *Neuvedení odůvodnění v oznámení o zadání.* Procesní vada — § 204 vyžaduje uvedení odůvodnění v oznámení (§ 212). Neutralizace: zařadit odůvodnění do oznámení i písemné zprávy.
+- Slabé místo: dlouhá rámcová dohoda fakticky uzavírá trh na řadu let; chybí ostrá hranice „přiměřené" délky nad 7 let. Volte nejkratší dobu nezbytnou k pokrytí cyklu.
+
+#### H. Praktický závěr
+
+§ 204 prodlužuje rámcovou dohodu v obraně na 7 let a umožňuje i delší dobu při doložené životnosti a technických obtížích — vždy s odůvodněním v oznámení o zadání a v písemné zprávě.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Posouzení, zda postačí 7 let, nebo je nutná delší doba.
+- [ ] Doložení provozní životnosti a technických obtíží při změně dodavatele.
+- [ ] Uvedení odůvodnění v oznámení o zadání (§ 212).
+- [ ] Navazující odůvodnění v písemné zprávě (§ 205 písm. c).
+
+**Typicky rozhodné důkazy / podklady:** technická dokumentace k životnosti systému, analýza obtíží při změně dodavatele, oznámení o zadání s odůvodněním, písemná zpráva zadavatele.
 
 ---
 
@@ -685,6 +1369,42 @@ Zadavatel musí takové prolomení **řádně odůvodnit** v oznámení o zadán
 3. **Rámcová dohoda delší než 7 let** podle § 204 — odůvodnění životnosti a technických obtíží.
 
 Funkce písemné zprávy je **archivační a kontrolní** — slouží jako podklad pro ÚOHS, EK, NKÚ a případně soudy. Veškerá odůvodnění musí být **konkrétní, doložená a přiměřená**.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR ukončilo nákup zbraňového systému, při němž (i) překročilo 5letou dobu dodatečných dodávek dle § 198 odst. 3, (ii) zahájilo JŘBU dle § 198 odst. 4 později než 5 let od původní smlouvy a (iii) uzavřelo rámcovou dohodu na 12 let dle § 204. NKÚ při kontrole požaduje doložení odůvodnění těchto odchylek. Pro posouzení je třeba obstarat: písemnou zprávu zadavatele (§ 217), doklady o životnosti a technických obtížích a odůvodnění mimořádných okolností.
+
+**2. Právní otázka.** Jaké zvláštní náležitosti musí obsahovat písemná zpráva zadavatele v obraně nad rámec § 217 odst. 2?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 205 — tři zvláštní odůvodňovací povinnosti písemné zprávy: překročení doby dle § 198 odst. 3 (písm. a), nedodržení lhůty dle § 198 odst. 4 / překročení limitu § 66 písm. e) (písm. b), rámcová dohoda nad 7 let dle § 204 (písm. c).
+- *Související ustanovení téhož zákona:* § 217 (obecná písemná zpráva); § 198 odst. 3 a 4; § 66 písm. e); § 204; § 126 (oznámení o výsledku).
+- *Související předpisy:* zákon č. 166/1993 Sb. (NKÚ) — kontrola hospodárnosti; směrnice 2009/81/ES (transparentnost).
+- *Judikatura:* zásady transparentnosti a přezkoumatelnosti rozhodnutí zadavatele; rozhodovací praxe k náležitostem dokumentace.
+
+**4. Subsumpce.** Došlo k překročení doby dle § 198 odst. 3 → aktivována povinnost dle § 205 písm. a). JŘBU zahájeno po 5 letech (§ 198 odst. 4) → povinnost dle písm. b). Rámcová dohoda přesáhla 7 let (§ 204) → povinnost dle písm. c). Písemná zpráva proto musí obsahovat odůvodnění všech tří odchylek nad rámec § 217 odst. 2.
+
+**5. Řešení.** MO do písemné zprávy doplní konkrétní, doložená odůvodnění všech tří odchylek (životnost, technické obtíže, mimořádné okolnosti). Zpráva slouží jako archivační a kontrolní podklad pro ÚOHS, EK, NKÚ a soudy. Riziko: chybějící nebo paušální odůvodnění je vadou dokumentace a oslabuje obhajobu zadavatele v kontrole/přezkumu, byť samo o sobě nemusí zakládat neplatnost smlouvy.
+
+**6. Varianty.** (a) Pokud k žádné z odchylek (§ 198 odst. 3, 4; § 204) nedošlo, zvláštní náležitosti dle § 205 se neuplatní a postačí obecná zpráva dle § 217. (b) Při souběhu s JŘBU dle § 198 se odůvodnění promítá i do oznámení o výsledku (§ 126, § 198 odst. 6).
+
+#### G. Protiargumenty a rizika
+
+- *„Písemná zpráva je formalita."* Není — je klíčovým kontrolním podkladem; její nedostatky komplikují obhajobu před ÚOHS/NKÚ. Neutralizace: zpracovat konkrétní, doložená odůvodnění.
+- *Paušální odůvodnění odchylek.* Riziko výtky nepřezkoumatelnosti. Neutralizace: navázat odůvodnění na konkrétní skutečnosti (životnost, technické obtíže, mimořádné okolnosti).
+- Slabé místo: § 205 sám nestanoví sankci za chybějící odůvodnění; tlak plyne až z kontroly/přezkumu. Nepodceňujte dokumentaci jen proto, že přímá sankce chybí.
+
+#### H. Praktický závěr
+
+§ 205 rozšiřuje písemnou zprávu o tři odůvodňovací povinnosti vázané na odchylky dle § 198 odst. 3, 4 a § 204. Odůvodnění musí být konkrétní, doložené a přiměřené.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Odůvodnění překročení doby dle § 198 odst. 3, došlo-li k němu (písm. a).
+- [ ] Odůvodnění nedodržení lhůty dle § 198 odst. 4 / překročení limitu § 66 písm. e) (písm. b).
+- [ ] Odůvodnění rámcové dohody nad 7 let dle § 204 (písm. c).
+- [ ] Soulad s obecnými náležitostmi § 217 odst. 2 a s oznámením o výsledku (§ 126).
+
+**Typicky rozhodné důkazy / podklady:** písemná zpráva zadavatele, doklady o provozní životnosti a technických obtížích, odůvodnění mimořádných okolností, oznámení o výsledku zadávacího řízení.
 
 ---
 
@@ -732,6 +1452,42 @@ Limit **30 %** je transpozicí čl. 21 odst. 4 směrnice 2009/81/ES. Hodnota je 
 
 § 105 odst. 3 ZZVZ obsahuje obecné pravidlo, podle nějž zadavatel může v zadávací dokumentaci stanovit požadavky na poddodavatele. § 206 odst. 4 toto pravidlo vylučuje, neboť jeho funkci zde plní Hlava III v celém rozsahu.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo obrany ČR zadává nadlimitní zakázku na obrněná vozidla velkému zahraničnímu integrátorovi. Aby otevřelo přístup českým středním firmám, požaduje v zadávací dokumentaci, aby vybraný dodavatel zadal poddodavatelům část plnění v objemu 10–30 % předpokládané hodnoty a aby je vybíral podle Hlavy III; současně požaduje hlášení všech změn poddodavatelů. Pro posouzení je třeba obstarat: zadávací dokumentaci s požadavky dle § 206, předpokládanou hodnotu zakázky a vymezení procentního rozpětí poddodávek.
+
+**2. Právní otázka.** Může zadavatel požadovat povinný procentní podíl poddodávek (max. 30 %) a uložit výběr poddodavatelů podle Hlavy III, a jaké jsou meze?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 206 — informační povinnost o změnách poddodavatelů (odst. 1), závazek postupovat podle Hlavy III nebo povinný podíl poddodávek max. 30 % (odst. 2), uvedení požadavků v oznámení/výzvě (odst. 3), vyloučení § 105 odst. 3 (odst. 4).
+- *Související ustanovení téhož zákona:* § 105 (poddodavatelé obecně) — odst. 3 vyloučen; § 207–208 (výběr a oznámení poddodávky); § 16–23 (předpokládaná hodnota).
+- *Související předpisy:* směrnice 2009/81/ES (čl. 21 odst. 4 — limit 30 %); cíle podpory MSP a EDTIB.
+- *Judikatura:* zásady přiměřenosti a nediskriminace (§ 6); rozhodovací praxe k poddodavatelským požadavkům.
+
+**4. Subsumpce.** Jde o nadlimitní zakázku → zadavatel může požadovat povinný podíl poddodávek (odst. 2 písm. b) formou rozpětí min.–max., přičemž maximum nesmí přesáhnout 30 % předpokládané hodnoty. Současně může požadovat hlášení změn poddodavatelů (odst. 1) a výběr podle Hlavy III (odst. 2 písm. a). Požadavky musí být uvedeny v oznámení/výzvě (odst. 3); obecný § 105 odst. 3 se nepoužije (odst. 4).
+
+**5. Řešení.** MO stanoví v ZD rozpětí poddodávek (např. 10–30 %) s maximem do 30 %, uloží výběr podle Hlavy III a hlášení změn; vše uvede v oznámení/výzvě. Riziko: maximum 30 % je absolutní strop (čl. 21 odst. 4 DPD); jeho překročení je vadou. Rozpětí musí být přiměřené předmětu — nadměrný povinný podíl může odradit hlavní dodavatele.
+
+**6. Varianty.** (a) U podlimitní zakázky je povinný podíl poddodávek dle odst. 2 omezen (odst. 2 míří na nadlimitní zakázky); lze využít mírnější odst. 1. (b) Pokud zadavatel chce jen přehled o poddodavatelích, postačí informační povinnost dle odst. 1 bez povinného podílu.
+
+#### G. Protiargumenty a rizika
+
+- *„Lze požadovat libovolný podíl poddodávek."* Ne — maximum je 30 % předpokládané hodnoty (odst. 2 písm. b). Neutralizace: stanovit rozpětí s maximem do 30 %.
+- *Použití obecného § 105 odst. 3.* V obraně vyloučeno (odst. 4) — režim plní Hlava III. Neutralizace: opřít požadavky o § 206–208, ne o § 105 odst. 3.
+- Slabé místo: napětí mezi podporou MSP a svobodou hlavního dodavatele organizovat dodavatelský řetězec; nadměrné požadavky mohou omezit soutěž. Volte přiměřené rozpětí.
+
+#### H. Praktický závěr
+
+§ 206 umožňuje otevřít obranné zakázky MSP třístupňovým režimem poddodávek (hlášení změn / výběr dle Hlavy III / povinný podíl max. 30 %). Požadavky musí být v oznámení/výzvě a přiměřené.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Volba úrovně regulace (odst. 1 hlášení / odst. 2 písm. a postup dle Hlavy III / odst. 2 písm. b povinný podíl).
+- [ ] U povinného podílu: rozpětí min.–max. s maximem do 30 % předpokládané hodnoty.
+- [ ] Uvedení požadavků v oznámení/výzvě o zahájení nebo ve výzvě k podání nabídek (odst. 3).
+- [ ] Zohlednění vyloučení § 105 odst. 3 (odst. 4).
+
+**Typicky rozhodné důkazy / podklady:** zadávací dokumentace s požadavky na poddodavatele, kalkulace předpokládané hodnoty, vymezení procentního rozpětí, oznámení/výzva o zahájení.
+
 ---
 
 ### § 207 — Postup při výběru poddodavatele
@@ -759,6 +1515,42 @@ Vybraný dodavatel však musí **úplný seznam koncernových osob** uvést v na
 #### Princip dodržení zásad § 6 (odst. 3)
 
 Vybraný dodavatel musí při výběru poddodavatele dodržet **zásady zadávání** podle § 6 ZZVZ — **transparentnost, přiměřenost, rovné zacházení, zákaz diskriminace** a **přiměřená publicita**. Tyto zásady jsou pro soukromého dodavatele jinak nezávazné, zde však jsou jejich dodržení smluvním závazkem vůči zadavateli a podléhají ex post kontrole.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Zahraniční integrátor se stal vybraným dodavatelem nadlimitní obranné zakázky a zadávací dokumentace mu uložila vybírat poddodavatele podle Hlavy III (§ 206 odst. 1). Integrátor chce část plnění svěřit své dceřiné společnosti a další část nezávislému poddodavateli. U nezávislé poddodávky chce nastavit přísná kvalifikační kritéria. Pro posouzení je třeba obstarat: seznam koncernových osob, popis vztahů ovládání (zák. č. 90/2012 Sb.) a navrhovaná kritéria výběru poddodavatele.
+
+**2. Právní otázka.** Musí vybraný dodavatel vybírat poddodavatele transparentně podle § 207, a vztahuje se tato povinnost i na vnitroskupinové (koncernové) osoby?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 207 — povinnost vybraného dodavatele (není-li sám zadavatelem dle § 4) postupovat transparentně (odst. 1), vnitroskupinová výjimka (odst. 2), dodržení zásad § 6 (odst. 3).
+- *Související ustanovení téhož zákona:* § 6 (zásady — transparentnost, rovné zacházení, zákaz diskriminace); § 206 (požadavky na poddodavatele); § 208 (oznámení o poddodávce); § 4 (zadavatel).
+- *Související předpisy:* zákon č. 90/2012 Sb. (ZOK — ovládající/ovládaná osoba; pozn. 46); směrnice 2009/81/ES (Hlava o poddodavatelích).
+- *Judikatura:* zásady transparentnosti a nediskriminace přenesené na soukromého vybraného dodavatele smluvním závazkem.
+
+**4. Subsumpce.** Vybraný dodavatel není zadavatelem dle § 4 a ZD mu uložila postup dle § 206 odst. 1 → musí při výběru poddodavatele postupovat transparentně dle § 207 odst. 1 a dodržet zásady § 6 (odst. 3). Dceřiná společnost je ovládanou osobou → podle odst. 2 se nepovažuje za poddodavatele a nepodléhá výběrovým pravidlům; integrátor však musí uvést úplný seznam koncernových osob a aktualizovat jej. Nezávislého poddodavatele je nutné vybrat transparentně.
+
+**5. Řešení.** Integrátor svěří plnění dceřiné společnosti bez soutěže (vnitroskupinová výjimka, odst. 2), ale uvede ji v seznamu koncernových osob. Nezávislého poddodavatele vybere transparentně podle § 207 odst. 1 a 3; kvalifikační kritéria musí být objektivní a nediskriminační (návaznost na § 208 odst. 2). Riziko: účelové nastavení kritérií tak, aby vyhrál preferovaný poddodavatel, porušuje § 6; nesprávné podřazení nezávislé firmy pod „koncern" by obešlo výběrová pravidla.
+
+**6. Varianty.** (a) Je-li vybraný dodavatel sám zadavatelem dle § 4, postupuje podle obecných pravidel zadávání, nikoli dle § 207. (b) Pokud by „poddodavatel" byl sesterskou společností ovládanou týmž subjektem, rovněž spadá pod výjimku odst. 2 (vnitroskupinový vztah).
+
+#### G. Protiargumenty a rizika
+
+- *„Soukromý dodavatel nemusí dodržovat zásady § 6."* V tomto režimu ano — § 207 odst. 3 mu je ukládá jako smluvní závazek vůči zadavateli. Neutralizace: zakotvit povinnost do smlouvy a kontrolovat ji ex post.
+- *Zneúplný seznam koncernových osob.* Riziko zastření vnitroskupinových vztahů. Neutralizace: vyžadovat úplný a aktualizovaný seznam (odst. 2).
+- Slabé místo: vynutitelnost transparentního výběru u soukromého dodavatele je nepřímá (přes smlouvu a kontrolu zadavatele), ne přes ÚOHS jako u zadavatele. Posilte smluvní sankce a reporting.
+
+#### H. Praktický závěr
+
+§ 207 přenáší na soukromého vybraného dodavatele povinnost transparentního výběru poddodavatelů a dodržení zásad § 6, s výjimkou vnitroskupinových (koncernových) vztahů, které je však nutné transparentně vykázat.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověření, zda vybraný dodavatel je/není zadavatelem dle § 4 (aktivace § 207).
+- [ ] Identifikace vnitroskupinových osob a jejich vyloučení z výběrových pravidel (odst. 2).
+- [ ] Úplný a aktualizovaný seznam koncernových osob v nabídce.
+- [ ] Transparentní výběr nezávislých poddodavatelů při dodržení zásad § 6 (odst. 3).
+
+**Typicky rozhodné důkazy / podklady:** seznam koncernových (ovládajících/ovládaných) osob dle zák. č. 90/2012 Sb., dokumentace výběru poddodavatele, kvalifikační kritéria, smluvní ujednání o dodržení zásad § 6.
 
 ---
 
@@ -808,6 +1600,42 @@ Vybraný dodavatel se může **zprostit povinnosti** soutěžit poddodavatele, p
 4. tato skutečnost je **prokázána zadavateli**.
 
 V praxi je třeba odlišit situaci, kdy poddodávka opravdu nemá způsobilého poskytovatele (typicky velmi specializovaný komponent), od situace, kdy by dodavatel uměle nastavil kvalifikační kritéria tak, aby uchazeče vyloučil. Důkazní břemeno je na vybraném dodavateli.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Vybraný dodavatel (zahraniční integrátor, nikoli zadavatel dle § 4) má podle zadávací dokumentace svěřit část obranné zakázky poddodavateli. Hodnota této části dosahuje nadlimitního finančního limitu pro obranu (§ 25). Integrátor zvažuje uveřejnit oznámení o poddodávce, ale tvrdí, že pro danou část by jinak platily podmínky JŘBU, takže oznámení nemusí uveřejnit; alternativně tvrdí, že žádný poddodavatel nesplnil kritéria. Pro posouzení je třeba obstarat: předpokládanou hodnotu části zakázky (§ 16–23), oznámení o poddodávce, kvalifikační kritéria a doklad o případné nezpůsobilosti poddodavatelů.
+
+**2. Právní otázka.** Kdy musí vybraný dodavatel uveřejnit oznámení o poddodávce, jaká kritéria smí stanovit, a kdy je povinnosti zproštěn?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 208 — povinné uveřejnění oznámení o poddodávce při dosažení finančního limitu (odst. 1), kritéria kvalifikace poddodavatele (odst. 2), výjimka pro JŘBU (odst. 3), výjimka při neexistenci způsobilých poddodavatelů (odst. 4).
+- *Související ustanovení téhož zákona:* § 25 (finanční limity); § 16–23 (předpokládaná hodnota, zákaz dělení); § 212 (uveřejňování); § 63 a § 198 (JŘBU); § 206–207 (poddodavatelé).
+- *Související předpisy:* směrnice 2009/81/ES (Hlava III o poddodávkách); pravidla TED (Tenders Electronic Daily).
+- *Judikatura:* zásada zákazu dělení zakázky za účelem obcházení limitů (anti-fragmentation); zásady objektivity kvalifikačních kritérií (§ 6).
+
+**4. Subsumpce.** Hodnota části dosahuje nadlimitního limitu (§ 25) → vzniká publikační povinnost dle odst. 1 (uveřejnění způsobem dle § 212); předpokládaná hodnota se počítá obdobně dle § 16–23. V oznámení musí být kritéria zadavatele a případná doplňující kritéria objektivní, nediskriminační a souladná (odst. 2). Pokud by pro část platily podmínky JŘBU, oznámení se neuveřejňuje (odst. 3). Zproštění dle odst. 4 nastává jen po proběhlém řízení, v němž žádný poddodavatel nesplnil požadavky a to brání plnění — což je nutno prokázat zadavateli.
+
+**5. Řešení.** Integrátor uveřejní oznámení o poddodávce (odst. 1), nejsou-li dány podmínky JŘBU (odst. 3). Kritéria nastaví objektivně a v souladu s kritérii zadavatele (odst. 2). Tvrzení o nezpůsobilosti všech poddodavatelů (odst. 4) musí doložit zadavateli — jinak povinnost trvá. Riziko: účelové dělení části zakázky pod limit (obcházení § 16–23) nebo uměle přísná kritéria, jimiž integrátor vyloučí konkurenty preferovaného poddodavatele, jsou vadou.
+
+**6. Varianty.** (a) Nedosahuje-li hodnota části nadlimitního limitu, publikační povinnost dle odst. 1 nevzniká. (b) Splňuje-li část podmínky JŘBU (např. jediný možný dodavatel komponentu z technických důvodů), uplatní se výjimka odst. 3 a oznámení se neuveřejňuje.
+
+#### G. Protiargumenty a rizika
+
+- *„Oznámení o poddodávce lze vždy obejít odkazem na JŘBU."* Ne — výjimka odst. 3 platí jen, jsou-li skutečně splněny podmínky JŘBU pro danou část. Neutralizace: doložit naplnění podmínek JŘBU.
+- *Účelové dělení části zakázky pod limit.* Porušuje § 16–23 (anti-fragmentation). Neutralizace: počítat předpokládanou hodnotu části obdobně dle obecných pravidel.
+- Slabé místo: zproštění dle odst. 4 (nezpůsobilí poddodavatelé) je náchylné k manipulaci uměle přísnými kritérii; důkazní břemeno je na vybraném dodavateli. Vyžadujte doložení reálné nezpůsobilosti a souladu kritérií s § 6.
+
+#### H. Praktický závěr
+
+§ 208 ukládá vybranému dodavateli uveřejnit oznámení o poddodávce při dosažení nadlimitního limitu, stanovit objektivní kritéria a umožňuje zproštění jen ve dvou případech (podmínky JŘBU; prokázaná neexistence způsobilých poddodavatelů).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určení předpokládané hodnoty části zakázky obdobně dle § 16–23 a porovnání s limitem (§ 25).
+- [ ] Uveřejnění oznámení o poddodávce dle § 212 při dosažení limitu (odst. 1).
+- [ ] Objektivní, nediskriminační a souladná kritéria kvalifikace poddodavatele (odst. 2).
+- [ ] Doložení titulu zproštění — podmínky JŘBU (odst. 3) nebo prokázaná nezpůsobilost poddodavatelů (odst. 4).
+
+**Typicky rozhodné důkazy / podklady:** kalkulace předpokládané hodnoty části zakázky, oznámení o poddodávce (TED/Věstník), kvalifikační kritéria, doklady o případné nezpůsobilosti poddodavatelů a o splnění podmínek JŘBU.
 
 ---
 

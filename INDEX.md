@@ -168,3 +168,7 @@ Proti rozhodnutí ÚHOS (II. instance — rozklad k předsedovi ÚHOS) lze podat
 ---
 
 > **Poznámka k vývoji:** ZZVZ je dynamicky se vyvíjející předpis (od přijetí 2016 řada novelizací — 168/2018, 248/2023 transponující eForms a CzechInvest úpravy, další 2024/2025). Před aplikací vždy ověřte aktuální znění k danému datu (e-Sbírka, doc id 1086171).
+
+## Zásady z místní judikatury
+
+- [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.

@@ -147,6 +147,66 @@ V praxi se klasifikace smlouvy jako koncese rozhoduje na úrovni finančního mo
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=57e2808c52bb5e523295 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 174 — Koncese
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Podle této části zadavatel postupuje v případě veřejných zakázek, které jsou koncesemi na stavební práce nebo koncesemi na služby. Zadavatel dále použije část první, část druhou, část sedmou hlavu I a část desátou až třináctou, není-li dále stanoveno jinak.
+>
+> (2) Za zadání koncese na stavební práce se považuje uzavření úplatné smlouvy, kterou zadavatel
+>
+> - a) zadá poskytnutí činnosti podle § 14 odst. 3 písm. a), b) nebo c) dodavateli, přičemž protiplnění spočívá v právu braní užitků vyplývajících z provozování stavby, která je výsledkem poskytnutých stavebních prací, nebo v tomto právu společně s platbou a
+>
+> - b) na dodavatele přenáší provozní riziko spojené s braním užitků vyplývajících z provozování stavby.
+>
+> (3) Za zadání koncese na služby se považuje uzavření úplatné smlouvy, kterou zadavatel
+>
+> - a) zadá poskytnutí jiných činností než podle § 14 odst. 3 písm. a) až c), dodavateli, přičemž protiplnění spočívá v právu braní užitků vyplývajících z poskytování služeb, nebo v tomto právu společně s platbou a
+>
+> - b) na dodavatele přenáší provozní riziko spojené s braním užitků vyplývajících z poskytování služeb.
+>
+> (4) Má se za to, že došlo k přenesení provozního rizika podle odstavců 2 a [[#§ 3|3]], pokud dodavateli za běžných tržních podmínek není zaručena návratnost vynaložených investic nebo nákladů vzniklých při provozování stavby nebo poskytování služeb, jež jsou předmětem koncese. Může se jednat o riziko na straně poptávky, riziko na straně nabídky, nebo riziko na straně poptávky i nabídky. Může se jednat i o částečný přenos provozního rizika, pokud část provozního rizika přenesená na dodavatele zahrnuje skutečné vystavení výkyvům trhu tak, aby případné odhadované ztráty dodavateli nebyly pouze zanedbatelné.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 14, § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=57e2808c52bb5e523295 -->
+
 ### § 175 — Metody výpočtu předpokládané hodnoty koncese
 
 > **§ 175**
@@ -262,6 +322,72 @@ Hodnota koncese se zásadně liší od „ceny" zaplacené zadavatelem — poč�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=480b7b4ded4a15439526 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 175 — Metody výpočtu předpokládané hodnoty koncese
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Za předpokládanou hodnotu koncese se považuje celkový obrat dodavatele bez daně z přidané hodnoty za dobu trvání koncese vyplývající z protiplnění za stavební práce a služby, jež jsou předmětem koncese, jakož i za dodávky, jež s těmito stavebními pracemi a službami souvisejí.
+>
+> (2) Předpokládanou hodnotu koncese zadavatel stanoví k okamžiku zahájení zadávacího řízení, nebo k okamžiku zadání koncese, pokud byla zadávána mimo zadávací řízení.
+>
+> (3) Předpokládanou hodnotu koncese zadavatel stanoví metodou založenou na objektivních skutečnostech a blíže vymezenou v zadávací dokumentaci. Do předpokládané hodnoty koncese zadavatel zahrne zejména
+>
+> - a) hodnotu případných opcí v jakékoli formě včetně prodloužení doby trvání koncese,
+>
+> - b) příjem z plateb uhrazených uživateli předmětu koncese,
+>
+> - c) platby nebo finanční výhody v jakékoli formě poskytnuté zadavatelem nebo jiným orgánem veřejné moci dodavateli, včetně náhrady za plnění závazku veřejné služby a veřejných investičních dotací,
+>
+> - d) platby nebo hodnotu finanční výhody v jakékoli formě poskytnuté třetí stranou za plnění koncese,
+>
+> - e) příjem z prodeje jakýchkoli aktiv, která jsou spojená s předmětem koncese,
+>
+> - f) hodnotu všech dodávek, služeb nebo stavebních prací, které dodavateli pro plnění koncese poskytne zadavatel, nebo
+>
+> - g) ceny nebo platby účastníkům zadávacího řízení.
+>
+> (4) Ustanovení [[#§ 16|§ 16]], § 18 odst. 3 a § 19 až 23 se při stanovení předpokládané hodnoty nepoužijí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 16, § 18, § 19
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=480b7b4ded4a15439526 -->
+
 ## Hlava II — Pravidla pro zadávání koncesí
 
 ### § 176 — Volba druhu zadávacího řízení
@@ -334,6 +460,58 @@ Koncesní řízení je primárním (default) druhem řízení; JŘBU je u konces
 **Typicky rozhodné důkazy / podklady:** analýza předmětu koncese a jeho podřazení pod ZZVZ vs. zvláštní předpis, průzkum trhu dodavatelů, odůvodnění volby druhu řízení, doklady k podmínkám § 63 (je-li JŘBU), podklady k zařazení do přílohy č. 4 (je-li zjednodušený režim).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=b9152e25928e074805cb generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 176 — Volba druhu zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Koncese je zadavatel povinen zadat v koncesním řízení, nepoužije-li jiný druh zadávacího řízení podle [[#§ 55|§ 55]]. Jednací řízení bez uveřejnění je zadavatel oprávněn použít pouze za splnění podmínek podle § 63 odst. 1 až 4.
+>
+> (2) Koncese na sociální a jiné zvláštní služby uvedené v příloze č. 4 k tomuto zákonu se zadávají ve zjednodušeném režimu podle [[#§ 129|§ 129]].
+>
+> (3) Sektorovou koncesí se rozumí koncese, kterou zadává zadavatel při výkonu relevantní činnosti.
+>
+> (4) Při zadávání veřejné zakázky v oblasti obrany nebo bezpečnosti, která je koncesí, zadavatel postupuje podle této části.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 55, § 63, § 129
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b9152e25928e074805cb -->
 
 ### § 177 — Zvláštní výjimky pro koncese
 
@@ -437,6 +615,70 @@ Důvodem je, že některé obecné výjimky byly do § 29 transponovány z obecn
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=54ee9b31172aac57761d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 177 — Zvláštní výjimky pro koncese
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel není povinen v zadávacím řízení zadat koncesi, jde-li o
+>
+> - a) koncesi na služby udělovanou dodavateli na základě výhradního práva, jež bylo uděleno na základě jiného právního předpisu, který transponuje některý z předpisů Evropské unie uvedený v příloze č. 5 k tomuto zákonu; zadavatel v takovém případě odešle oznámení o zadání koncese k uveřejnění postupem podle [[#§ 212|§ 212]], pokud Evropská komise není informována podle jiného právního předpisu. O udělení výhradního práva k výkonu některé z relevantních činností informuje zadavatel Evropskou komisi,
+>
+> - b) koncesi na služby letecké dopravy založenou na vydání provozní licence ve smyslu přímo použitelného předpisu Evropské unie42),
+>
+> - c) koncesi na veřejné služby v přepravě cestujících ve smyslu přímo použitelného předpisu Evropské unie43),
+>
+> - d) koncesi na služby v oblasti loterií kódu CPV 92351100-7 udělovanou členským státem dodavateli na základě výhradního práva; udělení takového výhradního práva zadavatel uveřejní v Úředním věstníku Evropské unie,
+>
+> - e) sektorovou koncesi, kterou zadavatel uděluje za účelem výkonu svých činností v zemi mimo Evropskou unii za podmínek, které nezahrnují fyzické využívání soustav, sítí nebo území Evropské unie, nebo
+>
+> - f) koncesi v oblasti obrany nebo bezpečnosti a jsou-li splněny podmínky uvedené v § 191 odst. 2 písm. a) až c), f) a g).
+>
+> (2) Při zadávání koncese zadavatel není oprávněn použít výjimku podle
+>
+> - a) § 29 odst. 1 písm. b), c) nebo t), nejde-li o koncesi v oblasti obrany nebo bezpečnosti, nebo
+>
+> - b) § 29 odst. 1 písm. a), e) až g) nebo r), jde-li o koncesi v oblasti obrany nebo bezpečnosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 191, § 29
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=54ee9b31172aac57761d -->
+
 ### § 178 — Koncese malého rozsahu
 
 > **§ 178**
@@ -498,6 +740,52 @@ Práh koncese malého rozsahu je 20 mil. Kč (mnohem výše než u klasických V
 **Typicky rozhodné důkazy / podklady:** objektivní odhad hodnoty koncese a jeho metoda, doklady o struktuře příjmů (užitky vs. platby zadavatele), evidence projeveného zájmu dodavatelů (vč. zahraničních), záznam o způsobu oslovení trhu a o kritériích výběru.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=1a0897d7bdd714d89daa generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 178 — Koncese malého rozsahu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel není povinen v zadávacím řízení zadat koncesi malého rozsahu, jejíž předpokládaná hodnota je rovna nebo nižší než 20 000 000 Kč; ustanovení [[#§ 27|§ 27]] a [[#§ 31|31]] se nepoužijí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 27, § 31
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1a0897d7bdd714d89daa -->
 
 ### § 179 — Doba trvání koncese
 
@@ -589,6 +877,56 @@ Koncese je vždy na dobu určitou; přesah 5 let je možný pouze tehdy a jen v 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odůvodněním doby trvání, finanční model návratnosti (DCF/NPV/IRR), přehled počátečních a průběžných investic, citlivostní analýza, znalecké posouzení doby návratnosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=a54073d52ed88ede1f39 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 179 — Doba trvání koncese
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel v zadávací dokumentaci stanoví dobu trvání koncese, přičemž smlouvu na koncesi lze uzavřít pouze na dobu určitou.
+>
+> (2) Pokud doba trvání smlouvy přesahuje 5 let, musí zadavatel stanovit tuto dobu tak, aby nepřesáhla dobu, za kterou lze předpokládat návratnost investic vynaložených dodavatelem k dosažení účelu smlouvy. Tyto investice zahrnují počáteční investice a investice v průběhu trvání smlouvy.
+>
+> (3) V případě, že doba trvání smlouvy přesahuje 5 let, musí zadavatel dobu trvání smlouvy písemně odůvodnit v zadávací dokumentaci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a54073d52ed88ede1f39 -->
 
 ## Hlava III — Koncesní řízení
 
@@ -715,6 +1053,70 @@ Koncesní řízení je hybridní vyjednávací procedura s širokou diskrecí za
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=5e77d051989e10ca91a8 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 180 — Postup v koncesním řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zahajuje koncesní řízení odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým vyzývá neomezený počet dodavatelů k podání žádosti o účast, předběžných nabídek nebo nabídek.
+>
+> (2) Zadavatel zahajuje koncesní řízení odesláním výzvy k jednání nebo zahájením jednání s dodavatelem, pokud mu nepředcházelo odeslání výzvy, pokud jsou splněny podmínky pro použití jednacího řízení bez uveřejnění.
+>
+> (3) Bližší podmínky pro průběh koncesního řízení stanoví zadavatel. Koncesní řízení může probíhat ve více fázích. Pokud nabídky nebo předběžné nabídky nejsou zadavatelem vyžadovány v oznámení o zahájení zadávacího řízení, může zadavatel vyzvat účastníky zadávacího řízení k jejich podání výzvou. Zadavatel si může v zadávací dokumentaci vyhradit snížení počtu účastníků zadávacího řízení nebo snížení počtu předběžných nabídek; v takovém případě se ustanovení [[#§ 111|§ 111]] a [[#§ 112|112]] použijí obdobně a zadavatel vyloučí z účasti v zadávacím řízení účastníky, kteří nebyli vybráni při snížení počtu účastníků zadávacího řízení nebo počtu předběžných nabídek.
+>
+> (4) Zadavatel je oprávněn s účastníky zadávacího řízení jednat.
+>
+> (5) Pro zadávací dokumentaci a zadávací podmínky se použije § 96 až 100 obdobně. Zadavatel může v zadávací dokumentaci stanovit jednotlivá pravidla pro zadávací řízení pro nadlimitní režim.
+>
+> (6) Pro kvalifikaci dodavatele se [[#§ 76|§ 76]], § 77 odst. 3 a § 81 až 88 použijí obdobně. Veřejný zadavatel musí v koncesním řízení požadovat prokázání základní způsobilosti podle [[#§ 74|§ 74]]. Zadavatel může v zadávací dokumentaci stanovit i jiná kritéria kvalifikace, než jsou uvedena v části čtvrté.
+>
+> (7) V zadávací dokumentaci zadavatel označí, které požadavky na plnění koncese představují minimální technické podmínky, které musí nabízená plnění splňovat, jakož i plánovaný průběh řízení.
+>
+> (8) Pro účast poddodavatelů platí [[#§ 105|§ 105]] obdobně.
+>
+> (9) Zadavatel je oprávněn v průběhu jednání změnit nebo doplnit zadávací podmínky s výjimkou kritérií hodnocení a minimálních technických podmínek. Změněné nebo doplněné zadávací podmínky musí nadále splňovat podmínky pro postup podle této části zákona a předmět koncese nelze změnit tak, že by to umožnilo účast jiných dodavatelů.
+>
+> (10) Zadavatel v průběhu jednání neposkytuje informace účastníkům řízení diskriminačním způsobem. Důvěrné informace podle § 218 odst. 1 je zadavatel oprávněn sdělit ostatním účastníkům zadávacího řízení pouze na základě písemného souhlasu účastníka zadávacího řízení uděleného ve vztahu ke konkrétní informaci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 111, § 112, § 96, § 76, § 77, § 81, § 74, § 105, § 218
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5e77d051989e10ca91a8 -->
+
 ### § 181 — Lhůty
 
 > **§ 181**
@@ -783,6 +1185,56 @@ Lhůty v § 181 jsou minimální a kogentní: 25 dnů u podání vyžádaných v
 **Typicky rozhodné důkazy / podklady:** oznámení o zahájení zadávacího řízení s datem odeslání, výzva k podání předběžných nabídek (je-li), zadávací podmínky o způsobu podání nabídek, doklad o dostupnosti/nedostupnosti certifikovaného elektronického nástroje dle § 213.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=25e3f8cba843d6503db7 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 181 — Lhůty
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Lhůta k podání nabídek, předběžných nabídek nebo žádostí o účast, pokud jsou vyžádány v oznámení o zahájení zadávacího řízení, nesmí být kratší než 25 dnů od zahájení koncesního řízení.
+>
+> (2) Pokud zadavatel vyzývá k podání předběžných nabídek později než v oznámení o zahájení zadávacího řízení, lhůta pro podání předběžných nabídek nesmí být kratší než 22 dnů ode dne odeslání výzvy k podání předběžných nabídek.
+>
+> (3) Lhůta podle odstavce 1 musí být prodloužena o 5 dnů, jestliže zadavatel neumožní podávat nabídky prostřednictvím elektronického nástroje podle [[#§ 213|§ 213]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 213
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=25e3f8cba843d6503db7 -->
 
 ### § 182 — Technické podmínky
 
@@ -896,6 +1348,66 @@ Technické podmínky koncese se mají přednostně formulovat funkčně; při od
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=d19d79b5449bc357d0d8 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 182 — Technické podmínky
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Technické podmínky jsou požadavky na vlastnosti předmětu koncesí na stavební práce nebo koncesí na služby, které zadavatel stanoví prostřednictvím
+>
+> - a) parametrů vyjadřujících požadavky na výkon nebo funkci, popisu účelu nebo potřeb, které mají být naplněny,
+>
+> - b) odkazu na normy nebo technické dokumenty, nebo
+>
+> - c) odkazu na štítky.
+>
+> (2) Technické podmínky mohou rovněž odkazovat na konkrétní výrobní proces nebo metodu poskytování požadovaných stavebních prací, dodávek nebo služeb nebo na konkrétní proces spojený s jinou fází jejich životního cyklu, a to i tehdy, kdy uvedené faktory nejsou součástí jejich věcné podstaty, za podmínky, že souvisejí s předmětem koncese a jsou přiměřené k její hodnotě i cílům.
+>
+> (3) Technické podmínky mohou zahrnovat rovněž charakteristiky z hlediska vlivu na životní prostředí, úroveň kvality, uzpůsobení pro všechny požadavky včetně přístupnosti pro zdravotně postižené osoby a posouzení shody, výkon, bezpečnost nebo rozměry, terminologii, symboly, přezkoušení a zkušební metody, značení a štítkování nebo návod k použití.
+>
+> (4) Ustanovení § 89 odst. 5 a [[#§ 6|6]] se použijí obdobně.
+>
+> (5) Jestliže zadavatel stanoví technické podmínky s využitím odkazu na normy nebo technické dokumenty, nesmí odmítnout nabídku z důvodu, že nabízené stavební práce nebo služby nejsou v souladu s takto stanovenými podmínkami, pokud dodavatel prokáže, že nabízené stavební práce nebo služby splňují rovnocenným způsobem požadavky vymezené takovými technickými podmínkami.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 89, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d19d79b5449bc357d0d8 -->
+
 ### § 183 — Hodnocení nabídek v koncesním řízení
 
 > **§ 183**
@@ -996,6 +1508,62 @@ Kritéria hodnocení musí být předem stanovena a zásadně neměnná; výjimk
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=d7bdcd5afb4fcc701f3a generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 183 — Hodnocení nabídek v koncesním řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Kritéria hodnocení zadavatel uvede v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání nabídek. Ustanovení § 114 až 118 se použijí obdobně. Zadavatel může vždy postupovat podle § 115 odst. 2. Jako kritéria kvality zadavatel může stanovit i jiná kritéria, než jsou uvedena v [[#§ 116|§ 116]], pokud jsou založena na objektivních skutečnostech vztahujících se k osobě dodavatele nebo k předmětu koncese. Pro postup při hodnocení nabídek se použije [[#§ 119|§ 119]] obdobně.
+>
+> (2) Pokud zadavatel obdrží nabídku, v níž je navrženo výjimečné inovativní řešení, které zadavatel jednající s náležitou péčí nemohl předpokládat, může změnit pořadí kritérií hodnocení za účelem zohlednění tohoto inovativního řešení.
+>
+> (3) V případě změny podle odstavce 2 zadavatel oznámí všem účastníkům zadávacího řízení změnu pořadí kritérií hodnocení podle důležitosti a odešle
+>
+> - a) nové oznámení o zahájení zadávacího řízení, pokud byla kritéria hodnocení stanovena v oznámení o zahájení zadávacího řízení, nebo
+>
+> - b) novou výzvu k podání nabídek, pokud byla kritéria hodnocení stanovena ve výzvě;
+>
+> v těchto případech musí být dodrženy lhůty podle [[#§ 181|§ 181]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 114, § 115, § 116, § 119, § 181
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d7bdcd5afb4fcc701f3a -->
+
 ### § 184 — Výběr dodavatele a ukončení koncesního řízení
 
 > **§ 184**
@@ -1076,6 +1644,58 @@ Výběr a ukončení koncesního řízení se řídí obdobně § 122 až 128. S
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=90a340a69a42933984d3 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 184 — Výběr dodavatele a ukončení koncesního řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pro výběr dodavatele a ukončení koncesního řízení se použijí § 122 až 128 obdobně.
+>
+> (2) Zadavatel zruší koncesní řízení, pokud hodnota koncese podle nabídky vybraného dodavatele
+>
+> - a) překračuje finanční limit stanovený nařízením vlády a současně přesahuje o více než 20 % předpokládanou hodnotu koncese stanovenou před zahájením koncesního řízení a
+>
+> - b) neuveřejnil oznámení o zahájení zadávacího řízení v Úředním věstníku Evropské unie.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 122
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=90a340a69a42933984d3 -->
+
 ### § 185 — Oznámení o výsledku koncesního řízení
 
 > **§ 185**
@@ -1137,6 +1757,52 @@ Po uzavření koncesní smlouvy musí zadavatel do 48 dnů odeslat oznámení o 
 **Typicky rozhodné důkazy / podklady:** koncesní smlouva s datem uzavření, doklad o odeslání oznámení o výsledku k uveřejnění, potvrzení uveřejnění ve Věstníku (a TED u nadlimitní koncese), vyplněný standardní formulář pro koncese.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e9f62d901f9a3d1968cd generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 185 — Oznámení o výsledku koncesního řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel do 48 dnů od uzavření smlouvy odešle oznámení o výsledku koncesního řízení k uveřejnění způsobem podle [[#§ 212|§ 212]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e9f62d901f9a3d1968cd -->
 
 ## Hlava IV — Zvláštní ustanovení pro změnu závazku ze smlouvy
 
@@ -1205,6 +1871,52 @@ Sektoroví zadavatelé (energetické společnosti, vodohospodářské podniky, d
 **Typicky rozhodné důkazy / podklady:** koncesní smlouva a vymezení relevantní činnosti, doklad o ovládacím/dotačním/dohledovém vztahu dle § 4 odst. 2, výpočet hodnoty změny vůči původní hodnotě koncese, analýza podstatnosti změny (dopad na ekonomickou rovnováhu a okruh dodavatelů), návrh dodatku ke smlouvě.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=732c04a981a8d24b74f0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 186
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Ustanovení § 222 odst. 9 věta druhá se nepoužije na sektorové koncese a koncese zadávané zadavatelem podle § 4 odst. 2.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 222, § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=732c04a981a8d24b74f0 -->
 
 ## Shrnutí systematiky Části osmé
 

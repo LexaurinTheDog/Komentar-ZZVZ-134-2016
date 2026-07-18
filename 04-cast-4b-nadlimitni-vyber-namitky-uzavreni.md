@@ -74,6 +74,58 @@ Rozdělení na části znamená tolik samostatných dílčích řízení, kolik 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7dc9f1d403d6c046bb6a generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 101 — Rozdělení veřejné zakázky na části
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud zadavatel v zadávací dokumentaci rozdělí veřejnou zakázku na části, postupuje zadavatel při výběru dodavatele v každé části odděleně, pokud není dále stanoveno jinak.
+>
+> (2) Zadavatel v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání žádosti o účast podle § 58 odst. 5 stanoví, zda dodavatel může podat nabídku na jednu, několik nebo na všechny části veřejné zakázky.
+>
+> (3) Pokud je připuštěno podání nabídek na více částí, může zadavatel v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání žádosti o účast podle § 58 odst. 5 omezit počet částí, které lze zadat jednomu účastníku zadávacího řízení. V takovém případě zadavatel vymezí pravidla pro výběr částí, které budou zadány účastníku zadávacího řízení, kterému by podle pravidel pro hodnocení jinak mělo být zadáno více částí.
+>
+> (4) Lze-li jednomu účastníku zadávacího řízení zadat více částí, může zadavatel v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání žádostí o účast podle § 58 odst. 5 stanovit pravidla pro určení částí, které si vyhrazuje k případnému zadání jednomu účastníku zadávacího řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 58
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7dc9f1d403d6c046bb6a -->
+
 ### § 102 — Varianty
 
 > **§ 102**
@@ -145,6 +197,60 @@ Bez výslovného připuštění nejsou varianty možné. Připustí-li je zadava
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s vymezením variant a minimálních technických podmínek, nabídka s variantou, pravidla hodnocení, protokol o posouzení a hodnocení.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f7ec8cdf8aec5b3a726e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 102 — Varianty
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Připouští-li to povaha předmětu veřejné zakázky, zadavatel může připustit nebo požadovat předložení variant nabídky, předběžné nabídky nebo řešení; v opačném případě nejsou varianty možné.
+>
+> (2) Zadavatel může připustit nebo požadovat jen takové varianty, které bezprostředně souvisí s předmětem veřejné zakázky.
+>
+> (3) Pokud jsou varianty připuštěny nebo požadovány, uvede zadavatel v zadávací dokumentaci minimální technické podmínky, které musí varianty splňovat, a jednoznačné požadavky na jejich předložení.
+>
+> (4) V případě připuštění variant je zadavatel povinen stanovit taková kritéria hodnocení, jejichž prostřednictvím je možné hodnotit jak nabídky s variantami, tak nabídky, které varianty neobsahují.
+>
+> (5) Varianta nabídky nesmí být v zadávacím řízení posouzena jako nesplňující zadávací podmínky proto, že by v případě veřejné zakázky na dodávky došlo ke změně na veřejnou zakázku na služby nebo že by v případě veřejné zakázky na služby došlo ke změně na veřejnou zakázku na dodávky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f7ec8cdf8aec5b3a726e -->
 
 ### § 103 — Podmínky sestavení a podání nabídek
 
@@ -225,6 +331,70 @@ Zadavatel musí v zadávací dokumentaci požadovat vše, co potřebuje k hodnoc
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=f41146040010b3e35a87 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 103 — Podmínky sestavení a podání nabídek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Mají-li být hodnoceny nabídky, zadavatel v zadávací dokumentaci nebo ve výzvě k podání nabídek
+>
+> - a) musí požadovat předložení údajů, dokumentů, vzorků nebo modelů, které potřebuje k hodnocení nabídek podle [[#§ 114|§ 114]],
+>
+> - b) musí požadovat předložení údajů, dokumentů, vzorků nebo modelů, které potřebuje k posouzení splnění podmínek účasti v zadávacím řízení,
+>
+> - c) stanoví formu a způsob podání nabídek; v případě elektronických nabídek určí elektronický nástroj pro jejich podání,
+>
+> - d) může požadovat předložení údajů o majetkové struktuře účastníka zadávacího řízení nebo jeho poddodavatele,
+>
+> - e) může po dodavatelích požadovat, aby v nabídce uvedli jméno, nebo jména a příjmení a odbornou kvalifikaci pracovníků, kteří budou odpovědní za plnění veřejné zakázky, jde-li o veřejnou zakázku na služby, na stavební práce nebo na dodávky, která zahrnuje umístění nebo montáž,
+>
+> - f) může požadovat, aby v případě společné účasti dodavatelů v nabídce doložili, jaké bude rozdělení odpovědnosti za plnění veřejné zakázky; zadavatel může vyžadovat, aby odpovědnost nesli všichni dodavatelé podávající společnou nabídku společně a nerozdílně.
+>
+> (2) Zadavatel může uvést doporučený způsob zpracování nabídky.
+>
+> (3) V případě veřejných zakázek na stavební práce, projektové činnosti nebo v soutěžích o návrh může zadavatel v zadávací dokumentaci uvést závazný požadavek na použití zvláštních elektronických formátů včetně nástrojů informačního modelování staveb a uvést požadavky na obsah, strukturu nebo formát dat. Pokud tyto formáty nejsou běžně dostupné, zajistí k nim zadavatel dodavatelům přístup.
+>
+> (4) Odstavce 1 až 3 platí přiměřeně pro stanovení podmínek pro jiné úkony, které ovlivňují účast dodavatele v zadávacím řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 114
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f41146040010b3e35a87 -->
+
 ### § 104 — Další podmínky pro uzavření smlouvy
 
 > **§ 104**
@@ -297,6 +467,64 @@ Doklad o splnění povinnosti podle § 21a zákona č. 563/1991 Sb., o účetnic
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (vymezení podmínek dle § 104 a parametrů úspěšnosti), výzva vybranému dodavateli, protokol ze zkoušek/prezentace vzorku, oznámení o výběru, doklad podle § 21a zákona o účetnictví.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2d05ed51f6394c2c826f generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 104 — Další podmínky pro uzavření smlouvy
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel může v zadávací dokumentaci požadovat od vybraného dodavatele jako další podmínky pro uzavření smlouvy
+>
+> - a) předložení dokladů nebo vzorků vztahujících se k předmětu plnění veřejné zakázky nebo kvalifikaci dodavatele,
+>
+> - b) úspěšný výsledek zkoušek vzorků,
+>
+> - c) předložení dokladu prokazujícího schopnost dodavatele zabezpečit ochranu utajovaných informací5), je-li to k plnění veřejné zakázky nezbytné,
+>
+> - d) přijetí určité formy spolupráce podle § 37 odst. 4,
+>
+> - e) bližší podmínky součinnosti před uzavřením smlouvy, nebo
+>
+> - f) předložení dokladu o splnění povinností podle [[§ 21a|§ 21a]] zákona [[o účetnictví|o účetnictví]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 37, § 21a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2d05ed51f6394c2c826f -->
 
 ### § 105 — Využití poddodavatele
 
@@ -376,6 +604,68 @@ Praktická úleva: jsou-li identifikační údaje uvedeny ve stavebním deníku 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=0f7016d0474da099eefe generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 105 — Využití poddodavatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může v zadávací dokumentaci požadovat, aby účastník zadávacího řízení v nabídce
+>
+> - a) určil části veřejné zakázky, které hodlá plnit prostřednictvím poddodavatelů, nebo
+>
+> - b) předložil seznam poddodavatelů, pokud jsou účastníkovi zadávacího řízení známi a uvedl, kterou část veřejné zakázky bude každý z poddodavatelů plnit.
+>
+> (2) V případě veřejné zakázky na služby nebo stavební práce nebo v případě veřejné zakázky na dodávky zahrnující umístění nebo montáž, mohou zadavatelé v zadávací dokumentaci požadovat, aby zadavatelem určené významné činnosti při plnění veřejné zakázky byly plněny přímo vybraným dodavatelem. Za vybraného dodavatele se pro účely věty první považuje i osoba, která je členem téhož koncernu jako účastník zadávacího řízení, jestliže tato osoba nepodala v témže zadávacím řízení nabídku samostatně nebo společně s jinými dodavateli a splňuje základní způsobilost podle [[#§ 74|§ 74]].
+>
+> (3) U veřejných zakázek na stavební práce a veřejných zakázek na služby, které mají být poskytnuty v zařízení pod přímým dohledem zadavatele, je vybraný dodavatel povinen předložit zadavateli identifikační údaje poddodavatelů těchto stavebních prací nebo služeb, pokud mu jsou známi, a to nejpozději do 10 pracovních dnů od doručení oznámení o výběru dodavatele, nebo od uzavření smlouvy v případech, kdy se oznámení o výběru nezasílá. Poddodavatelé, kteří nebyli identifikováni podle věty první a kteří se následně zapojí do plnění veřejné zakázky, musí být identifikováni, a to před zahájením plnění veřejné zakázky poddodavatelem.
+>
+> (4) Zadavatelé mohou v zadávací dokumentaci stanovit povinnost podle odstavce 3 také
+>
+> - a) u veřejných zakázek na dodávky nebo služby neuvedené v odstavci 3, nebo
+>
+> - b) pro poddodavatele v dalších úrovních dodavatelského řetězce.
+>
+> (5) Povinnost podle odstavce 3 nebo [[#§ 4|4]] se považuje za splněnou, jsou-li tyto údaje uvedeny ve stavebním deníku podle jiného právního předpisu32).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74, § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0f7016d0474da099eefe -->
+
 ### § 106 — Platby poddodavatelům
 
 > **§ 106**
@@ -425,6 +715,52 @@ Ustanovení je **fakultativní** a nezakládá samo o sobě nárok poddodavatele
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s ujednáním o přímé platbě, smlouva zadavatel–hlavní dodavatel, smlouva hlavní dodavatel–poddodavatel, doklad o akceptaci dílčího plnění a o splatnosti, evidence plateb.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=358634bf087b35f67361 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 106 — Platby poddodavatelům
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel může v zadávací dokumentaci stanovit podmínky, při jejichž splnění budou na žádost poddodavatele převedeny splatné částky úhrady veřejné zakázky přímo poddodavateli, tím nejsou dotčeny jiné právní předpisy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=358634bf087b35f67361 -->
 
 ## Hlava IX — Průběh řízení po podání nabídek pro nadlimitní režim (§§ 107–113)
 
@@ -499,6 +835,62 @@ Nabídka se podává písemně (elektronicky nebo listinně), dodavatel smí pod
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=b28703e716c8b41d9413 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 107 — Nabídky
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Nabídky se podávají písemně, a to v elektronické podobě prostřednictvím zadavatelem stanoveného elektronického nástroje (dále jen „nabídka v elektronické podobě“) nebo v listinné podobě.
+>
+> (2) Nabídka v listinné podobě musí být doručena v řádně uzavřené obálce označené názvem veřejné zakázky.
+>
+> (3) Dodavatel může podat v zadávacím řízení jen jednu nabídku. Nabídka obsahující varianty podle [[#§ 102|§ 102]] se považuje za jednu nabídku.
+>
+> (4) Dodavatel, který podal nabídku v zadávacím řízení, nesmí být současně osobou, jejímž prostřednictvím jiný dodavatel v tomtéž zadávacím řízení prokazuje kvalifikaci.
+>
+> (5) Zadavatel vyloučí účastníka zadávacího řízení, který podal více nabídek samostatně nebo společně s jinými dodavateli, nebo podal nabídku a současně je osobou, jejímž prostřednictvím jiný účastník zadávacího řízení v tomtéž zadávacím řízení prokazuje kvalifikaci.
+>
+> (6) Odstavce 1 a 3 až 5 se použijí na předběžné nabídky obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 102
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b28703e716c8b41d9413 -->
+
 ### § 108 — Otevírání nabídek
 
 > **§ 108**
@@ -550,6 +942,54 @@ Klíčové pravidlo § 108 je zákaz otevřít nabídku před uplynutím lhůty 
 **Typicky rozhodné důkazy / podklady:** log elektronického nástroje (časová razítka doručení a zpřístupnění nabídek), zadávací dokumentace s lhůtou pro podání nabídek, protokol o otevírání nabídek, interní pokyny k obsluze nástroje.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=dfea22b39d05d652db08 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 108 — Otevírání nabídek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel provede otevírání nabídek, které podali účastníci zadávacího řízení.
+>
+> (2) Zadavatel nesmí otevřít nabídku před uplynutím lhůty pro podání nabídek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=dfea22b39d05d652db08 -->
 
 ### § 109 — Otevírání nabídek v elektronické podobě
 
@@ -618,6 +1058,58 @@ U elektronických nabídek je „otevřením" zpřístupnění obsahu zadavateli
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (model jedno-/dvouobálkový, výhrada aukce), žádost účastníka o údaje, log elektronického nástroje o otevření jednotlivých souborů, doklad o odeslání/uveřejnění anonymizovaných číselných údajů.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=d904b530e4c237cb0b53 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 109 — Otevírání nabídek v elektronické podobě
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Otevřením nabídky v elektronické podobě se rozumí zpřístupnění jejího obsahu zadavateli. Nabídky v elektronické podobě otevírá zadavatel po uplynutí lhůty pro podání nabídek.
+>
+> (2) Zadavatel kontroluje při otevírání nabídek v elektronické podobě, zda nabídka byla doručena ve stanovené lhůtě a zda s ní nebylo před jejím otevřením manipulováno.
+>
+> (3) Pokud o to účastník zadávacího řízení po skončení lhůty pro podání nabídek písemně požádá, zadavatel do 5 pracovních dnů od doručení této žádosti odešle všem účastníkům zadávacího řízení, nebo uveřejní na profilu zadavatele údaje z nabídek odpovídající číselně vyjádřitelným kritériím hodnocení, a to bez identifikačních údajů účastníků zadávacího řízení; to neplatí, pokud si zadavatel v zadávacích podmínkách vyhradil provedení elektronické aukce nebo v případech podle § 218 odst. 3. Lhůta 5 pracovních dnů podle věty první začíná zadavateli běžet nejdříve od okamžiku otevření souboru s nabídkovou cenou nebo náklady ve vztahu k údajům o nabídkové ceně nebo nákladech, pokud si zadavatel v zadávací dokumentaci nebo ve výzvě k podání nabídek vyhradil, že tyto údaje musí být uvedeny v samostatném souboru, který bude zadavatelem otevřen po vyhodnocení kritérií kvality.
+>
+> (4) Postup podle odstavce 3 nevylučuje poskytnutí i jiných údajů z nabídek nebo jejich poskytnutí bez žádosti účastníka zadávacího řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 218
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d904b530e4c237cb0b53 -->
 
 ### § 110 — Otevírání nabídek v listinné podobě
 
@@ -690,6 +1182,60 @@ Otevírání listinných nabídek je veřejný úkon s právem účasti uchazeč
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=4502e098ffb05f09cabf generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 110 — Otevírání nabídek v listinné podobě
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Otevírání nabídek podaných v listinné podobě se provede formou otevírání obálek s nabídkami, kterého se mají právo účastnit účastníci zadávacího řízení a další osoby, o nichž tak stanoví zadavatel. Zadavatel zahájí otevírání obálek bez zbytečného odkladu po uplynutí lhůty pro podání nabídek. Pokud však má být v zadávacím řízení provedena elektronická aukce, koná se otevírání obálek bez přítomnosti účastníků zadávacího řízení.
+>
+> (2) Zadavatel při otevírání obálek kontroluje, zda nabídky byly doručeny ve stanovené lhůtě a v souladu s § 107 odst. 2.
+>
+> (3) Zadavatel přítomným osobám sdělí identifikační údaje účastníků zadávacího řízení a údaje z nabídek odpovídající číselně vyjádřitelným kritériím hodnocení. To neplatí ve vztahu k údajům o nabídkové ceně nebo nákladech, pokud si zadavatel v zadávací dokumentaci nebo ve výzvě k podání nabídek vyhradil, že tyto údaje musí být uvedeny v samostatné obálce, která bude zadavatelem otevřena po vyhodnocení kritérií kvality; v takovém případě se na otevírání obálek s nabídkovou cenou nebo údaji o nákladech použijí pravidla pro otevírání obálek obdobně.
+>
+> (4) Jsou-li zadavateli ve lhůtě pro podání nabídek doručeny jak obálky s nabídkami v listinné podobě, tak i nabídky v elektronické podobě, sdělí zadavatel na začátku otevírání obálek přítomným osobám údaje podle odstavce 3 o nabídkách v elektronické podobě a poté pokračuje otevíráním obálek podaných v listinné podobě.
+>
+> (5) O otevírání obálek s nabídkami zadavatel vyhotoví písemný protokol, který bude obsahovat seznam nabídek, které byly otevřeny, spolu s údaji podle odstavce 3.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 107
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4502e098ffb05f09cabf -->
+
 ### § 111 — Snížení počtu účastníků zadávacího řízení
 
 > **§ 111**
@@ -756,6 +1302,60 @@ Snížení počtu účastníků (shortlisting) je možné jen ve dvoufázových 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3a2919ab997c0ba9261d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 111 — Snížení počtu účastníků zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může snížit počet účastníků zadávacího řízení, pokud tak stanoví v oznámení o zahájení zadávacího řízení nebo ve výzvě uvedené v příloze č. 6 a současně uvede minimální počet účastníků zadávacího řízení, které vyzve k doručení nabídek, a kritéria pro snížení počtu účastníků zadávacího řízení.
+>
+> (2) Minimální počet účastníků zadávacího řízení stanovený podle odstavce 1 musí zajistit dostatečnou hospodářskou soutěž a činí alespoň 3 účastníky zadávacího řízení.
+>
+> (3) Jako kritéria pro snížení počtu účastníků zadávacího řízení zadavatel stanoví kritéria technické kvalifikace.
+>
+> (4) Snížení počtu účastníků zadávacího řízení provede zadavatel podle míry naplnění úrovně kritérií pro snížení počtu účastníků zadávacího řízení tak, aby počet vyzvaných účastníků zadávacího řízení odpovídal počtu nebo způsobu jeho stanovení, který uvedl v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání žádosti o účast. V případě, že by počet účastníků zadávacího řízení byl nižší nebo roven minimálnímu počtu, snížení počtu účastníků zadávacího řízení se neprovede a zadavatel může pokračovat v zadávacím řízení.
+>
+> (5) Není-li dále stanoveno jinak, zadavatel není oprávněn provést snížení počtu účastníků zadávacího řízení v otevřeném nebo v užším řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3a2919ab997c0ba9261d -->
+
 ### § 112 — Snížení počtu předběžných nabídek nebo řešení
 
 > **§ 112**
@@ -809,6 +1409,56 @@ V dvoufázových řízeních (JŘsU, soutěžní dialog, inovační partnerství
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (kritéria kvality pro snížení), předběžné nabídky/řešení, protokol o posouzení kvality a o snížení počtu, oznámení o vyloučení nevybraných účastníků.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=00e0da5e74970157fb16 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 112 — Snížení počtu předběžných nabídek nebo řešení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Jako kritéria pro snížení počtu předběžných nabídek nebo řešení zadavatel v zadávací dokumentaci stanoví kritéria kvality stanovená pro zadávací řízení.
+>
+> (2) Po snížení musí minimální počet nabídek nebo řešení zajistit dostatečnou hospodářskou soutěž a musí činit alespoň 3 předběžné nabídky nebo řešení, pokud je k dispozici dostatek předběžných nabídek nebo řešení.
+>
+> (3) Zadavatel po provedení snížení počtu předběžných nabídek nebo řešení vyloučí ty účastníky zadávacího řízení, jejichž předběžné nabídky nebo řešení nebyly podle odstavce 2 vybrány.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=00e0da5e74970157fb16 -->
 
 ### § 113 — Mimořádně nízká nabídková cena
 
@@ -951,6 +1601,82 @@ MNNC je obligatorní kontrolní filtr před oznámením o výběru. I bez přede
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=fee86c0fbd2f975fcbca generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 113 — Mimořádně nízká nabídková cena
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Posouzení mimořádně nízké nabídkové ceny zadavatel provede před odesláním oznámení o výběru dodavatele.
+>
+> (2) Zadavatel může v zadávací dokumentaci nebo ve výzvě k podání nabídek stanovit
+>
+> - a) cenu nebo náklady, které bude považovat za mimořádně nízkou nabídkovou cenu, nebo
+>
+> - b) způsob určení mimořádně nízké nabídkové ceny.
+>
+> (3) V případě podle odstavce 2 není vyloučeno, aby zadavatel posoudil nabídkovou cenu nebo náklady jako mimořádně nízkou nabídkovou cenu i v jiných případech, než jsou uvedeny v odstavci 2 písm. a) nebo b).
+>
+> (4) Zadavatel požádá účastníka zadávacího řízení o písemné zdůvodnění způsobu stanovení mimořádně nízké nabídkové ceny. Žádost o zdůvodnění mimořádně nízké nabídkové ceny se považuje za žádost podle [[#§ 46|§ 46]], lze ji doplňovat a vznést opakovaně. V žádosti o zdůvodnění mimořádně nízké nabídkové ceny musí zadavatel požadovat, aby účastník zadávacího řízení potvrdil, že
+>
+> - a) při plnění veřejné zakázky zajistí dodržování povinností vyplývajících z právních předpisů vztahujících se k předmětu veřejné zakázky, jakož i pracovněprávních předpisů a kolektivních smluv vztahujících se na zaměstnance, kteří se budou podílet na plnění veřejné zakázky, a
+>
+> - b) neobdržel neoprávněnou veřejnou podporu.
+>
+> (5) Účastník zadávacího řízení musí ve zdůvodnění mimořádně nízké nabídkové ceny potvrdit skutečnosti podle odstavce 4. Mimořádně nízkou nabídkovou cenu může účastník zadávacího řízení dále odůvodnit zejména prostřednictvím
+>
+> - a) ekonomických aspektů výrobního procesu, poskytovaných služeb nebo konstrukčních metod,
+>
+> - b) použitých technických řešení nebo výjimečně příznivých podmínek, které má účastník zadávacího řízení k dispozici pro plnění veřejné zakázky, nebo
+>
+> - c) originality stavebních prací, dodávek nebo služeb.
+>
+> (6) Zadavatel posoudí zdůvodnění mimořádně nízké nabídkové ceny. Zadavatel účastníka zadávacího řízení vyloučí, pokud ze zdůvodnění mimořádně nízké nabídkové ceny vyplývá, že
+>
+> - a) nabídková cena je mimořádně nízká nabídková cena z důvodu porušování povinností uvedených v odstavci 4 písm. a),
+>
+> - b) nabídková cena je mimořádně nízká z důvodu veřejné podpory a účastník zadávacího řízení není schopen na výzvu zadavatele prokázat, že veřejná podpora byla poskytnuta v souladu s předpisy Evropské unie33); jestliže je účastník zadávacího řízení vyloučen z tohoto důvodu, informuje zadavatel o této skutečnosti Evropskou komisi, nebo
+>
+> - c) neobsahuje potvrzení skutečností podle odstavce 4.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 46
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fee86c0fbd2f975fcbca -->
+
 ## Hlava X — Hodnocení nabídek v nadlimitním režimu (§§ 114–121)
 
 ### Díl 1 — Ekonomická výhodnost nabídek
@@ -1039,6 +1765,64 @@ Jediným přípustným hodnoticím principem je ekonomická výhodnost (vč. mo�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=8fe0f0c0d954ff14ab32 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 114
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel v zadávací dokumentaci stanoví, že nabídky budou hodnoceny podle jejich ekonomické výhodnosti.
+>
+> (2) Ekonomická výhodnost nabídek se hodnotí na základě nejvýhodnějšího poměru nabídkové ceny a kvality včetně poměru nákladů životního cyklu a kvality. Zadavatel může ekonomickou výhodnost nabídek hodnotit také podle nejnižší nabídkové ceny nebo nejnižších nákladů životního cyklu.
+>
+> (3) Zadavatel nesmí stanovit ekonomickou výhodnost pouze na základě nejnižší nabídkové ceny
+>
+> - a) v řízení se soutěžním dialogem nebo v řízení o inovačním partnerství, nebo
+>
+> - b) v případě veřejné zakázky na služby uvedené
+>
+>   - 1. v oddílu 71 hlavního slovníku jednotného klasifikačního systému, nebo
+>
+>   - 2. v kategorii 1 nebo 5 podle přílohy č. 4 k tomuto zákonu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8fe0f0c0d954ff14ab32 -->
+
 ### § 115 — Pravidla pro hodnocení nabídek
 
 > **§ 115**
@@ -1114,6 +1898,66 @@ Pravidla hodnocení musí předem obsahovat tři prvky: kritéria, metodu vyhodn
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (kritéria, metoda, váhy), zpráva o hodnocení nabídek (použitá bodová funkce a výpočet), doklad o postavení zadavatele jako plátce/neplátce DPH.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2ec1e8be68ce2cc5e290 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 115 — Pravidla pro hodnocení nabídek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel musí v zadávací dokumentaci stanovit pravidla pro hodnocení nabídek, která zahrnují
+>
+> - a) kritéria hodnocení,
+>
+> - b) metodu vyhodnocení nabídek v jednotlivých kritériích a
+>
+> - c) váhu nebo jiný matematický vztah mezi kritérii.
+>
+> (2) Jestliže zadavatel není objektivně schopen stanovit váhu nebo jiný matematický vztah mezi jednotlivými kritérii hodnocení, uvede je v sestupném pořadí podle významu, který jim přisuzuje.
+>
+> (3) Pokud zadavatel nestanoví jinak, rozhoduje při hodnocení nabídek u zadavatele, který
+>
+> - a) je plátcem daně z přidané hodnoty, cena bez daně z přidané hodnoty,
+>
+> - b) není plátcem daně z přidané hodnoty, cena s daní z přidané hodnoty.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2ec1e8be68ce2cc5e290 -->
 
 ### § 116 — Kritéria kvality
 
@@ -1214,6 +2058,74 @@ Kritéria kvality vyjadřují kvalitativní, environmentální či sociální hl
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=1b618d8e7a866a21b380 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 116 — Kritéria kvality
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pro hodnocení ekonomické výhodnosti nabídky podle kvality je zadavatel povinen stanovit kritéria, která vyjadřují kvalitativní, environmentální nebo sociální hlediska spojená s předmětem veřejné zakázky.
+>
+> (2) Kritériem kvality mohou být zejména
+>
+> - a) technická úroveň,
+>
+> - b) estetické nebo funkční vlastnosti,
+>
+> - c) uživatelská přístupnost,
+>
+> - d) sociální, environmentální nebo inovační aspekty,
+>
+> - e) organizace, kvalifikace nebo zkušenost osob, které se mají přímo podílet na plnění veřejné zakázky v případě, že na úroveň plnění má významný dopad kvalita těchto osob,
+>
+> - f) úroveň servisních služeb včetně technické pomoci, nebo
+>
+> - g) podmínky a lhůta dodání nebo dokončení plnění.
+>
+> (3) Kritéria kvality musí být vymezena tak, aby podle nich nabídky mohly být porovnatelné a naplnění kritérií ověřitelné. Kritériem kvality nesmí být smluvní podmínky, jejichž účelem je utvrzení povinností dodavatele, nebo platební podmínky.
+>
+> (4) Zadavatel může rovněž stanovit pevnou cenu a hodnotit pouze kvalitu nabízeného plnění.
+>
+> (5) Má se za to, že kritéria kvality souvisejí s předmětem veřejné zakázky, pokud se vztahují k jakékoliv fázi životního cyklu předmětu veřejné zakázky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1b618d8e7a866a21b380 -->
+
 ### § 117 — Náklady životního cyklu
 
 > **§ 117**
@@ -1293,6 +2205,64 @@ LCC (total cost of ownership) povinně zahrnuje nabídkovou cenu a může zahrno
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=95383ccda16efa51db59 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 117 — Náklady životního cyklu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Náklady životního cyklu musí zahrnovat nabídkovou cenu a mohou zahrnovat
+>
+> - a) náklady zadavatele nebo jiných uživatelů v průběhu životního cyklu předmětu veřejné zakázky, kterými mohou být zejména
+>
+>   - 1. ostatní pořizovací náklady,
+>
+>   - 2. náklady související s užíváním předmětu veřejné zakázky,
+>
+>   - 3. náklady na údržbu, nebo
+>
+>   - 4. náklady spojené s koncem životnosti, nebo
+>
+> - b) náklady způsobené dopady na životní prostředí, které jsou spojeny s předmětem plnění veřejné zakázky kdykoli v průběhu jeho životního cyklu, a to v případě, že lze vyčíslit jejich peněžní hodnotu; mohou jimi být zejména náklady na emise skleníkových plynů nebo jiných znečišťujících látek nebo jiné náklady na zmírnění změny klimatu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=95383ccda16efa51db59 -->
+
 ### § 118 — Metoda pro stanovení nákladů životního cyklu
 
 > **§ 118**
@@ -1355,6 +2325,62 @@ Zahrne-li zadavatel do hodnocení LCC, musí v zadávací dokumentaci předem uv
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (specifikace vstupních údajů a výpočtové metody LCC), vysvětlení zadávací dokumentace k metodice, nabídky s poskytnutými údaji, případně příslušné nařízení vlády.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=9640c02fa4f75c93de44 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 118 — Metoda pro stanovení nákladů životního cyklu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) V případě, že do hodnocení nabídek jsou zahrnuty náklady životního cyklu, uvede zadavatel v zadávací dokumentaci údaje, které mají účastníci zadávacího řízení poskytnout, a metodu, kterou zadavatel použije ke stanovení nákladů životního cyklu podle těchto údajů.
+>
+> (2) Pro vyčíslení nákladů podle § 117 písm. b) musí zadavatel použít metodu, která je
+>
+> - a) založena na objektivně ověřitelných a nediskriminačních kritériích,
+>
+> - b) přístupná všem dodavatelům, a
+>
+> - c) založena na údajích, které mohou dodavatelé poskytnout bez vynaložení nepřiměřeného úsilí.
+>
+> (3) Vláda může nařízením stanovit společné metody pro stanovení nákladů životního cyklu a rozsah jejich používání.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 117
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9640c02fa4f75c93de44 -->
 
 ### Díl 2 — Postup při hodnocení nabídek
 
@@ -1442,6 +2468,70 @@ Zpráva o hodnocení je klíčový procesní dokument a součást oznámení o v
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=6884d52bf05468a03601 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 119
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel provede hodnocení nabídek podle pravidel pro hodnocení nabídek uvedených v zadávací dokumentaci.
+>
+> (2) Zadavatel pořídí písemnou zprávu o hodnocení nabídek, ve které uvede
+>
+> - a) identifikaci zadávacího řízení,
+>
+> - b) fyzické osoby, které se na hodnocení podílely; za tyto osoby se považují zejména osoby, které provedly hodnocení nabídek včetně členů komise, pokud ji zadavatel k hodnocení sestavil, nebo přizvaných odborníků, pokud byly jejich závěry zohledněny při hodnocení,
+>
+> - c) seznam hodnocených nabídek a
+>
+> - d) popis hodnocení, ze kterého budou zřejmé
+>
+>   - 1. hodnocené údaje z nabídek odpovídající kritériím hodnocení,
+>
+>   - 2. popis hodnocení údajů z nabídek v jednotlivých kritériích hodnocení,
+>
+>   - 3. popis srovnání hodnot získaných při hodnocení v jednotlivých kritériích hodnocení a
+>
+>   - 4. výsledek hodnocení nabídek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6884d52bf05468a03601 -->
+
 ### § 120 — Podmínky použití elektronické aukce
 
 > **§ 120**
@@ -1523,6 +2613,70 @@ Elektronická aukce je dodatečná fáze hodnocení (opakované snižování č�
 **Typicky rozhodné důkazy / podklady:** oznámení o zahájení řízení (výhrada aukce), zadávací dokumentace (aukční kritéria a parametry), zatřídění předmětu dle CPV/přílohy č. 4, protokoly z elektronického aukčního nástroje.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=11489e96ed8aefe51be0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 120 — Podmínky použití elektronické aukce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel si může v oznámení o zahájení zadávacího řízení nebo ve výzvě k podání žádosti o účast podle § 58 odst. 5 vyhradit, že po hodnocení nabídek provede elektronickou aukci. V takovém případě zadavatel postupuje v zadávacím řízení tak, aby se do ukončení elektronické aukce nemohli její účastníci vzájemně identifikovat.
+>
+> (2) Elektronickou aukci nesmí zadavatel použít v případech uvedených v § 114 odst. 3.
+>
+> (3) Zadavatel může využít elektronickou aukci také v případě veřejných zakázek zadávaných v dynamickém nákupním systému nebo na základě rámcové dohody.
+>
+> (4) Při využití elektronické aukce musí zadavatel v zadávací dokumentaci uvést alespoň
+>
+> - a) kritéria hodnocení, která lze vyjádřit v číslech a jejichž hodnoty budou předmětem elektronické aukce,
+>
+> - b) případná omezení hodnot nabídek účastníků zadávacího řízení odpovídajících kritériím hodnocení podle písmene a), které budou předkládat v průběhu elektronické aukce (dále jen „aukční hodnota“),
+>
+> - c) informace, které budou účastníkům zadávacího řízení poskytnuty v průběhu elektronické aukce, případně údaj o tom, kdy jim takové informace budou poskytnuty,
+>
+> - d) informace týkající se postupu při elektronické aukci včetně způsobu jejího ukončení podle § 121 odst. 8,
+>
+> - e) podmínky, za kterých budou účastníci zadávacího řízení oprávněni v rámci elektronické aukce podávat nové aukční hodnoty, zejména stanovení minimálních rozdílů pro jednotlivá podání aukčních hodnot, je-li to vzhledem k jejich povaze vhodné, a
+>
+> - f) informace týkající se použitého elektronického nástroje a další technické informace nezbytné pro elektronickou komunikaci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 58, § 114, § 121
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=11489e96ed8aefe51be0 -->
 
 ### § 121 — Průběh elektronické aukce
 
@@ -1632,6 +2786,82 @@ Před aukcí musí zadavatel posoudit soulad nabídek, provést vyloučení dle 
 **Typicky rozhodné důkazy / podklady:** výzva k aukci (datum odeslání, čas zahájení, vzorec), zadávací dokumentace (kritéria, parametry aukce), aukční protokoly z elektronického nástroje, doklady o předaukčním vyloučení a hodnocení.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ccb591f37a489e007f32 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 121 — Průběh elektronické aukce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Před zahájením elektronické aukce je zadavatel povinen provést
+>
+> - a) posouzení, zda nabídky odpovídají zadávacím podmínkám,
+>
+> - b) vyloučení všech účastníků zadávacího řízení, u nichž zjistí, že jsou naplněny důvody vyloučení podle § 48 odst. 2 nebo může prokázat naplnění důvodů pro nezpůsobilost podle § 48 odst. 5 písm. a) až c),
+>
+> - c) hodnocení nabídek.
+>
+> (2) Po hodnocení nabídek zadavatel zavede jeho výsledky do elektronické aukce jako výchozí stav a vyzve všechny účastníky zadávacího řízení, aby podali nové aukční hodnoty do elektronické aukce. Výzva musí být zaslána účastníkům elektronické aukce elektronicky.
+>
+> (3) Výzva zadavatele podle odstavce 2 musí obsahovat veškeré informace nezbytné pro individuální připojení k elektronickým nástrojům použitým pro provedení elektronické aukce, datum a čas zahájení elektronické aukce. Byly-li informace podle věty první uvedeny již v zadávací dokumentaci nebo v jiném dokumentu odeslaném nebo zpřístupněném účastníkům elektronické aukce, postačí ve výzvě uvést odkaz na zadávací dokumentaci nebo takový dokument.
+>
+> (4) S výjimkou případů, kdy je jediným kritériem hodnocení nejnižší nabídková cena, musí výzva podle odstavce 2 obsahovat též
+>
+> - a) výsledek hodnocení nabídky příslušného účastníka elektronické aukce a
+>
+> - b) matematický vzorec, který se při elektronické aukci použije pro určení automatických změn pořadí na základě podaných nových aukčních hodnot a který musí zahrnovat všechna kritéria stanovená pro hodnocení nabídek.
+>
+> (5) Elektronická aukce nesmí být zahájena dříve než 2 pracovní dny po odeslání výzvy podle odstavce 2.
+>
+> (6) Elektronická aukce se může skládat z jednotlivých aukčních kol. O délce aukčních kol a dalších podrobnostech týkajících se jednotlivých aukčních kol je zadavatel povinen informovat účastníky elektronické aukce ve výzvě podle odstavce 2. Pro ukončení aukčních kol platí odstavec 8 písm. a) a b) obdobně.
+>
+> (7) Po celou dobu elektronické aukce je zadavatel povinen účastníkovi elektronické aukce zpřístupnit informaci o jeho aktuálním pořadí. Pokud si to zadavatel vyhradil v zadávací dokumentaci a určil způsob poskytnutí informací, může poskytovat také informace o aukčních hodnotách nebo o počtu účastníků aukce. Zadavatel může účastníkům elektronické aukce kdykoli v průběhu elektronické aukce oznámit počet účastníků elektronické aukce.
+>
+> (8) Elektronická aukce končí
+>
+> - a) uplynutím předem stanovené doby,
+>
+> - b) pokud zadavatel neobdrží po předem stanovenou dobu nové aukční hodnoty, které by měnily pořadí nabídek, nebo
+>
+> - c) byl-li vyčerpán předem stanovený počet aukčních kol.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 48
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ccb591f37a489e007f32 -->
 
 ## Hlava XI — Výběr dodavatele (§§ 122–123)
 
@@ -1769,6 +2999,96 @@ Výběr je vázaný úkon — zadavatel vybere ekonomicky nejvýhodnější nab�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=e77c89ab356da15e5c43 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 122 — Výběr dodavatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel je povinen vybrat k uzavření smlouvy účastníka zadávacího řízení, jehož nabídka byla vyhodnocena jako ekonomicky nejvýhodnější podle výsledku hodnocení nabídek nebo výsledku elektronické aukce, pokud byla použita.
+>
+> (2) Pokud je v zadávacím řízení jediný účastník zadávacího řízení, může být zadavatelem vybrán bez provedení hodnocení.
+>
+> (3) Zadavatel odešle dodavateli vybranému podle odstavce 1 nebo [[#§ 2|2]] výzvu k předložení
+>
+> - a) dokladů o jeho kvalifikaci, které zadavatel požadoval a nemá je k dispozici, a to včetně dokladů podle § 83 odst. 1; pokud zadavatel nepostupuje podle odstavce 4 písm. b), musí doklady o základní způsobilosti prokazovat splnění požadovaného kritéria způsobilosti v době podle § 86 odst. 3,
+>
+> - b) dokladů nebo vzorků, jejichž předložení je podmínkou uzavření smlouvy, pokud zadavatel postupoval podle [[#§ 104|§ 104]] a nemá je k dispozici,
+>
+> - c) dokladů podle § 85 odst. 1, pokud je zadavatel požadoval a nemá je k dispozici.
+>
+> (4) Ve výzvě podle odstavce 3 zadavatel může stanovit, že vybraný dodavatel musí předložit
+>
+> - a) originály nebo úředně ověřené kopie dokladů podle odstavce 3,
+>
+> - b) doklady o základní způsobilosti podle [[#§ 74|§ 74]] prokazující splnění požadovaného kritéria způsobilosti po doručení výzvy podle odstavce 3, nebo
+>
+> - c) písemné čestné prohlášení o tom, že se nezměnily údaje rozhodné pro posouzení splnění kvalifikace obsažené v dokladech podle odstavce 3, které má zadavatel k dispozici, nebo nové doklady, pokud se rozhodné údaje v těchto dokladech změnily.
+>
+> (5) U vybraného dodavatele, je-li českou právnickou osobou, zadavatel zjistí údaje o jeho skutečném majiteli podle zákona upravujícího evidenci skutečných majitelů (dále jen „skutečný majitel“) z evidence skutečných majitelů podle téhož zákona (dále jen „evidence skutečných majitelů“). Zjištěné údaje zadavatel uvede v dokumentaci o zadávacím řízení. Pro tyto účely umožní Ministerstvo spravedlnosti zadavateli získat způsobem umožňujícím dálkový přístup z evidence skutečných majitelů úplný výpis platných údajů a údajů, které byly vymazány bez náhrady nebo s nahrazením novými údaji podle zákona upravujícího evidenci skutečných majitelů; pro účely výkonu dozoru podle části třinácté hlavy II umožní takový přístup Ministerstvo spravedlnosti také Úřadu.
+>
+> (6) Vybraného dodavatele, je-li zahraniční právnickou osobou, zadavatel vyzve k předložení výpisu ze zahraniční evidence obdobné evidenci skutečných majitelů nebo, není-li takové evidence,
+>
+> - a) ke sdělení identifikačních údajů všech osob, které jsou jeho skutečným majitelem, a
+>
+> - b) k předložení dokladů, z nichž vyplývá vztah všech osob podle písmene a) k dodavateli; těmito doklady jsou zejména
+>
+> - 1. výpis ze zahraniční evidence obdobné veřejnému rejstříku,
+>
+> - 2. seznam akcionářů,
+>
+> - 3. rozhodnutí statutárního orgánu o vyplacení podílu na zisku,
+>
+> - 4. společenská smlouva, zakladatelská listina nebo stanovy.
+>
+> (7) V případě výzvy podle odstavce 3 nebo [[#§ 6|6]] se postupuje podle § 46 odst. 1 obdobně.
+>
+> (8) Zadavatel vyloučí vybraného dodavatele,
+>
+> - a) je-li českou právnickou osobou, která má skutečného majitele, pokud nebylo podle odstavce 5 možné zjistit údaje o jeho skutečném majiteli z evidence skutečných majitelů; k zápisu zpřístupněnému v evidenci skutečných majitelů po odeslání oznámení o vyloučení dodavatele se nepřihlíží,
+>
+> - b) který nepředložil údaje, doklady nebo vzorky podle odstavce 3, [[#§ 4|4]] nebo [[#§ 6|6]], nebo
+>
+> - c) u kterého výsledek zkoušek vzorků neodpovídá zadávacím podmínkám.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 83, § 86, § 104, § 85, § 74, § 6, § 46, § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e77c89ab356da15e5c43 -->
+
 ### § 123 — Oznámení o výběru dodavatele
 
 > **§ 123**
@@ -1871,6 +3191,66 @@ Oznámení o výběru se odešle bez zbytečného odkladu po hodnocení/aukci a 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=683e68ca328f737ebe0b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 123 — Oznámení o výběru dodavatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Oznámení o výběru dodavatele zadavatel odešle bez zbytečného odkladu po ukončení hodnocení nabídek nebo elektronické aukce, pokud byla použita. S výjimkou jednacího řízení bez uveřejnění musí být součástí tohoto oznámení
+>
+> - a) zpráva o hodnocení nabídek, pokud proběhlo hodnocení nabídek,
+>
+> - b) výsledek posouzení splnění podmínek účasti vybraného dodavatele, který bude obsahovat
+>
+> - 1. seznam dokladů prokazujících kvalifikaci vybraného dodavatele,
+>
+> - 2. u požadované profesní způsobilosti podle § 77 odst. 2, ekonomické kvalifikace a technické kvalifikace údaje rozhodné pro prokázání splnění jednotlivých kritérií kvalifikace,
+>
+> - 3. seznam dokladů nebo vzorků prokazujících splnění požadavků zadavatele podle § 104 písm. a) vybraným dodavatelem, pokud si je zadavatel vyhradil,
+>
+> - 4. výsledek zkoušek vzorků, pokud si je zadavatel vyhradil podle § 104 písm. b).
+>
+> (2) Údaje podle odstavce 1 písm. b) bodu 3 nebo [[#§ 4|4]] nemusí být součástí oznámení o výběru podle odstavce 1, pokud je zadavatel odešle všem účastníkům zadávacího řízení bez zbytečného odkladu od získání těchto dokladů nebo vzorků nebo od získání výsledků zkoušek vzorků.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 77, § 104, § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=683e68ca328f737ebe0b -->
+
 ## Hlava XII — Uzavření smlouvy na veřejnou zakázku (§§ 124–126)
 
 ### § 124 — Uzavření smlouvy
@@ -1961,6 +3341,58 @@ Po uplynutí standstillu (§ 246) jsou obě strany povinny bez zbytečného odkl
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=1c5b8b9d1ce988f71ae0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 124
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Po uplynutí lhůty zákazu uzavřít smlouvu podle [[#§ 246|§ 246]] jsou zadavatel a vybraný dodavatel povinni bez zbytečného odkladu uzavřít smlouvu.
+>
+> (2) Vybraného dodavatele, který nesplnil povinnost podle odstavce 1, může zadavatel ze zadávacího řízení vyloučit.
+>
+> (3) Zadavatel vyloučí vybraného dodavatele, zjistí-li na základě informací zjištěných podle § 122 odst. 5 nebo [[#§ 6|6]], že byl ve střetu zájmů podle § 44 odst. 2 a [[#§ 3|3.]]
+>
+> (4) Smlouvu je zadavatel povinen uzavřít v souladu s nabídkou vybraného dodavatele, popřípadě upravenou postupem podle § 69 odst. 8.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 246, § 122, § 6, § 44, § 3, § 69
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1c5b8b9d1ce988f71ae0 -->
+
 ### § 125 — Postup po vyloučení vybraného dodavatele
 
 > **§ 125**
@@ -2032,6 +3464,54 @@ Po vyloučení vybraného dodavatele může zadavatel vyzvat dalšího v pořad�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=643bc14592a8b3a265d1 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 125 — Postup po vyloučení vybraného dodavatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud dojde k vyloučení vybraného dodavatele, může zadavatel vyzvat k uzavření smlouvy dalšího účastníka zadávacího řízení, a to v pořadí, které vyplývá z výsledku původního hodnocení nabídek nebo elektronické aukce nebo z výsledku nového hodnocení. Nové hodnocení zadavatel musí provést, pokud by vyloučení vybraného dodavatele znamenalo podstatné ovlivnění původního pořadí nabídek. Účastník zadávacího řízení vyzvaný k uzavření smlouvy se považuje za vybraného dodavatele.
+>
+> (2) Zadavatel může postup podle odstavce 1 do uzavření smlouvy použít opakovaně. Ustanovení § 122 odst. 3 až 8, [[#§ 123|§ 123]] a [[#§ 124|124]] se použijí obdobně; součástí oznámení o výběru dodavatele nemusí být zpráva o hodnocení nabídek, pokud neproběhlo nové hodnocení nabídek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 122, § 123, § 124
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=643bc14592a8b3a265d1 -->
+
 ### § 126 — Oznámení o výsledku zadávacího řízení
 
 > **§ 126**
@@ -2098,6 +3578,52 @@ Po uzavření smlouvy (rámcové dohody, zavedení DNS) zadavatel do 30 dnů ode
 **Typicky rozhodné důkazy / podklady:** uzavřená smlouva (datum), doklad o odeslání oznámení o výsledku do VVZ/EU (datum), doklad o zveřejnění smlouvy v registru smluv, evidence lhůt.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=fcaee8e45a352784304b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 126 — Oznámení o výsledku zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel odešle oznámení o výsledku zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]] do 30 dnů od uzavření smlouvy, rámcové dohody nebo zavedení dynamického nákupního systému.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fcaee8e45a352784304b -->
 
 ## Hlava XIII — Zrušení zadávacího řízení (§§ 127–128)
 
@@ -2195,6 +3721,72 @@ Zadavatel zruší řízení obligatorně jen při absenci účastníka (odst. 1)
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=1e75bf445052e508c26c generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 127 — Důvody zrušení zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zruší zadávací řízení, pokud po uplynutí lhůty pro podání žádostí o účast, předběžných nabídek nebo nabídek v zadávacím řízení není žádný účastník zadávacího řízení.
+>
+> (2) Zadavatel může zrušit zadávací řízení, pokud
+>
+> - a) počet účastníků zadávacího řízení, kteří mohou být vyzváni k podání nabídky v užším řízení, předběžné nabídky v jednacím řízení s uveřejněním nebo řešení v řízení se soutěžním dialogem, je nižší než minimální počet stanovený v zadávací dokumentaci, nebo nabídku, předběžnou nabídku nebo řešení podá menší počet účastníků zadávacího řízení než stanovený minimální počet,
+>
+> - b) zanikne účast v zadávacím řízení vybranému dodavateli po jeho vyloučení,
+>
+> - c) odpadly důvody pro pokračování v zadávacím řízení v důsledku podstatné změny okolností, která nastala po zahájení zadávacího řízení a kterou zadavatel jednající s řádnou péčí nemohl předvídat a ani ji nezpůsobil,
+>
+> - d) v průběhu zadávacího řízení se vyskytly důvody hodné zvláštního zřetele, včetně důvodů ekonomických, pro které nelze po zadavateli požadovat, aby v zadávacím řízení pokračoval, bez ohledu na to, zda tyto důvody zadavatel způsobil či nikoliv,
+>
+> - e) zadavatel neobdržel dotaci, z níž měla být veřejná zakázka zcela nebo částečně uhrazena,
+>
+> - f) vybraný dodavatel v zadávacím řízení obsahujícím soutěž o návrh předložil nabídku pro zadavatele ekonomicky nepřijatelnou,
+>
+> - g) se jedná o zadávací řízení, které zadavatel zahájil, i když k tomu nebyl povinen, nebo
+>
+> - h) je v zadávacím řízení jediný účastník zadávacího řízení.
+>
+> (3) Zadavatel může zrušit jednací řízení bez uveřejnění, pokud účastníkům zadávacího řízení sdělí důvod zrušení zadávacího řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1e75bf445052e508c26c -->
+
 ### § 128 — Sdělení a oznámení o zrušení zadávacího řízení
 
 > **§ 128**
@@ -2260,6 +3852,58 @@ Po zrušení zadávacího řízení zadavatel odešle sdělení účastníkům d
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o zrušení zadávacího řízení (datum), doklady o odeslání sdělení účastníkům a oznámení do VVZ/EU (data), v případě zrušení ÚOHS rozhodnutí Úřadu a doklad o okamžiku seznámení s nabytím právní moci.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=be13b7d57d296302b26e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 128 — Sdělení a oznámení o zrušení zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel je povinen do 3 pracovních dnů od rozhodnutí o zrušení zadávacího řízení odeslat písemné sdělení o zrušení zadávacího řízení všem účastníkům zadávacího řízení.
+>
+> (2) Zadavatel odešle oznámení o zrušení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]] do 30 dnů od ukončení zadávacího řízení.
+>
+> (3) Povinnost podle odstavců 1 a [[#§ 2|2]] se nevztahuje na jednací řízení bez uveřejnění.
+>
+> (4) Zruší-li zadávací řízení Úřad, užijí se odstavce 1 až 3 obdobně. Lhůty počínají běžet ode dne, kdy se zadavatel dozví o nabytí právní moci rozhodnutí Úřadu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=be13b7d57d296302b26e -->
 
 ## Závěrečné shrnutí kapitoly
 

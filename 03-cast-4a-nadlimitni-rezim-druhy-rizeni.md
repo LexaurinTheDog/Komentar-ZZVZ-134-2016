@@ -91,6 +91,52 @@ Volba druhu řízení je výchozím strategickým rozhodnutím determinujícím 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=da311c00d246ad8f729d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 55
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Pro zadání veřejné zakázky v nadlimitním režimu může zadavatel použít otevřené řízení nebo užší řízení a za splnění dále uvedených podmínek také jednací řízení s uveřejněním, jednací řízení bez uveřejnění, řízení se soutěžním dialogem nebo řízení o inovačním partnerství.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=da311c00d246ad8f729d -->
+
 ## Hlava II — Otevřené řízení
 
 ### § 56 — Zahájení otevřeného řízení, zákaz jednání, kvalifikace v nabídce
@@ -186,6 +232,56 @@ V otevřeném řízení platí absolutní zákaz jednání o nabídkách (odst. 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=85142062b728a767bfc0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 56
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zahajuje otevřené řízení odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým vyzývá neomezený počet dodavatelů k podání nabídky.
+>
+> (2) Zadavatel nesmí s účastníky zadávacího řízení o podaných nabídkách jednat.
+>
+> (3) Dodavatelé předkládají doklady o kvalifikaci v nabídce.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=85142062b728a767bfc0 -->
+
 ### § 57 — Lhůty v otevřeném řízení
 
 > **§ 57**
@@ -278,6 +374,62 @@ Základní lhůta v otevřeném řízení je 30 dnů od odeslání oznámení. P
 **Typicky rozhodné důkazy / podklady:** oznámení o zahájení s datem odeslání, zadávací dokumentace s odůvodněním lhůty/naléhavosti, předběžné oznámení (PIN) a doklad o jeho odeslání, dokumentace o plánování zakázky a vzniku naléhavosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=8d0fb335659fcac10861 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 57 — Lhůty v otevřeném řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel stanoví lhůtu pro podání nabídek v otevřeném řízení na nejméně 30 dnů od zahájení zadávacího řízení. Lhůta pro podání nabídek musí být prodloužena
+>
+> - a) o 5 dnů, jestliže zadavatel neumožní podávat nabídky prostřednictvím elektronického nástroje nebo zadávací podmínky vyžadují ve lhůtě pro podání nabídek předložení vzorků nebo modelů, které nemohou být předloženy za použití elektronické komunikace; to neplatí v případech podle odstavce 2,
+>
+> - b) o 5 dnů, jestliže zadavatel postupuje podle § 96 odst. 2; to neplatí v případech podle odstavce 2 písm. b).
+>
+> (2) Lhůta pro podání nabídek může být u veřejných zakázek na dodávky nebo veřejných zakázek na služby zkrácena tak, aby činila nejméně 15 dnů, jestliže
+>
+> - a) zadavatel uveřejnil předběžné oznámení, které bylo odesláno k uveřejnění nejméně 35 dnů a nejvýše 12 měsíců přede dnem, kdy bylo odesláno oznámení o zahájení zadávacího řízení, nebo
+>
+> - b) naléhavé okolnosti znemožňují použití lhůty podle odstavce 1; naléhavost okolností zadavatel odůvodní v zadávací dokumentaci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 96
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8d0fb335659fcac10861 -->
 
 ## Hlava III — Užší řízení
 
@@ -398,6 +550,60 @@ Užší řízení je dvoufázové: předkvalifikace (žádosti o účast, posouz
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7f65b92ff48dc529a90b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 58
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zahajuje užší řízení odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým vyzývá neomezený počet dodavatelů k podání žádosti o účast.
+>
+> (2) Zadavatel podle § 4 odst. 1 písm. c) až e) může užší řízení zahájit také odesláním předběžného oznámení podle [[#§ 34|§ 34]] k uveřejnění způsobem podle [[#§ 212|§ 212]], pokud jím vyzývá k projevení předběžného zájmu dodavatelů. V takovém případě zadavatel předběžným oznámením splní povinnosti, pro jejichž splnění tento zákon jinak vyžaduje odeslání oznámení o zahájení zadávacího řízení.
+>
+> (3) Po uplynutí lhůty pro podání žádostí o účast zadavatel posoudí kvalifikaci účastníků zadávacího řízení a vyloučí z účasti v zadávacím řízení účastníky zadávacího řízení, kteří neprokázali splnění kvalifikace. Nevyloučeným účastníkům zadávacího řízení zašle písemnou výzvu k podání nabídek, a to všem současně. Výzva k podání nabídek musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu.
+>
+> (4) Nabídku může podat pouze účastník zadávacího řízení, který byl vyzván k podání nabídky. Vyzvaní účastníci zadávacího řízení nemohou podat společnou nabídku. Zadavatel nesmí s účastníky zadávacího řízení o podaných nabídkách jednat. K nabídce podané v rozporu s větami první a druhou se nepřihlíží.
+>
+> (5) Pokud je užší řízení zahájeno odesláním předběžného oznámení, může být předběžný zájem dodavatele vyjádřen jakoukoliv formou. Zadavatel písemně vyzve všechny účastníky zadávacího řízení, kteří vyjádřili předběžný zájem, k podání žádostí o účast, a to všechny současně. Výzva k podání žádosti o účast musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu. Výzvu k podání žádosti o účast odešle zadavatel nejdříve 35 dní po odeslání předběžného oznámení k uveřejnění a nejpozději 12 měsíců po odeslání předběžného oznámení k uveřejnění.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 4, § 34
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7f65b92ff48dc529a90b -->
+
 ### § 59 — Lhůty v užším řízení
 
 > **§ 59**
@@ -495,6 +701,64 @@ Užší řízení má dvě lhůty: ≥ 30 dnů na žádost o účast a ≥ 25 dn
 **Typicky rozhodné důkazy / podklady:** výzva k podání nabídek s datem odeslání, doklad o postavení zadavatele dle § 4, písemné souhlasy účastníků se zkrácením, předběžné oznámení (PIN), odůvodnění naléhavosti v dokumentaci.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=01f16a67b0eec9db693f generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 59 — Lhůty v užším řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel stanoví lhůtu pro podání žádosti o účast na nejméně 30 dnů od zahájení užšího řízení nebo od odeslání výzvy k podání žádosti o účast, pokud je užší řízení zahájeno odesláním předběžného oznámení.
+>
+> (2) Zadavatel stanoví lhůtu pro podání nabídek na nejméně 25 dnů od odeslání výzvy k podání nabídky. Tato lhůta musí být prodloužena
+>
+> - a) o 5 dnů, jestliže zadavatel neumožní podávat nabídky prostřednictvím elektronického nástroje nebo zadávací podmínky vyžadují ve lhůtě pro podání nabídek předložení vzorků nebo modelů, které nemohou být předloženy za použití elektronické komunikace; to neplatí v případech podle odstavců 3 až 5,
+>
+> - b) o 5 dnů, jestliže zadavatel postupuje podle § 96 odst. 2; to neplatí v případech podle odstavce 5.
+>
+> (3) Zadavatel podle § 4 odst. 1 písm. c) až e) může stanovit lhůtu pro podání nabídek tak, aby činila nejméně 10 dnů od odeslání výzvy k podání nabídek; na základě písemného souhlasu všech účastníků zadávacího řízení může být tato lhůta zkrácena.
+>
+> (4) Lhůta pro podání nabídek může být zkrácena tak, aby činila nejméně 10 dnů od odeslání výzvy k podání nabídek, jestliže zadavatel uveřejnil předběžné oznámení, kterým nezahajoval zadávací řízení a které bylo odesláno k uveřejnění nejméně 35 dnů a nejvýše 12 měsíců přede dnem, kdy bylo odesláno oznámení o zahájení zadávacího řízení.
+>
+> (5) Jestliže naléhavé okolnosti znemožňují použití lhůty podle odstavce 1 nebo [[#§ 2|2]], může být lhůta pro podání žádosti o účast zkrácena tak, aby činila nejméně 15 dnů od zahájení zadávacího řízení, a lhůta pro podání nabídek tak, aby činila nejméně 10 dnů od odeslání výzvy k podání nabídky; naléhavost okolností zadavatel odůvodní v zadávací dokumentaci, ve výzvě k podání žádostí o účast nebo ve výzvě k podání nabídek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 96, § 4, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=01f16a67b0eec9db693f -->
 
 ## Hlava IV — Jednací řízení s uveřejněním
 
@@ -602,6 +866,62 @@ JŘsU lze použít jen za splnění některé ze čtyř alternativních hypotéz
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odůvodněním druhu řízení, analýza dostupnosti řešení na trhu, popis technických/integračních překážek, doklady o zrušení předchozího řízení (§ 127).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=873acedc3ef25c9a7c07 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 60 — Podmínky použití
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může použít jednací řízení s uveřejněním, pokud
+>
+> - a) potřeby zadavatele nelze uspokojit bez úpravy na trhu dostupných plnění,
+>
+> - b) součástí plnění veřejné zakázky je návrh řešení nebo inovativní řešení,
+>
+> - c) veřejná zakázka nemůže být zadána bez předchozího jednání z důvodu zvláštních okolností vyplývajících z povahy, složitosti nebo právních a finančních podmínek spojených s předmětem veřejné zakázky, nebo
+>
+> - d) nelze stanovit technické podmínky odkazem na technické dokumenty podle § 90 odst. 1 a [[#§ 2|2.]]
+>
+> (2) Zadavatel může použít jednací řízení s uveřejněním také tehdy, jestliže předchozí otevřené řízení nebo užší řízení bylo zrušeno podle § 127 odst. 1.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 90, § 2, § 127
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=873acedc3ef25c9a7c07 -->
 
 ### § 61 — Postup v jednacím řízení s uveřejněním
 
@@ -742,6 +1062,74 @@ Zadavatel oznámí účastníkům **okamžik ukončení jednání** (nebo způso
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=50000099e14d56fea4c2 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 61 — Postup v řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zahajuje jednací řízení s uveřejněním odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým vyzývá neomezený počet dodavatelů k podání žádosti o účast.
+>
+> (2) Zadavatel podle § 4 odst. 1 písm. c) až e) může jednací řízení s uveřejněním zahájit také odesláním předběžného oznámení k uveřejnění způsobem podle [[#§ 212|§ 212]], pokud jím vyzývá k projevení předběžného zájmu dodavatelů. V takovém případě zadavatel předběžným oznámením splní povinnosti, pro jejichž splnění tento zákon jinak vyžaduje odeslání oznámení o zahájení zadávacího řízení. Ustanovení § 58 odst. 5 se použije obdobně.
+>
+> (3) V případě postupu podle § 60 odst. 2 může být odeslání oznámení o zahájení zadávacího řízení nahrazeno odesláním výzvy k podání předběžné nabídky, pokud zadavatel v předchozím zadávacím řízení provedl posouzení kvalifikace a výzvu k podání předběžné nabídky odešle všem dodavatelům, kteří v předchozím zadávacím řízení podali nabídku a prokázali kvalifikaci; odstavec 4 se v takovém případě nepoužije.
+>
+> (4) V zadávací dokumentaci zadavatel označí, které požadavky na plnění veřejné zakázky představují minimální technické podmínky, které musí nabídka splňovat.
+>
+> (5) Po uplynutí lhůty pro podání žádostí o účast zadavatel posoudí soulad kvalifikace účastníků zadávacího řízení a provede snížení počtu účastníků zadávacího řízení podle [[#§ 111|§ 111]], pokud si tak vyhradil v oznámení o zahájení zadávacího řízení nebo v předběžném oznámení, kterým zahájil zadávací řízení. Zadavatel vyloučí z účasti v zadávacím řízení účastníky, kteří neprokázali splnění kvalifikace nebo nebyli vybráni při snížení počtu účastníků zadávacího řízení. Nevyloučeným účastníkům zadávacího řízení zašle výzvu k podání předběžných nabídek, a to všem současně. Výzva k podání předběžných nabídek musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu.
+>
+> (6) Předběžnou nabídku může podat pouze účastník zadávacího řízení, který byl vyzván k podání předběžné nabídky. Vyzvaní účastníci zadávacího řízení nemohou podat společnou předběžnou nabídku. Předběžnou nabídku může účastník zadávacího řízení po dobu jednání se zadavatelem upravovat.
+>
+> (7) K předběžné nabídce podané v rozporu s odstavcem 6 se nepřihlíží.
+>
+> (8) Zadavatel jedná s účastníky zadávacího řízení o předběžných nabídkách s cílem zlepšit předběžné nabídky ve prospěch zadavatele. V rámci jednání může být snižován počet předběžných nabídek, o nichž se bude jednat podle [[#§ 112|§ 112]], pokud si tak zadavatel vyhradil v oznámení o zahájení zadávacího řízení nebo v předběžném oznámení, kterým zahájil zadávací řízení.
+>
+> (9) Zadavatel si může v zadávací dokumentaci vyhradit, že nemusí o předběžných nabídkách jednat a může zadat veřejnou zakázku na základě předběžné nabídky. V takovém případě se při otevírání předběžných nabídek postupuje podle [[#§ 108|§ 108]], § 109 odst. 1 a [[#§ 2|2]] a [[#§ 110|§ 110]] obdobně.
+>
+> (10) Zadavatel v průběhu jednání poskytuje informace účastníkům zadávacího řízení nediskriminačním způsobem. Důvěrné informace podle § 218 odst. 1 je zadavatel oprávněn sdělit ostatním účastníkům zadávacího řízení pouze na základě písemného souhlasu účastníka zadávacího řízení uděleného ve vztahu ke konkrétní informaci.
+>
+> (11) Zadavatel může v průběhu jednání změnit nebo doplnit zadávací podmínky, zejména technické podmínky, vyjma minimálních technických podmínek podle odstavce 4 a vyjma pravidel pro hodnocení nabídek podle [[#§ 115|§ 115]]. O takové změně nebo doplnění zadávacích podmínek musí zadavatel účastníky zadávacího řízení písemně informovat a poskytnout jim přiměřenou dobu pro úpravu předběžných nabídek. Změněné nebo doplněné zadávací podmínky musí nadále splňovat podmínky pro použití jednacího řízení s uveřejněním.
+>
+> (12) Okamžik ukončení jednání nebo způsob jeho určení je zadavatel povinen oznámit účastníkům zadávacího řízení. Zadavatel vyzve účastníky zadávacího řízení k podání nabídek. Výzva k podání nabídek musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 4, § 58, § 60, § 111, § 112, § 108, § 109, § 2, § 110, § 218, § 115
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=50000099e14d56fea4c2 -->
+
 ### § 62 — Lhůty v jednacím řízení s uveřejněním
 
 > **§ 62**
@@ -817,6 +1205,58 @@ JŘsU má tři lhůty: ≥ 30 dnů (žádost o účast), ≥ 25 dnů (předběž
 **Typicky rozhodné důkazy / podklady:** oznámení o ukončení jednání, výzva k podání nabídek s datem odeslání a počátkem lhůty, harmonogram a protokoly jednání, dokumentace odůvodňující délku lhůty.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=72f7c44b4ec311c3ce74 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 62 — Lhůty v jednacím řízení s uveřejněním
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel stanoví lhůtu pro podání žádosti o účast na nejméně 30 dnů od zahájení jednacího řízení s uveřejněním nebo od odeslání výzvy k podání žádosti o účast, pokud je jednací řízení s uveřejněním zahájeno odesláním předběžného oznámení.
+>
+> (2) Zadavatel stanoví lhůtu pro podání předběžné nabídky na nejméně 25 dnů od odeslání výzvy k jejímu podání.
+>
+> (3) Pro zkrácení lhůty pro podání žádosti o účast se použije § 59 odst. 5 obdobně. Pro zkrácení nebo prodloužení lhůty pro podání předběžných nabídek se § 59 odst. 2 až 5 použijí přiměřeně.
+>
+> (4) Zadavatel stanoví pro podání nabídek přiměřenou lhůtu, která počne běžet nejdříve od okamžiku ukončení jednání.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 59
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=72f7c44b4ec311c3ce74 -->
 
 ## Hlava V — Jednací řízení bez uveřejnění
 
@@ -968,6 +1408,72 @@ JŘBU je *ultima ratio* s úzce vykládanými, taxativními důvody (neúspěšn
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=54177135433a4315fbc3 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 63 — Obecné podmínky použití
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může použít jednací řízení bez uveřejnění, pokud podstatně nezměnil zadávací podmínky oproti předchozímu otevřenému řízení, užšímu řízení nebo zjednodušenému podlimitnímu řízení, v němž
+>
+> - a) nebyly podány žádné nabídky nebo žádosti o účast,
+>
+> - b) podané nabídky bez zásadních změn nemohou uspokojit požadavky zadavatele na předmět veřejné zakázky, nebo
+>
+> - c) účastníci zadávacího řízení nesplnili podmínky účasti v žádosti o účast.
+>
+> (2) Zadavatel je povinen důvod pro použití jednacího řízení bez uveřejnění podle odstavce 1 oznámit Evropské komisi na její žádost.
+>
+> (3) Zadavatel může také použít jednací řízení bez uveřejnění, pokud veřejná zakázka může být splněna pouze určitým dodavatelem, neboť
+>
+> - a) předmětem plnění veřejné zakázky je umělecké dílo nebo výkon,
+>
+> - b) z technických důvodů neexistuje hospodářská soutěž, nebo
+>
+> - c) je to nezbytné z důvodu ochrany výhradních práv včetně práv duševního vlastnictví.
+>
+> (4) Podmínky podle odstavce 3 písm. b) a c) jsou splněny pouze v takovém případě, že nelze využít jiného přiměřeného řešení a že zadavatel nestanovil zadávací podmínky veřejné zakázky s cílem vyloučit hospodářskou soutěž.
+>
+> (5) Zadavatel může použít jednací řízení bez uveřejnění také, pokud je to nezbytné v důsledku krajně naléhavé okolnosti, kterou zadavatel nemohl předvídat a ani ji nezpůsobil, a nelze dodržet lhůty pro otevřené řízení, užší řízení nebo jednací řízení s uveřejněním.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=54177135433a4315fbc3 -->
+
 ### § 64 — Podmínky použití pro veřejné zakázky na dodávky
 
 > **§ 64**
@@ -1071,6 +1577,60 @@ Vazba na insolvenční zákon (zákon č. 182/2006 Sb.): osobou oprávněnou je 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c568cd93b79496c352e9 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 64 — Podmínky použití pro veřejné zakázky na dodávky
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> V případě veřejné zakázky na dodávky může zadavatel použít jednací řízení bez uveřejnění také, pokud
+>
+> - a) je dodávané zboží vyráběno pouze pro účely výzkumu, pokusu, studia nebo vývoje; taková veřejná zakázka však nesmí zahrnovat dodávku určenou pro výrobu ve velkém rozsahu prováděnou za účelem dosažení hospodářské rentability nebo za účelem pokrytí nákladů zadavatele spojených s výzkumem nebo vývojem,
+>
+> - b) jde o dodatečné dodávky od téhož dodavatele, které jsou určeny jako částečná náhrada předchozí dodávky nebo k rozšíření stávajícího rozsahu dodávky, a to za předpokladu, že by změna dodavatele nutila zadavatele pořizovat dodávky s odlišnými technickými vlastnostmi, což by mělo za následek neslučitelnost s původním plněním nebo by znamenaly nepřiměřené technické obtíže při provozu a údržbě; dodatečné dodávky podle tohoto písmene mohou být pořizovány nejdéle 3 roky od uzavření původní smlouvy, pokud delší doba není odůvodněna zvláštními okolnostmi,
+>
+> - c) jde o dodávky kupované na komoditních burzách23), nebo
+>
+> - d) jde o dodávky pořizované za zvláště výhodných podmínek od dodavatele, který je v likvidaci, nebo v případě, že je vůči dodavateli vedeno insolvenční řízení, od osoby oprávněné disponovat s majetkovou podstatou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c568cd93b79496c352e9 -->
+
 ### § 65 — Podmínky použití pro veřejné zakázky na služby (návaznost na soutěž o návrh)
 
 > **§ 65**
@@ -1139,6 +1699,56 @@ Předmětem navazující zakázky **nesmí být vlastní realizace návrhu** —
 **Typicky rozhodné důkazy / podklady:** pravidla a vyhlášení soutěže o návrh, protokol poroty o výběru návrhů, výzva k jednání v JŘBU, vymezení předmětu a předpokládané hodnoty navazující zakázky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=5725d29c98da5ab3c5fe generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 65 — Podmínky použití pro veřejné zakázky na služby
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) V případě veřejné zakázky na služby může zadavatel použít jednací řízení bez uveřejnění rovněž, pokud je veřejná zakázka zadávána v návaznosti na soutěž o návrh podle [[#§ 143|§ 143]], podle jejíchž pravidel má zadavatel v úmyslu veřejnou zakázku zadat účastníkovi soutěže o návrh, jehož návrh bude vybrán. V případě více vybraných návrhů zadavatel vyzve k jednání v jednacím řízení bez uveřejnění všechny účastníky soutěže o návrh, jejichž návrhy byly vybrány.
+>
+> (2) Do předpokládané hodnoty veřejné zakázky zadávané podle odstavce 1 se zahrne i předpokládaná výše cen, odměn nebo jiných plateb, které zadavatel poskytne účastníkům soutěže o návrh.
+>
+> (3) Předmětem veřejné zakázky zadávané podle odstavce 1 nesmí být vlastní realizace návrhu. To neplatí v případech, kdy to odůvodňuje povaha předmětu soutěže o návrh.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 143
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5725d29c98da5ab3c5fe -->
 
 ### § 66 — Podmínky použití pro nové služby nebo stavební práce (opakovaná plnění)
 
@@ -1225,6 +1835,62 @@ Opce na opakování umožňuje zadavateli **plánovat dlouhodobou potřebu** s f
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace původní zakázky s vyhrazenou změnou (§ 100 odst. 3), doklad o uveřejnění, původní smlouva s datem a cenou, kalkulace předpokládané a skutečné ceny opakovaného plnění.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c3b585f492afd9c954e4 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 66 — Podmínky použití pro veřejné zakázky na služby nebo stavební práce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> V případě veřejné zakázky na služby nebo stavební práce může zadavatel použít jednací řízení bez uveřejnění rovněž, pokud jde o nové služby nebo nové stavební práce spočívající v opakování obdobných služeb nebo stavebních prací jako v původní veřejné zakázce a odpovídající původní veřejné zakázce, a to za předpokladu, že
+>
+> - a) nové služby nebo nové stavební práce budou zadány témuž dodavateli,
+>
+> - b) v zadávací dokumentaci původního zadávacího řízení, jehož zahájení bylo uveřejněno způsobem podle [[#§ 212|§ 212]] nebo § 53 odst. 1, byla podle § 100 odst. 3 uvedena možnost zadat veřejnou zakázku na nové služby nebo nové stavební práce v jednacím řízení bez uveřejnění a zároveň byl uveden rozsah nových služeb nebo nových stavebních prací,
+>
+> - c) předpokládaná hodnota veřejné zakázky na nové služby nebo nové stavební práce byla zahrnuta podle § 16 odst. 3 do předpokládané hodnoty původní veřejné zakázky,
+>
+> - d) jednací řízení bez uveřejnění bude zahájeno do 3 let ode dne uzavření smlouvy na původní veřejnou zakázku a
+>
+> - e) skutečná cena bez daně z přidané hodnoty veřejné zakázky za nové služby nebo nové stavební práce nepřesáhne o více než 30 % jejich předpokládanou hodnotu podle písmene c) ani nepřesahuje 30 % ceny původní veřejné zakázky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 53, § 100, § 16
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c3b585f492afd9c954e4 -->
 
 ### § 67 — Postup v jednacím řízení bez uveřejnění
 
@@ -1317,6 +1983,62 @@ zadavatel **nemusí** o tyto údaje sám žádat — opírá se o burzovní evid
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=48603ce2179426abe5da generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 67 — Postup v řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel zahajuje jednací řízení bez uveřejnění odesláním výzvy k jednání, výzvy k podání nabídek nebo zahájením jednání s dodavatelem.
+>
+> (2) V jednacím řízení bez uveřejnění jedná zadavatel o uzavření smlouvy. Zadavatel může v průběhu jednání měnit nebo doplnit zadávací podmínky. Změněné nebo doplněné zadávací podmínky však musí nadále splňovat podmínky pro použití jednacího řízení bez uveřejnění.
+>
+> (3) V případě jednacího řízení bez uveřejnění na dodávky kupované na komoditní burze podle § 64 písm. c) se § 42 odst. 2, [[#§ 50|§ 50]], § 122 odst. 1 až 4, [[#§ 7|7]] a [[#§ 8|8]], [[#§ 123|§ 123]] a § 217 odst. 2 písm. c) a d) nepoužijí; zadavatel nemusí postupovat podle § 48 odst. 9, [[#§ 73|§ 73]], [[#§ 86|86]] nebo § 122 odst. 5 a [[#§ 6|6]], pokud komoditní burza získá před zahájením burzovního shromáždění
+>
+> - a) údaje o zaknihování akcií nebo čestné prohlášení o vlastnících akcií v rozsahu podle § 48 odst. 9, je-li akciovou společností nebo má formu obdobnou akciové společnosti,
+>
+> - b) údaje nebo doklady o kvalifikaci účastníků zadávacího řízení v rozsahu podle [[#§ 73|§ 73]] a [[#§ 86|86]], a
+>
+> - c) údaje nebo doklady o skutečném majiteli v rozsahu podle § 122 odst. 5, je-li českou právnickou osobou, nebo v rozsahu podle § 122 odst. 6, je-li zahraniční právnickou osobou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 64, § 42, § 50, § 122, § 7, § 8, § 123, § 217, § 48, § 73, § 86, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=48603ce2179426abe5da -->
+
 ## Hlava VI — Řízení se soutěžním dialogem
 
 ### § 68 — Použití a zahájení soutěžního dialogu
@@ -1397,6 +2119,58 @@ Soutěžní dialog je specializovaná forma pro nejsložitější zakázky, kde 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odůvodněním složitosti a časovým rozvrhem dialogu, oznámení o zahájení (§ 212), rozhodnutí o posouzení žádostí o účast, výzva k účasti v dialogu (příloha č. 6).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=98cc28fac5ed0ede1f1b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 68
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel je oprávněn použít řízení se soutěžním dialogem za splnění podmínek uvedených v [[#§ 60|§ 60]].
+>
+> (2) Zadavatel zahajuje řízení se soutěžním dialogem odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým vyzývá neomezený počet dodavatelů k podání žádosti o účast.
+>
+> (3) Zadavatel stanoví lhůtu pro podání žádostí o účast na nejméně 30 dnů od zahájení zadávacího řízení. Zadavatel v zadávací dokumentaci stanoví předpokládaný časový rozvrh soutěžního dialogu.
+>
+> (4) Zadavatel posoudí soulad žádosti o účast se zadávacími podmínkami a provede snížení počtu účastníků zadávacího řízení podle [[#§ 111|§ 111]], pokud si tak vyhradil v oznámení o zahájení zadávacího řízení. Zadavatel vyloučí z účasti v zadávacím řízení účastníky, jejichž žádost o účast nesplňuje zadávací podmínky nebo nebyli vybráni při snížení počtu účastníků zadávacího řízení. Nevyloučené účastníky zadávacího řízení vyzve k účasti v soutěžním dialogu. Výzva k účasti v soutěžním dialogu musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 60, § 212, § 111
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=98cc28fac5ed0ede1f1b -->
 
 ### § 69 — Průběh soutěžního dialogu
 
@@ -1495,6 +2269,66 @@ Soutěžní dialog hledá vhodná řešení napříč všemi hledisky zakázky (
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=b8ec9c921f79740ea16f generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 69 — Průběh soutěžního dialogu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel s účastníky zadávacího řízení vede soutěžní dialog s cílem nalézt řešení způsobilá splnit potřeby zadavatele.
+>
+> (2) Zadavatel může během soutěžního dialogu projednat veřejnou zakázku ze všech hledisek.
+>
+> (3) Informace o řešení a důvěrné informace podle § 218 odst. 1 je zadavatel v průběhu soutěžního dialogu oprávněn sdělit ostatním účastníkům zadávacího řízení pouze na základě písemného souhlasu účastníka zadávacího řízení uděleného ve vztahu ke konkrétní informaci.
+>
+> (4) Soutěžní dialog může probíhat v postupných fázích s cílem snížit počet řešení, o nichž se bude jednat, podle [[#§ 112|§ 112]], pokud si tak zadavatel vyhradil v oznámení o zahájení zadávacího řízení.
+>
+> (5) Zadavatel pokračuje v soutěžním dialogu do doby, než rozhodne, zda předložená řešení jsou vhodná. Účastníka zadávacího řízení, jehož řešení není vhodné, ze zadávacího řízení vyloučí.
+>
+> (6) O ukončení soutěžního dialogu zadavatel neprodleně informuje účastníky zadávacího řízení. Účastníkům zadávacího řízení zašle písemnou výzvu k podání nabídek na nalezená řešení, a to všem současně. Výzva k podání nabídek musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu. Nabídka musí obsahovat všechny aspekty řešení.
+>
+> (7) Zadavatel může vyzvat účastníka zadávacího řízení k objasnění, upřesnění nebo úpravě jeho nabídky, pokud to nepovede k takové změně nabídky nebo zadávacích podmínek, která by ohrozila hospodářskou soutěž nebo měla diskriminační účinky.
+>
+> (8) Zadavatel může s vybraným dodavatelem vést jednání za účelem potvrzení jeho nabídky a upřesnění smluvních podmínek, pokud to nepovede ke změně základních parametrů nabídky nebo zadávacích podmínek a tyto změny by neohrozily hospodářskou soutěž nebo by neměly diskriminační účinky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 218, § 112
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b8ec9c921f79740ea16f -->
+
 ## Hlava VII — Řízení o inovačním partnerství
 
 ### § 70 — Podmínky použití inovačního partnerství
@@ -1563,6 +2397,54 @@ V praxi se přiměřenost posuzuje jako poměr vývoje a nákupu — typicky by 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odůvodněním volby, analýza dostupnosti řešení na trhu, rozpočet vývoje a předpokládaná hodnota následných dodávek, technické zadání prokazující inovativní charakter.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2da5da50f1e04b465ee1 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 70 — Podmínky použití
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může zadat veřejnou zakázku v řízení o inovačním partnerství, pokud nelze potřebu vývoje inovativní dodávky nebo služby nebo inovativních stavebních prací a následné koupě výsledných dodávek, služeb nebo stavebních prací uspokojit prostřednictvím řešení, která jsou na trhu již dostupná.
+>
+> (2) Předpokládaná hodnota dodávek, služeb nebo stavebních prací zadávaných v řízení o inovačním partnerství nesmí být nepřiměřená investici potřebné pro jejich vývoj.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2da5da50f1e04b465ee1 -->
 
 ### § 71 — Fáze inovačního partnerství
 
@@ -1646,6 +2528,60 @@ Inovační partnerství je fázové řízení s postupnými cíli a odměnami od
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s vymezením fází, cílů, odměn a podmínek pro snížení/ukončení, protokoly o dosažení cílů jednotlivých fází, označení důvěrných informací a souhlasy se zpřístupněním.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=06099263ad7a1be438db generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 71 — Fáze inovačního partnerství
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel v zadávací dokumentaci vymezí fáze inovačního partnerství, které sledují posloupnost kroků v procesu výzkumu a vývoje a následného poskytnutí dodávek, služeb nebo stavebních prací. Zadavatel stanoví postupné cíle v procesu výzkumu, při jejichž dosažení se ukončují jednotlivé fáze inovačního partnerství a pravidla pro poskytování odměn partnerům za dosažení těchto cílů. Zadavatel zajistí, aby struktura inovačního partnerství a poskytované odměny odrážely stupeň inovace navrhovaného řešení a posloupnost kroků výzkumu a vývoje.
+>
+> (2) Po ukončení fáze inovačního partnerství může zadavatel na základě dosažených výsledků
+>
+> - a) inovační partnerství ukončit, pokud si tak stanovil v zadávací dokumentaci, nebo
+>
+> - b) snížit počet partnerů, jde-li o inovační partnerství s několika partnery, pokud zadavatel v zadávací dokumentaci stanovil podmínky pro snížení počtu partnerů.
+>
+> (3) V případě inovačního partnerství s více partnery nezpřístupní zadavatel ostatním partnerům řešení navržená některým z partnerů ani jiné důvěrné informace, pokud s tím daný partner nesouhlasí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=06099263ad7a1be438db -->
 
 ### § 72 — Postup v řízení o inovačním partnerství
 
@@ -1742,6 +2678,64 @@ Více-partnerské uspořádání zvyšuje konkurenční napětí, ale i administ
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s MTP a IP režimem, oznámení o zahájení, rozhodnutí o posouzení žádostí o účast, protokoly z jednání, písemná oznámení změn podmínek, předběžné a finální nabídky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f6388f4a326b6bdecb6b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 72 — Postup v řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Řízení o inovačním partnerství zahajuje zadavatel odesláním oznámení o zahájení zadávacího řízení k uveřejnění způsobem podle [[#§ 212|§ 212]], kterým zadavatel vyzývá neomezený počet dodavatelů k podání žádosti o účast.
+>
+> (2) Zadavatel stanoví lhůtu pro podání žádosti o účast nejméně na 30 dnů od zahájení řízení o inovačním partnerství.
+>
+> (3) V zadávací dokumentaci zadavatel označí, které požadavky na plnění veřejné zakázky představují minimální technické podmínky, které musí nabídky splňovat. Zadavatel v zadávací dokumentaci stanoví pravidla, jimiž se budou řídit práva duševního vlastnictví vzniklá v souvislosti s inovačním partnerstvím a plněním smlouvy na veřejnou zakázku.
+>
+> (4) Zadavatel posoudí soulad žádosti o účast se zadávacími podmínkami a provede snížení počtu účastníků zadávacího řízení podle [[#§ 111|§ 111]], pokud si tak vyhradil v oznámení o zahájení zadávacího řízení. Zadavatel vyloučí z účasti v zadávacím řízení účastníky, jejichž žádost o účast nesplňuje zadávací podmínky nebo nebyli vybráni při snížení počtu účastníků zadávacího řízení. Nevyloučeným účastníkům zadávacího řízení zašle písemnou výzvu k podání předběžných nabídek, a to všem současně. Výzva k podání předběžných nabídek musí obsahovat náležitosti stanovené v příloze č. 6 k tomuto zákonu.
+>
+> (5) Zadavatel jedná s účastníky zadávacího řízení o předběžných nabídkách s cílem zlepšit nabídky ve prospěch zadavatele. Důvěrné informace podle § 218 odst. 1 je zadavatel v průběhu jednání oprávněn sdělit ostatním účastníkům zadávacího řízení pouze na základě písemného souhlasu účastníka zadávacího řízení uděleného ve vztahu ke konkrétní informaci. V rámci jednání může být snižován počet předběžných nabídek, o nichž se bude jednat podle [[#§ 112|§ 112]], pokud si tak zadavatel vyhradil v oznámení o zahájení zadávacího řízení.
+>
+> (6) Zadavatel může v průběhu jednání změnit či doplnit zadávací podmínky s výjimkou kritérií hodnocení a minimálních technických podmínek. O takové změně nebo doplnění zadávacích podmínek musí zadavatel účastníky zadávacího řízení písemně informovat a poskytnout jim přiměřenou dobu pro úpravu předběžných nabídek. Změněné nebo doplněné zadávací podmínky musí nadále splňovat podmínky podle [[#§ 70|§ 70]].
+>
+> (7) Zadavatel může rozhodnout o zavedení inovačního partnerství s jedním nebo několika partnery, kteří budou odděleně provádět činnosti v oblasti výzkumu a vývoje.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 111, § 218, § 112, § 70
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f6388f4a326b6bdecb6b -->
 
 ## Hlava VIII — Zadávací podmínky v nadlimitním režimu
 
@@ -1849,6 +2843,74 @@ V JŘBU se neuplatňuje povinnost požadovat profesní zápis dle § 77 odst. 1 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s vymezením kvalifikace, výpočet předpokládané hodnoty, odůvodnění přiměřenosti kvalifikačních požadavků, doklady předložené dodavateli k prokázání kvalifikace.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c6a63899c65a2849abb4 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 73
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) V nadlimitním režimu musí zadavatel požadovat prokázání základní způsobilosti podle [[#§ 74|§ 74]].
+>
+> (2) V nadlimitním režimu zadavatel
+>
+>   - a) musí s výjimkou jednacího řízení bez uveřejnění požadovat prokázání profesní způsobilosti podle § 77 odst. 1 a
+>
+>   - b) může požadovat prokázání profesní způsobilosti podle § 77 odst. 2.
+>
+> (3) V nadlimitním režimu může zadavatel požadovat prokázání
+>
+>   - a) ekonomické kvalifikace podle [[#§ 78|§ 78]] nebo
+>
+>   - b) technické kvalifikace podle [[#§ 79|§ 79]].
+>
+> (4) V nadlimitním režimu není zadavatel oprávněn požadovat prokázání jiné kvalifikace, než která je uvedena v odstavcích 1 až 3; tím není dotčen § 48 odst. 5 až 7.
+>
+> (5) Zadavatel je povinen v zadávací dokumentaci stanovit, které údaje, doklady, vzorky nebo modely k prokázání splnění požadovaných kritérií kvalifikace požaduje.
+>
+> (6) Pokud zadavatel požaduje prokázání ekonomické nebo technické kvalifikace, musí v zadávací dokumentaci přiměřeně vzhledem ke složitosti a rozsahu předmětu veřejné zakázky stanovit,
+>
+>   - a) která kritéria ekonomické nebo technické kvalifikace požaduje a
+>
+>   - b) minimální úroveň pro jejich splnění.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74, § 77, § 78, § 79, § 48
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c6a63899c65a2849abb4 -->
 
 ### § 74 — Základní způsobilost
 
@@ -1977,6 +3039,78 @@ Toto rozšíření slouží jako nástroj ochrany před infiltrací (typicky zá
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=982c881f4b206a0e4418 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 74 — Základní způsobilost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Způsobilým není dodavatel, který
+>
+>   - a) byl v zemi svého sídla v posledních 5 letech před zahájením zadávacího řízení pravomocně odsouzen pro trestný čin uvedený v příloze č. 3 k tomuto zákonu nebo obdobný trestný čin podle právního řádu země sídla dodavatele; k zahlazeným odsouzením se nepřihlíží,
+>
+>   - b) má v České republice nebo v zemi svého sídla v evidenci daní zachycen splatný daňový nedoplatek,
+>
+>   - c) má v České republice nebo v zemi svého sídla splatný nedoplatek na pojistném nebo na penále na veřejné zdravotní pojištění,
+>
+>   - d) má v České republice nebo v zemi svého sídla splatný nedoplatek na pojistném nebo na penále na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti,
+>
+>   - e) je v likvidaci24), proti němuž bylo vydáno rozhodnutí o úpadku25), vůči němuž byla nařízena nucená správa podle jiného právního předpisu26) nebo v obdobné situaci podle právního řádu země sídla dodavatele.
+>
+> (2) Je-li dodavatelem právnická osoba, musí podmínku podle odstavce 1 písm. a) splňovat tato právnická osoba a zároveň každý člen statutárního orgánu. Je-li členem statutárního orgánu dodavatele právnická osoba, musí podmínku podle odstavce 1 písm. a) splňovat
+>
+>   - a) tato právnická osoba,
+>
+>   - b) každý člen statutárního orgánu této právnické osoby a
+>
+>   - c) osoba zastupující tuto právnickou osobu v statutárním orgánu dodavatele.
+>
+> (3) Účastní-li se zadávacího řízení pobočka závodu
+>
+>   - a) zahraniční právnické osoby, musí podmínku podle odstavce 1 písm. a) splňovat tato právnická osoba a vedoucí pobočky závodu,
+>
+>   - b) české právnické osoby, musí podmínku podle odstavce 1 písm. a) splňovat osoby uvedené v odstavci 2 a vedoucí pobočky závodu.
+>
+> (4) Zadavatel může v zadávací dokumentaci stanovit, že podmínku podle odstavce 1 písm. a) musí splňovat také jiné osoby, než které jsou uvedeny v odstavci 2; může se jednat pouze o osoby, které mají v rámci struktury dodavatele práva spojená se zastupováním, rozhodováním nebo kontrolou dodavatele.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=982c881f4b206a0e4418 -->
+
 ### § 75 — Prokázání základní způsobilosti
 
 > **§ 75**
@@ -2069,6 +3203,70 @@ V praxi je § 75 mapou dokladů: ke každé podmínce § 74 odst. 1 patří pře
 **Typicky rozhodné důkazy / podklady:** výpis z rejstříku trestů, potvrzení finančního úřadu, potvrzení OSSZ, čestná prohlášení (spotřební daň, zdravotní pojištění), výpis z obchodního rejstříku, doklad o úhradě nedoplatku, interní podklad prokazující naléhavý veřejný zájem.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=72ad7f79f4a1d73f31aa generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 75 — Prokázání základní způsobilosti
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Dodavatel prokazuje splnění podmínek základní způsobilosti ve vztahu k České republice předložením
+>
+>   - a) výpisu z rejstříku trestů ve vztahu k § 74 odst. 1 písm. a),
+>
+>   - b) potvrzení příslušného finančního úřadu ve vztahu k § 74 odst. 1 písm. b),
+>
+>   - c) písemného čestného prohlášení ve vztahu ke spotřební dani ve vztahu k § 74 odst. 1 písm. b),
+>
+>   - d) písemného čestného prohlášení ve vztahu k § 74 odst. 1 písm. c),
+>
+>   - e) potvrzení příslušné územní správy sociálního zabezpečení ve vztahu k § 74 odst. 1 písm. d),
+>
+>   - f) výpisu z obchodního rejstříku, nebo předložením písemného čestného prohlášení v případě, že není v obchodním rejstříku zapsán, ve vztahu k § 74 odst. 1 písm. e).
+>
+> (2) Zadavatel nemusí uplatnit důvod pro vyloučení účastníka zadávacího řízení, i když nesplnil podmínky základní způsobilosti, pokud
+>
+>   - a) by vyloučení účastníka znemožnilo zadání veřejné zakázky v tomto zadávacím řízení a
+>
+>   - b) naléhavý veřejný zájem, zejména veřejné zdraví nebo ochrana životního prostředí, vyžaduje plnění veřejné zakázky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=72ad7f79f4a1d73f31aa -->
 
 ### § 76 — Obnovení způsobilosti účastníka zadávacího řízení (self-cleaning)
 
@@ -2172,6 +3370,66 @@ Self-cleaning je druhá šance: účastník s pošramocenou způsobilostí ji ob
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=f151aa198e9dd138c6f3 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 76 — Obnovení způsobilosti účastníka zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Účastník zadávacího řízení může prokázat, že i přes nesplnění základní způsobilosti podle [[#§ 74|§ 74]] nebo naplnění důvodu nezpůsobilosti podle § 48 odst. 5 a [[#§ 6|6]] obnovil svou způsobilost k účasti v zadávacím řízení, pokud v průběhu zadávacího řízení zadavateli doloží, že přijal dostatečná nápravná opatření. To neplatí po dobu, na kterou byl účastník zadávacího řízení pravomocně odsouzen k zákazu plnění veřejných zakázek nebo účasti v koncesním řízení.
+>
+> (2) Nápravnými opatřeními mohou být zejména
+>
+>   - a) uhrazení dlužných částek nebo nedoplatků,
+>
+>   - b) úplná náhrada újmy způsobená spácháním trestného činu nebo pochybením,
+>
+>   - c) aktivní spolupráce s orgány provádějícími vyšetřování, dozor, dohled nebo přezkum, nebo
+>
+>   - d) přijetí technických, organizačních nebo personálních preventivních opatření proti trestné činnosti nebo pochybením.
+>
+> (3) Zadavatel posoudí, zda přijatá nápravná opatření účastníka zadávacího řízení považuje za dostatečná k obnovení způsobilosti dodavatele s ohledem na závažnost a konkrétní okolnosti trestného činu nebo jiného pochybení.
+>
+> (4) Pokud zadavatel dospěje k závěru, že způsobilost účastníka zadávacího řízení byla obnovena, ze zadávacího řízení jej nevyloučí nebo předchozí vyloučení účastníka zadávacího řízení zruší.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74, § 48, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f151aa198e9dd138c6f3 -->
+
 ### § 77 — Profesní způsobilost
 
 > **§ 77**
@@ -2256,6 +3514,62 @@ V praxi je třeba ověřit dle § 81 ZZVZ (prokazování kvalifikace získané v
 ---
 
 #### Oddíl 2 — Ekonomická kvalifikace
+
+
+<!-- LEGAL-REVISION:BEGIN id=2fe8db040e7c64a58453 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 77 — Profesní způsobilost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Dodavatel prokazuje splnění profesní způsobilosti ve vztahu k České republice předložením výpisu z obchodního rejstříku nebo jiné obdobné evidence, pokud jiný právní předpis zápis do takové evidence vyžaduje.
+>
+> (2) Zadavatel může požadovat, aby dodavatel předložil doklad, že je
+>
+>   - a) oprávněn podnikat v rozsahu odpovídajícímu předmětu veřejné zakázky, pokud jiné právní předpisy takové oprávnění vyžadují,
+>
+>   - b) členem profesní samosprávné komory nebo jiné profesní organizace, je-li takové členství pro plnění veřejné zakázky na služby jinými právními předpisy vyžadováno, nebo
+>
+>   - c) odborně způsobilý nebo disponuje osobou, jejímž prostřednictvím odbornou způsobilost zabezpečuje, je-li pro plnění veřejné zakázky odborná způsobilost jinými právními předpisy vyžadována.
+>
+> (3) Doklady podle odstavce 1 nebo [[#§ 2|2]] dodavatel nemusí předložit, pokud právní předpisy v zemi jeho sídla obdobnou profesní způsobilost nevyžadují.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2fe8db040e7c64a58453 -->
 
 ### § 78 — Kritérium ekonomické kvalifikace a jeho prokázání
 
@@ -2371,6 +3685,62 @@ Ekonomická kvalifikace má v ZZVZ úzké mantinely: jediným kritériem je obra
 ---
 
 #### Oddíl 3 — Technická kvalifikace
+
+
+<!-- LEGAL-REVISION:BEGIN id=d561b228d3066c36324d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 78 — Kritérium ekonomické kvalifikace a jeho prokázání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může požadovat, aby minimální roční obrat dodavatele nebo obrat dosažený dodavatelem s ohledem na předmět veřejné zakázky dosahoval zadavatelem určené minimální úrovně, a to nejdéle za 3 bezprostředně předcházející účetní období; jestliže dodavatel vznikl později, postačí, předloží-li údaje o svém obratu v požadované výši za všechna účetní období od svého vzniku.
+>
+> (2) Podmínka minimální výše ročního obratu nesmí přesahovat dvojnásobek předpokládané hodnoty veřejné zakázky. V případě zadávacího řízení, v němž má být uzavřena rámcová dohoda s obnovením soutěže, nesmí tato podmínka přesáhnout dvojnásobek průměrné předpokládané hodnoty veřejných zakázek, které budou prováděny na základě rámcové dohody současně, nebo není-li známa, dvojnásobek předpokládané hodnoty rámcové dohody. V případě zadávacího řízení, v němž má být zaveden dynamický nákupní systém, nesmí tato podmínka přesahovat dvojnásobek maximální předpokládané hodnoty jednotlivých veřejných zakázek, které mají být v dynamickém nákupním systému zadány.
+>
+> (3) Odstavec 2 se nepoužije v zadavatelem odůvodněných případech, kterými jsou zejména zvláštní rizika vyplývající z povahy dodávek, služeb nebo stavebních prací.
+>
+> (4) Pokud je veřejná zakázka rozdělena na části, stanoví zadavatel podmínku ekonomické kvalifikace na každou část zvlášť. Zadavatel však může stanovit podmínku ekonomické kvalifikace odkazem na soubory částí v případě, že vybranému dodavateli bude zadáno několik částí současně.
+>
+> (5) Dodavatel prokáže obrat výkazem zisku a ztrát dodavatele nebo obdobným dokladem podle právního řádu země sídla dodavatele.
+>
+> (6) Zadavatel není oprávněn požadovat ekonomickou kvalifikaci v případě veřejných zakázek na služby uvedené v oddílu 71 hlavního slovníku jednotného klasifikačního systému.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d561b228d3066c36324d -->
 
 ### § 79 — Kritéria technické kvalifikace a jejich prokázání
 
@@ -2523,6 +3893,90 @@ Technická kvalifikace má bohatý katalog 12 kritérií, jejichž jádrem jsou 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=f98eed0f41d20f103210 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 79 — Kritéria technické kvalifikace a jejich prokázání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Kritéria technické kvalifikace stanoví zadavatel za účelem prokázání lidských zdrojů, technických zdrojů nebo odborných schopností a zkušeností nezbytných pro plnění veřejné zakázky v odpovídající kvalitě. Zadavatel může považovat technickou kvalifikaci za neprokázanou, pokud prokáže, že dodavatel má protichůdné zájmy, které by mohly negativně ovlivnit plnění veřejné zakázky.
+>
+> (2) K prokázání kritérií technické kvalifikace zadavatel může požadovat
+>
+>   - a) seznam stavebních prací poskytnutých za posledních 5 let před zahájením zadávacího řízení včetně osvědčení objednatele o řádném poskytnutí a dokončení nejvýznamnějších z těchto prací; zadavatel může stanovit, že budou zohledněny doklady i za dobu delší než posledních 5 let před zahájením zadávacího řízení, pokud je to nezbytné pro zajištění přiměřené úrovně hospodářské soutěže,
+>
+>   - b) seznam významných dodávek nebo významných služeb poskytnutých za poslední 3 roky před zahájením zadávacího řízení včetně uvedení ceny a doby jejich poskytnutí a identifikace objednatele; zadavatel může stanovit, že budou zohledněny doklady i za dobu delší než poslední 3 roky před zahájením zadávacího řízení, pokud je to nezbytné pro zajištění přiměřené úrovně hospodářské soutěže,
+>
+>   - c) seznam techniků nebo technických útvarů, které se budou podílet na plnění veřejné zakázky, a to zejména těch, které zajišťují kontrolu kvality nebo budou provádět stavební práce, bez ohledu na to, zda jde o zaměstnance dodavatele nebo osoby v jiném vztahu k dodavateli,
+>
+>   - d) osvědčení o vzdělání a odborné kvalifikaci vztahující se k požadovaným dodávkám, službám nebo stavebním pracem, a to jak ve vztahu k fyzickým osobám, které mohou dodávky, služby nebo stavební práce poskytovat, tak ve vztahu k jejich vedoucím pracovníkům,
+>
+>   - e) popis technického vybavení, popis opatření dodavatele k zajištění kvality nebo popis zařízení pro výzkum,
+>
+>   - f) přehled o řízení dodavatelského řetězce a systémy sledování dodavatelského řetězce, které dodavatel bude moci uplatnit při plnění veřejné zakázky,
+>
+>   - g) provedení kontroly technické kapacity zadavatelem nebo jeho jménem příslušným úředním orgánem v zemi sídla dodavatele, a je-li to nutné, také provedení kontroly opatření týkajících se zabezpečení jakosti a výzkumu, a to vše za předpokladu, že služby, které mají být poskytnuty, jsou složité nebo jsou požadovány pro zcela zvláštní účely,
+>
+>   - h) opatření v oblasti řízení z hlediska ochrany životního prostředí, která bude dodavatel schopen použít při plnění veřejné zakázky,
+>
+>   - i) přehled průměrného ročního počtu zaměstnanců dodavatele nebo počtu vedoucích zaměstnanců dodavatele nebo osob v obdobném postavení za poslední 3 roky,
+>
+>   - j) přehled nástrojů nebo pomůcek, provozních nebo technických zařízení, které bude mít dodavatel při plnění veřejné zakázky k dispozici,
+>
+>   - k) vzorky, popisy nebo fotografie výrobků určených k dodání, nebo
+>
+>   - l) doklad prokazující shodu požadovaného výrobku s požadovanou technickou normou nebo technickým dokumentem.
+>
+> (3) Pokud zadavatel nestanoví v zadávací dokumentaci jinak, považují se doby podle odstavce 2 písm. a) a b) za splněné, pokud byla dodávka, služba nebo stavební práce uvedená v příslušném seznamu v průběhu této doby dokončena; to neplatí u zakázek pravidelné povahy, u nichž se pro účely prokázání technické kvalifikace považuje za rozhodný rozsah zakázky realizovaný v průběhu doby podle odstavce 2 písm. a) a b).
+>
+> (4) Nestanoví-li zadavatel v zadávací dokumentaci jinak, může dodavatel k prokázání splnění kritéria kvalifikace podle odstavce 2 písm. a) nebo b) použít dodávky, služby nebo stavební práce, které poskytl
+>
+>   - a) společně s jinými dodavateli, a to v rozsahu, v jakém se na plnění zakázky podílel, nebo
+>
+>   - b) jako poddodavatel, a to v rozsahu, v jakém se na plnění dodávky, služby nebo stavební práce podílel.
+>
+> (5) Rovnocenným dokladem k prokázání kritéria podle odstavce 2 písm. a) a b) je zejména smlouva s objednatelem a doklad o uskutečnění plnění dodavatele.
+>
+> (6) V případě, že prokázání požadované technické kvalifikace nespočívá v předložení dokladu, je zadavatel povinen poskytnout dodavateli příslušnou součinnost a možnost prokázání této části kritérií technické kvalifikace.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f98eed0f41d20f103210 -->
+
 ### § 80 — Normy zajišťování jakosti a normy environmentálního řízení
 
 > **§ 80**
@@ -2596,6 +4050,54 @@ Zákonné odkazy na konkrétní systémy (ISO, EMAS) musí být doplněny **prin
 
 #### Oddíl 4 — Společná ustanovení ke kvalifikaci
 
+
+<!-- LEGAL-REVISION:BEGIN id=585beee889ffa7ea25af generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 80 — Normy zajišťování jakosti a normy environmentálního řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud zadavatel pro účely prokázání kritéria technické kvalifikace podle § 79 odst. 2 písm. e) požaduje splnění norem pro zajištění jakosti včetně norem týkajících se přístupnosti pro osoby se zdravotním postižením, odkáže na systémy zajišťování jakosti založené na příslušné řadě evropských norem, které jsou osvědčeny akreditovanými subjekty.
+>
+> (2) Pokud zadavatel pro účely prokázání kritéria technické kvalifikace podle § 79 odst. 2 písm. h) požaduje splnění systému nebo norem environmentálního řízení, odkáže na systém environmentálního řízení a auditu Evropské unie (EMAS) nebo na jiné systémy environmentálního řízení uznané v souladu s přímo použitelným předpisem Evropské unie27) nebo na další normy environmentálního řízení založené na příslušných evropských nebo mezinárodních normách přijatých akreditovanými subjekty.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 79
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=585beee889ffa7ea25af -->
+
 ### § 81 — Prokazování kvalifikace získané v zahraničí
 
 > **§ 81**
@@ -2652,6 +4154,52 @@ V praxi se mohou objevit otázky:
 **Typicky rozhodné důkazy / podklady:** zahraniční výpis z obchodního rejstříku či obdobné evidence, zahraniční osvědčení o bezúhonnosti, ekvivalentní certifikace a reference, úřední překlady, apostila/superlegalizace (u třetích států), výstupy z e-Certis.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=8a4775833a5148fc3f59 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 81 — Prokazování kvalifikace získané v zahraničí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> V případě, že byla kvalifikace získána v zahraničí, prokazuje se doklady vydanými podle právního řádu země, ve které byla získána, a to v rozsahu požadovaném zadavatelem.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8a4775833a5148fc3f59 -->
 
 ### § 82 — Kvalifikace v případě společné účasti dodavatelů
 
@@ -2710,6 +4258,52 @@ U společné účasti platí dělící linie: osobní požadavky (základní zp�
 **Typicky rozhodné důkazy / podklady:** smlouva o sdružení (společnosti), výpisy z rejstříku trestů a obchodního rejstříku každého člena, potvrzení FÚ a OSSZ každého člena, doklady o ekonomické a technické kvalifikaci (souhrnně), případně doklady o nápravě dle § 76.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=a5b3180403f13a27c1c2 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 82 — Kvalifikace v případě společné účasti dodavatelů
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> V případě společné účasti dodavatelů prokazuje základní způsobilost a profesní způsobilost podle § 77 odst. 1 každý dodavatel samostatně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 77
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a5b3180403f13a27c1c2 -->
 
 ### § 83 — Prokázání kvalifikace prostřednictvím jiných osob
 
@@ -2813,6 +4407,68 @@ Sdílení kvalifikace (capacity sharing) je možné u ekonomické, technické i 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=cf865d7f43aa7db70fa7 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 83 — Prokázání kvalifikace prostřednictvím jiných osob
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Dodavatel může ekonomickou kvalifikaci, technickou kvalifikaci nebo profesní způsobilosti s výjimkou kritéria podle § 77 odst. 1 požadovanou zadavatelem prokázat prostřednictvím jiných osob. Dodavatel je v takovém případě povinen zadavateli předložit
+>
+>   - a) doklady prokazující splnění profesní způsobilosti podle § 77 odst. 1 jinou osobou,
+>
+>   - b) doklady prokazující splnění chybějící části kvalifikace prostřednictvím jiné osoby,
+>
+>   - c) doklady o splnění základní způsobilosti podle [[#§ 74|§ 74]] jinou osobou a
+>
+>   - d) smlouvu nebo jinou osobou podepsané potvrzení o její existenci, jejímž obsahem je závazek jiné osoby k poskytnutí plnění určeného k plnění veřejné zakázky nebo k poskytnutí věcí nebo práv, s nimiž bude dodavatel oprávněn disponovat při plnění veřejné zakázky, a to alespoň v rozsahu, v jakém jiná osoba prokázala kvalifikaci za dodavatele.
+>
+> (2) Prokazuje-li dodavatel prostřednictvím jiné osoby kvalifikaci a předkládá doklady podle § 79 odst. 2 písm. a), b) nebo d) vztahující se k takové osobě, musí ze smlouvy nebo potvrzení o její existenci podle odstavce 1 písm. d) vyplývat závazek, že jiná osoba bude vykonávat stavební práce či služby, ke kterým se prokazované kritérium kvalifikace vztahuje.
+>
+> (3) Má se za to, že požadavek podle odstavce 1 písm. d) je splněn, pokud z obsahu smlouvy nebo potvrzení o její existenci podle odstavce 1 písm. d) vyplývá závazek jiné osoby plnit veřejnou zakázku společně a nerozdílně s dodavatelem; to neplatí, pokud smlouva nebo potvrzení o její existenci podle odstavce 1 písm. d) musí splňovat požadavky podle odstavce 2.
+>
+> (4) Zadavatel může v zadávací dokumentaci požadovat, aby dodavatel a jiná osoba, jejímž prostřednictvím dodavatel prokazuje ekonomickou kvalifikaci, nesli společnou a nerozdílnou odpovědnost za plnění veřejné zakázky.
+>
+> (5) Na kvalifikaci jiné osoby, jejímž prostřednictvím je prokazována kvalifikace, se vztahují pravidla stanovená tímto zákonem nebo zadávacími podmínkami pro kvalifikaci dodavatele, za kterého je kvalifikace prokazována.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 77, § 74, § 79
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=cf865d7f43aa7db70fa7 -->
+
 ### § 84 — Společné prokazování kvalifikace
 
 > **§ 84**
@@ -2869,6 +4525,52 @@ V praxi může zadavatel stanovit např., že:
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s bližšími pravidly a jejich odůvodněním, doklady o kvalifikaci jednotlivých členů, smlouva o sdružení, případně smlouvy o prokázání kvalifikace jinou osobou dle § 83.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=b825aa6d71b92036f03e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 84 — Společné prokazování kvalifikace
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel může v zadávací dokumentaci stanovit bližší pravidla pro prokazování profesní způsobilosti podle § 77 odst. 2, ekonomické kvalifikace nebo technické kvalifikace, pokud se dodavatelé účastní zadávacího řízení společně nebo prokazují kvalifikaci prostřednictvím jiných osob; zadavatel však nesmí vyloučit pravidla stanovená v [[#§ 82|§ 82]] a [[#§ 83|83]]. Pokud zadavatel nestanovil jinak, prokazují dodavatelé a jiné osoby kvalifikaci společně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 77, § 82, § 83
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b825aa6d71b92036f03e -->
 
 ### § 85 — Požadavek na prokázání kvalifikace poddodavatele
 
@@ -2940,6 +4642,56 @@ Tento mechanismus dává dodavateli flexibilitu, ale zachovává kontrolu zadava
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=ebf276d0902e6719a9b5 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 85 — Požadavek na prokázání kvalifikace poddodavatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může požadovat, aby účastník zadávacího řízení předložil doklady prokazující základní způsobilost podle [[#§ 74|§ 74]] a profesní způsobilost podle [[#§ 77|§ 77]] jeho poddodavatelů. V takovém případě je zadavatel povinen v zadávací dokumentaci stanovit rozsah požadovaných kritérií způsobilosti, způsob jejich prokázání a případné sankce za nesplnění povinnosti nahradit poddodavatele podle odstavce 2.
+>
+> (2) Zadavatel může požadovat nahrazení poddodavatele, který neprokáže splnění zadavatelem požadovaných kritérií způsobilosti, nebo v případě jeho nezpůsobilosti; důvody nezpůsobilosti se posuzují podle § 48 odst. 5 nebo [[#§ 6|6]] obdobně. V takovém případě musí dodavatel poddodavatele nahradit nejpozději do konce zadavatelem stanovené přiměřené lhůty. Tuto lhůtu může zadavatel prodloužit nebo prominout její zmeškání.
+>
+> (3) Pokud nedojde k nahrazení poddodavatele podle odstavce 2 a zadávací řízení není do té doby ukončeno, zadavatel může účastníka zadávacího řízení vyloučit.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74, § 77, § 48, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ebf276d0902e6719a9b5 -->
+
 ### § 86 — Doklady o kvalifikaci v žádosti o účast, předběžné nabídce nebo nabídce
 
 > **§ 86**
@@ -3009,6 +4761,56 @@ Pro ostatní kvalifikační doklady tento limit ZZVZ explicitně nestanoví, ale
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace (úprava náhrady dokladů), čestné prohlášení dodavatele / JEO, doklady o základní způsobilosti s datem vydání, doklad o datu zahájení řízení, výstupy z e-Certis.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=fa25d81687d090d22066 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 86 — Doklady o kvalifikaci v žádosti o účast, předběžné nabídce nebo nabídce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Za účelem prokázání kvalifikace zadavatel přednostně vyžaduje doklady evidované v systému, který identifikuje doklady k prokázání splnění kvalifikace (systém e-Certis).
+>
+> (2) Pokud zadavatel nestanoví v zadávací dokumentaci jinak, může dodavatel v žádosti o účast, předběžné nabídce nebo nabídce nahradit předložení dokladů písemným čestným prohlášením. Dodavatel může vždy nahradit požadované doklady jednotným evropským osvědčením pro veřejné zakázky.
+>
+> (3) Doklady prokazující základní způsobilost podle [[#§ 74|§ 74]] musí prokazovat splnění požadovaného kritéria způsobilosti nejpozději v době 3 měsíců přede dnem zahájení zadávacího řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 74
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fa25d81687d090d22066 -->
 
 ### § 87 — Jednotné evropské osvědčení pro veřejné zakázky
 
@@ -3080,6 +4882,56 @@ JEO (ESPD) je univerzální prozatímní náhrada dokladů v celé EU — jeden 
 **Typicky rozhodné důkazy / podklady:** vyplněné JEO (ESPD), sdělení o identifikaci jiného řízení a předložených dokladech, JEO a doklady z dříve proběhlého řízení, doklady o základní a profesní způsobilosti, výstupy z e-Certis.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=aa92ebfd4c210023737f generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 87 — Jednotné evropské osvědčení pro veřejné zakázky
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Jednotným evropským osvědčením pro veřejné zakázky se pro účely tohoto zákona rozumí písemné čestné prohlášení dodavatele o prokázání jeho kvalifikace, a to i prostřednictvím jiné osoby, nahrazující doklady vydané orgány veřejné správy nebo třetími stranami na formuláři zpřístupněném v informačním systému e-Certis.
+>
+> (2) Jednotné evropské osvědčení pro veřejné zakázky potvrzuje splnění podmínek účasti, případně kritérií pro snížení počtu účastníků zadávacího řízení.
+>
+> (3) Dodavatel není povinen předložit zadavateli doklady osvědčující skutečnosti obsažené v jednotném evropském osvědčení pro veřejné zakázky, pokud zadavateli sdělí, ve kterém jiném zadávacím řízení mu je již předložil.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=aa92ebfd4c210023737f -->
 
 ### § 88 — Změny kvalifikace účastníka zadávacího řízení
 
@@ -3163,6 +5015,60 @@ Při porušení notifikační povinnosti **může** zadavatel účastníka **vyl
 **Typicky rozhodné důkazy / podklady:** doklady o kvalifikaci z žádosti o účast/nabídky, doklady o nastalé změně (ukončení poměru, ztráta certifikace, vznik nedoplatku), záznam o datu zjištění změny, oznámení účastníka a nové doklady, dokumentace zadavatele o porušení notifikační povinnosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=1b89ee70188a2870712d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 88 — Změny kvalifikace účastníka zadávacího řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud po předložení dokladů nebo prohlášení o kvalifikaci dojde v průběhu zadávacího řízení ke změně kvalifikace účastníka zadávacího řízení, je účastník zadávacího řízení povinen tuto změnu zadavateli do 5 pracovních dnů oznámit a do 10 pracovních dnů od oznámení této změny předložit nové doklady nebo prohlášení ke kvalifikaci; zadavatel může tyto lhůty prodloužit nebo prominout jejich zmeškání. Povinnost podle věty první účastníku zadávacího řízení nevzniká, pokud je kvalifikace změněna takovým způsobem, že
+>
+>   - a) podmínky kvalifikace jsou nadále splněny,
+>
+>   - b) nedošlo k ovlivnění kritérií pro snížení počtu účastníků zadávacího řízení nebo nabídek a
+>
+>   - c) nedošlo k ovlivnění kritérií hodnocení nabídek.
+>
+> (2) Zadavatel může vyloučit účastníka zadávacího řízení, pokud prokáže, že účastník zadávacího řízení nesplnil povinnost podle odstavce 1.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1b89ee70188a2870712d -->
 
 ### Díl 2 — Technické podmínky pro nadlimitní režim
 
@@ -3282,6 +5188,72 @@ Toto pravidlo je **mateřským zákazem nepřímé diskriminace** v technických
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=402518f88937066829a1 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 89
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Technické podmínky jsou požadavky na vlastnosti předmětu veřejné zakázky, které zadavatel stanoví prostřednictvím
+>
+> - a) parametrů vyjadřujících požadavky na výkon nebo funkci, popisu účelu nebo potřeb, které mají být naplněny,
+>
+> - b) odkazu na normy nebo technické dokumenty, nebo
+>
+> - c) odkazu na štítky.
+>
+> (2) Technické podmínky mohou zahrnovat rovněž charakteristiky z hlediska vlivu na životní prostředí.
+>
+> (3) Technické podmínky mohou rovněž odkazovat na konkrétní výrobní proces nebo metodu poskytování požadovaných stavebních prací, dodávek nebo služeb nebo na konkrétní proces spojený s jinou fází jejich životního cyklu, a to i tehdy, kdy uvedené faktory nejsou součástí jejich věcné podstaty, za podmínky, že souvisejí s předmětem veřejné zakázky a jsou přiměřené k její hodnotě i cílům.
+>
+> (4) V případě veřejné zakázky na služby nebo na stavební práce může zadavatel v zadávací dokumentaci uvést správní orgán nebo jiný subjekt, u kterého mohou dodavatelé získat informace o povinnostech vyplývajících z právních předpisů týkajících se ochrany zaměstnanců a pracovních podmínek, ochrany životního prostředí, daní, poplatků nebo jiných obdobných peněžitých plnění platných v místě, ve kterém mají být poskytnuty služby nebo stavební práce a které se vztahují k těmto službám nebo stavebním pracím; dodavatel musí tyto informace při vypracování nabídky zohlednit a tuto skutečnost uvést v nabídce.
+>
+> (5) Není-li to odůvodněno předmětem veřejné zakázky, zadavatel nesmí zvýhodnit nebo znevýhodnit určité dodavatele nebo výrobky tím, že technické podmínky stanoví prostřednictvím přímého nebo nepřímého odkazu na
+>
+> - a) určité dodavatele nebo výrobky, nebo
+>
+> - b) patenty na vynálezy, užitné vzory, průmyslové vzory, ochranné známky nebo označení původu.
+>
+> (6) Odkaz podle odstavce 5 písm. a) nebo b) může zadavatel použít, pokud stanovení technických podmínek podle odstavce 1 nemůže být dostatečně přesné nebo srozumitelné. U každého takového odkazu zadavatel uvede možnost nabídnout rovnocenné řešení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=402518f88937066829a1 -->
+
 ### § 90 — Normy nebo technické dokumenty
 
 > **§ 90**
@@ -3381,6 +5353,75 @@ Tato flexibilita umožňuje zadavateli kombinovat výhody obou přístupů — v
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=53ea0d3e7d00a63bd608 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 90 — Normy nebo technické dokumenty
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud zadavatel stanoví technické podmínky prostřednictvím odkazu na normy nebo technické dokumenty, použije je v tomto pořadí
+>
+> - a) české technické normy28) přejímající evropské normy přijaté evropskými normalizačními orgány a zpřístupněné veřejnosti,
+>
+> - b) evropské technické posouzení29),
+>
+> - c) obecné technické specifikace v oblasti informačních a komunikačních technologií podle čl. 13 a 14 nařízení Evropského parlamentu a Rady (EU) č. [[1025/2012|1025/2012]] ze dne 25. října 2012 o evropské normalizaci, změně směrnic Rady [[89/686/EHS|89/686/EHS]] a [[93/15/EHS|93/15/EHS]] a směrnic Evropského parlamentu a Rady [[94/9/ES|94/9/ES]], [[94/25/ES|94/25/ES]], [[95/16/ES|95/16/ES]], [[97/23/ES|97/23/ES]], [[98/34/ES|98/34/ES]], [[2004/22/ES|2004/22/ES]], [[2007/23/ES|2007/23/ES]], [[2009/23/ES|2009/23/ES]] a [[2009/105/ES|2009/105/ES]], a kterým se ruší rozhodnutí Rady [[87/95/EHS|87/95/EHS]] a rozhodnutí Evropského parlamentu a Rady č. [[1673/2006/ES|1673/2006/ES]],
+>
+> - d) mezinárodní normy přijaté mezinárodními normalizačními orgány a zpřístupněné veřejnosti,
+>
+> - e) technické dokumenty vydané evropskými normalizačními orgány postupem přizpůsobeným vývoji potřeb trhu, který není evropskou normou.
+>
+> (2) Není-li možné odkázat na normy nebo technické dokumenty podle odstavce 1, může zadavatel odkázat na
+>
+> - a) české technické normy,
+>
+> - b) stavební technická osvědčení30), nebo
+>
+> - c) národní technické podmínky vztahující se k navrhování, posuzování a provádění staveb a stavebních prací a použití výrobků.
+>
+> (3) U každého odkazu na normy nebo technické dokumenty podle odstavce 1 nebo [[#§ 2|2]] zadavatel uvede možnost nabídnout rovnocenné řešení.
+>
+> (4) Zadavatel může odkaz na normy nebo technické dokumenty podle odstavce 1 nebo [[#§ 2|2]] použít také jako prostředek ověření splnění požadavků zadavatele podle § 89 odst. 1 písm. a). Technické podmínky může zadavatel stanovit rovněž formou kombinace požadavků podle § 89 odst. 1 písm. a) a odkazu na normy nebo technické dokumenty podle odstavce 1 nebo [[#§ 2|2.]]
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 89
+
+##### Souvisící předpisy
+
+- akt EU 1025/2012 (výslovně uvedeno v místním znění)
+- akt EU 1673/2006 (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=53ea0d3e7d00a63bd608 -->
+
 ### § 91 — Rovnocennost při odkazu na normy
 
 > **§ 91**
@@ -3450,6 +5491,54 @@ Důkaz musí být **vhodný a věrohodný** — zadavatel jej hodnotí v rámci 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s odkazem na normu / výkonové podmínky, technická dokumentace výrobce, zkušební protokoly a osvědčení dle § 95, srovnání technických parametrů s požadavky normy, vyžádaná objasnění dodavatele.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f2e74e865168e0289e7c generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 91
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Jestliže zadavatel stanoví technické podmínky s využitím odkazu na normy nebo technické dokumenty podle § 90 odst. 1 nebo [[#§ 2|2]], nesmí odmítnout nabídku z důvodu, že nabízené dodávky, služby nebo stavební práce nejsou v souladu s takto stanovenými podmínkami, pokud dodavatel prokáže, že nabízené dodávky, služby nebo stavební práce splňují rovnocenným způsobem požadavky vymezené takovými technickými podmínkami. Tuto skutečnost dodavatel ve své nabídce vhodným prostředkem prokáže, a to zejména technickou dokumentací výrobce nebo dokladem podle [[#§ 95|§ 95]].
+>
+> (2) Jestliže zadavatel stanoví technické podmínky formou požadavků na výkon nebo funkci, nesmí odmítnout nabízené dodávky, služby nebo stavební práce, které jsou v souladu s normami nebo technickými dokumenty uvedenými v § 90 odst. 1 nebo [[#§ 2|2]], pokud tyto dokumenty obsahují stanovené požadavky zadavatele na výkon nebo na funkci. Tuto skutečnost dodavatel ve své nabídce vhodným prostředkem prokáže, a to zejména technickou dokumentací výrobce nebo dokladem podle [[#§ 95|§ 95]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 90, § 2, § 95
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f2e74e865168e0289e7c -->
 
 ### § 92 — Technické podmínky veřejné zakázky na stavební práce
 
@@ -3524,6 +5613,58 @@ Plné nahrazení (zcela výkonové zadání) je typické u inženýrské soutě�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=abfa261731e4aa2d1381 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 92 — Technické podmínky veřejné zakázky na stavební práce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Má se za to, že technické podmínky jsou stanoveny v podrobnostech nezbytných pro účast dodavatele v zadávacím řízení, pokud zadávací dokumentace veřejných zakázek na stavební práce obsahuje
+>
+> - a) dokumentaci v rozsahu stanoveném vyhláškou Ministerstva pro místní rozvoj a
+>
+> - b) soupis stavebních prací, dodávek a služeb s výkazem výměr v rozsahu stanoveném vyhláškou Ministerstva pro místní rozvoj.
+>
+> (2) Dokumenty podle odstavce 1 mohou být částečně nebo zcela nahrazeny jinými požadavky na výkon nebo funkci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=abfa261731e4aa2d1381 -->
+
 ### § 93 — Podmínky přístupnosti
 
 > **§ 93**
@@ -3588,6 +5729,54 @@ Pokud existuje **závazný unijní předpis** o přístupnosti (typicky **směrn
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace s technickou specifikací, doklad o určení plnění k užívání veřejností, požadavky na přístupnost / jejich absence, odkaz na unijní předpisy a normy přístupnosti, případné doložení objektivních okolností bránících přístupnosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ed56f1276022a4db6f7e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 93 — Podmínky přístupnosti
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud je předmět plnění veřejné zakázky určen k užívání fyzickými osobami, zadavatel při stanovení technické specifikace zohlední přístupnost předmětu veřejné zakázky osobám se zdravotním postižením, neznemožňují-li to objektivní okolnosti.
+>
+> (2) Pokud jsou závazné požadavky na přístupnost osobám se zdravotním postižením upraveny předpisem Evropské unie, stanoví zadavatel příslušné technické podmínky odkazem na tento předpis.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ed56f1276022a4db6f7e -->
 
 ### § 94 — Štítky
 
@@ -3681,6 +5870,72 @@ Pokud existuje **závazný unijní předpis** o přístupnosti (typicky **směrn
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=42b9b62ae5264ccb34d5 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 94 — Štítky
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Jestliže má zadavatel požadavky na vlastnosti dodávek, služeb nebo stavebních prací například v oblasti vlivu předmětu veřejné zakázky na životní prostředí nebo sociálních důsledků vyplývajících z předmětu veřejné zakázky, může v zadávací dokumentaci požadovat předložení určitého osvědčení, že příslušné stavební práce, služby nebo dodávky požadovaným vlastnostem vyhovují, pokud
+>
+> - a) se požadavky na označení štítkem týkají výhradně kritérií, která souvisejí s předmětem veřejné zakázky,
+>
+> - b) jsou štítky vhodné pro vymezení vlastností stavebních prací, dodávek nebo služeb, které jsou předmětem veřejné zakázky,
+>
+> - c) podmínky pro přidělení štítku vycházejí z objektivně ověřitelných a nediskriminačních kritérií,
+>
+> - d) byl systém přidělování štítků zaveden v otevřené a transparentní proceduře, na které se mohly podílet všechny relevantní zúčastněné strany, včetně orgánů státní správy, spotřebitelů, sociálních partnerů, výrobců, distributorů a nevládních organizací,
+>
+> - e) jsou štítky přístupné všem osobám, které o to mají zájem, a
+>
+> - f) jsou podmínky pro přidělení štítku stanoveny osobou, nad níž dodavatel žádající o štítek nemůže vykonávat rozhodující vliv.
+>
+> (2) Zadavatel musí přijmout jakýkoli jiný vhodný štítek osvědčující, že dodávky, služby nebo stavební práce splňují rovnocenné požadavky.
+>
+> (3) Pokud dodavatel prokazatelně neměl možnost požadovaný štítek nebo rovnocenný štítek získat a předložit, zadavatel přijme jakýkoli jiný vhodný důkaz, že dodávky, služby nebo stavební práce splňují požadavky na označení štítkem nebo konkrétní požadavky uvedené v zadávací dokumentaci, například technickou dokumentaci výrobce.
+>
+> (4) Zadavatel může požadovat splnění pouze některých vlastností osvědčovaných štítkem.
+>
+> (5) Pokud štítek osvědčuje i vlastnosti, které nesouvisejí s předmětem veřejné zakázky, zadavatel nesmí požadovat štítek, může však požadovat osvědčení technických vlastností odkazem na jednotlivé specifikace štítku, které souvisejí s předmětem veřejné zakázky a jsou vhodné pro definování jeho vlastností.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=42b9b62ae5264ccb34d5 -->
+
 ### § 95 — Zkušební protokoly, osvědčení a další doklady
 
 > **§ 95**
@@ -3734,6 +5989,52 @@ V praxi je § 95 nástrojem zadavatele k doložení deklarované shody plnění 
 **Typicky rozhodné důkazy / podklady:** text ZD s požadavkem dle § 95, akreditační osvědčení ČIA / zahraničního orgánu, znění zkušebních protokolů a certifikátů, nařízení (ES) č. 765/2008.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=046f19daf0d9164cd7c1 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 95 — Zkušební protokoly, osvědčení a další doklady
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zadavatel může jako doklad o shodě s požadavky nebo kritérii uvedenými v zadávací dokumentaci požadovat předložení zkušebních protokolů nebo osvědčení vydaných osobou, která vykonává činnosti v oblasti posuzování shody včetně kalibrace, testování, certifikace a inspekce a která splňuje požadavky přímo použitelného předpisu Evropské unie31).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=046f19daf0d9164cd7c1 -->
 
 ### Díl 3 — Společná ustanovení o zadávacích podmínkách pro nadlimitní režim
 
@@ -3826,6 +6127,58 @@ Není přípustné požadovat zisk nebo „administrativní poplatek" — pravid
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=456c4e3e6dfbc72e8c94 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 96 — Dostupnost zadávací dokumentace
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel uveřejní zadávací dokumentaci s výjimkou formulářů podle [[#§ 212|§ 212]] na profilu zadavatele ode dne uveřejnění oznámení o zahájení zadávacího řízení nebo od odeslání výzvy k podání žádosti o účast podle § 58 odst. 5 nejméně do konce lhůty pro podání nabídek; to neplatí pro jednací řízení bez uveřejnění.
+>
+> (2) Pokud některou část zadávací dokumentace nelze zpřístupnit podle odstavce 1 z důvodů vymezených v § 211 odst. 5 písm. a), b) nebo d) nebo v případě postupu podle § 36 odst. 8, může zadavatel příslušnou část zadávací dokumentace poskytnout jiným vhodným způsobem. V takovém případě zadavatel odešle, předá nebo jinak zpřístupní příslušnou část zadávací dokumentace nejpozději do 3 pracovních dnů od doručení žádosti dodavatele o její poskytnutí. Poskytnutí příslušné části zadávací dokumentace může být podmíněno pouze úhradou nákladů podle odstavce 4 nebo v případě postupu podle § 36 odst. 8 přijetím přiměřených opatření k ochraně důvěrné povahy informací.
+>
+> (3) V oznámení o zahájení zadávacího řízení nebo výzvě uvedené v příloze č. 6 k tomuto zákonu musí zadavatel uvést internetovou adresu profilu zadavatele, na které je zadávací dokumentace dostupná. Pokud některá část zadávací dokumentace bude poskytnuta podle odstavce 2, musí být v oznámení o zahájení zadávacího řízení nebo výzvě uvedené v příloze č. 6 k tomuto zákonu uvedena informace o způsobu a podmínkách poskytnutí příslušné části zadávací dokumentace.
+>
+> (4) Úhradu nákladů za poskytnutí příslušné části zadávací dokumentace lze požadovat pouze do výše obvyklých nákladů na její reprodukci, balné a poštovné.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 212, § 58, § 211, § 36
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=456c4e3e6dfbc72e8c94 -->
+
 ### § 97 — Prohlídka místa plnění
 
 > **§ 97**
@@ -3886,6 +6239,56 @@ Prohlídka má dvojí účel:
 **Typicky rozhodné důkazy / podklady:** znění ZD s termínem prohlídky a lhůtou pro nabídky, kalendář pracovních dnů, oznámení o zahájení/výzva, případná prezenční listina prohlídky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c2fe1f33f8b2adf8737c generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 97 — Prohlídka místa plnění
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Umožní-li zadavatel prohlídku místa plnění, v zadávací dokumentaci nebo ve výzvě uvedené v příloze č. 6 k tomuto zákonu
+>
+> - a) určí dobu prohlídky tak, aby bylo možné prohlídku uskutečnit nejpozději 10 pracovních dnů před skončením lhůty pro podání nabídek,
+>
+> - b) stanoví lhůtu pro podání nabídek tak, aby byla vždy delší než minimální lhůta stanovená pro příslušný druh zadávacího řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c2fe1f33f8b2adf8737c -->
 
 ### § 98 — Vysvětlení zadávací dokumentace
 
@@ -3975,6 +6378,66 @@ Pokud zadavatel **současně s vysvětlením mění ZD**, postupuje dle § 99 (z
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=567bf4a7eae5e48fd275 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 98 — Vysvětlení zadávací dokumentace
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel může zadávací dokumentaci vysvětlit, pokud takové vysvětlení, případně související dokumenty, uveřejní na profilu zadavatele, a to
+>
+> - a) nejméně 5 pracovních dnů před uplynutím lhůty pro podání žádostí o účast, předběžných nabídek nebo nabídek, nebo
+>
+> - b) v případech, kdy je lhůta pro podání nabídek zkrácena podle § 57 odst. 2 písm. b) nebo § 59 odst. 5, nejméně 4 pracovní dny před uplynutím lhůty pro podání žádostí o účast, předběžných nabídek nebo nabídek.
+>
+> (2) Pokud se vysvětlení zadávací dokumentace týká částí zadávací dokumentace, které se neuveřejňují podle § 96 odst. 2, odešle je nebo předá zadavatel všem dodavatelům, kteří podali žádost o příslušné části zadávací dokumentace; odstavec 1 se nepoužije.
+>
+> (3) Pokud o vysvětlení zadávací dokumentace písemně požádá dodavatel, zadavatel vysvětlení uveřejní, odešle nebo předá včetně přesného znění žádosti bez identifikace tohoto dodavatele. Zadavatel není povinen vysvětlení poskytnout, pokud není žádost o vysvětlení doručena včas, a to alespoň 3 pracovní dny před uplynutím lhůt podle odstavce 1. Pokud zadavatel na žádost o vysvětlení, která není doručena včas, vysvětlení poskytne, nemusí dodržet lhůty podle odstavce 1.
+>
+> (4) Pokud je žádost o vysvětlení zadávací dokumentace doručena včas a zadavatel neuveřejní, neodešle nebo nepředá vysvětlení do 3 pracovních dnů, prodlouží lhůtu pro podání nabídek nejméně o tolik pracovních dnů, o kolik přesáhla doba od doručení žádosti o vysvětlení zadávací dokumentace do uveřejnění, odeslání nebo předání vysvětlení 3 pracovní dny.
+>
+> (5) Pokud by spolu s vysvětlením zadávací dokumentace zadavatel provedl i změnu zadávacích podmínek, postupuje podle [[#§ 99|§ 99]].
+>
+> (6) Na vysvětlení zadávacích podmínek obsažených ve výzvách podle přílohy č. 6 k tomuto zákonu se odstavce 1 až 5 použijí obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 57, § 59, § 96, § 99
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=567bf4a7eae5e48fd275 -->
+
 ### § 99 — Změna nebo doplnění zadávací dokumentace
 
 > **§ 99**
@@ -4046,6 +6509,56 @@ Důvod tohoto pravidla: noví potenciální účastníci, kteří se v důsledku
 **Typicky rozhodné důkazy / podklady:** znění původní a změněné ZD, doklad o datu odeslání/uveřejnění změny, výslovné oznámení o prodloužení lhůty s časovým razítkem profilu, analýza dopadu změny na okruh dodavatelů.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=b42d96672cfe19eecc42 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 99 — Změna nebo doplnění zadávací dokumentace
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadávací podmínky obsažené v zadávací dokumentaci může zadavatel změnit nebo doplnit před uplynutím lhůty pro podání žádosti o účast, předběžných nabídek nebo nabídek. Změna nebo doplnění zadávací dokumentace musí být uveřejněna nebo oznámena dodavatelům stejným způsobem jako zadávací podmínka, která byla změněna nebo doplněna.
+>
+> (2) Pokud to povaha doplnění nebo změny zadávací dokumentace vyžaduje, zadavatel současně přiměřeně prodlouží lhůtu pro podání žádostí o účast, předběžných nabídek nebo nabídek. V případě takové změny nebo doplnění zadávací dokumentace, která může rozšířit okruh možných účastníků zadávacího řízení, prodlouží zadavatel lhůtu tak, aby od odeslání změny nebo doplnění zadávací dokumentace činila nejméně celou svou původní délku.
+>
+> (3) Na změnu nebo doplnění zadávacích podmínek obsažených ve výzvách podle přílohy č. 6 k tomuto zákonu se odstavce 1 a [[#§ 2|2]] použijí obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b42d96672cfe19eecc42 -->
 
 ### § 100 — Vyhrazené změny závazku
 
@@ -4143,3 +6656,58 @@ Vazba na § 66 — pravidlo o opakovaných plněních. Podmínky:
 ---
 
 > **Pokračování:** Hlavy XII–XIII Části čtvrté (§§ 101–128) – výběr dodavatele, mimořádně nízká nabídková cena, kritéria hodnocení, elektronická aukce, uzavření smlouvy – jsou v samostatném souboru [04-cast-4b-nadlimitni-vyber-namitky-uzavreni.md](04-cast-4b-nadlimitni-vyber-namitky-uzavreni.md).
+
+<!-- LEGAL-REVISION:BEGIN id=255c6f69bc9f1756ae16 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 100 — Vyhrazené změny závazku
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Zadavatel si může v zadávací dokumentaci vyhradit změnu závazku ze smlouvy na veřejnou zakázku nebo rámcové dohody, pokud jsou podmínky pro tuto změnu a její obsah jednoznačně vymezeny a změna nemění celkovou povahu veřejné zakázky. Taková změna se může týkat rozsahu dodávek, služeb nebo stavebních prací, ceny nebo jiných obchodních nebo technických podmínek.
+>
+> (2) Zadavatel si může v zadávací dokumentaci vyhradit změnu dodavatele v průběhu plnění veřejné zakázky, pokud jsou podmínky pro tuto změnu a způsob určení nového dodavatele jednoznačně vymezeny.
+>
+> (3) Zadavatel si může v zadávací dokumentaci vyhradit možnost použití jednacího řízení bez uveřejnění pro poskytnutí nových služeb nebo nových stavebních prací vybraným dodavatelem za předpokladu, že
+>
+> - a) podmínky pro nové služby nebo nové stavební práce odpovídají podmínkám pro použití jednacího řízení bez uveřejnění podle [[#§ 66|§ 66]],
+>
+> - b) předpokládaná hodnota nových služeb nebo nových stavebních prací nepřevyšuje 30 % předpokládané hodnoty veřejné zakázky a
+>
+> - c) v zadávací dokumentaci uvede předpokládanou dobu a rozsah poskytnutí nových služeb nebo nových stavebních prací.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 66
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=255c6f69bc9f1756ae16 -->

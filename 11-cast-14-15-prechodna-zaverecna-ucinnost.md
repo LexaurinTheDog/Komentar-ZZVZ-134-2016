@@ -153,6 +153,71 @@ V praxi platí dvojkolejnost: *procesní průběh* starého řízení dobíhá p
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=6403ae6e4355d3097e29 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 273 — Přechodná ustanovení pro zadávání veřejných zakázek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Pokud došlo přede dnem nabytí účinnosti tohoto zákona k zahájení zadávání veřejných zakázek, zadávání rámcových smluv, soutěže o návrh, řízení o přezkoumání úkonů zadavatele nebo řízení o správních deliktech před Úřadem pro ochranu hospodářské soutěže podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, dokončí se taková zadávání, soutěže anebo řízení podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona.
+>
+> (2) Pokud bylo zahájeno přede dnem nabytí účinnosti tohoto zákona koncesní řízení podle [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, dokončí se podle [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona.
+>
+> (3) Zadávací řízení podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se pro účely podle § 60 odst. 2 a § 63 odst. 1 považují za zadávací řízení podle tohoto zákona.
+>
+> (4) Podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se dokončí veřejné zakázky na základě rámcové smlouvy, která byla uzavřena podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, které
+>
+> - a) byly zahájeny přede dnem nabytí účinnosti tohoto zákona, nebo
+>
+> - b) budou zahájeny ode dne nabytí účinnosti tohoto zákona.
+>
+> (5) Dynamický nákupní systém zavedený podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se dnem nabytí účinnosti tohoto zákona považuje za dynamický nákupní systém podle tohoto zákona. Veřejné zakázky zadávané v dynamickém nákupním systému, které byly zahájeny přede dnem nabytí účinnosti tohoto zákona, se dokončí podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona.
+>
+> (6) Změny závazků ze smluv na veřejné zakázky nebo koncesních smluv uzavřených podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, nebo podle [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se ode dne nabytí účinnosti tohoto zákona posuzují podle tohoto zákona. Do součtu cenového nárůstu změn závazku ze smlouvy podle § 222 odst. 5 písm. c) a odst. 6 písm. c) se započítávají i změny závazků ze smluv na veřejné zakázky nebo koncesních smluv provedené přede dnem nabytí účinnosti tohoto zákona.
+>
+> (7) Předběžná oznámení nebo pravidelná předběžná oznámení sektorového zadavatele podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, uveřejněná přede dnem nabytí účinnosti tohoto zákona, se považují za předběžná oznámení podle tohoto zákona.
+>
+> (8) Dobrovolné oznámení o záměru uzavřít smlouvu podle [[§ 146 odst. 2|§ 146 odst. 2]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se považuje za dobrovolné oznámení o záměru uzavřít smlouvu podle § 212 odst. 2 tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 60, § 63, § 222, § 146, § 212
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 139/2006 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6403ae6e4355d3097e29 -->
+
 ### § 274 — Přechodná ustanovení k dohledu nad dodržováním zákona
 
 > **§ 274**
@@ -229,6 +294,63 @@ Smysl: zákaz plnění uložený v rámci starého režimu se vyčerpává v rá
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=e98ee50c4688f30f502e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 274 — Přechodná ustanovení k dohledu nad dodržováním zákona
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, nebo podle [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se postupuje v řízeních o přezkoumání úkonů zadavatele a řízení o správních deliktech zahájených Úřadem po dni nabytí účinnosti tohoto zákona, jestliže se týkají
+>
+> - a) zadávání veřejných zakázek nebo rámcových smluv podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona,
+>
+> - b) zadávání veřejných zakázek na základě rámcové smlouvy podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona,
+>
+> - c) koncesního řízení a uzavírání koncesních smluv podle [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona,
+>
+> - d) soutěží o návrh podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona.
+>
+> (2) Zákaz plnění veřejných zakázek uložený podle [[§ 120a|§ 120a]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, a zákaz plnění koncesní smlouvy podle [[§ 27a|§ 27a]] [[zákona č. 139/2006 Sb|zákona č. 139/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se nevztahuje na veřejné zakázky podle tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 120a, § 27a
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 139/2006 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e98ee50c4688f30f502e -->
+
 ### § 275 — Přechodná ustanovení pro informační systém a uveřejňování
 
 > **§ 275**
@@ -291,6 +413,54 @@ Důvod: uveřejňování má technickou povahu (struktura formulářů, lhůty p
 **Typicky rozhodné důkazy / podklady:** protokoly a rozhodnutí ze starého zadávacího řízení, doklady o uveřejnění ve Věstníku veřejných zakázek (datum, forma), výpis z informačního systému, srovnání staré a nové formulářové vyhlášky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c77bc93033b959248a34 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 275 — Přechodná ustanovení pro informační systém a uveřejňování
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Informační systém o zadávání veřejných zakázek podle [[§ 157|§ 157]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se považuje za informační systém podle tohoto zákona. Informace obsažené v informačním systému o zadávání veřejných zakázek podle [[§ 157|§ 157]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, jsou obsahem informačního systému podle tohoto zákona.
+>
+> (2) Uveřejnění údajů a informací o veřejných zakázkách podle [[§ 146 až 147a|§ 146 až 147a]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, které se týkají zadávacího řízení, koncesního řízení nebo soutěže o návrh zahájených podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se provede podle tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 157, § 146
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c77bc93033b959248a34 -->
 
 ### § 276 — Přechodná ustanovení pro seznam kvalifikovaných dodavatelů
 
@@ -389,6 +559,58 @@ Smysl: poskytnout dodavatelům přechodnou možnost využít stávající (valid
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=37e946f66ab7c9982051 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 276 — Přechodná ustanovení pro seznam kvalifikovaných dodavatelů
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Seznam kvalifikovaných dodavatelů podle [[§ 125|§ 125]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se považuje za seznam kvalifikovaných dodavatelů podle tohoto zákona. Řízení o zápisu do seznamu, změně zápisu a o vyškrtnutí ze seznamu kvalifikovaných dodavatelů zahájené přede dnem nabytí účinnosti tohoto zákona se dokončí podle tohoto zákona.
+>
+> (2) Dodavatel zapsaný v seznamu kvalifikovaných dodavatelů podle [[§ 125|§ 125]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, je povinen před podáním žádosti o vydání výpisu ze seznamu podle [[#§ 229|§ 229]] tohoto zákona doložit chybějící kvalifikaci včetně příslušných dokladů postupem podle [[#§ 230|§ 230]] tohoto zákona; výpis ze seznamu bude dodavateli vydán až po provedení změny zápisu podle [[#§ 231|§ 231]] tohoto zákona.
+>
+> (3) Dodavatel zapsaný v seznamu kvalifikovaných dodavatelů podle [[§ 125|§ 125]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, je povinen doložit chybějící kvalifikaci včetně příslušných dokladů postupem podle [[#§ 230|§ 230]] tohoto zákona nejpozději do 3 měsíců ode dne nabytí účinnosti tohoto zákona, jinak platí, že počínaje prvním dnem čtvrtého měsíce ode dne nabytí účinnosti tohoto zákona není v seznamu zapsán.
+>
+> (4) Dodavatel může nahradit prokázání základní způsobilosti v plném rozsahu a profesní způsobilosti v rozsahu ve výpisu uvedeném výpisem ze seznamu kvalifikovaných dodavatelů vydaným podle [[§ 128|§ 128]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, nejpozději do 3 měsíců ode dne nabytí účinnosti tohoto zákona, pokud se nezměnily skutečnosti, na jejichž základě byl výpis ze seznamu vydán.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 125, § 229, § 230, § 231, § 128
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=37e946f66ab7c9982051 -->
+
 ### § 277 — Přechodná ustanovení pro systémy certifikovaných dodavatelů
 
 > **§ 277**
@@ -470,6 +692,56 @@ Po uplynutí 3 měsíců (po 1. lednu 2017) lze používat výhradně certifiká
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o schválení systému dle § 133 starého ZVZ, certifikáty s daty vydání, žádost o změnu systému a datum jejího podání/rozhodnutí, porovnání rozsahu certifikované kvalifikace s požadavky ZZVZ a Přílohy č. 3.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=03d15f57d50fa6c8fc72 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 277 — Přechodná ustanovení pro systémy certifikovaných dodavatelů
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Systém certifikovaných dodavatelů podle [[§ 133|§ 133]] [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, se považuje za systém certifikovaných dodavatelů podle tohoto zákona. Řízení o schválení, o změně a o zrušení systému certifikovaných dodavatelů zahájené přede dnem nabytí účinnosti tohoto zákona se dokončí podle tohoto zákona.
+>
+> (2) Není-li systém certifikovaných dodavatelů, který byl schválen podle [[zákona č. 137/2006 Sb|zákona č. 137/2006 Sb.]], ve znění účinném přede dnem nabytí účinnosti tohoto zákona, v souladu s tímto zákonem, podá správce systému certifikovaných dodavatelů do 3 měsíců ode dne nabytí účinnosti tohoto zákona žádost o změnu sytému certifikovaných dodavatelů. Do doby rozhodnutí o této žádosti se certifikáty v rámci tohoto systému nevydávají.
+>
+> (3) Certifikátem, který byl vydaný v rámci systému certifikovaných dodavatelů přede dnem nabytí účinnosti tohoto zákona, může dodavatel prokazovat kvalifikaci pouze po dobu 3 měsíců ode dne nabytí účinnosti tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 133
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=03d15f57d50fa6c8fc72 -->
 
 ## ČÁST PATNÁCTÁ — Účinnost
 
@@ -634,6 +906,76 @@ Od těchto dat jsou zadavatelé v příslušné skupině povinni přijímat elek
 **Typicky rozhodné důkazy / podklady:** doklad o zařazení zadavatele do kategorie podle § 4, datace jednotlivých úkonů komunikace a jejich forma, profil zadavatele, povaha institutu (DNS/aukce/katalog), datum vyhlášení ZZVZ (29. 4. 2016) a zveřejnění normy EN 16931 (17. 10. 2017).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=26ffda633a88a307cb84 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 279
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> (1) Tento zákon nabývá účinnosti prvním dnem šestého kalendářního měsíce následujícího po dni jeho vyhlášení.
+>
+> (2) Ustanovení § 211 odst. 3 nabývá účinnosti v případě zadavatelů podle § 4 odst. 1 písm. a), České národní banky a centrálních zadavatelů dnem 18. dubna 2017 a v případě ostatních zadavatelů dnem 18. října 2018.
+>
+> (3) Odložení účinnosti podle odstavce 2 se neuplatní
+>
+> - a) pro dynamický nákupní systém,
+>
+> - b) při elektronické aukci,
+>
+> - c) u elektronických katalogů,
+>
+> - d) u zasílání formulářů do Věstníku veřejných zakázek a do Úředního věstníku Evropské unie a
+>
+> - e) pro uveřejňování zadávací dokumentace podle [[#§ 96|§ 96]].
+>
+> (4) Ustanovení § 86 odst. 1 nabývá účinnosti dnem 18. října 2018.
+>
+> (5) Ustanovení [[#§ 221|§ 221]] nabývá účinnosti
+>
+> - a) v případě zadavatelů podle § 4 odst. 1 písm. a) a České národní banky prvním dnem osmnáctého měsíce,
+>
+> - b) v případě zadavatelů neuvedených v písmenu a) prvním dnem třicátého měsíce,
+>
+> po zveřejnění odkazu na evropskou normu obsahující evropský standard elektronické faktury v Úředním věstníku Evropské unie.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 211, § 4, § 96, § 86, § 221
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=26ffda633a88a307cb84 -->
 
 ### § 278 — Zrušovací ustanovení
 
@@ -813,6 +1155,172 @@ Zákon je opatřen třemi podpisovými doložkami:
 **Typicky rozhodné důkazy / podklady:** konsolidované znění starého ZVZ a koncesního zákona k 30. 9. 2016, úplný text § 278 (derogační výčet), Sbírka zákonů u jednotlivých rušených novel, nové prováděcí předpisy k ZZVZ, text zákona č. 135/2016 Sb.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=080c0c30df5d1f0afc98 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
+#### Revizní doplnění k § 278 — Zrušovací ustanovení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
+
+##### Znění ustanovení
+
+> Zrušuje se:
+>
+> - 1. [[Zákon č. 137/2006 Sb|Zákon č. 137/2006 Sb.]], o veřejných zakázkách.
+>
+> - 2. [[Zákon č. 139/2006 Sb|Zákon č. 139/2006 Sb.]], o koncesním řízení a koncesních smlouvách (koncesní zákon).
+>
+> - 3. [[Část třináctá|Část třináctá]] [[zákona č. 110/2007 Sb., o některých opatřeních v soustavě ústředních orgánů státní správy, souvisejících se zrušením Ministerstva informatiky a o změně některých zákonů|zákona č. 110/2007 Sb., o některých opatřeních v soustavě ústředních orgánů státní správy, souvisejících se zrušením Ministerstva informatiky a o změně některých zákonů]].
+>
+> - 4. [[Část stá první|Část stá první]] [[zákona č. 296/2007 Sb., kterým se mění zákon č. 182/2006 Sb., o úpadku a způsobech jeho řešení (insolvenční zákon), ve znění pozdějších předpisů, a některé zákony v souvislosti s jeho přijetím|zákona č. 296/2007 Sb., kterým se mění zákon č. 182/2006 Sb., o úpadku a způsobech jeho řešení (insolvenční zákon), ve znění pozdějších předpisů, a některé zákony v souvislosti s jeho přijetím]].
+>
+> - 5. [[Zákon č. 30/2008 Sb., kterým se mění zákon č. 139/2006 Sb., o koncesních smlouvách a koncesním řízení (koncesní zákon)|Zákon č. 30/2008 Sb., kterým se mění zákon č. 139/2006 Sb., o koncesních smlouvách a koncesním řízení (koncesní zákon)]].
+>
+> - 6. [[Zákon č. 76/2008 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění zákona č. 110/2007 Sb|Zákon č. 76/2008 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění zákona č. 110/2007 Sb.]]
+>
+> - 7. [[Části čtvrtá|Části čtvrtá]] a [[pátá|pátá]] [[zákona č. 110/2009 Sb., kterým se mění zákon č. 130/2002 Sb., o podpoře výzkumu a vývoje z veřejných prostředků a o změně některých souvisejících zákonů (zákon o podpoře výzkumu a vývoje), ve znění pozdějších předpisů, a další související zákony|zákona č. 110/2009 Sb., kterým se mění zákon č. 130/2002 Sb., o podpoře výzkumu a vývoje z veřejných prostředků a o změně některých souvisejících zákonů (zákon o podpoře výzkumu a vývoje), ve znění pozdějších předpisů, a další související zákony]].
+>
+> - 8. [[Část dvacátá osmá|Část dvacátá osmá]] [[zákona č. 41/2009 Sb., o změně některých zákonů v souvislosti s přijetím trestního zákoníku|zákona č. 41/2009 Sb., o změně některých zákonů v souvislosti s přijetím trestního zákoníku]].
+>
+> - 9. [[Zákon č. 417/2009 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů, a některé další zákony|Zákon č. 417/2009 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů, a některé další zákony]].
+>
+> - 10. [[Zákon č. 179/2010 Sb|Zákon č. 179/2010 Sb.]], kterým se mění [[zákon č. 137/2006 Sb|zákon č. 137/2006 Sb.]], o veřejných zakázkách, ve znění pozdějších předpisů, a některé další zákony.
+>
+> - 11. [[Části sto sedmdesátá šestá|Části sto sedmdesátá šestá]] a [[sto sedmdesátá sedmá|sto sedmdesátá sedmá]] [[zákona č. 227/2009 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o základních registrech|zákona č. 227/2009 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o základních registrech]].
+>
+> - 12. [[Zákon č. 423/2010 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů|Zákon č. 423/2010 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů]].
+>
+> - 13. [[Část dvacátá osmá|Část dvacátá osmá]] [[zákona č. 73/2011 Sb., o Úřadu práce České republiky a o změně souvisejících zákonů|zákona č. 73/2011 Sb., o Úřadu práce České republiky a o změně souvisejících zákonů]].
+>
+> - 14. [[Zákon č. 258/2011 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů|Zákon č. 258/2011 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů]].
+>
+> - 15. [[Část šestá|Část šestá]] [[zákona č. 367/2011 Sb., kterým se mění zákon č. 435/2004 Sb., o zaměstnanosti, ve znění pozdějších předpisů, a další související zákony|zákona č. 367/2011 Sb., kterým se mění zákon č. 435/2004 Sb., o zaměstnanosti, ve znění pozdějších předpisů, a další související zákony]].
+>
+> - 16. [[Část čtyřicátá|Část čtyřicátá]] [[zákona č. 420/2011 Sb., o změně některých zákonů v souvislosti s přijetím zákona o trestní odpovědnosti právnických osob a řízení proti nim|zákona č. 420/2011 Sb., o změně některých zákonů v souvislosti s přijetím zákona o trestní odpovědnosti právnických osob a řízení proti nim]].
+>
+> - 17. [[Část třetí|Část třetí]] [[zákona č. 1/2012 Sb., kterým se mění zákon č. 435/2004 Sb., o zaměstnanosti, ve znění pozdějších předpisů, a další související zákony|zákona č. 1/2012 Sb., kterým se mění zákon č. 435/2004 Sb., o zaměstnanosti, ve znění pozdějších předpisů, a další související zákony]].
+>
+> - 18. [[Zákon č. 55/2012 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů|Zákon č. 55/2012 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů]].
+>
+> - 19. [[Část dvacátá devátá|Část dvacátá devátá]] [[zákona č. 167/2012 Sb., kterým se mění zákon č. 499/2004 Sb., o archivnictví a spisové službě a o změně některých zákonů, ve znění pozdějších předpisů, zákon č. 227/2000 Sb., o elektronickém podpisu a o změně některých dalších zákonů (zákon o elektronickém podpisu), ve znění pozdějších předpisů, a další související zákony|zákona č. 167/2012 Sb., kterým se mění zákon č. 499/2004 Sb., o archivnictví a spisové službě a o změně některých zákonů, ve znění pozdějších předpisů, zákon č. 227/2000 Sb., o elektronickém podpisu a o změně některých dalších zákonů (zákon o elektronickém podpisu), ve znění pozdějších předpisů, a další související zákony]].
+>
+> - 20. [[Části šedesátá čtvrtá|Části šedesátá čtvrtá]] a [[šedesátá pátá|šedesátá pátá]] [[zákona č. 303/2013 Sb|zákona č. 303/2013 Sb.]], kterým se mění [[zákon č. 499/2004 Sb., o archivnictví a spisové službě a o změně některých zákonů|zákon č. 499/2004 Sb., o archivnictví a spisové službě a o změně některých zákonů]], ve znění pozdějších předpisů, [[zákon č. 227/2000 Sb|zákon č. 227/2000 Sb.]], o elektronickém podpisu a o změně některých dalších zákonů (zákon o elektronickém podpisu), ve znění pozdějších předpisů, a další související zákony.
+>
+> - 21. [[Zákonné opatření Senátu č. 341/2013 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů, a zákon č. 55/2012 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů|Zákonné opatření Senátu č. 341/2013 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů, a zákon č. 55/2012 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů]].
+>
+> - 22. [[Zákon č. 40/2015 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů|Zákon č. 40/2015 Sb., kterým se mění zákon č. 137/2006 Sb., o veřejných zakázkách, ve znění pozdějších předpisů]].
+>
+> - 23. [[Vyhláška č. 217/2006 Sb., kterou se provádí koncesní zákon|Vyhláška č. 217/2006 Sb., kterou se provádí koncesní zákon]].
+>
+> - 24. [[Vyhláška č. 238/2006 Sb., kterou se stanoví náležitosti obsahu žádosti o předchozí stanovisko k uzavření koncesní smlouvy nebo smlouvy a ke změně uzavřené koncesní smlouvy nebo smlouvy podle koncesního zákona|Vyhláška č. 238/2006 Sb., kterou se stanoví náležitosti obsahu žádosti o předchozí stanovisko k uzavření koncesní smlouvy nebo smlouvy a ke změně uzavřené koncesní smlouvy nebo smlouvy podle koncesního zákona]].
+>
+> - 25. [[Vyhláška č. 274/2006 Sb., kterou se stanoví seznam vojenského materiálu pro účely zákona o veřejných zakázkách|Vyhláška č. 274/2006 Sb., kterou se stanoví seznam vojenského materiálu pro účely zákona o veřejných zakázkách]].
+>
+> - 26. [[Vyhláška č. 328/2006 Sb., kterou se stanoví paušální částka nákladů řízení o přezkoumání úkonů zadavatele pro účely zákona o veřejných zakázkách|Vyhláška č. 328/2006 Sb., kterou se stanoví paušální částka nákladů řízení o přezkoumání úkonů zadavatele pro účely zákona o veřejných zakázkách]].
+>
+> - 27. [[Vyhláška č. 392/2010 Sb., o stanovení náležitostí obsahu žádosti o předchozí stanovisko Ministerstva financí v oblasti veřejných zakázek|Vyhláška č. 392/2010 Sb., o stanovení náležitostí obsahu žádosti o předchozí stanovisko Ministerstva financí v oblasti veřejných zakázek]].
+>
+> - 28. [[Vyhláška č. 9/2011 Sb., kterou se stanoví podrobnější podmínky týkající se elektronických nástrojů a úkonů učiněných elektronicky při zadávání veřejných zakázek a podrobnosti týkající se certifikátu shody|Vyhláška č. 9/2011 Sb., kterou se stanoví podrobnější podmínky týkající se elektronických nástrojů a úkonů učiněných elektronicky při zadávání veřejných zakázek a podrobnosti týkající se certifikátu shody]].
+>
+> - 29. [[Vyhláška č. 162/2011 Sb., o způsobu stanovení zvláštních technických podmínek pro účely zákona o veřejných zakázkách|Vyhláška č. 162/2011 Sb., o způsobu stanovení zvláštních technických podmínek pro účely zákona o veřejných zakázkách]].
+>
+> - 30. [[Vyhláška č. 133/2012 Sb., o uveřejňování vyhlášení pro účely zákona o veřejných zakázkách a náležitostech profilu zadavatele|Vyhláška č. 133/2012 Sb., o uveřejňování vyhlášení pro účely zákona o veřejných zakázkách a náležitostech profilu zadavatele]].
+>
+> - 31. [[Vyhláška č. 230/2012 Sb., kterou se stanoví podrobnosti vymezení předmětu veřejné zakázky na stavební práce a rozsah soupisu stavebních prací, dodávek a služeb s výkazem výměr|Vyhláška č. 230/2012 Sb., kterou se stanoví podrobnosti vymezení předmětu veřejné zakázky na stavební práce a rozsah soupisu stavebních prací, dodávek a služeb s výkazem výměr]].
+>
+> - 32. [[Vyhláška č. 231/2012 Sb., kterou se stanoví obchodní podmínky pro veřejné zakázky na stavební práce|Vyhláška č. 231/2012 Sb., kterou se stanoví obchodní podmínky pro veřejné zakázky na stavební práce]].
+>
+> - 33. [[Vyhláška č. 232/2012 Sb., o podrobnostech rozsahu odůvodnění účelnosti veřejné zakázky a odůvodnění veřejné zakázky|Vyhláška č. 232/2012 Sb., o podrobnostech rozsahu odůvodnění účelnosti veřejné zakázky a odůvodnění veřejné zakázky]].
+>
+> - 34. [[Nařízení vlády č. 77/2008 Sb|Nařízení vlády č. 77/2008 Sb.]], o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu.
+>
+> - 35. [[Nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona|Nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona]].
+>
+> - 36. [[Nařízení vlády č. 474/2009 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, a nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona|Nařízení vlády č. 474/2009 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, a nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona]].
+>
+> - 37. [[Nařízení vlády č. 276/2011 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění nařízení vlády č. 474/2009 Sb|Nařízení vlády č. 276/2011 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění nařízení vlády č. 474/2009 Sb.]]
+>
+> - 38. [[Nařízení vlády č. 447/2011 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění pozdějších předpisů, a nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona, ve znění nařízení vlády č. 474/2009 Sb|Nařízení vlády č. 447/2011 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění pozdějších předpisů, a nařízení vlády č. 78/2008 Sb., kterým se stanoví finanční limity pro účely koncesního zákona, ve znění nařízení vlády č. 474/2009 Sb.]]
+>
+> - 39. [[Nařízení vlády č. 386/2012 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění pozdějších předpisů|Nařízení vlády č. 386/2012 Sb., kterým se mění nařízení vlády č. 77/2008 Sb., o stanovení finančních limitů pro účely zákona o veřejných zakázkách, o vymezení zboží pořizovaného Českou republikou – Ministerstvem obrany, pro které platí zvláštní finanční limit, a o přepočtech částek stanovených v zákoně o veřejných zakázkách v eurech na českou měnu, ve znění pozdějších předpisů]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- zákon č. 137/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 139/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 110/2007 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 296/2007 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 182/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 30/2008 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 76/2008 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 110/2009 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 130/2002 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 41/2009 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 417/2009 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 179/2010 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 227/2009 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 423/2010 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 73/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 258/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 367/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 435/2004 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 420/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 1/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 55/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 167/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 499/2004 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 227/2000 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 303/2013 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 40/2015 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 217/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 238/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 274/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 328/2006 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 392/2010 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 9/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 162/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 133/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 230/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 231/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 232/2012 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 77/2008 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 78/2008 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 474/2009 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 276/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 447/2011 Sb. (výslovně uvedeno v místním znění)
+- zákon č. 386/2012 Sb. (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=080c0c30df5d1f0afc98 -->
 
 ## Závěrečné shrnutí kapitoly
 

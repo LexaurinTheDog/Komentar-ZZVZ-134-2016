@@ -104,62 +104,6 @@ V praxi je § 241 vstupní branou veškeré ochrany — určuje, **kdo** a **pro
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=1277ae9f9fbf5c85e399 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 241 — Podání námitek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Námitky může podat dodavatel, kterému postupem zadavatele souvisejícím se zadáváním veřejné zakázky, nebo se zvláštními postupy podle části šesté hrozí nebo vznikla újma (dále jen „stěžovatel“). Námitky nelze podat proti postupu zadavatele při zadávání veřejné zakázky malého rozsahu, koncese malého rozsahu podle [[#§ 178|§ 178]] nebo sektorové veřejné zakázky podle § 158 odst. 1; to neplatí v případech, kdy zadavatel nebo jiná osoba zahájí zadávací řízení podle § 4 odst. 4 nebo [[#§ 5|5.]]
->
-> (2) Námitky podle odstavce 1 se podávají písemně a lze je podat proti
->
-> - a) všem úkonům nebo opomenutím zadavatele v zadávacím řízení a zvláštnímu postupu podle části šesté, včetně stanovení zadávacích podmínek; námitky však nelze podat proti postupu podle § 109 odst. 3,
->
-> - b) volbě druhu zadávacího řízení nebo režimu veřejné zakázky, nebo
->
-> - c) postupu zadavatele, který směřuje k zadání veřejné zakázky mimo zadávací řízení v rozporu s tímto zákonem.
->
-> (3) Námitky týkající se jiných úkonů či opomenutí zadavatele, než je stanovení zadávacích podmínek, volba druhu zadávacího řízení, režimu veřejné zakázky a postup zadavatele směřující k zadání veřejné zakázky mimo zadávací řízení, může podat pouze účastník zadávacího řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 178, § 158, § 4, § 5, § 109
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=1277ae9f9fbf5c85e399 -->
-
 ### § 242 — Lhůty pro podání námitek
 
 > **§ 242**
@@ -260,68 +204,6 @@ Lhůty podle § 242 jsou prekluzivní a krátké; jejich zmeškání uzavírá c
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=57f93cef86c37d0e58b6 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 242 — Lhůty pro podání námitek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Není-li dále uvedeno jinak, musí být námitky doručeny zadavateli do 15 dnů ode dne, kdy se stěžovatel dozvěděl o domnělém porušení tohoto zákona zadavatelem; námitky nelze podat po uzavření smlouvy nebo poté, co se soutěž o návrh považuje po výběru návrhu za ukončenou.
->
-> (2) Námitky proti úkonům oznamovaným v dokumentech, které je zadavatel povinen podle tohoto zákona uveřejnit či odeslat stěžovateli, musí být doručeny zadavateli do 15 dnů od jejich uveřejnění či doručení stěžovateli.
->
-> (3) Pokud je v zadávacím řízení stanovena lhůta pro podání žádostí o účast, musí být námitky proti podmínkám vztahujícím se ke kvalifikaci dodavatele doručeny zadavateli nejpozději do skončení této lhůty.
->
-> (4) Je-li v zadávacím řízení stanovena lhůta pro podání nabídek, musí být námitky proti zadávacím podmínkám doručeny zadavateli nejpozději do skončení této lhůty; tím není dotčena lhůta pro podání námitek podle odstavce 3. Námitky proti obsahu výzvy k podání nabídek v dynamickém nákupním systému nebo při zadávání veřejné zakázky na základě rámcové dohody musí být zadavateli doručeny nejpozději do konce lhůty pro podání nabídek. V soutěži o návrh musí být námitky proti soutěžním podmínkám doručeny nejpozději do konce lhůty pro podání návrhů.
->
-> (5) Zadavatel může v zadávací dokumentaci nebo soutěžních podmínkách stanovit, že námitky podle odstavce 3 nebo [[#§ 4|4]] lze podat nejpozději 72 hodin před skončením lhůt podle odstavce 3 nebo [[#§ 4|4]]; v takovém případě je okamžik, kdy končí možnost podat námitky, rozhodný pro
->
-> - a) běh lhůt podle § 98 odst. 1 nebo § 144 odst. 2,
->
-> - b) posouzení přiměřenosti stanovení délky nebo prodloužení lhůty pro podání nabídek, předběžných nabídek, žádostí o účast nebo návrhů.
->
-> (6) Po zavedení dynamického nákupního systému se na námitky proti zadávací dokumentaci odstavce 2 a [[#§ 3|3]] nepoužijí.
->
-> (7) Námitky proti dobrovolnému oznámení o záměru uzavřít smlouvu podle § 212 odst. 2 musí být doručeny zadavateli do 30 dnů od uveřejnění tohoto oznámení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 4, § 98, § 144, § 3, § 212
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=57f93cef86c37d0e58b6 -->
-
 ### § 243 — Vzdání se práva podat námitky
 
 > **§ 243**
@@ -372,52 +254,6 @@ Vzdání se práva podle § 243 je nástroj na **zkrácení** standstill lhůty,
 **Typicky rozhodné důkazy / podklady:** písemná prohlášení o vzdání se práva s doručenkami; oznámení o výběru a seznam účastníků; časová osa lhůt jednotlivých účastníků pro posouzení standstill.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=d582878a18fb531b901e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 243 — Vzdání se práva podat námitky
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Účastník zadávacího řízení se může písemně vzdát práva podat námitky zadavateli až po vzniku práva podat námitky. Platí, že doručením vzdání se práva podat námitky zadavateli lhůta pro podání námitek ve vztahu k tomuto účastníku zadávacího řízení uplynula.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d582878a18fb531b901e -->
 
 ### § 244 — Náležitosti námitek
 
@@ -489,56 +325,6 @@ U vybraných typů námitek — proti zadávacím podmínkám, druhu řízení, 
 **Typicky rozhodné důkazy / podklady:** úplné znění námitek; zadávací dokumentace a napadený úkon; podklady prokazující hrozící újmu (postavení dodavatele, schopnost splnit kvalifikaci); u self-cleaningu doklady o přijatých nápravných opatřeních.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=f94560584875b12fb388 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 244 — Náležitosti námitek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) V námitkách musí být uvedeno, kdo je podává, v čem je spatřováno porušení tohoto zákona zadavatelem a čeho se stěžovatel domáhá. V případě, že účastník zadávacího řízení podává proti svému vyloučení námitky z důvodu obnovení své způsobilosti podle [[#§ 76|§ 76]], v námitkách neuvádí, v čem je spatřováno porušení zákona; uvede však popis nápravných opatření, která přijal k obnovení své způsobilosti.
->
-> (2) Pokud nejde o námitky, na které se vztahují lhůty podle § 242 odst. 2 až 5 a [[#§ 7|7]], musí být také uvedeno, kdy se stěžovatel o namítaném porušení zákona dozvěděl.
->
-> (3) V případě námitek proti zadávacím podmínkám, proti volbě druhu zadávacího řízení nebo režimu veřejné zakázky, proti postupu, který směřuje k zadání zakázky mimo zadávací řízení, nebo proti dobrovolnému oznámení o záměru uzavřít smlouvu podle § 212 odst. 2 musí být také uvedeno, jaká újma stěžovateli vznikla či hrozí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 76, § 242, § 7, § 212
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f94560584875b12fb388 -->
 
 ### § 245 — Vyřízení námitek
 
@@ -629,66 +415,6 @@ Rozhodnutí o námitkách je těžiště námitkového stupně — jeho kvalita 
 **Typicky rozhodné důkazy / podklady:** námitky a jejich jednotlivé argumenty; rozhodnutí o námitkách s odůvodněním; doručenky (počátek lhůty, okamžik odeslání rozhodnutí); evidence úkonů zadavatele po vydání rozhodnutí (zda nedošlo k uzavření smlouvy v rozporu s § 246).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=547bddea5cc9d6384703 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 245 — Vyřízení námitek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel do 15 dnů od doručení námitek odešle rozhodnutí o námitkách stěžovateli. V rozhodnutí uvede, zda námitkám vyhovuje nebo je odmítá; součástí rozhodnutí o odmítnutí námitek musí být odůvodnění, ve kterém se zadavatel podrobně a srozumitelně vyjádří ke všem skutečnostem uvedeným stěžovatelem v námitkách. Dojde-li k odmítnutí námitek podle odstavce 3, postačí odůvodnění ve vztahu ke splnění podmínek pro jejich odmítnutí. Pokud zadavatel námitkám vyhoví, sdělí v rozhodnutí současně, jaké provede opatření k nápravě.
->
-> (2) Pokud zadavatel neshledá důvody pro vyhovění, námitky rozhodnutím odmítne. Za odmítnutí se považuje i částečné vyhovění námitkám nebo provedení jiného opatření k nápravě, než kterého se stěžovatel v námitkách domáhal. Provede-li zadavatel jiné opatření k nápravě, než kterého se stěžovatel domáhá, je stěžovatel oprávněn podat nové námitky i proti takovému opatření k nápravě.
->
-> (3) Zadavatel odmítne rovněž námitky, které
->
-> - a) nejsou podané oprávněnou osobou podle [[#§ 241|§ 241]],
->
-> - b) jsou podány opožděně, nebo
->
-> - c) nesplňují náležitosti podle [[#§ 244|§ 244]].
->
-> (4) Pokud zadavatel námitky odmítne, poučí stěžovatele v rozhodnutí o námitkách o možnosti podat ve lhůtě podle § 251 odst. 2 návrh na zahájení řízení o přezkoumání úkonů zadavatele u Úřadu a o povinnosti doručit v téže lhůtě stejnopis návrhu zadavateli.
->
-> (5) Pokud zadavatel o námitkách nerozhodne ve lhůtě podle odstavce 1, platí pro účely podání návrhu podle § 250 odst. 1, že námitky odmítl.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 241, § 244, § 251, § 250
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=547bddea5cc9d6384703 -->
 
 ### § 246 — Zákaz uzavření smlouvy
 
@@ -787,70 +513,6 @@ Pokud zadavatel zákaz **poruší** a smlouvu uzavře, vystavuje se sankci podle
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=7ba1ac9e5356bdc8b43d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 246 — Zákaz uzavření smlouvy
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel nesmí uzavřít smlouvu s dodavatelem
->
-> - a) před uplynutím lhůty pro podání námitek proti
->
-> - 1. vyloučení účastníka zadávacího řízení,
->
-> - 2. výběru dodavatele, pokud je zadavatel povinen odeslat oznámení o výběru dodavatele,
->
-> - 3. obsahu sdělení podle § 123 odst. 2, nebo
->
-> - 4. dobrovolnému oznámení o záměru uzavřít smlouvu,
->
-> - b) do doby doručení rozhodnutí o námitkách stěžovateli, byly-li námitky podány včas,
->
-> - c) před uplynutím lhůty pro podání návrhu na zahájení řízení o přezkoumání úkonů zadavatele, pokud včas podané námitky odmítl,
->
-> - d) ve lhůtě 60 dnů ode dne zahájení řízení o přezkoumání úkonů zadavatele, pokud byl návrh na zahájení řízení podán včas; zadavatel však může i v této lhůtě smlouvu uzavřít, pokud Úřad návrh zamítl nebo bylo správní řízení vedené o návrhu zastaveno a takové rozhodnutí nabylo právní moci.
->
-> (2) Zadavatel rovněž nesmí uzavřít smlouvu s dodavatelem ve lhůtě 60 dnů ode dne zahájení řízení o přezkoumání úkonů zadavatele, zahájí-li Úřad toto řízení z moci úřední; zadavatel však může i v této lhůtě smlouvu uzavřít, pokud bylo správní řízení zastaveno a takové rozhodnutí nabylo právní moci.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 123
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7ba1ac9e5356bdc8b43d -->
-
 ### § 247 — Námitky po zavedení inovačního partnerství
 
 > **§ 247**
@@ -904,54 +566,6 @@ Odst. 2 přebírá **obdobnou aplikací** klíčová ustanovení režimu námite
 **Typicky rozhodné důkazy / podklady:** smlouva o inovačním partnerství a kritéria pro snižování počtu partnerů; protokoly o hodnocení výsledků fáze vývoje; oznámení o ukončení partnerství s F a jeho doručenka; námitky a rozhodnutí o nich.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=2750fce3f713db14d660 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 247 — Námitky po zavedení inovačního partnerství
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Po zavedení inovačního partnerství může podat písemné námitky partner, se kterým bylo inovační partnerství ukončeno v důsledku postupu zadavatele podle § 71 odst. 2 písm. b), kterým zadavatel snížil po ukončení fáze inovačního partnerství počet partnerů.
->
-> (2) Pro námitky podle odstavce 1 se použije § 242 odst. 1 a [[#§ 2|2]], [[#§ 243|§ 243]], § 244 odst. 1 a [[#§ 2|2]] a § 245 odst. 1 až 5 obdobně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 71, § 242, § 2, § 243, § 244, § 245
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2750fce3f713db14d660 -->
 
 ## Hlava II — Dozor nad dodržováním zákona (§§ 248–272)
 
@@ -1029,56 +643,6 @@ Odst. 3 zavádí důležitou **legislativní zkratku**: pojem „smlouva" zahrnu
 
 **Typicky rozhodné důkazy / podklady:** projektová/technická dokumentace prokazující (ne)jednotu plnění; jednotlivé objednávky/smlouvy s daty; výpočet předpokládané hodnoty; doklady o věcné, časové a funkční souvislosti dílčích plnění.
 
-
-<!-- LEGAL-REVISION:BEGIN id=7b874f80c34d7e0001c2 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 248 — Výkon dozoru nad zadáváním veřejných zakázek a zvláštními postupy
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Úřad vykonává dozor nad dodržováním pravidel stanovených tímto zákonem a zadávacími podmínkami pro zadání veřejné zakázky a pro zvláštní postupy podle části šesté zadavatelem. Dozor Úřad vykonává rovněž nad dodržováním pravidel pro postup v zadávacím řízení nebo pro zvláštní postup podle části šesté stanovených přímo použitelným předpisem Evropské unie56) zadavatelem.
->
-> (2) Dozor podle odstavce 1 Úřad nevykonává nad postupem zadavatele při zadávání veřejné zakázky malého rozsahu, koncese malého rozsahu podle [[#§ 178|§ 178]] nebo sektorové veřejné zakázky podle § 158 odst. 1; to neplatí v případech, kdy zadavatel zahájí zadávací řízení podle § 4 odst. 4 nebo [[#§ 5|5.]]
->
-> (3) Smlouvou se pro účely této části rozumí i rámcová dohoda.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 178, § 158, § 4, § 5
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7b874f80c34d7e0001c2 -->
-
 ### Díl 2 — Řízení o přezkoumání úkonů zadavatele
 
 ### § 249 — Zahájení řízení
@@ -1136,52 +700,6 @@ Odst. 3 zavádí důležitou **legislativní zkratku**: pojem „smlouva" zahrnu
 **Typicky rozhodné důkazy / podklady:** obsah podnětu a přiložené podklady; oznámení/smlouva dokládající napadený postup; podklady k posouzení důvodnosti (např. (ne)existence podmínek pro JŘBU); evidence o vyrozumění podatele.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=07b639accf00ef0dc2ef generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 249 — Zahájení řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Řízení o přezkoumání úkonů zadavatele se zahajuje na písemný návrh stěžovatele (dále jen „navrhovatel“) nebo z moci úřední.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=07b639accf00ef0dc2ef -->
 
 ### § 250 — Návrh
 
@@ -1254,66 +772,6 @@ Odstavec 2 stanoví **klíčovou cézuru**: po uzavření smlouvy/rámcové doho
 **Typicky rozhodné důkazy / podklady:** námitky a jejich předmět; rozhodnutí o námitkách; návrh a vymezení napadených úkonů; dokumentace o zadávacím řízení; doklad o (ne)uzavření smlouvy.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=739e581f6665604752ee generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 250
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Návrh lze podat proti všem úkonům i opomenutím zadavatele, které nejsou v souladu s tímto zákonem a v jejichž důsledku vznikla nebo hrozí újma na právech navrhovatele, a to zejména proti
->
-> - a) zadávacím podmínkám,
->
-> - b) dobrovolnému oznámení,
->
-> - c) vyloučení účastníka zadávacího řízení,
->
-> - d) výběru dodavatele,
->
-> - e) volbě druhu zadávacího řízení, nebo
->
-> - f) postupu zadavatele, který směřuje k zadání veřejné zakázky mimo zadávací řízení.
->
-> (2) Po uzavření smlouvy na veřejnou zakázku či rámcové dohody lze podat pouze návrh na uložení zákazu plnění smlouvy podle [[#§ 254|§ 254]], a to i bez předchozího podání námitek.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 254
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=739e581f6665604752ee -->
 
 ### § 251 — Náležitosti a lhůta pro návrh
 
@@ -1407,60 +865,6 @@ Klíčové procesní pravidlo: **náležitosti návrhu** (popis porušení, náv
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=030b1e4893d30f8094da generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 251
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Návrh musí vedle obecných náležitostí podání stanovených [[správním řádem|správním řádem]] obsahovat označení zadavatele, v čem je spatřováno porušení zákona, v jehož důsledku navrhovateli vznikla nebo hrozí újma na jeho právech, návrhy na provedení důkazů, a čeho se navrhovatel domáhá. Navrhovatel je povinen k návrhu připojit v elektronické podobě písemné důkazní prostředky, jejichž provedení navrhl, nejsou-li součástí dokumentace o zadávacím řízení. Součástí návrhu je doklad o složení kauce podle § 255 odst. 1 nebo [[#§ 2|2]] a v případě návrhu zasílaného Úřadu před uzavřením smlouvy na veřejnou zakázku rovněž doklad o doručení námitek zadavateli.
->
-> (2) Návrh musí být, není-li stanoveno jinak, doručen Úřadu a ve stejnopisu zadavateli do 10 dnů ode dne, v němž stěžovatel obdržel rozhodnutí, kterým zadavatel námitky odmítnul.
->
-> (3) Pokud zadavatel o námitkách ve lhůtě podle § 245 odst. 1 nerozhodl, musí být návrh podle § 250 odst. 1 doručen Úřadu a zadavateli nejpozději do 25 dnů ode dne odeslání námitek stěžovatelem.
->
-> (4) Náležitosti návrhu podle odstavce 1 věty první a druhé nemohou být dodatečně měněny ani doplňovány s výjimkou odstranění nedostatků návrhu ve lhůtě stanovené Úřadem; Úřad k takovým změnám a doplněním nepřihlíží. K novým skutečnostem uvedeným v návrhu oproti skutečnostem obsaženým v námitkách podaných zadavateli přihlédne Úřad jen tehdy, jde-li o takové skutečnosti, které navrhovatel nemohl tvrdit již vůči zadavateli; navrhovatel je povinen prokázat, že jde o takové nové skutečnosti, které nemohl tvrdit již vůči zadavateli.
->
-> (5) V řízení zahájeném na návrh mohou účastníci řízení navrhovat důkazy, uvádět skutečnosti a činit jiné návrhy nejpozději ve lhůtě 15 dnů ode dne doručení oznámení o zahájení řízení, nevztahuje-li se na ně omezení podle odstavce 4; k později uvedeným skutečnostem, návrhům důkazů a jiným návrhům Úřad nepřihlíží s výjimkou skutečností, návrhů důkazů a jiných návrhů, jimiž má být zpochybněna věrohodnost podkladů pro vydání rozhodnutí. O podmínkách pro uplatňování návrhů důkazů, nových skutečností a jiných návrhů podle věty první musí být účastníci řízení s výjimkou navrhovatele poučeni v oznámení o zahájení řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 255, § 2, § 245, § 250
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=030b1e4893d30f8094da -->
-
 ### § 252 — Vyjádření zadavatele a zaslání dokumentace
 
 > **§ 252**
@@ -1530,58 +934,6 @@ Veškeré relevantní komunikace s ÚHOS probíhá **výhradně elektronicky** �
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=4b85401d143bcfac35df generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 252
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel je povinen zaslat Úřadu své vyjádření k obdrženému návrhu do 10 dnů od jeho doručení. Společně s tímto vyjádřením zašle Úřadu dokumentaci o zadávacím řízení nebo soutěži o návrh.
->
-> (2) Lhůta pro vydání rozhodnutí Úřadu počíná běžet od okamžiku doručení vyjádření zadavatele a dokumentace o zadávacím řízení nebo soutěži o návrh, popřípadě kopie smlouvy na veřejnou zakázku. Lhůta pro vydání rozhodnutí však nezačne běžet dříve, než dojde k doplnění obecných náležitostí návrhu, označení zadavatele v návrhu a uvedení v návrhu, čeho se navrhovatel domáhá.
->
-> (3) Vyjádření zadavatele k obdrženému návrhu a další podání, zadávací dokumentaci vyjma netextové části zadávací dokumentace nebo soutěže o návrh, je zadavatel povinen odeslat Úřadu výhradně prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem. Návrh a další podání je navrhovatel povinen odeslat Úřadu výhradně prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem. Další účastníci řízení jsou povinni odeslat Úřadu svá podání výhradně prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem.
->
-> (4) Části dokumentace o zadávacím řízení nebo soutěži o návrh neuvedené v odstavci 3 a netextovou část zadávací dokumentace nebo soutěže o návrh je zadavatel povinen odeslat Úřadu v listinné podobě, prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4b85401d143bcfac35df -->
-
 ### § 253 — Zvláštní ustanovení o návrhu proti postupu mimo zadávací řízení
 
 > **§ 253**
@@ -1634,52 +986,6 @@ Bez této konkretizace by ÚHOS neměl předmět přezkumu — nelze zkoumat „
 **Typicky rozhodné důkazy / podklady:** indicie o zamýšleném přímém zadání (korespondence, předběžné tržní konzultace, rozpočtové dokumenty); stávající smlouvy a technické podklady; doklady o (ne)existenci podmínek pro výjimku či JŘBU; vymezení předmětu a postupu pořízení.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=a4dbe85c13a3c0594b16 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 253 — Zvláštní ustanovení o návrhu proti postupu zadavatele, který směřuje k zadání veřejné zakázky mimo zadávací řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Náležitostí návrhu proti postupu zadavatele, který směřuje k zadání veřejné zakázky mimo zadávací řízení, je uvedení plnění, které zadavatel hodlá mimo zadávací řízení pořídit, a postupu, kterým zadavatel hodlá předmětné plnění pořídit.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a4dbe85c13a3c0594b16 -->
 
 ### § 254 — Návrh na uložení zákazu plnění smlouvy
 
@@ -1780,72 +1086,6 @@ V řízení podle § 254 **nelze** nařídit předběžné opatření — důvod
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=d9012162e74247c76017 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 254 — Zvláštní ustanovení o návrhu na uložení zákazu plnění smlouvy
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Návrh na uložení zákazu plnění smlouvy na veřejnou zakázku může podat navrhovatel, který tvrdí, že zadavatel uzavřel smlouvu
->
-> - a) bez předchozího uveřejnění oznámení o zahájení zadávacího řízení, předběžného oznámení nebo výzvy k podání nabídek ve zjednodušeném podlimitním řízení, ačkoli byl povinen toto oznámení, předběžné oznámení nebo výzvu k podání nabídek ve zjednodušeném podlimitním řízení uveřejnit, ledaže uveřejnil dobrovolné oznámení o záměru uzavřít smlouvu podle § 212 odst. 2,
->
-> - b) přes zákaz jejího uzavření stanovený tímto zákonem nebo předběžným opatřením,
->
-> - c) na základě postupu mimo zadávací řízení, ačkoli mu bylo pokračování v tomto postupu zakázáno rozhodnutím podle § 263 odst. 7, nebo
->
-> - d) postupem podle § 135 odst. 4 nebo § 141 odst. 5, přičemž porušil pravidla stanovená pro zadání veřejné zakázky na základě rámcové dohody nebo v dynamickém nákupním systému a tím ovlivnil nebo mohl ovlivnit výběr dodavatele.
->
-> (2) V návrhu musí být uvedeno, kdy se navrhovatel dozvěděl o tom, že zadavatel uzavřel smlouvu postupem podle odstavce 1.
->
-> (3) Návrh doručí navrhovatel Úřadu a ve stejnopisu zadavateli do 30 dnů ode dne, kdy zadavatel uveřejnil oznámení o uzavření smlouvy způsobem podle § 212 odst. 2 s uvedením důvodu pro zadání veřejné zakázky bez uveřejnění oznámení o zahájení zadávacího řízení, předběžného oznámení nebo výzvy k podání nabídek ve zjednodušeném podlimitním řízení, nejpozději však do 6 měsíců od uzavření této smlouvy.
->
-> (4) Návrh podle odstavce 1 písm. d) doručí navrhovatel Úřadu a ve stejnopisu zadavateli do 30 dnů ode dne, kdy zadavatel uveřejnil oznámení o uzavření smlouvy na základě rámcové dohody podle [[#§ 137|§ 137]] nebo oznámení o uzavření smlouvy v dynamickém nákupním systému podle [[#§ 142|§ 142]], nejpozději však do 6 měsíců od uzavření této smlouvy.
->
-> (5) Zadavatel do 10 dnů od doručení návrhu zašle Úřadu všechny dokumenty obsahující zadávací podmínky a dokumentaci o zadávacím řízení. Pokud nepostupuje v zadávacím řízení nebo postupuje v zadávacím řízení, které nevyžaduje pro zahájení uveřejnění oznámení nebo výzvy, sdělí Úřadu ve stejné lhůtě důvody pro takový postup.
->
-> (6) Zadavatel Úřadu ve lhůtě podle odstavce 5 rovněž doručí své vyjádření k návrhu. Pokud zadavatel hodlá prokazovat existenci důvodů hodných zvláštního zřetele podle § 264 odst. 3 nebo [[#§ 4|4]], musí být součástí tohoto vyjádření rovněž tvrzení a návrhy důkazních prostředků k jejich prokázání týkající se těchto důvodů; tato tvrzení a návrhy důkazních prostředků nelze po uplynutí lhůty podle odstavce 5 dále měnit nebo rozšiřovat.
->
-> (7) V řízení o návrhu podle odstavce 1 nelze nařídit předběžné opatření.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 212, § 263, § 135, § 141, § 137, § 142, § 264, § 4
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d9012162e74247c76017 -->
-
 ### § 255 — Kauce
 
 > **§ 255**
@@ -1944,66 +1184,6 @@ Pokud návrh **zamítnut pro jiné důvody** (§ 265 písm. b) nepoctivá legiti
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=601d2460ff28fe674c7d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 255 — Kauce
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Ve lhůtě pro doručení návrhu je navrhovatel, nejde-li o případ podle odstavce 2, povinen složit na účet Úřadu kauci ve výši 1 % z nabídkové ceny navrhovatele za celou dobu plnění veřejné zakázky nebo za dobu prvních čtyř let plnění v případě smluv na dobu neurčitou, nejméně však ve výši 50 000 Kč, nejvýše ve výši 10 000 000 Kč. Za nabídkovou cenu se pro účely výpočtu této kauce považuje rovněž cena uvedená v předběžné nabídce. V případě, že navrhovatel nemůže stanovit celkovou nabídkovou cenu, je povinen složit kauci ve výši 100 000 Kč. V případě návrhu na uložení zákazu plnění smlouvy je navrhovatel povinen složit kauci ve výši 200 000 Kč.
->
-> (2) Ve lhůtě pro doručení návrhu, jde-li o řízení o přezkoumání postupu pro zadávání koncesí, je navrhovatel povinen složit na účet Úřadu kauci ve výši 1 % z předpokládané hodnoty koncese uveřejněné ve Věstníku veřejných zakázek nebo na profilu zadavatele, nejméně však ve výši 50 000 Kč, nejvýše ve výši 10 000 000 Kč. V případě, že zadavatel neuveřejní ve Věstníku veřejných zakázek nebo na profilu zadavatele předpokládanou hodnotu koncese, je navrhovatel povinen složit kauci ve výši 100 000 Kč. V případě návrhu na uložení zákazu plnění koncesní smlouvy je navrhovatel povinen složit kauci ve výši 200 000 Kč.
->
-> (3) Kauce připadne státu, jestliže Úřad
->
-> - a) pravomocným rozhodnutím návrh zamítne podle § 265 písm. a), nebo
->
-> - b) pravomocným rozhodnutím rozhodne o zastavení řízení, pokud vzal navrhovatel návrh zpět poté, co bylo v témže správním řízení nepravomocně rozhodnuto o zamítnutí návrhu podle § 265 písm. a).
->
-> (4) V případě, že navrhovatel vzal svůj návrh před vydáním rozhodnutí ve věci samé zpět, připadne státu 35 % kauce, nejméně však 30 000 Kč; zbývající část kauce Úřad vrátí navrhovateli.
->
-> (5) Kauce, která připadla státu, je příjmem státního rozpočtu.
->
-> (6) Pokud Úřad rozhodne jiným způsobem, než je uvedeno v odstavci 3, vrátí kauci nebo její část navrhovateli do 1 měsíce ode dne nabytí právní moci rozhodnutí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 265
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=601d2460ff28fe674c7d -->
-
 ### § 256 — Účastníci řízení
 
 > **§ 256**
@@ -2060,52 +1240,6 @@ Zařazení **vybraného dodavatele** mezi účastníky je odrazem jeho příméh
 **Typicky rozhodné důkazy / podklady:** oznámení o zahájení řízení a doklady o jeho doručení jednotlivým účastníkům; identifikace vybraného dodavatele / stran smlouvy; rozhodnutí ÚHOS a doklady o jeho doručení; protokoly o vyjádřeních účastníků.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=a181aebca53d550250ab generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 256 — Účastníci řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Účastníkem řízení je zadavatel a v řízení zahájeném na návrh též navrhovatel; je-li předmětem řízení přezkoumání výběru dodavatele nebo výběru návrhu v soutěži o návrh, je účastníkem řízení též vybraný dodavatel nebo vybraný účastník soutěže o návrh. V řízení o uložení zákazu plnění smlouvy je účastníkem řízení navrhovatel a strany smlouvy.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a181aebca53d550250ab -->
 
 ### § 257 — Zastavení řízení
 
@@ -2207,78 +1341,6 @@ Zastavení usnesením je **procesní** verdikt — neznamená vyhovění nebo za
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=b7d2f1fd6a8421cb79df generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 257 — Zastavení řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Úřad zahájené řízení usnesením zastaví, jestliže
->
-> - a) návrh neobsahuje obecné náležitosti podání stanovené [[správním řádem|správním řádem]] nebo označení zadavatele nebo v něm není uvedeno, čeho se navrhovatel domáhá, nebo k návrhu není připojen doklad o složení kauce ve výši podle § 255 odst. 1 nebo [[#§ 2|2]] a navrhovatel tyto nedostatky návrhu ve lhůtě stanovené Úřadem neodstranil,
->
-> - b) návrh neobsahuje, v čem je spatřováno porušení zákona, v jehož důsledku navrhovateli vznikla nebo hrozí újma na jeho právech,
->
-> - c) nedošlo ke složení kauce v souladu s [[#§ 255|§ 255]],
->
-> - d) k návrhu zasílanému Úřadu před uzavřením smlouvy na veřejnou zakázku není připojen doklad o doručení námitek zadavateli,
->
-> - e) návrh nebyl doručen Úřadu a zadavateli ve lhůtách podle § 251 odst. 2 nebo [[#§ 3|3]] nebo podle § 254 odst. 3,
->
-> - f) v řízení zahájeném z moci úřední nebyly zjištěny důvody pro uložení nápravného opatření podle [[#§ 263|§ 263]] nebo pro uložení sankce podle [[#§ 268|§ 268]] nebo [[#§ 269|269]],
->
-> - g) zadavatel zrušil zadávací řízení,
->
-> - h) návrhu nepředcházely řádně a včas podané námitky; to neplatí pro návrhy podle [[#§ 254|§ 254]],
->
-> - i) zadavatel zrušil přezkoumávané úkony nebo přijal požadované opatření k nápravě,
->
-> - j) zadavatel v průběhu správního řízení uzavřel smlouvu na plnění předmětu přezkoumávané veřejné zakázky,
->
-> - k) návrh byl podán po uzavření smlouvy, s výjimkou případu návrhu na zákaz plnění smlouvy,
->
-> - l) byl podán návrh na zákaz plnění smlouvy a Úřad zjistí, že závazek ze smlouvy byl splněn, nebo
->
-> - m) v řízení zahájeném z moci úřední zadavatel zrušil přezkoumávané úkony nebo učinil opatření k nápravě.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 255, § 2, § 251, § 3, § 254, § 263, § 268, § 269
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b7d2f1fd6a8421cb79df -->
-
 ### § 258 — Zvláštní ustanovení o jednání předcházejícím zahájení řízení
 
 > **§ 258**
@@ -2352,58 +1414,6 @@ Smyslem je zachovat **kauzu** mezi povinností námitkového stupně + kauce a m
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=48b9990668b6b6e16bfa generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 258 — Zvláštní ustanovení o jednání předcházejícím zahájení řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel je povinen do 10 dnů ode dne doručení výzvy Úřadu odeslat dokumentaci o zadávacím řízení prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem, s výjimkou dokumentů uvedených v § 252 odst. 4, které je povinen v téže lhůtě odeslat Úřadu v listinné podobě, prostřednictvím datové schránky nebo jako datovou zprávu podepsanou uznávaným elektronickým podpisem.
->
-> (2) Podnět k zahájení řízení z moci úřední, který podá stěžovatel, jenž v téže věci nevyužil možnosti podat námitky, se nevyřizuje. Podnět k zahájení řízení z moci úřední podle [[#§ 249|§ 249]], který podá stěžovatel, jenž v téže věci podal návrh, aniž zaplatil kauci, se nevyřizuje.
->
-> (3) Tomu, kdo podal podnět k zahájení řízení z moci úřední, Úřad ve lhůtě 6 měsíců ode dne, kdy podnět obdržel, sdělí, že řízení zahájil, nebo že neshledal důvody k zahájení řízení z moci úřední. Pokud šetření podnětu nelze dokončit ve lhůtě podle věty první, Úřad tuto skutečnost sdělí podateli podnětu spolu s odůvodněním. Šetření podnětu nesmí trvat déle než 24 měsíců.
->
-> (4) Na postup Úřadu při vyřizování podnětu k zahájení řízení z moci úřední se ustanovení [[§ 80 odst. 2|§ 80 odst. 2]] [[správního řádu|správního řádu]] nepoužije.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 252, § 249, § 80
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=48b9990668b6b6e16bfa -->
-
 ### § 260 — Zvláštní ustanovení o vedení spisu
 
 > **§ 260**
@@ -2455,54 +1465,6 @@ Smyslem je **ochrana obchodního tajemství** uchazečů a **ochrana procesní r
 **Typicky rozhodné důkazy / podklady:** žádost o nahlížení do spisu a protokol o nahlížení; seznam vyloučených dokumentů podle odst. 2; vymezení listin použitých jako důkaz; podklady identifikující obchodní tajemství v nabídkách uchazečů.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=2ef834d757cb7d63b643 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 260 — Zvláštní ustanovení o vedení spisu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Úřad vyloučí z nahlížení do spisu dokumentaci o zadávacím řízení, s výjimkou těch listin, které slouží nebo mají sloužit jako důkaz. Nepořizuje-li zadavatel dokumentaci o zadávacím řízení, považují se za dokumentaci o zadávacím řízení pro účely věty první i dokumenty obdobného obsahu vztahující se k postupu zadavatele, který je předmětem dozoru.
->
-> (2) Úřad vždy pořídí seznam jednotlivých dokumentů, které jsou vyloučeny z nahlížení do spisu podle odstavce 1. Tento seznam Úřad zpřístupní účastníkům řízení při nahlížení do spisu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2ef834d757cb7d63b643 -->
 
 ### § 260a — Zvláštní ustanovení o ochraně informací
 
@@ -2556,52 +1518,6 @@ Výjimkou jsou dokumenty, které **nejsou** vyloučeny z nahlížení (typicky r
 **Typicky rozhodné důkazy / podklady:** žádost podle InfZ a vymezení požadovaných dokumentů; evidence probíhajícího/skončeného dozoru a správního řízení; seznam dokumentů vyloučených z nahlížení (§ 260 odst. 2); pravomocná rozhodnutí ÚHOS určená k uveřejnění (§ 272).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=9cef8709077b79fc6253 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 260a — Zvláštní ustanovení o ochraně informací
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Úřad neposkytne informaci obsaženou v dokumentech předaných nebo zpřístupněných mu zadavatelem vztahující se k postupu zadavatele, který je nebo byl předmětem dozoru včetně správního řízení; to neplatí ve vztahu k dokumentům, které nejsou vyloučeny z nahlížení do spisu podle § 260 odst. 1.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 260
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9cef8709077b79fc6253 -->
 
 ### § 261 — Zvláštní ustanovení o průběhu řízení
 
@@ -2667,60 +1583,6 @@ V řízeních ex officio a o rozkladu se podává výhradně elektronicky (datov
 
 **Typicky rozhodné důkazy / podklady:** doručenky datové schránky a doklady o formě podání; usnesení o přerušení a doklad o doručení odborného stanoviska/posudku; výzva k vyjádření k podkladům s vyznačením lhůty; časové údaje o doručení vyjádření účastníka.
 
-
-<!-- LEGAL-REVISION:BEGIN id=75f895b63b3d46db224b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 261 — Zvláštní ustanovení o průběhu řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Úřadu se výhradně prostřednictvím datové schránky nebo jako datová zpráva podepsaná uznávaným elektronickým podpisem zasílají
->
-> - a) podání účastníků v řízeních o přezkoumání úkonů zadavatele zahájených z moci úřední,
->
-> - b) rozklad a další podání účastníků učiněná v řízení o rozkladu.
->
-> (2) Úřad může přerušit řízení při výkonu dozoru podle [[#§ 248|§ 248]] s cílem získat odborné stanovisko nebo znalecký posudek. Od vydání usnesení o přerušení řízení do doručení odborného stanoviska nebo znaleckého posudku Úřadu lhůta pro vydání rozhodnutí neběží.
->
-> (3) Úřad stanoví účastníkům řízení před vydáním rozhodnutí ve věci lhůtu k vyjádření se k podkladům rozhodnutí. Tato lhůta nesmí být kratší než 7 dnů. K pozdějším vyjádřením Úřad nepřihlíží. Ustanovení § 251 odst. 5 části věty první za středníkem se použije obdobně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 248, § 251
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=75f895b63b3d46db224b -->
-
 ### § 261a — Zvláštní ustanovení pro řízení o zákazu veřejné zakázky
 
 > **§ 261a**
@@ -2779,58 +1641,6 @@ V řízení o zákazu uzavření smlouvy podle § 48a si ÚHOS vyžádá stanovi
 
 **Typicky rozhodné důkazy / podklady:** žádost ÚHOS o stanovisko FAÚ a doklad o jeho doručení; evidence o odděleném uchovávání stanoviska; sankční seznamy EU/OSN a zákon č. 69/2006 Sb.; usnesení/poznámka o stavění lhůty pro vydání rozhodnutí.
 
-
-<!-- LEGAL-REVISION:BEGIN id=cf4dc705f7f100c2ab23 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 261a — Zvláštní ustanovení pro řízení o zákazu veřejné zakázky
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Je-li předmětem řízení zákaz uzavření smlouvy podle [[#§ 48a|§ 48a]], vyžádá si Úřad před zahájením nebo v průběhu řízení, pokud to shledá potřebným, stanovisko Finančního analytického úřadu za účelem zjištění, zda se v případě konkrétního dodavatele jedná o osobu nebo subjekt, na které se vztahují mezinárodní sankce podle zákona [[o provádění mezinárodních sankcí|o provádění mezinárodních sankcí]].
->
-> (2) Finanční analytický úřad poskytne Úřadu stanovisko podle odstavce 1. Před vydáním stanoviska si může Finanční analytický úřad vyžádat informaci od zpravodajské služby České republiky nebo Policie České republiky. Policie České republiky poskytnutí informace odmítne, pokud by tím bylo ohroženo plnění jejích úkolů. Předávání informací zpravodajskou službou České republiky se řídí zákonem [[o zpravodajských službách|o zpravodajských službách]]. Do dne doručení stanoviska podle odstavce 1 Úřadu neběží lhůta pro vydání rozhodnutí.
->
-> (3) Stanovisko podle odstavce 1 se uchovává odděleně mimo spis. V případě, že ze stanoviska vyplývá, že se na dodavatele vztahují mezinárodní sankce podle zákona [[o provádění mezinárodních sankcí|o provádění mezinárodních sankcí]] v oblasti veřejných zakázek, v odůvodnění rozhodnutí se uvede pouze to, že k uložení nápravného opatření došlo z důvodu porušení mezinárodních sankcí.
->
-> (4) V případě, že ze stanoviska podle odstavce 1 nevyplývá, že se na dodavatele vztahují mezinárodní sankce podle zákona [[o provádění mezinárodních sankcí|o provádění mezinárodních sankcí]] v oblasti veřejných zakázek, v odůvodnění rozhodnutí se uvede pouze to, že nebylo zjištěno, že by postup zadavatele porušoval mezinárodní sankce.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 48a
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=cf4dc705f7f100c2ab23 -->
-
 ### § 262 — Zvláštní ustanovení o řízení o rozkladu
 
 > **§ 262**
@@ -2885,58 +1695,6 @@ Proti usnesením o úpravě vedení řízení, o stanovení lhůty k úkonu a o 
 
 **Typicky rozhodné důkazy / podklady:** napadené usnesení a jeho výrok; rozklad a doklad o jeho doručení; konečné rozhodnutí ve věci, do něhož se vady procesních usnesení promítají; doklad o formě podání rozkladu (§ 261 odst. 1).
 
-
-<!-- LEGAL-REVISION:BEGIN id=c0dddd8f92cad7b27059 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 262 — Zvláštní ustanovení o řízení o rozkladu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Podání rozkladu není přípustné proti usnesení, kterým
->
-> - a) se upravuje vedení správního řízení,
->
-> - b) byla stanovena lhůta k provedení úkonu, nebo
->
-> - c) byly opraveny zřejmé nesprávnosti, netýká-li se oprava výroku rozhodnutí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=c0dddd8f92cad7b27059 -->
-
 ### § 262a — Zvláštní ustanovení o zpřístupnění dokumentace uložené v certifikovaném elektronickém nástroji
 
 > **§ 262a**
@@ -2986,54 +1744,6 @@ Povinnost zaslat ÚHOS dokumentaci je splněna i zajištěním přístupu k cert
 - [ ] Předložil ten, kdo pravost zpochybňuje, konkrétní důkaz manipulace (jinak domněnka platí)?
 
 **Typicky rozhodné důkazy / podklady:** doklad o zpřístupnění nástroje ÚHOS a (při žalobě) soudu; auditní log a metadata dokumentů v nástroji; certifikace nástroje podle vyhlášky č. 260/2016 Sb.; údaje o trvání přístupu (počátek a konec).
-
-
-<!-- LEGAL-REVISION:BEGIN id=9a6b9aa4ac0178c87b4e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 262a — Zvláštní ustanovení o zpřístupnění dokumentace uložené v certifikovaném elektronickém nástroji
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Stanoví-li tento zákon zadavateli povinnost odeslat Úřadu dokumentaci o zadávacím řízení nebo soutěži o návrh, platí, že tato povinnost je ve vztahu k dokumentům a informacím uloženým v certifikovaném elektronickém nástroji splněna i tehdy, pokud zadavatel zajistí Úřadu k těmto dokumentům a informacím přístup, a to po celou dobu až do pravomocného skončení správního řízení nebo do doručení sdělení, že Úřad správní řízení zahajovat nebude.
->
-> (2) Platí, že dokumenty a další informace uložené v certifikovaném elektronickém nástroji jsou pravé, a to i v případě, že byly původně vytvořeny mimo certifikovaný elektronický nástroj.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9a6b9aa4ac0178c87b4e -->
 
 ### § 263 — Nápravná opatření
 
@@ -3127,66 +1837,6 @@ Ukládá-li ÚHOS jakékoli nápravné opatření (s výjimkou zákazu plnění 
 
 **Typicky rozhodné důkazy / podklady:** zadávací dokumentace a zadávací podmínky; rozhodnutí a úkony zadavatele napadené návrhem; doklad, že smlouva nebyla uzavřena; podklady k posouzení vlivu pochybení na výběr (nabídky, hodnocení, rozhodnutí o vyloučení).
 
-
-<!-- LEGAL-REVISION:BEGIN id=be0e9a453626d2e7181b generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 263
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Úřad není vázán návrhem, pokud jde o ukládané nápravné opatření.
->
-> (2) Nedodrží-li zadavatel pravidla stanovená tímto zákonem pro zadání veřejné zakázky nebo pro zvláštní postup podle části šesté, přičemž tím ovlivní nebo může ovlivnit výběr dodavatele nebo výběr návrhu, a dosud nedošlo k uzavření smlouvy, Úřad zruší zadávací řízení nebo soutěž o návrh nebo jen jednotlivý úkon zadavatele; to platí i v případě nedodržení pravidel pro postup v zadávacím řízení nebo pro zvláštní postup podle části šesté stanovených přímo použitelným předpisem Evropské unie56).
->
-> (3) Stanoví-li zadavatel zadávací podmínky v rozporu s tímto zákonem, Úřad uloží nápravné opatření spočívající ve zrušení zadávacího řízení. Stanoví-li zadavatel zadávací podmínky v zadávacím řízení, kterým zavedl dynamický nákupní systém, v rozporu s tímto zákonem, Úřad zakáže zadavateli zadávat v tomto dynamickém nákupním systému veřejné zakázky. Vyhradil-li si v zadávací dokumentaci zadavatel možnost jednacího řízení bez uveřejnění v rozporu s [[#§ 66|§ 66]] nebo změnu závazku v rozporu s [[#§ 100|§ 100]], uloží Úřad nápravné opatření spočívající v zákazu uplatnění takové výhrady, pokud to postačuje k provedení nápravy.
->
-> (4) Nezašle-li zadavatel v řízení o přezkoumání úkonů zadavatele před uzavřením smlouvy Úřadu podle § 252 odst. 1 nebo § 254 odst. 5 dokumentaci o zadávacím řízení ve stanovených lhůtách, a to ani v dodatečné lhůtě 5 pracovních dní stanovené Úřadem, Úřad může uložit nápravné opatření spočívající ve zrušení zadávacího řízení nebo přezkoumávaného úkonu vymezeného v oznámení o zahájení řízení.
->
-> (5) Je-li rozhodnutí o námitkách, jímž byly námitky odmítnuty, učiněné v rozporu s § 245 odst. 3 nebo je-li odůvodnění rozhodnutí o námitkách nepřezkoumatelné pro nesrozumitelnost nebo pro nedostatek důvodů, může Úřad uložit nápravné opatření spočívající toliko ve zrušení rozhodnutí o námitkách; v takovém případě platí, že okamžikem nabytí právní moci rozhodnutí Úřadu, kterým je toto nápravné opatření ukládáno, byly podány nové námitky s totožným obsahem. Tyto nové námitky nemůže zadavatel odmítnout jako opožděné.
->
-> (6) Pokud Úřad v průběhu řízení o návrhu zjistí, že zadavatel ve lhůtě podle § 245 odst. 1 nerozhodl ve smyslu § 245 odst. 5 o námitkách, které mu předcházely, uloží nápravné opatření spočívající podle povahy věci ve zrušení úkonu, proti kterému námitky směřovaly, a všech následných úkonů zadavatele učiněných v zadávacím řízení, nebo ve zrušení celého zadávacího řízení.
->
-> (7) Úřad zadavateli zakáže pokračovat v návrhem napadeném postupu, pokud v řízení o návrhu proti postupu zadavatele, který směřuje k zadání veřejné zakázky mimo zadávací řízení, zjistí, že postup zadavatele je v rozporu s tímto zákonem nebo jej obchází.
->
-> (8) Ukládá-li Úřad nápravné opatření s výjimkou zákazu plnění smlouvy, zakáže zároveň zadavateli až do pravomocného skončení řízení uzavřít v zadávacím řízení smlouvu; rozklad proti tomuto výroku nemá odkladný účinek.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 66, § 100, § 252, § 254, § 245
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=be0e9a453626d2e7181b -->
-
 ### § 264 — Zákaz plnění smlouvy a neplatnost smlouvy
 
 > **§ 264**
@@ -3267,60 +1917,6 @@ Uzavře-li zadavatel smlouvu postupem podle § 254 odst. 1, ÚHOS uloží zákaz
 
 **Typicky rozhodné důkazy / podklady:** smlouva a doklad o postupu podle § 254 odst. 1; časová osa námitek, blokační lhůty a uzavření smlouvy; podklady k veřejnému zájmu (lékařská/bezpečnostní stanoviska, harmonogram náhradního řešení); evidence rozsahu dosavadního plnění (pro § 270 odst. 1).
 
-
-<!-- LEGAL-REVISION:BEGIN id=c4e4f9528e1170f2ea7f generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 264
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Úřad uloží zadavateli v řízení zahájeném na návrh podle [[#§ 254|§ 254]] zákaz plnění smlouvy, byla-li smlouva na veřejnou zakázku nebo rámcová dohoda uzavřena postupem uvedeným v § 254 odst. 1. Platí, že smlouva, ohledně níž Úřad uložil zákaz plnění, aniž by postupoval podle odstavce 3, je neplatná od samého počátku.
->
-> (2) Smlouva na plnění veřejné zakázky se stává neplatnou z důvodu porušení tohoto zákona pouze v případech, kdy Úřad uloží zákaz jejího plnění podle odstavce 1. Neplatnost z jiných důvodů tím není dotčena.
->
-> (3) Pokud zadavatel prokáže, že důvody hodné zvláštního zřetele spojené s veřejným zájmem vyžadují pokračování plnění smlouvy, Úřad v rozhodnutí stanoví lhůtu ne delší než 12 měsíců, jejímž uplynutím je zakázáno plnění smlouvy; tato lhůta začíná běžet právní mocí rozhodnutí. Ekonomický zájem na plnění smlouvy může být považován za takový důvod pouze za výjimečných okolností, kdy by přerušení plnění smlouvy vedlo k nepřiměřeným důsledkům. Ekonomické zájmy přímo spojené s dotčenou veřejnou zakázkou, zejména náklady vyplývající z prodlení při plnění veřejné zakázky, náklady spojené se zahájením nového zadávacího řízení, náklady spojené se změnou osoby plnící veřejnou zakázku a náklady spojené s právními povinnostmi vyplývajícími ze zákazu plnění smlouvy, nepředstavují důvody hodné zvláštního zřetele vyžadující pokračování plnění smlouvy.
->
-> (4) Úřad neuloží zákaz plnění smlouvy podle odstavce 1, pokud zadavatel kromě skutečností uvedených v odstavci 3 prokáže zároveň i to, že k ochraně daného veřejného zájmu nepostačuje postup podle odstavce 3 věty první.
->
-> (5) Úřad rovněž neuloží zákaz plnění smlouvy podle odstavce 1, pokud jde o smlouvu na veřejnou zakázku v oblasti obrany nebo bezpečnosti a zároveň pokud by důsledky tohoto zákazu závažným způsobem ohrozily existenci širšího obranného nebo bezpečnostního programu, který má zásadní význam z hlediska bezpečnostních zájmů České republiky.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 254
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=c4e4f9528e1170f2ea7f -->
-
 ### § 265 — Zamítnutí návrhu
 
 > **§ 265**
@@ -3381,58 +1977,6 @@ Pouze důvod podle písm. a) má sankční důsledek (propadnutí kauce); důvod
 
 **Typicky rozhodné důkazy / podklady:** doklady k aktivní legitimaci (účast v řízení, vyzvednutí dokumentace, prokázání újmy); vymezení postupu napadeného návrhem a jeho podřaditelnost pod ZZVZ; podklady k věcnému posouzení (vliv pochybení na výběr); doklad o složení kauce a její výši.
 
-
-<!-- LEGAL-REVISION:BEGIN id=926f8ba5cebbf07ac7d3 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 265
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Úřad návrh zamítne, pokud
->
-> - a) nebyly zjištěny důvody pro uložení nápravného opatření,
->
-> - b) návrh nebyl podán oprávněnou osobou, nebo
->
-> - c) návrh nesměřuje proti postupu, který je zadavatel povinen dodržovat podle tohoto zákona.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=926f8ba5cebbf07ac7d3 -->
-
 ### § 266 — Náklady řízení
 
 > **§ 266**
@@ -3482,54 +2026,6 @@ Náklady řízení (paušál dle vyhlášky MMR, 30 000 Kč) hradí pouze zadava
 - [ ] Je výrok o nákladech (a o případném upuštění) řádně odůvodněn?
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o nápravném opatření/zákazu plnění obsahující výrok o nákladech; žádost o upuštění a doklady k důvodům hodným zvláštního zřetele (rozpočtová situace, podíl třetí osoby); vyhláška o paušální výši nákladů.
-
-
-<!-- LEGAL-REVISION:BEGIN id=4c532612da8e3743207c generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 266 — Náklady řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Součástí rozhodnutí Úřadu, kterým se ukládá nápravné opatření nebo zákaz plnění smlouvy, je též rozhodnutí o povinnosti zadavatele uhradit náklady správního řízení. Náklady řízení se platí paušální částkou, kterou stanoví Ministerstvo pro místní rozvoj vyhláškou.
->
-> (2) Z důvodů hodných zvláštního zřetele lze na žádost účastníka řízení od uložení povinnosti nahradit náklady řízení podle odstavce 1 zcela nebo zčásti upustit.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4c532612da8e3743207c -->
 
 ### § 267 — Návrh po ukončení fáze inovačního partnerství
 
@@ -3596,64 +2092,6 @@ Vyřazený partner inovačního partnerství může napadnout nezákonné sníž
 - [ ] Je zřejmé, že předběžné opatření je vyloučeno (odst. 7) a účastníky jsou jen zadavatel a navrhovatel (odst. 5)?
 
 **Typicky rozhodné důkazy / podklady:** zadávací podmínky inovačního partnerství a kritéria pro snížení počtu partnerů; hodnocení a srovnání partnerů; oznámení o ukončení partnerství; doklad o složení kauce 200 000 Kč; dokumentace zaslaná/zpřístupněná ÚHOS.
-
-
-<!-- LEGAL-REVISION:BEGIN id=e5b9a67e64b9153d63c0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 267 — Návrh po ukončení fáze inovačního partnerství
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Snížil-li zadavatel postupem podle § 71 odst. 2 písm. b) počet partnerů, je partner, se kterým bylo inovační partnerství z tohoto důvodu ukončeno, oprávněn podat návrh k Úřadu.
->
-> (2) Nedodrží-li zadavatel postup stanovený pro snížení počtu partnerů, Úřad v rozhodnutí vysloví nezákonnost takového postupu a podle povahy věci nařídí zadavateli zjednat nápravu ve lhůtě 15 dnů od právní moci tohoto rozhodnutí.
->
-> (3) S podáním návrhu podle odstavce 1 je navrhovatel povinen složit kauci ve výši 200 000 Kč.
->
-> (4) Nedoručí-li zadavatel v řízení o návrhu podle odstavce 1 dokumentaci o zadávacím řízení ve lhůtě podle § 252 odst. 1 nebo zjistí-li Úřad, že zadavatel ve lhůtě podle § 245 odst. 1 nerozhodl ve smyslu § 245 odst. 5 o námitkách, které mu předcházely, Úřad uloží nápravné opatření podle odstavce 2.
->
-> (5) Účastníkem řízení o návrhu podle odstavce 1 je zadavatel a navrhovatel.
->
-> (6) Ustanovení [[#§ 251|§ 251]], [[#§ 252|252]], § 255 odst. 3 až 6, [[#§ 257|§ 257]], [[#§ 260|260]], [[#§ 260a|260a]], [[#§ 261|261]], [[#§ 262|262]], [[#§ 262a|262a]], § 263 odst. 5 a [[#§ 265|§ 265]] se v řízení o návrhu podle odstavce 1 použijí obdobně.
->
-> (7) V řízení o návrhu podle odstavce 1 nelze nařídit předběžné opatření.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 71, § 252, § 245, § 251, § 255, § 257, § 260, § 260a, § 261, § 262, § 262a, § 263, § 265
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e5b9a67e64b9153d63c0 -->
 
 ### Díl 3 — Přestupky
 
@@ -3796,92 +2234,6 @@ Přestupek zadavatele podle § 268 odst. 1 písm. a) vyžaduje tři znaky: poru�
 
 **Typicky rozhodné důkazy / podklady:** smlouvy a doklady o zadání jednotlivých zakázek; kalkulace předpokládané hodnoty a důkazy o funkční/časové souvislosti plnění; podklady k možnému vlivu na výběr (omezení okruhu dodavatelů); údaje o cenách pro výpočet pokuty ze součtu (odst. 5).
 
-
-<!-- LEGAL-REVISION:BEGIN id=599b97e3ee733b20859d generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 268 — Přestupky zadavatele
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel se dopustí přestupku tím, že
->
-> - a) nedodrží pravidla stanovená tímto zákonem pro zadání veřejné zakázky nebo pro zvláštní postupy podle části šesté s výjimkou soutěže o návrh, přičemž tím ovlivní nebo může ovlivnit výběr dodavatele, a zadá veřejnou zakázku nebo uzavře rámcovou dohodu,
->
-> - b) nedodrží pravidla stanovená tímto zákonem v soutěži o návrh, přičemž tím ovlivní nebo může ovlivnit výběr návrhu,
->
-> - c) stanoví zadávací podmínky v zadávacím řízení nebo při zvláštním postupu podle části šesté s výjimkou soutěže o návrh v rozporu se zákonem a zadá veřejnou zakázku nebo uzavře rámcovou dohodu,
->
-> - d) stanoví zadávací podmínky v soutěži o návrh v rozporu se zákonem,
->
-> - e) nepořídí nebo neuchová dokumentaci o zadávacím řízení podle § 216 odst. 1 nebo [[#§ 2|2]],
->
-> - f) postupuje při vyřizování námitek v rozporu s § 245 odst. 1, [[#§ 2|2]], [[#§ 3|3]] nebo [[#§ 4|4]], nebo
->
-> - g) nesplní některou z povinností podle § 252 odst. 1, [[#§ 3|3]] nebo [[#§ 4|4]], § 254 odst. 5 nebo [[#§ 6|6]] nebo § 258 odst. 1.
->
-> (2) Za přestupek podle odstavce 1, nepoužije-li se postup podle odstavce 3 nebo [[#§ 5|5]], se uloží pokuta do
->
-> - a) 10 % ceny veřejné zakázky, nebo do 20 000 000 Kč, nelze-li celkovou cenu veřejné zakázky zjistit, jde-li o přestupek podle odstavce 1 písm. a) až e),
->
-> - b) 20 000 000 Kč, jde-li o přestupek podle odstavce 1 písm. f),
->
-> - c) 1 000 000 Kč, jde-li o přestupek podle odstavce 1 písm. g).
->
-> (3) Za přestupek podle odstavce 1, jde-li o porušení pravidel stanovených pro postup pro zadávání koncesí, se uloží pokuta do
->
-> - a) 5 % z předpokládané hodnoty koncese, nebo do 20 000 000 Kč, nelze-li předpokládanou hodnotu koncese zjistit, jde-li o přestupek podle odstavce 1 písm. a) až e),
->
-> - b) 20 000 000 Kč, jde-li o přestupek podle odstavce 1 písm. f),
->
-> - c) 1 000 000 Kč, jde-li o přestupek podle odstavce 1 písm. g).
->
-> (4) Jednání zadavatele, které naplňuje znaky přestupku podle odstavce 1 písm. a) nebo b), není přestupkem podle tohoto zákona, pokud nedodržení pravidel stanovených tímto zákonem spočívá v tom, že zadavatel nevyloučil
->
-> - a) vybraného dodavatele v rozporu s § 48a odst. 2 písm. b),
->
-> - b) účastníka soutěže o návrh, který podal vybraný návrh, v rozporu s § 148 odst. 8 písm. b).
->
-> (5) Je-li naplněna skutková podstata přestupku podle odstavce 1 písm. a), c) nebo e) v souvislosti se zadáváním více veřejných zakázek tak, že jednání zadavatele je pokračováním v přestupku, lze za takové pokračování v přestupku uložit pokutu do 10 % součtu cen všech veřejných zakázek, v souvislosti s jejichž zadáváním došlo k porušení zákona, nebo do 20 000 000 Kč, nelze-li součet cen zjistit.
->
-> (6) Jednání zadavatele podle odstavce 1 písm. b) nebo d) se považuje za přestupek jen tehdy, bude-li se soutěž o návrh považovat za ukončenou podle § 149 odst. 3.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 216, § 2, § 245, § 3, § 4, § 252, § 254, § 6, § 258, § 5, § 48a, § 148, § 149
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=599b97e3ee733b20859d -->
-
 ### § 269 — Přestupky při uveřejňování
 
 > **§ 269**
@@ -3963,70 +2315,6 @@ Porušení uveřejňovacích povinností je samostatným přestupkem naplněným
 - [ ] Neuplynula promlčecí doba (§ 270 odst. 3 — 2 roky; odst. 4 — 4 roky), s ohledem na netrvající povahu (odst. 2)?
 
 **Typicky rozhodné důkazy / podklady:** smlouva a datum jejího uzavření; výpis z Věstníku veřejných zakázek prokazující (ne)odeslání oznámení; doklad o (ne)uveřejnění smlouvy podle § 219; podklady ke statusu zadavatele a k běhu promlčecích dob.
-
-
-<!-- LEGAL-REVISION:BEGIN id=3f265651ffdc7569d2ed generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 269 — Přestupky při uveřejňování
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zadavatel se dopustí přestupku při uveřejňování podle tohoto zákona tím, že
->
-> - a) neodešle k uveřejnění oznámení o zadání veřejné zakázky nebo oznámení o uzavření rámcové dohody v souladu s tímto zákonem,
->
-> - b) neodešle k uveřejnění oznámení o zrušení zadávacího řízení v souladu s tímto zákonem,
->
-> - c) neodešle k uveřejnění oznámení o změně smlouvy na veřejnou zakázku v souladu s tímto zákonem,
->
-> - d) neodešle k uveřejnění oznámení o změně doby trvání dynamického nákupního systému na veřejnou zakázku v souladu s tímto zákonem,
->
-> - e) neuveřejní písemnou zprávu zadavatele v souladu s § 217 odst. 5.
->
-> (2) Veřejný zadavatel se dopustí přestupku při uveřejňování podle tohoto zákona tím, že neuveřejní uzavřenou smlouvu na veřejnou zakázku podle § 219 odst. 1.
->
-> (3) Za přestupek se uloží pokuta do
->
-> - a) 1 000 000 Kč, jde-li o přestupek podle odstavce 2,
->
-> - b) 200 000 Kč, jde-li o přestupek podle odstavce 1.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 217, § 219
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=3f265651ffdc7569d2ed -->
 
 ### § 270 — Společná ustanovení k přestupkům
 
@@ -4129,74 +2417,6 @@ Společná ustanovení k přestupkům určují promlčecí doby (5/10 let u § 2
 
 **Typicky rozhodné důkazy / podklady:** spis o zadávacím řízení a doklad o spáchání a jeho datu; doklad o uzavření smlouvy a rozsahu dosavadního plnění (pro odst. 1); evidence úkonů ÚHOS přerušujících promlčení; doklad o personálním obsazení řízení (vzdělání oprávněných osob).
 
-
-<!-- LEGAL-REVISION:BEGIN id=4d2e232c3163f2ee8ca0 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 270 — Společná ustanovení k přestupkům
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Má-li být uložen zákaz plnění smlouvy, přihlédne se při určení výměry pokuty zadavateli též k tomu, v jakém rozsahu bylo již ze smlouvy plněno.
->
-> (2) Přestupky při uveřejňování nejsou trvajícími přestupky.
->
-> (3) Promlčecí doba činí
->
-> - a) 5 let u přestupků podle [[#§ 268|§ 268]],
->
-> - b) 2 roky u přestupků podle [[#§ 269|§ 269]].
->
-> (4) Odpovědnost za přestupek zanikne nejpozději uplynutím
->
-> - a) 10 let od jeho spáchání u přestupků podle [[#§ 268|§ 268]], nebo
->
-> - b) 4 let od jeho spáchání u přestupků podle [[#§ 269|§ 269]].
->
-> (5) Přestupky podle tohoto zákona projednává Úřad.
->
-> (6) Alespoň jedna oprávněná úřední osoba podílející se na řízení o přestupku vedeném Úřadem v každém stupni musí mít vysokoškolské vzdělání nejméně v magisterském studijním programu v oboru právo na vysoké škole v České republice. Ustanovení [[zákona upravujícího řízení o přestupcích|zákona upravujícího řízení o přestupcích]], která se týkají požadavků na vzdělání oprávněných úředních osob, se na řízení o přestupcích, k jejichž projednání je příslušný Úřad podle tohoto zákona, nepoužijí.
->
-> (7) V případě přestupků podle tohoto zákona se [[§ 35 písm. d)|§ 35 písm. d)]] a [[§ 42|§ 42]] zákona [[o odpovědnosti za přestupky a řízení o nich|o odpovědnosti za přestupky a řízení o nich]] nepoužijí.
->
-> (8) Na řízení o přestupcích podle tohoto zákona se [[§ 68 písm. b)|§ 68 písm. b)]] a [[c)|c)]], [[§ 70|§ 70]], [[71|71]], [[§ 88 odst. 1|§ 88 odst. 1]] a [[2|2]], [[§ 89|§ 89]] a [[§ 95 odst. 3|§ 95 odst. 3]] zákona [[o odpovědnosti za přestupky a řízení o nich|o odpovědnosti za přestupky a řízení o nich]] nepoužijí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 268, § 269, § 35, § 42, § 68, § 70, § 88, § 89, § 95
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4d2e232c3163f2ee8ca0 -->
-
 ### Díl 4 — Společná ustanovení o výkonu dozoru
 
 ### § 271 — Povinnost mlčenlivosti a ochrana obchodního tajemství
@@ -4252,54 +2472,6 @@ Zaměstnanci ÚHOS jsou vázáni mlčenlivostí o všech zjištěných skutečno
 
 **Typicky rozhodné důkazy / podklady:** označení obchodního tajemství v nabídce/dokumentaci a jeho odůvodnění; evidence opatření k ochraně (vyloučení z nahlížení, oddělené uchovávání); žádosti o nahlížení a jejich vyřízení; předvolání/žádost orgánů činných v trestním řízení nebo soudu.
 
-
-<!-- LEGAL-REVISION:BEGIN id=4896d6df8d7a74b266fd generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 271 — Povinnost mlčenlivosti a ochrana obchodního tajemství
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Zaměstnanci Úřadu, jakož i ti, kdo byli pověřeni plněním úkolů náležejících do jeho působnosti, jsou povinni zachovávat mlčenlivost o všech skutečnostech, o nichž se dověděli při výkonu své činnosti. Povinnost mlčenlivosti neplatí, jestliže uvedené osoby podávají o takových skutečnostech svědectví orgánům činným v trestním řízení nebo v řízení před soudem, popřípadě jestliže na výzvu těchto orgánů nebo soudu podávají písemné vyjádření. Povinností mlčenlivosti zaměstnanců Úřadu není dotčeno poskytování údajů a informací Úřadem podle jiného právního předpisu51).
->
-> (2) Dozví-li se Úřad skutečnost, která je předmětem obchodního tajemství, je povinen učinit opatření, aby obchodní tajemství nebylo porušeno.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4896d6df8d7a74b266fd -->
-
 ### § 272 — Uveřejňování pravomocných rozhodnutí Úřadu
 
 > **§ 272**
@@ -4353,52 +2525,6 @@ V praxi ÚHOS provozuje samostatnou databázi pravomocných rozhodnutí na adres
 **Typicky rozhodné důkazy / podklady:** uveřejněné znění rozhodnutí a doklad o jeho právní moci; vymezení údajů tvrzených jako obchodní tajemství a jejich odůvodnění; standard anonymizace ÚHOS; srovnatelná dřívější rozhodnutí (pro úvahu o ustálené praxi).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=8b996986fd0df9feadbd generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 272 — Uveřejňování pravomocných rozhodnutí Úřadu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Úřad průběžně uveřejňuje svá pravomocná rozhodnutí podle tohoto zákona na své internetové adrese.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=8b996986fd0df9feadbd -->
 
 ## Hlava III — Řízení o žalobách proti rozhodnutí Úřadu (§§ 272a–272c)
 
@@ -4466,54 +2592,6 @@ Zpřístupnil-li zadavatel dokumentaci ÚHOS přes certifikovaný elektronický 
 - [ ] Prokázal účastník nezbytnost nahlédnutí do konkrétního vyloučeného dokumentu (test nezbytnosti, odst. 2)?
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí ÚHOS a doklad o zpřístupnění nástroje; přístupové údaje k certifikovanému elektronickému nástroji; seznam dokumentů vyloučených z nahlížení (§ 260); odůvodnění nezbytnosti nahlédnutí u konkrétních dokumentů.
-
-
-<!-- LEGAL-REVISION:BEGIN id=6bd84fb4cbfb3469b83e generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 272a — Zvláštní ustanovení o spisu v soudním řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) Pokud zadavatel v průběhu správního řízení zpřístupnil Úřadu dokumenty a informace uložené v certifikovaném elektronickém nástroji podle [[#§ 262a|§ 262a]] a je-li proti rozhodnutí vydanému Úřadem v takovém řízení podána žaloba, je zadavatel povinen po dobu soudního řízení zajistit přístup k těmto dokumentům a informacím ve stejném rozsahu i soudu; nezbytné údaje pro přístup k dokumentům a informacím sdělí zadavatel na výzvu předsedy senátu, nejpozději však, a to i bez výzvy, ve svém prvním podání, které vůči soudu v řízení učiní.
->
-> (2) Na dokumentaci o zadávacím řízení a dokumenty obdobného charakteru, které jsou vyloučeny z nahlížení podle § 260 odst. 1, se § 45 odst. 3 věta první soudního řádu správního nevztahuje. Předseda senátu vyloučí dokumenty podle věty první z nahlížení, neprokáže-li účastník řízení, že nahlédnutí do konkrétního dokumentu je nezbytné pro hájení jeho práv v řízení před soudem. Má-li být prováděn důkaz, který obsahuje obchodní tajemství, je soud povinen učinit opatření, aby obchodní tajemství nebylo porušeno.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 262a, § 260, § 45
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=6bd84fb4cbfb3469b83e -->
 
 ### § 272b — Zvláštní ustanovení o předběžném opatření
 
@@ -4592,58 +2670,6 @@ Návrh na předběžné opatření před správním soudem vyžaduje složení k
 
 **Typicky rozhodné důkazy / podklady:** žaloba a návrh na předběžné opatření; doklad o složení kauce a datum jeho doručení (vůči dni doručení návrhu); podklady k veřejnému zájmu na plnění (povaha a nepřerušitelnost služby); rozhodnutí ÚHOS a vymezení žalobních bodů pro předběžné posouzení důvodnosti.
 
-
-<!-- LEGAL-REVISION:BEGIN id=f96d0420731354f13176 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 272b — Zvláštní ustanovení o předběžném opatření
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> (1) S návrhem na předběžné opatření u správního soudu složí účastník řízení soudu kauci ve stejné výši, v jaké měla být kauce složena v řízení před Úřadem v téže věci. Pokud není kauce složena nejpozději v den doručení návrhu na předběžné opatření, soud nařízení předběžného opatření odmítne.
->
-> (2) Pokud soud žalobu zamítne, kauce připadne státu. V ostatních případech soud kauci vrátí účastníku řízení do 1 měsíce ode dne nabytí právní moci rozhodnutí.
->
-> (3) Při rozhodování o předběžném opatření soud bere v úvahu pravděpodobné důsledky předběžného opatření pro veřejný zájem i všechny další zájmy, které jím mohou být poškozeny. Soud předběžné opatření nařídí pouze tehdy, pokud veřejný zájem na plnění veřejné zakázky nepřevažuje nad zájmem účastníka řízení na zabránění takovému plnění; při posuzování těchto zájmů je mimo jiné povinen předběžně posoudit závažnost a důvodnost žalobních bodů, a to včetně toho, zda v předchozím řízení u Úřadu shledává takové vady, které mohly ovlivnit výsledek rozhodnutí Úřadu.
->
-> (4) Proti usnesení o předběžném opatření lze podat kasační stížnost.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f96d0420731354f13176 -->
-
 ### § 272c — Zvláštní ustanovení o informování Úřadu o podané žalobě
 
 > **§ 272c**
@@ -4697,52 +2723,6 @@ Soud informuje ÚHOS o podané žalobě do 5 pracovních dnů od jejího podán�
 **Typicky rozhodné důkazy / podklady:** žaloba a doklad o datu jejího podání; sdělení soudu ÚHOS a doklad o jeho doručení (běh 5denní lhůty); spis souběžně vedeného řízení u ÚHOS; případný návrh na odkladný účinek/předběžné opatření.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=ada154e562c1db716ec2 generator=2026-07-17.4 source_sha256=71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7 -->
-#### Revizní doplnění k § 272c — Zvláštní ustanovení o informování Úřadu o podané žalobě
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 3. 4. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2016/134-2016 Zákon o zadávání veřejných zakázek.md`; identifikátor verze: `SB-2016-00134_2025-04-03`; SHA-256: `71489845baec1b7c3534f1b775b24cc6176baf631fb3738072fe625b467dc1f7`.
-
-##### Znění ustanovení
-
-> Pokud byla proti rozhodnutí Úřadu podána žaloba, informuje soud o této skutečnosti Úřad do 5 pracovních dnů od jejího podání; tím nejsou dotčena ustanovení soudního řádu správního o projednání žaloby.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ada154e562c1db716ec2 -->
 
 ## Závěrečné shrnutí Části třinácté
 

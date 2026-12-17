@@ -855,7 +855,7 @@ JŘsU má tři lhůty: ≥ 30 dnů (žádost o účast), ≥ 25 dnů (předběž
 
 #### Jednací řízení bez uveřejnění (JŘBU) — *ultima ratio*
 
-JŘBU (negotiated procedure without prior publication dle čl. 32 směrnice 2014/24/EU) je **nejméně transparentní** druh zadávacího řízení a podle ustálené judikatury Soudního dvora EU musí být vykládán **restriktivně** (typicky věc *Komise v. Itálie* C-385/02, *Komise v. Německo* C-126/03, *Komise v. Itálie* C-323/96 a další). Důvodem je, že JŘBU **vůbec není** soutěží v pravém slova smyslu — zadavatel oslovuje předem určeného dodavatele (nebo úzký okruh) bez veřejné výzvy. Riziko zneužití je proto vysoké a podmínky použití musí být striktně dodrženy.
+JŘBU (negotiated procedure without prior publication dle čl. 32 směrnice 2014/24/EU) je **nejméně transparentní** druh zadávacího řízení a podle ustálené judikatury Soudního dvora EU musí být vykládán **restriktivně** (typicky věc *Komise v. Itálie* C-385/02, *Komise v. Německo* C-126/03, *Komise v. Itálie* C-57/94 a další). Důvodem je, že JŘBU **vůbec není** soutěží v pravém slova smyslu — zadavatel oslovuje předem určeného dodavatele (nebo úzký okruh) bez veřejné výzvy. Riziko zneužití je proto vysoké a podmínky použití musí být striktně dodrženy.
 
 **Pět skupin podmínek § 63 ZZVZ:**
 
